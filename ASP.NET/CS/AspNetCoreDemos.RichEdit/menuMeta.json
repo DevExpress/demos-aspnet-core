@@ -9,7 +9,7 @@
                     "Title": "Overview",
                     "Controller": "RichEdit",
                     "Action": "Overview",
-                    "DocUrl": "http://docs.devexpress.com/AspNetCore/400373/rich-text-editor"
+                    "DocUrl": "https://docs.devexpress.com/AspNetCore/400373/rich-text-editor"
                 }
             ]
         },

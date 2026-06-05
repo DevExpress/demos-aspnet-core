@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.all.debug.js)
- * Version: 26.1.3-build-26147-2018
- * Build date: Wed May 27 2026
+ * Version: 26.1.3-build-26154-1935
+ * Build date: Wed Jun 03 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -42837,7 +42837,8 @@
                     this._handler = void 0
                 },
                 process(e) {
-                    this._handler(createKeyDownOptions(e))
+                    var _this$_handler;
+                    null === (_this$_handler = this._handler) || void 0 === _this$_handler || _this$_handler.call(this, createKeyDownOptions(e))
                 },
                 toggleProcessing(_ref) {
                     let {
@@ -58512,10 +58513,13 @@
                 value: true
             });
             exports.filterValueCommand = exports.clearFilterCommand = void 0;
+            var _deferred = __webpack_require__( /*! ../../../../../core/utils/deferred */ 87739);
+            var _type = __webpack_require__( /*! ../../../../../core/utils/type */ 11528);
             var _zod = __webpack_require__( /*! zod */ 19949);
             var _defineGridCommand = __webpack_require__( /*! ./defineGridCommand */ 72340);
+            var _utils = __webpack_require__( /*! ./utils */ 42157);
             const filterOpSchema = _zod.z.enum(["=", "<>", "<", "<=", ">", ">=", "contains", "notcontains", "startswith", "endswith"]);
-            const filterValueScalarSchema = _zod.z.union([_zod.z.string(), _zod.z.number(), _zod.z.boolean(), _zod.z.null()]);
+            const filterValueScalarSchema = _zod.z.union([_zod.z.string().describe('A plain string value. Date values should be in "YYYY-MM-DDTHH:mm:ss" format (e.g. "2024-05-10T00:00:00", "2024-05-10T14:30:00"). The time part is always required. The "Z" suffix or timezone offset should not be appended unless the user explicitly requests it.'), _zod.z.number().describe("A numeric filter value."), _zod.z.boolean().describe("A boolean filter value."), _zod.z.null().describe("A null filter value.")]);
             const basicFilterExprSchema = _zod.z.object({
                 type: _zod.z.enum(["basic"]),
                 field: _zod.z.string(),
@@ -58546,17 +58550,17 @@
             }).strict();
             exports.filterValueCommand = (0, _defineGridCommand.defineGridCommand)({
                 name: "filterValue",
-                description: 'Apply a filter expression to the grid. Replaces any existing filter; pass null for expression to clear. The expression is a flat node list: {"rootId":id,"nodes":[...]}. Each node is {"id":<unique string like "n1">,"expr":<expression>}, where "expr" is one of: basic {"type":"basic","field":dataField,"operator":op,"value":val}, combined {"type":"combined","combiner":"and"|"or","leftId":nodeId,"rightId":nodeId}, negated {"type":"negated","expressionId":nodeId}. "rootId" MUST be the "id" of the outermost node (the top of the expression tree) and must match one of the node ids exactly \u2014 never invent a value like "root". Every "leftId"/"rightId"/"expressionId" must also match a node "id". Ids must be unique and must not form cycles. The "field" is the column dataField (not the caption). Supported operators: "=", "<>", "<", "<=", ">", ">=", "contains", "notcontains", "startswith", "endswith". To express "not and" / "not or", add a negated node whose expressionId points at a combined node. Example for name = "Alpha" AND age > 10 (rootId is "n3", the combined node): {"rootId":"n3","nodes":[{"id":"n1","expr":{"type":"basic","field":"name","operator":"=","value":"Alpha"}},{"id":"n2","expr":{"type":"basic","field":"age","operator":">","value":10}},{"id":"n3","expr":{"type":"combined","combiner":"and","leftId":"n1","rightId":"n2"}}]}.',
+                description: 'Apply a filter expression to the grid. Replaces any existing filter; pass null for expression to clear. The expression is a flat node list: {"rootId":id,"nodes":[...]}. Each node is {"id":<unique string like "n1">,"expr":<expression>}, where "expr" is one of: basic {"type":"basic","field":dataField,"operator":op,"value":val}, combined {"type":"combined","combiner":"and"|"or","leftId":nodeId,"rightId":nodeId}, negated {"type":"negated","expressionId":nodeId}. "rootId" MUST be the "id" of the outermost node (the top of the expression tree) and must match one of the node ids exactly \u2014 never invent a value like "root". Every "leftId"/"rightId"/"expressionId" must also match a node "id". Ids must be unique and must not form cycles. The "field" is the column dataField (not the caption). Supported operators: "=", "<>", "<", "<=", ">", ">=", "contains", "notcontains", "startswith", "endswith". DATE VALUES: When a value is a date or datetime, always use "YYYY-MM-DDTHH:mm:ss" format without timezone suffix, e.g. "2024-05-10T00:00:00" for midnight or "2024-05-10T14:30:00" for a specific time. Always include the "T" and time part. Do NOT use date-only format like "2024-05-10" without time. Do NOT append "Z" or any timezone offset unless the user explicitly requests it. Do NOT use natural language for dates. To express "not and" / "not or", add a negated node whose expressionId points at a combined node. Example for name = "Alpha" AND age > 10 (rootId is "n3", the combined node): {"rootId":"n3","nodes":[{"id":"n1","expr":{"type":"basic","field":"name","operator":"=","value":"Alpha"}},{"id":"n2","expr":{"type":"basic","field":"age","operator":">","value":10}},{"id":"n3","expr":{"type":"combined","combiner":"and","leftId":"n1","rightId":"n2"}}]}.',
                 schema: filterValueCommandSchema,
                 execute: (component, _ref) => {
                     let {
                         success: success,
                         failure: failure
                     } = _ref;
-                    return args => {
-                        const defaultMessage = null === args.expression ? "Clear filter." : "Apply a filter.";
+                    return async args => {
+                        let defaultMessage = null === args.expression ? "Clear filter." : "Apply a filter.";
                         try {
-                            const filterValue = null === args.expression ? void 0 : function(tree) {
+                            const filterValue = null === args.expression ? void 0 : function(component, tree) {
                                 const byId = new Map;
                                 for (const node of tree.nodes) {
                                     if (byId.has(node.id)) {
@@ -58579,8 +58583,11 @@
                                             expr: expr
                                         } = node;
                                         switch (expr.type) {
-                                            case "basic":
-                                                return [expr.field, expr.operator, expr.value];
+                                            case "basic": {
+                                                const dataType = component.columnOption(expr.field, "dataType");
+                                                const resolved = (0, _utils.resolveFilterValue)(dataType, expr.value);
+                                                return [expr.field, expr.operator, resolved]
+                                            }
                                             case "combined":
                                                 return [walk(expr.leftId), expr.combiner, walk(expr.rightId)];
                                             case "negated":
@@ -58593,11 +58600,21 @@
                                     }
                                 };
                                 return walk(tree.rootId)
-                            }(args.expression);
+                            }(component, args.expression);
+                            if ((0, _type.isDefined)(filterValue)) {
+                                defaultMessage = await (async (component, filterValue) => {
+                                    try {
+                                        const filterText = await (0, _deferred.when)(component.getView("filterPanelView").getFilterText(filterValue, []));
+                                        return `Apply a filter: ${filterText}.`
+                                    } catch {
+                                        return "Apply a filter."
+                                    }
+                                })(component, filterValue)
+                            }
                             component.option("filterValue", filterValue);
-                            return Promise.resolve(success(defaultMessage))
+                            return success(defaultMessage)
                         } catch {
-                            return Promise.resolve(failure(defaultMessage))
+                            return failure(defaultMessage)
                         }
                     }
                 }
@@ -58880,11 +58897,12 @@
                 }
             });
             const selectByIndexesCommandSchema = _zod.z.object({
-                indexes: _zod.z.array(_zod.z.number().int().min(1)).min(1)
+                indexes: _zod.z.array(_zod.z.number().int().min(1)).min(1),
+                mode: _zod.z.enum(["select", "deselect"])
             }).strict();
             exports.selectByIndexesCommand = (0, _defineGridCommand.defineGridCommand)({
                 name: "selectByIndexes",
-                description: "Select rows by their 1-based indexes within the current page. Index 1 is the first row on the visible page; group/header rows are not selectable. To select rows that are not on the current page, use selectByKeys, or call pageIndex first to switch the page.",
+                description: 'Select or deselect specific rows by their 1-based indexes within the current page. Index 1 is the first row on the visible page; group/header rows are not addressable. Set mode to "deselect" to remove the listed rows from the current selection (e.g. "unselect row 1"); set it to "select" to select them. When mode is "select", the listed rows replace the current selection. To target rows that are not on the current page, use selectByKeys, or call pageIndex first to switch the page. To clear selection only within the current selectAll scope, use deselectAll; to clear selection across all pages regardless of selectAllMode, use clearSelection.',
                 schema: selectByIndexesCommandSchema,
                 execute: (component, _ref2) => {
                     let {
@@ -58893,7 +58911,8 @@
                     } = _ref2;
                     return async args => {
                         const rowIndexes = args.indexes.join(", ");
-                        const defaultMessage = `Select row(s) number ${rowIndexes} on the current page.`;
+                        const action = "deselect" === args.mode ? "Deselect" : "Select";
+                        const defaultMessage = `${action} row(s) number ${rowIndexes} on the current page.`;
                         if ("none" === component.option("selection.mode")) {
                             return failure(defaultMessage)
                         }
@@ -58907,7 +58926,18 @@
                             return failure(defaultMessage)
                         }
                         try {
-                            await component.selectRowsByIndexes(normalizedRowIndexes);
+                            switch (args.mode) {
+                                case "deselect": {
+                                    const itemKeys = normalizedRowIndexes.map(index => items[index].key);
+                                    await component.deselectRows(itemKeys);
+                                    break
+                                }
+                                case "select":
+                                    await component.selectRowsByIndexes(normalizedRowIndexes);
+                                    break;
+                                default:
+                                    return failure(defaultMessage)
+                            }
                             return success(defaultMessage)
                         } catch {
                             return failure(defaultMessage)
@@ -59050,7 +59080,18 @@
             exports.optionalNullish = function(schema) {
                 return schema.nullish().transform(value => value ?? void 0)
             };
+            exports.resolveFilterValue = function(dataType, value) {
+                if ("string" === typeof value && (0, _m_utils.isDateType)(dataType)) {
+                    if (!_date.dateUtilsTs.isValidDate(value)) {
+                        return value
+                    }
+                    return new Date(value)
+                }
+                return value
+            };
             var _type = __webpack_require__( /*! ../../../../../core/utils/type */ 11528);
+            var _date = __webpack_require__( /*! ../../../../core/utils/date */ 55594);
+            var _m_utils = __webpack_require__( /*! ../../../../grids/grid_core/m_utils */ 53226);
             var _zod = __webpack_require__( /*! zod */ 19949);
             exports.compositeKeyPairSchema = _zod.z.object({
                 field: _zod.z.string(),
@@ -59677,7 +59718,7 @@
                     } = (0, _utils2.getCommandItemStyle)(command.status);
                     const $item = (0, _renderer.default)("<li>").addClass(`${_const2.CLASSES.actionListItem} ${stateClass}`).appendTo($parent);
                     (0, _renderer.default)("<span>").addClass(_const2.CLASSES.actionListItemIcon).text(emoji).appendTo($item);
-                    (0, _renderer.default)("<span>").addClass(_const2.CLASSES.actionListItemText).text(command.message).appendTo($item)
+                    (0, _renderer.default)("<span>").addClass(_const2.CLASSES.actionListItemText).text(command.message).attr("title", command.message).appendTo($item)
                 }
                 renderCommandList($container, commands) {
                     if (!(null !== commands && void 0 !== commands && commands.length)) {
@@ -59776,8 +59817,8 @@
                 value: true
             });
             exports.SUCCESS_ITEM_EMOJI = exports.REGENERATE_ICON = exports.ERROR_ITEM_EMOJI = exports.DEFAULT_POPUP_OPTIONS = exports.DEFAULT_CHAT_OPTIONS = exports.CLEAR_CHAT_ICON = exports.CLASSES = exports.ABORTED_ITEM_EMOJI = void 0;
-            var _m_text_area = __webpack_require__( /*! ../../../ui/m_text_area */ 36234);
             var _speech_to_text = __webpack_require__( /*! ../../../ui/speech_to_text/speech_to_text */ 84166);
+            var _text_area = __webpack_require__( /*! ../../../ui/text_area */ 8738);
             exports.DEFAULT_POPUP_OPTIONS = {
                 width: 400,
                 minWidth: 400,
@@ -59821,7 +59862,7 @@
                 messageProgressBar: "dx-ai-chat__message-progressbar",
                 clearChatButton: "dx-ai-chat__clear-button",
                 disabled: "dx-ai-chat--disabled",
-                textArea: _m_text_area.TEXTAREA_CLASS,
+                textArea: _text_area.TEXTAREA_CLASS,
                 speechToTextButton: _speech_to_text.SPEECH_TO_TEXT_CLASS
             };
             exports.CLEAR_CHAT_ICON = "clearhistory";
@@ -80878,6 +80919,7 @@
                 value: true
             });
             exports.default = void 0;
+            exports.isDateType = isDateType;
             var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/events/core/events_engine */ 92774));
             var _date = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/date */ 38662));
             var _data_source = _interopRequireDefault(__webpack_require__( /*! ../../../common/data/data_source */ 14479));
@@ -80917,6 +80959,10 @@
                 minute: value => value && value.getMinutes(),
                 second: value => value && value.getSeconds()
             };
+
+            function isDateType(dataType) {
+                return "date" === dataType || "datetime" === dataType
+            }
             const getIntervalSelector = function() {
                 const data = arguments[1];
                 const value = this.calculateCellValue(data);
@@ -80932,10 +80978,6 @@
                     return Math.floor(Number(value) / groupInterval) * groupInterval
                 }
             };
-
-            function isDateType(dataType) {
-                return "date" === dataType || "datetime" === dataType
-            }
             const getGlobalFormat = dataType => {
                 const globalFormat = (0, _m_global_format_config.getGlobalFormatByDataType)(dataType);
                 if (!globalFormat) {
@@ -115875,7 +115917,7 @@
             function isIntegerBetweenMinAndMax(number, min, max) {
                 min = min || 0;
                 max = max || 255;
-                if (number % 1 !== 0 || number < min || number > max || "number" !== typeof number || isNaN(number)) {
+                if ("number" !== typeof number || number % 1 !== 0 || number < min || number > max || isNaN(number)) {
                     return false
                 }
                 return true
@@ -116251,7 +116293,8 @@
                     }
                 }
                 _stopAnimator() {
-                    this._scrollAnimator.stop()
+                    var _this$_scrollAnimator;
+                    null === (_this$_scrollAnimator = this._scrollAnimator) || void 0 === _this$_scrollAnimator || _this$_scrollAnimator.stop()
                 }
                 _addWidgetPrefix(className) {
                     const componentName = this.NAME;
@@ -123493,6 +123536,7 @@
                 }
             }
             const DOUBLE_CLICK_EVENT_NAME = (0, _utils.addNamespace)("dxdblclick", _view_item.EVENTS_NAMESPACE.namespace);
+            const CONTEXT_MENU_EVENT_NAME = (0, _utils.addNamespace)("dxcontextmenu", _view_item.EVENTS_NAMESPACE.namespace);
             class BaseAppointmentView extends _view_item.ViewItem {
                 get targetedAppointmentData() {
                     return this.option().targetedAppointmentData
@@ -123521,13 +123565,15 @@
                     this.attachFocusEvents();
                     this.attachClickEvent();
                     this.attachDblClickEvent();
+                    this.attachContextMenuEvent();
                     this.attachKeydownEvents();
                     this.renderContentTemplate()
                 }
                 _dispose() {
                     super._dispose();
                     _m_short.dxClick.off(this.$element(), _view_item.EVENTS_NAMESPACE);
-                    _events_engine.default.off(this.$element(), DOUBLE_CLICK_EVENT_NAME)
+                    _events_engine.default.off(this.$element(), DOUBLE_CLICK_EVENT_NAME);
+                    _events_engine.default.off(this.$element(), CONTEXT_MENU_EVENT_NAME)
                 }
                 applyElementClasses() {
                     this.$element().addClass(_const.APPOINTMENT_CLASSES.CONTAINER).toggleClass(_const.APPOINTMENT_TYPE_CLASSES.RECURRING, this.isRecurring()).toggleClass(_const.APPOINTMENT_TYPE_CLASSES.ALL_DAY, this.isAllDay())
@@ -123542,6 +123588,10 @@
                 attachDblClickEvent() {
                     _events_engine.default.off(this.$element(), DOUBLE_CLICK_EVENT_NAME);
                     _events_engine.default.on(this.$element(), DOUBLE_CLICK_EVENT_NAME, event => this.option().onDblClick(this, event))
+                }
+                attachContextMenuEvent() {
+                    _events_engine.default.off(this.$element(), CONTEXT_MENU_EVENT_NAME);
+                    _events_engine.default.on(this.$element(), CONTEXT_MENU_EVENT_NAME, event => this.option().onContextMenu(this, event))
                 }
                 onFocusIn() {
                     this.$element().addClass(_const.FOCUSED_STATE_CLASS);
@@ -124021,6 +124071,7 @@
                         onAppointmentRendered: noop,
                         onAppointmentClick: noop,
                         onAppointmentDblClick: noop,
+                        onAppointmentContextMenu: noop,
                         allowDelete: false,
                         onDeleteKeyPress: noop
                     })
@@ -124160,7 +124211,8 @@
                         getResourceColor: this.getResourceColor.bind(this, appointmentViewModel),
                         getDataAccessor: this.option().getDataAccessor,
                         onClick: this.onAppointmentClick.bind(this),
-                        onDblClick: this.onAppointmentDblClick.bind(this)
+                        onDblClick: this.onAppointmentDblClick.bind(this),
+                        onContextMenu: this.onAppointmentContextMenu.bind(this)
                     });
                     if ((0, _type_helpers.isGridAppointmentViewModel)(appointmentViewModel)) {
                         return this._createComponent($element, _grid_appointment.GridAppointmentView, Object.assign({}, baseAppointmentViewConfig, {
@@ -124243,6 +124295,15 @@
                         return
                     }
                     this.option().showEditAppointmentPopup(appointmentView.appointmentData, appointmentView.targetedAppointmentData)
+                }
+                onAppointmentContextMenu(appointmentView, event) {
+                    const e = {
+                        appointmentElement: (0, _m_element.getPublicElement)(appointmentView.$element()),
+                        appointmentData: appointmentView.appointmentData,
+                        targetedAppointmentData: appointmentView.targetedAppointmentData,
+                        event: event
+                    };
+                    this.option().onAppointmentContextMenu(e)
                 }
                 onCollectorClick(collector) {
                     this.focusController.onViewItemClick(collector);
@@ -126366,7 +126427,11 @@
                             }
                             break;
                         case "onAppointmentContextMenu":
-                            this._appointments.option("onItemContextMenu", this._createActionByOption(name));
+                            if (this.option("_newAppointments")) {
+                                this.actions.onAppointmentContextMenu = this._createActionByOption("onAppointmentContextMenu")
+                            } else {
+                                this._appointments.option("onItemContextMenu", this._createActionByOption(name))
+                            }
                             this.appointmentTooltip._options.onItemContextMenu = this._createActionByOption(name);
                             break;
                         case "noDataText":
@@ -126503,9 +126568,6 @@
                         case "allDayPanelMode":
                             this.updateAppointmentDataSource();
                             this.updateOption("workSpace", args.fullName, value);
-                            break;
-                        case "renovateRender":
-                            this.updateOption("workSpace", name, value);
                             break;
                         case "_draggingMode":
                             this.updateOption("workSpace", "draggingMode", value);
@@ -126830,7 +126892,8 @@
                         onSelectionEnd: this._createActionByOption("onSelectionEnd"),
                         onAppointmentRendered: this._createActionByOption("onAppointmentRendered"),
                         onAppointmentClick: this._createActionByOption("onAppointmentClick"),
-                        onAppointmentDblClick: this._createActionByOption("onAppointmentDblClick")
+                        onAppointmentDblClick: this._createActionByOption("onAppointmentDblClick"),
+                        onAppointmentContextMenu: this._createActionByOption("onAppointmentContextMenu")
                     }
                 }
                 getAppointmentRenderedAction() {
@@ -126887,6 +126950,9 @@
                             },
                             onAppointmentDblClick: function() {
                                 return _this.actions.onAppointmentDblClick(...arguments)
+                            },
+                            onAppointmentContextMenu: function() {
+                                return _this.actions.onAppointmentContextMenu(...arguments)
                             },
                             onDeleteKeyPress: e => {
                                 this.checkAndDeleteAppointment(e.appointmentData, e.targetedAppointmentData)
@@ -127266,8 +127332,7 @@
                             if (this.option("_newAppointments")) {
                                 this.appointmentDragController.disposeWorkSpaceDraggable()
                             }
-                        },
-                        renovateRender: this.isRenovatedRender(isVirtualScrolling)
+                        }
                     }, currentViewOptions);
                     result.notifyScheduler = this.notifyScheduler;
                     result.groups = this.resourceManager.groupResources();
@@ -127282,9 +127347,6 @@
                     result.resourceCellTemplate = result.resourceCellTemplate ? this._getTemplate(result.resourceCellTemplate) : null;
                     result.dateCellTemplate = result.dateCellTemplate ? this._getTemplate(result.dateCellTemplate) : null;
                     return result
-                }
-                isRenovatedRender(isVirtualScrolling) {
-                    return this.option("renovateRender") && (0, _window.hasWindow)() || isVirtualScrolling
                 }
                 waitAsyncTemplate(callback) {
                     if (this._options.silent("templatesRenderAsynchronously")) {
@@ -133789,7 +133851,6 @@
             };
             exports.DEFAULT_SCHEDULER_INTERNAL_OPTIONS = {
                 indicatorTime: void 0,
-                renovateRender: true,
                 editing: Object.assign({}, DEFAULT_SCHEDULER_OPTIONS.editing, {
                     popup: {}
                 }),
@@ -137947,6 +138008,9 @@
                 renovatedRenderSupported() {
                     return false
                 }
+                isVirtualScrolling() {
+                    return false
+                }
                 getTotalViewDuration() {
                     return _date2.default.dateToMilliseconds("day") * this.option("intervalCount")
                 }
@@ -138450,7 +138514,6 @@
                 }
                 renderRAllDayPanel() {}
                 renderRTimeTable() {}
-                renderGroupAllDayPanel() {}
                 generateRenderOptions(argument) {
                     const options = super.generateRenderOptions(true);
                     return Object.assign({}, options, {
@@ -138484,21 +138547,14 @@
                     return this.option("timeCellTemplate")
                 }
                 renderView() {
-                    let groupCellTemplates;
-                    if (!this.isRenovatedRender()) {
-                        groupCellTemplates = this.renderGroupHeader()
-                    }
                     this.renderWorkSpace();
-                    if (this.isRenovatedRender()) {
-                        this.virtualScrollingDispatcher.updateDimensions()
-                    }
+                    this.virtualScrollingDispatcher.updateDimensions();
                     this.shader = new _current_time_shader_horizontal.default(this);
                     this.$sidebarTable.appendTo(this.$sidebarScrollable.$content());
-                    if (this.isRenovatedRender() && this.isVerticalGroupedWorkSpace()) {
+                    if (this.isVerticalGroupedWorkSpace()) {
                         this.renderRGroupPanel()
                     }
-                    this.updateHeaderEmptyCellWidth();
-                    this.applyCellTemplates(groupCellTemplates)
+                    this.updateHeaderEmptyCellWidth()
                 }
                 setHorizontalGroupHeaderCellsHeight() {
                     return (0, _common.noop)()
@@ -138518,56 +138574,6 @@
                     }
                     const horizontalGroupCount = this.isHorizontalGroupedWorkSpace() && !this.isGroupedByDate() ? this.getGroupCount() : 1;
                     return [...new Array(horizontalGroupCount)].map((_, groupIndex) => columnCountPerGroup * groupIndex + currentTimeColumnIndex)
-                }
-                renderTimePanel() {
-                    return (0, _common.noop)()
-                }
-                renderAllDayPanel() {
-                    return (0, _common.noop)()
-                }
-                createAllDayPanelElements() {
-                    return (0, _common.noop)()
-                }
-                renderDateHeader() {
-                    const $headerRow = super.renderDateHeader();
-                    if (this.needRenderWeekHeader()) {
-                        const firstViewDate = new Date(this.getStartViewDate());
-                        let currentDate = new Date(firstViewDate);
-                        const $cells = [];
-                        const groupCount = this.getGroupCount();
-                        const cellCountInDay = this.getCellCountInDay();
-                        const colSpan = this.isGroupedByDate() ? cellCountInDay * groupCount : cellCountInDay;
-                        const cellTemplate = this.option("dateCellTemplate");
-                        const horizontalGroupCount = this.isHorizontalGroupedWorkSpace() && !this.isGroupedByDate() ? groupCount : 1;
-                        const cellsInGroup = this.viewDataProvider.viewDataGenerator.daysInInterval * this.option("intervalCount");
-                        const cellsCount = cellsInGroup * horizontalGroupCount;
-                        for (let templateIndex = 0; templateIndex < cellsCount; templateIndex++) {
-                            const $th = (0, _renderer.default)("<th>");
-                            const text = (0, _index2.formatWeekdayAndDay)(currentDate);
-                            if (cellTemplate) {
-                                const templateOptions = {
-                                    model: Object.assign({
-                                        text: text,
-                                        date: new Date(currentDate)
-                                    }, this.getGroupsForDateHeaderTemplate(templateIndex, colSpan)),
-                                    container: $th,
-                                    index: templateIndex
-                                };
-                                cellTemplate.render(templateOptions)
-                            } else {
-                                $th.text(text)
-                            }
-                            $th.addClass("dx-scheduler-header-panel-cell").addClass("dx-scheduler-header-panel-week-cell").attr("colSpan", colSpan);
-                            $cells.push($th);
-                            if (templateIndex % cellsInGroup === cellsInGroup - 1) {
-                                currentDate = new Date(firstViewDate)
-                            } else {
-                                this.incrementDate(currentDate)
-                            }
-                        }
-                        const $row = (0, _renderer.default)("<tr>").addClass("dx-scheduler-header-row").append($cells);
-                        $headerRow.before($row)
-                    }
                 }
                 renderIndicator(height, rtlOffset, $container, groupCount) {
                     let $indicator;
@@ -138593,13 +138599,6 @@
                         groupHeaderClass: this.getGroupHeaderClass.bind(this),
                         groupHeaderContentClass: _m_classes.GROUP_HEADER_CONTENT_CLASS
                     }, this.getCellCount() || 1, this.option("resourceCellTemplate"), this.getTotalRowCount(this.getGroupCount()), groupByDate)
-                }
-                setCurrentTimeCells() {
-                    const timePanelCells = this.getTimePanelCells();
-                    const currentTimeCellIndices = this.getCurrentTimePanelCellIndices();
-                    currentTimeCellIndices.forEach(timePanelCellIndex => {
-                        timePanelCells.eq(timePanelCellIndex).addClass(_m_classes.HEADER_CURRENT_TIME_CELL_CLASS)
-                    })
                 }
             }(0, _component_registrator.default)("dxSchedulerTimeline", SchedulerTimeline);
             exports.default = SchedulerTimeline
@@ -139325,7 +139324,6 @@
             var _drag = __webpack_require__( /*! ../../../common/core/events/drag */ 59144);
             var _pointer = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/events/pointer */ 89797));
             var _index = __webpack_require__( /*! ../../../common/core/events/utils/index */ 98834);
-            var _message = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/message */ 4671));
             var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
             var _element = __webpack_require__( /*! ../../../core/element */ 61404);
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
@@ -139812,14 +139810,11 @@
                         endDayHour: this.option("endDayHour")
                     })
                 }
-                isRenovatedRender() {
-                    return this.renovatedRenderSupported() && this.option("renovateRender")
-                }
                 isVirtualModeOn() {
                     return "virtual" === this.option("scrolling.mode")
                 }
                 isVirtualScrolling() {
-                    return this.isRenovatedRender() && this.isVirtualModeOn()
+                    return this.renovatedRenderSupported() && this.isVirtualModeOn()
                 }
                 initVirtualScrolling() {
                     if (this.virtualScrollingDispatcher) {
@@ -140746,31 +140741,6 @@
                         height: cellRect.height
                     })
                 }
-                oldRenderGetAllDayCellData(groupIndex) {
-                    return (cell, rowIndex, columnIndex) => {
-                        const validColumnIndex = columnIndex % this.getCellCount();
-                        const options = this.getDateGenerationOptions(true);
-                        let startDate = this.viewDataProvider.viewDataGenerator.getDateByCellIndices(options, rowIndex, validColumnIndex);
-                        startDate = _date.default.trimTime(startDate);
-                        let validGroupIndex = groupIndex || 0;
-                        if (this.isGroupedByDate()) {
-                            validGroupIndex = Math.floor(columnIndex % this.getGroupCount())
-                        } else if (this.isHorizontalGroupedWorkSpace()) {
-                            validGroupIndex = Math.floor(columnIndex / this.getCellCount())
-                        }
-                        const data = {
-                            startDate: startDate,
-                            endDate: startDate,
-                            allDay: true,
-                            groupIndex: validGroupIndex,
-                            groups: (0, _group_utils.getLeafGroupValues)(this.resourceManager.groupsLeafs, validGroupIndex)
-                        };
-                        return {
-                            key: "dxCellData",
-                            value: data
-                        }
-                    }
-                }
                 renderRWorkSpace() {
                     let {
                         header: header,
@@ -140965,7 +140935,6 @@
                             mode: "standard"
                         },
                         allDayPanelMode: "all",
-                        renovateRender: true,
                         height: void 0,
                         draggingMode: "outlook",
                         onScrollEnd: () => {},
@@ -141001,7 +140970,7 @@
                             break;
                         case "groupOrientation":
                             this.initGroupedStrategy();
-                            this.createAllDayPanelElements();
+                            this.createRAllDayPanelElements();
                             this.removeAllDayElements();
                             this.cleanWorkSpace();
                             this.toggleGroupByDateClass();
@@ -141012,9 +140981,6 @@
                                 this.removeAllDayElements();
                                 this.initGrouping();
                                 this.repaint()
-                            } else if (!this.isRenovatedRender()) {
-                                this.updateAllDayVisibility();
-                                this.updateScrollable()
                             } else {
                                 this.renderWorkSpace()
                             }
@@ -141060,7 +141026,6 @@
                         case "allowMultipleCellSelection":
                         case "selectedCellData":
                             break;
-                        case "renovateRender":
                         case "scrolling":
                             this.repaint();
                             break;
@@ -141188,11 +141153,7 @@
                     this.$dateTableScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-scrollable-content");
                     this.$sidebarScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-side-bar-scrollable-content");
                     this.initAllDayPanelElements();
-                    if (this.isRenovatedRender()) {
-                        this.createRAllDayPanelElements()
-                    } else {
-                        this.createAllDayPanelElements()
-                    }
+                    this.createRAllDayPanelElements();
                     this.$timePanel = (0, _renderer.default)("<table>").addClass(_m_classes.TIME_PANEL_CLASS).attr("aria-hidden", true);
                     this.$dateTable = (0, _renderer.default)("<table>").attr("aria-hidden", true);
                     this.$dateTableContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-container");
@@ -141290,8 +141251,6 @@
                         for (let i = 0; i < groupCount; i++) {
                             this.addTableClass(this.allDayTables[i], "dx-scheduler-all-day-table")
                         }
-                    } else if (!this.isRenovatedRender()) {
-                        this.addTableClass(this.$allDayTable, "dx-scheduler-all-day-table")
                     }
                 }
                 attachHeaderTableClasses() {
@@ -141324,17 +141283,11 @@
                     this.$element().toggleClass("dx-scheduler-work-space-grouped", this.getGroupCount() > 0)
                 }
                 renderView() {
-                    if (this.isRenovatedRender()) {
-                        if (this.isVerticalGroupedWorkSpace()) {
-                            this.renderRGroupPanel()
-                        }
-                    } else {
-                        this.applyCellTemplates(this.renderGroupHeader())
+                    if (this.isVerticalGroupedWorkSpace()) {
+                        this.renderRGroupPanel()
                     }
                     this.renderWorkSpace();
-                    if (this.isRenovatedRender()) {
-                        this.virtualScrollingDispatcher.updateDimensions()
-                    }
+                    this.virtualScrollingDispatcher.updateDimensions();
                     this.updateGroupTableHeight();
                     this.updateHeaderEmptyCellWidth();
                     this.shader = new _current_time_shader_vertical.default(this)
@@ -141397,15 +141350,6 @@
                     this.cache.clear();
                     this.cleanTableWidths();
                     this.cellsSelectionState.clearSelectedAndFocusedCells();
-                    if (!this.isRenovatedRender()) {
-                        var _this$$allDayTable2, _this$$sidebarTable;
-                        this.$thead.empty();
-                        this.$dateTable.empty();
-                        this.$timePanel.empty();
-                        this.$groupTable.empty();
-                        null === (_this$$allDayTable2 = this.$allDayTable) || void 0 === _this$$allDayTable2 || _this$$allDayTable2.empty();
-                        null === (_this$$sidebarTable = this.$sidebarTable) || void 0 === _this$$sidebarTable || _this$$sidebarTable.empty()
-                    }
                     null === (_this$shader = this.shader) || void 0 === _this$shader || _this$shader.clean();
                     delete this.interval
                 }
@@ -141415,10 +141359,10 @@
                     super._clean()
                 }
                 cleanTableWidths() {
-                    var _this$$allDayTable3;
+                    var _this$$allDayTable2;
                     this.$headerPanel.css("width", "");
                     this.$dateTable.css("width", "");
-                    null === (_this$$allDayTable3 = this.$allDayTable) || void 0 === _this$$allDayTable3 || _this$$allDayTable3.css("width", "")
+                    null === (_this$$allDayTable2 = this.$allDayTable) || void 0 === _this$$allDayTable2 || _this$$allDayTable2.css("width", "")
                 }
                 disposeRenovatedComponents() {
                     var _this$renovatedAllDay, _this$renovatedDateTa, _this$renovatedTimePa, _this$renovatedGroupP, _this$renovatedHeader;
@@ -141453,23 +141397,6 @@
                     this.option("renderAppointments")();
                     null === (_this$dragBehavior2 = this.dragBehavior) || void 0 === _this$dragBehavior2 || _this$dragBehavior2.updateDragSource()
                 }
-                createAllDayPanelElements() {
-                    const groupCount = this.getGroupCount();
-                    if (this.isVerticalGroupedWorkSpace() && 0 !== groupCount) {
-                        for (let i = 0; i < groupCount; i++) {
-                            const $allDayTitle = (0, _renderer.default)("<div>").addClass("dx-scheduler-all-day-title").text(_message.default.format("dxScheduler-allDay"));
-                            this.allDayTitles.push($allDayTitle);
-                            this.$allDayTable = (0, _renderer.default)("<table>").attr("aria-hidden", true);
-                            this.allDayTables.push(this.$allDayTable);
-                            this.$allDayPanel = (0, _renderer.default)("<div>").addClass("dx-scheduler-all-day-panel").append(this.$allDayTable);
-                            this.allDayPanels.push(this.$allDayPanel)
-                        }
-                    } else {
-                        this.$allDayTitle = (0, _renderer.default)("<div>").addClass("dx-scheduler-all-day-title").text(_message.default.format("dxScheduler-allDay")).appendTo(this.$element());
-                        this.$allDayTable = (0, _renderer.default)("<table>").attr("aria-hidden", true);
-                        this.$allDayPanel = (0, _renderer.default)("<div>").addClass("dx-scheduler-all-day-panel").append(this.$allDayTable)
-                    }
-                }
                 renderWorkSpace() {
                     let {
                         generateNewData: generateNewData,
@@ -141477,15 +141404,7 @@
                     } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : DEFAULT_WORKSPACE_RENDER_OPTIONS;
                     this.cache.clear();
                     this.viewDataProvider.update(this.generateRenderOptions(), generateNewData);
-                    if (this.isRenovatedRender()) {
-                        this.renderRWorkSpace(renderComponents)
-                    } else {
-                        this.renderDateHeader();
-                        this.renderTimePanel();
-                        this.renderGroupAllDayPanel();
-                        this.renderDateTable();
-                        this.renderAllDayPanel()
-                    }
+                    this.renderRWorkSpace(renderComponents);
                     this.initPositionHelper()
                 }
                 renderGroupHeader() {
@@ -141516,59 +141435,6 @@
                         groupHeaderContentClass: _m_classes.GROUP_HEADER_CONTENT_CLASS
                     }, this.getCellCount() || 1, this.option("resourceCellTemplate"), this.getGroupCount(), groupByDate)
                 }
-                renderDateHeader() {
-                    const container = this.getDateHeaderContainer();
-                    const $headerRow = (0, _renderer.default)("<tr>").addClass("dx-scheduler-header-row");
-                    const count = this.getCellCount();
-                    const cellTemplate = this.getDateHeaderTemplate();
-                    const repeatCount = this.getCalculateHeaderCellRepeatCount();
-                    const templateCallbacks = [];
-                    const groupByDate = this.isGroupedByDate();
-                    if (!groupByDate) {
-                        for (let rowIndex = 0; rowIndex < repeatCount; rowIndex++) {
-                            for (let columnIndex = 0; columnIndex < count; columnIndex++) {
-                                const templateIndex = rowIndex * count + columnIndex;
-                                this.renderDateHeaderTemplate($headerRow, columnIndex, templateIndex, cellTemplate, templateCallbacks)
-                            }
-                        }
-                        container.append($headerRow)
-                    } else {
-                        const colSpan = groupByDate ? this.getGroupCount() : 1;
-                        for (let columnIndex = 0; columnIndex < count; columnIndex++) {
-                            const templateIndex = columnIndex * repeatCount;
-                            const cellElement = this.renderDateHeaderTemplate($headerRow, columnIndex, templateIndex, cellTemplate, templateCallbacks);
-                            cellElement.attr("colSpan", colSpan)
-                        }
-                        container.prepend($headerRow)
-                    }
-                    this.applyCellTemplates(templateCallbacks);
-                    return $headerRow
-                }
-                renderDateHeaderTemplate(container, panelCellIndex, templateIndex, cellTemplate, templateCallbacks) {
-                    const validTemplateIndex = this.isGroupedByDate() ? Math.floor(templateIndex / this.getGroupCount()) : templateIndex;
-                    const {
-                        completeDateHeaderMap: completeDateHeaderMap
-                    } = this.viewDataProvider;
-                    const {
-                        text: text,
-                        startDate: date
-                    } = completeDateHeaderMap[completeDateHeaderMap.length - 1][validTemplateIndex];
-                    const $cell = (0, _renderer.default)("<th>").addClass(this.getHeaderPanelCellClass(panelCellIndex)).attr("title", text);
-                    if (null !== cellTemplate && void 0 !== cellTemplate && cellTemplate.render) {
-                        templateCallbacks.push(cellTemplate.render.bind(cellTemplate, {
-                            model: Object.assign({
-                                text: text,
-                                date: date
-                            }, this.getGroupsForDateHeaderTemplate(templateIndex)),
-                            index: templateIndex,
-                            container: (0, _element.getPublicElement)($cell)
-                        }))
-                    } else {
-                        $cell.text(text)
-                    }
-                    container.append($cell);
-                    return $cell
-                }
                 getGroupsForDateHeaderTemplate(templateIndex) {
                     let indexMultiplier = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
                     if (this.isHorizontalGroupedWorkSpace() && !this.isGroupedByDate()) {
@@ -141584,120 +141450,8 @@
                 getHeaderPanelCellClass(i) {
                     return this.groupedStrategy.addAdditionalGroupCellClasses("dx-scheduler-header-panel-cell dx-scheduler-cell-sizes-horizontal", i + 1, void 0, void 0, this.isGroupedByDate())
                 }
-                renderAllDayPanel(index) {
-                    let cellCount = this.getCellCount();
-                    if (!this.isVerticalGroupedWorkSpace()) {
-                        cellCount *= this.getGroupCount() || 1
-                    }
-                    const cellTemplates = this.renderTableBody({
-                        container: this.allDayPanels.length ? (0, _element.getPublicElement)(this.allDayTables[index]) : (0, _element.getPublicElement)(this.$allDayTable),
-                        rowCount: 1,
-                        cellCount: cellCount,
-                        cellClass: this.getAllDayPanelCellClass.bind(this),
-                        rowClass: "dx-scheduler-all-day-table-row",
-                        cellTemplate: this.option("dataCellTemplate"),
-                        getCellData: this.oldRenderGetAllDayCellData(index),
-                        groupIndex: index
-                    }, true);
-                    this.updateAllDayVisibility();
-                    this.updateScrollable();
-                    this.applyCellTemplates(cellTemplates)
-                }
-                renderGroupAllDayPanel() {
-                    if (this.isVerticalGroupedWorkSpace()) {
-                        const groupCount = this.getGroupCount();
-                        for (let i = 0; i < groupCount; i++) {
-                            this.renderAllDayPanel(i)
-                        }
-                    }
-                }
-                getAllDayPanelCellClass(i, j) {
-                    const cellClass = `${ALL_DAY_TABLE_CELL_CLASS} dx-scheduler-cell-sizes-horizontal`;
-                    return this.groupedStrategy.addAdditionalGroupCellClasses(cellClass, j + 1)
-                }
-                renderTimePanel() {
-                    const repeatCount = this.groupedStrategy.calculateTimeCellRepeatCount();
-                    const getData = (rowIndex, field) => {
-                        let allDayPanelsCount = 0;
-                        if (this.isAllDayPanelVisible) {
-                            allDayPanelsCount = 1
-                        }
-                        if (this.isGroupedAllDayPanel()) {
-                            allDayPanelsCount = Math.ceil((rowIndex + 1) / this.getRowCount())
-                        }
-                        const validRowIndex = rowIndex + allDayPanelsCount;
-                        return this.viewDataProvider.completeTimePanelMap[validRowIndex][field]
-                    };
-                    this.renderTableBody({
-                        container: (0, _element.getPublicElement)(this.$timePanel),
-                        rowCount: this.getTimePanelRowCount() * repeatCount,
-                        cellCount: 1,
-                        cellClass: this.getTimeCellClass.bind(this),
-                        rowClass: "dx-scheduler-time-panel-row",
-                        cellTemplate: this.option("timeCellTemplate"),
-                        getCellText: rowIndex => getData(rowIndex, "text"),
-                        getCellDate: rowIndex => getData(rowIndex, "startDate"),
-                        groupCount: this.getCellCount(),
-                        allDayElements: this.insertAllDayRowsIntoDateTable() ? this.allDayTitles : void 0,
-                        getTemplateData: (rowIndex => {
-                            if (!this.isVerticalGroupedWorkSpace()) {
-                                return {}
-                            }
-                            const groupIndex = this.getGroupIndex(rowIndex, 0);
-                            const groups = (0, _group_utils.getLeafGroupValues)(this.resourceManager.groupsLeafs, groupIndex);
-                            return {
-                                groupIndex: groupIndex,
-                                groups: groups
-                            }
-                        }).bind(this)
-                    })
-                }
-                getTimeCellClass(i) {
-                    const cellClass = "dx-scheduler-time-panel-cell dx-scheduler-cell-sizes-vertical";
-                    return this.isVerticalGroupedWorkSpace() ? this.groupedStrategy.addAdditionalGroupCellClasses(cellClass, i, i) : cellClass
-                }
-                renderDateTable() {
-                    const groupCount = this.getGroupCount();
-                    this.renderTableBody({
-                        container: (0, _element.getPublicElement)(this.$dateTable),
-                        rowCount: this.getTotalRowCount(groupCount),
-                        cellCount: this.getTotalCellCount(groupCount),
-                        cellClass: this.getDateTableCellClass.bind(this),
-                        rowClass: _m_classes.DATE_TABLE_ROW_CLASS,
-                        cellTemplate: this.option("dataCellTemplate"),
-                        getCellData: (_, rowIndex, columnIndex) => {
-                            const isGroupedAllDayPanel = this.isGroupedAllDayPanel();
-                            let validRowIndex = rowIndex;
-                            if (isGroupedAllDayPanel) {
-                                const rowCount = this.getRowCount();
-                                const allDayPanelsCount = Math.ceil(rowIndex / rowCount);
-                                validRowIndex += allDayPanelsCount
-                            }
-                            const {
-                                cellData: cellData
-                            } = this.viewDataProvider.viewDataMap.dateTableMap[validRowIndex][columnIndex];
-                            return {
-                                value: this.normalizeCellData(cellData),
-                                fullValue: cellData,
-                                key: "dxCellData"
-                            }
-                        },
-                        allDayElements: this.insertAllDayRowsIntoDateTable() ? this.allDayPanels : void 0,
-                        groupCount: groupCount,
-                        groupByDate: this.option("groupByDate")
-                    })
-                }
                 insertAllDayRowsIntoDateTable() {
                     return this.groupedStrategy.insertAllDayRowsIntoDateTable()
-                }
-                renderTableBody(options, delayCellTemplateRendering) {
-                    let result = [];
-                    if (!delayCellTemplateRendering) {
-                        this.applyCellTemplates(tableCreator.makeTable(options))
-                    } else {
-                        result = tableCreator.makeTable(options)
-                    }
-                    return result
                 }
             }
             const createDragBehaviorConfig = (container, rootElement, isDefaultDraggingMode, dragBehavior, enableDefaultDragging, disableDefaultDragging, getDroppableCell, getDateTables, removeDroppableCellClass, getCellWidth, options) => {
@@ -141849,9 +141603,6 @@
                 }
                 getElementClass() {
                     return "dx-scheduler-work-space-day"
-                }
-                renderDateHeader() {
-                    return 1 === this.option("intervalCount") ? null : super.renderDateHeader()
                 }
                 renderRHeaderPanel() {
                     if (1 === this.option("intervalCount")) {
@@ -142309,15 +142060,13 @@
                 }
                 renderCurrentDateTimeIndication() {
                     this.renderCurrentDateTimeLineAndShader();
-                    if (this.isRenovatedRender()) {
-                        this.renderWorkSpace({
-                            generateNewData: true,
-                            renderComponents: {
-                                header: true,
-                                timePanel: true
-                            }
-                        })
-                    }
+                    this.renderWorkSpace({
+                        generateNewData: true,
+                        renderComponents: {
+                            header: true,
+                            timePanel: true
+                        }
+                    })
                 }
                 renderCurrentDateTimeLineAndShader() {
                     var _this$shader;
@@ -142421,17 +142170,7 @@
                     const $container = this.$dateTableScrollable.$content();
                     const height = this.getIndicationHeight();
                     const rtlOffset = this.getRtlOffset(this.getCellWidth());
-                    this.renderIndicator(height, rtlOffset, $container, groupCount);
-                    if (!this.isRenovatedRender()) {
-                        this.setCurrentTimeCells()
-                    }
-                }
-                setCurrentTimeCells() {
-                    const timePanelCells = this.getTimePanelCells();
-                    const currentTimeCellIndices = this.getCurrentTimePanelCellIndices();
-                    currentTimeCellIndices.forEach(timePanelCellIndex => {
-                        timePanelCells.eq(timePanelCellIndex).addClass("dx-scheduler-time-panel-current-time-cell")
-                    })
+                    this.renderIndicator(height, rtlOffset, $container, groupCount)
                 }
             }(0, _component_registrator.default)("dxSchedulerWorkSpace", SchedulerWorkSpaceIndicator);
             exports.default = SchedulerWorkSpaceIndicator
@@ -142546,25 +142285,6 @@
                 }
                 updateAllDayVisibility() {
                     return (0, _common.noop)()
-                }
-                renderTimePanel() {
-                    return (0, _common.noop)()
-                }
-                renderAllDayPanel() {
-                    return (0, _common.noop)()
-                }
-                setMonthClassesToCell($cell, data) {
-                    $cell.toggleClass("dx-scheduler-date-table-current-date", data.isCurrentDate).toggleClass("dx-scheduler-date-table-first-of-month", data.isFirstDayMonthHighlighting).toggleClass("dx-scheduler-date-table-other-month", data.otherMonth)
-                }
-                createAllDayPanelElements() {}
-                renderTableBody(options) {
-                    options.getCellText = (rowIndex, columnIndex) => {
-                        const date = this.viewDataProvider.completeViewDataMap[rowIndex][columnIndex].startDate;
-                        return _index2.monthUtils.getCellText(date, this.option("intervalCount"))
-                    };
-                    options.getCellTextClass = "dx-scheduler-date-table-cell-text";
-                    options.setAdditionalClasses = this.setMonthClassesToCell.bind(this);
-                    super.renderTableBody(options)
                 }
             }(0, _component_registrator.default)("dxSchedulerWorkSpaceMonth", SchedulerWorkSpaceMonth);
             exports.default = SchedulerWorkSpaceMonth
@@ -150708,7 +150428,7 @@
             var _widget = _interopRequireDefault(__webpack_require__( /*! ../../../core/widget/widget */ 89275));
             var _file_uploader = _interopRequireDefault(__webpack_require__( /*! ../../../ui/file_uploader/file_uploader */ 95348));
             var _informer = _interopRequireDefault(__webpack_require__( /*! ../../../ui/informer/informer */ 83706));
-            var _m_text_area = _interopRequireDefault(__webpack_require__( /*! ../../../ui/m_text_area */ 36234));
+            var _text_area = _interopRequireDefault(__webpack_require__( /*! ../../../ui/text_area */ 8738));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -150743,7 +150463,7 @@
                 disabled: false
             };
             const DEFAULT_ALLOWED_FILE_EXTENSIONS = exports.DEFAULT_ALLOWED_FILE_EXTENSIONS = [".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".pdf", ".docx", ".xlsx", ".pptx", ".txt", ".rtf", ".csv", ".md"];
-            class ChatTextArea extends _m_text_area.default {
+            class ChatTextArea extends _text_area.default {
                 constructor() {
                     super(...arguments);
                     this._fileUploaderOnCancelButtonClick = e => {
@@ -156474,7 +156194,7 @@
             SearchBoxController.EditorClass = (0, _m_stubs.stubComponent)("TextBox");
             exports.default = SearchBoxController
         },
-        26988(__unused_webpack_module, exports, __webpack_require__) {
+        15648(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -156483,7 +156203,7 @@
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _m_color = _interopRequireDefault(__webpack_require__( /*! ../../m_color */ 54699));
             var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906));
-            var _m_color_view = _interopRequireDefault(__webpack_require__( /*! ./m_color_view */ 98264));
+            var _color_view = _interopRequireDefault(__webpack_require__( /*! ./color_view */ 67012));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -156492,7 +156212,7 @@
             }
             const DX_ICON_CLASS = exports.DX_ICON_CLASS = "dx-icon";
             const DX_ICON_COLOR_DISMISS = exports.DX_ICON_COLOR_DISMISS = "dx-icon-colordismiss";
-            const colorEditorPrototype = _m_color_view.default.prototype;
+            const colorEditorPrototype = _color_view.default.prototype;
             const colorUtils = {
                 makeTransparentBackground: colorEditorPrototype._makeTransparentBackground.bind(colorEditorPrototype),
                 makeRgba: colorEditorPrototype._makeRgba.bind(colorEditorPrototype)
@@ -156587,7 +156307,7 @@
                         return
                     }
                     const $colorView = (0, _renderer.default)("<div>").appendTo($content);
-                    this._colorView = this._createComponent($colorView, _m_color_view.default, this._colorViewConfig())
+                    this._colorView = this._createComponent($colorView, _color_view.default, this._colorViewConfig())
                 }
                 _applyNewColor(newValue) {
                     this.option("value", newValue);
@@ -156640,7 +156360,7 @@
                                 applyValueMode: currentValueMode
                             } = this.option();
                             const isInstantlyMode = "instantly" === currentValueMode;
-                            const isOldValue = colorUtils.makeRgba(changedValue) === previousValue;
+                            const isOldValue = colorUtils.makeRgba(new _m_color.default(changedValue)) === previousValue;
                             const isChangesApplied = isInstantlyMode || this._colorViewEnterKeyPressed;
                             const isValueCleared = this._shouldSaveEmptyValue;
                             if (isOldValue || !isChangesApplied || isValueCleared) {
@@ -156659,7 +156379,7 @@
                         value: value,
                         editAlphaChannel: editAlphaChannel
                     } = this.option();
-                    const oldValue = value && editAlphaChannel ? colorUtils.makeRgba(value) : value;
+                    const oldValue = value && editAlphaChannel ? colorUtils.makeRgba(new _m_color.default(value)) : value;
                     if (!newValue) {
                         return false
                     }
@@ -156671,7 +156391,7 @@
                     if (newValue !== oldValue) {
                         this._applyColorFromInput(newValue);
                         this._saveValueChangeEvent(e);
-                        this.option("value", editAlphaChannel ? colorUtils.makeRgba(newValue) : newValue)
+                        this.option("value", editAlphaChannel ? colorUtils.makeRgba(new _m_color.default(newValue)) : newValue)
                     }
                     if (this._colorView) {
                         const {
@@ -156713,7 +156433,8 @@
                     this._renderColorPreview()
                 }
                 _renderNoColorIcon() {
-                    if (!this._$noColorIcon || !this._$noColorIcon.length) {
+                    var _this$_$noColorIcon;
+                    if (!(null !== (_this$_$noColorIcon = this._$noColorIcon) && void 0 !== _this$_$noColorIcon && _this$_$noColorIcon.length)) {
                         this._$noColorIcon = (0, _renderer.default)("<i>").addClass(`${DX_ICON_CLASS} ${DX_ICON_COLOR_DISMISS}`).appendTo(this._$colorResultPreview)
                     }
                 }
@@ -156721,11 +156442,11 @@
                     const {
                         value: value
                     } = this.option();
-                    const hasValue = Boolean(value);
+                    const hasValue = null !== value && void 0 !== value && value.length > 0;
                     this._$colorBoxInputContainer.toggleClass("dx-colorbox-color-is-not-defined", !hasValue);
                     if (hasValue) {
                         this._cleanNoColorIcon();
-                        colorUtils.makeTransparentBackground(this._$colorResultPreview, value)
+                        colorUtils.makeTransparentBackground(this._$colorResultPreview, new _m_color.default(value))
                     } else {
                         this._$colorResultPreview.removeAttr("style");
                         this._renderNoColorIcon()
@@ -156746,7 +156467,7 @@
                         editAlphaChannel: editAlphaChannel
                     } = this.option();
                     const shouldConvertToColor = value && editAlphaChannel;
-                    const text = shouldConvertToColor ? colorUtils.makeRgba(value) : value;
+                    const text = shouldConvertToColor ? colorUtils.makeRgba(new _m_color.default(value)) : value;
                     this.option("text", text);
                     return super._renderValue()
                 }
@@ -156785,7 +156506,7 @@
                         return optionValue ?? ""
                     }
                     if (editAlphaChannel) {
-                        return colorUtils.makeRgba(value)
+                        return colorUtils.makeRgba(newColor)
                     }
                     return value
                 }
@@ -156793,8 +156514,8 @@
                     return true
                 }
                 _cleanNoColorIcon() {
-                    var _this$_$noColorIcon;
-                    null === (_this$_$noColorIcon = this._$noColorIcon) || void 0 === _this$_$noColorIcon || _this$_$noColorIcon.remove();
+                    var _this$_$noColorIcon2;
+                    null === (_this$_$noColorIcon2 = this._$noColorIcon) || void 0 === _this$_$noColorIcon2 || _this$_$noColorIcon2.remove();
                     this._$noColorIcon = void 0
                 }
                 _clean() {
@@ -156826,7 +156547,9 @@
                         case "applyButtonText":
                         case "cancelButtonText":
                             super._optionChanged(args);
-                            this._popup && this._addPopupBottomClasses();
+                            if (this._popup) {
+                                this._addPopupBottomClasses()
+                            }
                             break;
                         case "editAlphaChannel":
                         case "keyStep":
@@ -156841,7 +156564,7 @@
             }(0, _component_registrator.default)("dxColorBox", ColorBox);
             exports.default = ColorBox
         },
-        98264(__unused_webpack_module, exports, __webpack_require__) {
+        67012(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -156862,7 +156585,7 @@
             var _editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/editor/editor */ 24768));
             var _m_number_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/number_box/m_number_box */ 42284));
             var _m_number_box2 = __webpack_require__( /*! ../../ui/number_box/m_number_box.base */ 21265);
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -157114,15 +156837,9 @@
                     this._renderAlphaChannelElements()
                 }
                 _makeTransparentBackground($el, color) {
-                    if (!(color instanceof _m_color.default)) {
-                        color = new _m_color.default(color)
-                    }
                     $el.css("backgroundColor", this._makeRgba(color))
                 }
                 _makeRgba(color) {
-                    if (!(color instanceof _m_color.default)) {
-                        color = new _m_color.default(color)
-                    }
                     return `rgba(${[color.r,color.g,color.b,color.a].join(", ")})`
                 }
                 _renderColorPickerContainer() {
@@ -157144,14 +156861,13 @@
                     if (delta < 0) {
                         delta = Math.abs(delta);
                         const rows = [];
-                        let i;
-                        for (i = 0; i < delta; i++) {
+                        for (let i = 0; i < delta; i += 1) {
                             rows.push((0, _renderer.default)("<div>").addClass("dx-colorview-container-row"))
                         }
                         if (renderedRowsCount) {
-                            for (i = 0; i < rows.length; i++) {
-                                $renderedRows.eq(0).after(rows[i])
-                            }
+                            rows.forEach(row => {
+                                $renderedRows.eq(0).after(row)
+                            })
                         } else {
                             this._$colorPickerContainer.append(rows)
                         }
@@ -157296,7 +157012,7 @@
                     const $colorsPreviewContainerInner = (0, _renderer.default)("<div>").addClass("dx-colorview-color-preview-container-inner").appendTo($colorsPreviewContainer);
                     this._$currentColor = (0, _renderer.default)("<div>").addClass([COLOR_VIEW_COLOR_PREVIEW, COLOR_VIEW_COLOR_PREVIEW_COLOR_NEW].join(" "));
                     this._$baseColor = (0, _renderer.default)("<div>").addClass([COLOR_VIEW_COLOR_PREVIEW, COLOR_VIEW_COLOR_PREVIEW_COLOR_CURRENT].join(" "));
-                    this._makeTransparentBackground(this._$baseColor, matchValue);
+                    this._makeTransparentBackground(this._$baseColor, new _m_color.default(matchValue ?? "#000000"));
                     this._makeTransparentBackground(this._$currentColor, this._currentColor);
                     $colorsPreviewContainerInner.append([this._$baseColor, this._$currentColor])
                 }
@@ -157370,7 +157086,7 @@
                 }
                 hexInputOptions() {
                     return {
-                        editorType: _m_text_box.default,
+                        editorType: _text_box.default,
                         value: this._currentColor.toHex().replace("#", ""),
                         onValueChanged: this._updateColor.bind(this, true),
                         labelClass: "dx-colorview-label-hex",
@@ -157379,7 +157095,7 @@
                     }
                 }
                 _renderHexInput() {
-                    this._hexInput = _m_text_box.default.getInstance(this._renderEditorWithLabel(this.hexInputOptions()).appendTo(this._$controlsContainer).find(".dx-textbox"));
+                    this._hexInput = _text_box.default.getInstance(this._renderEditorWithLabel(this.hexInputOptions()).appendTo(this._$controlsContainer).find(".dx-textbox"));
                     const inputId = `dx-${new _m_guid.Guid}`;
                     const $hexInput = this._$controlsContainer.find(".dx-colorview-label-hex").find(".dx-texteditor-input");
                     this.setAria("id", inputId, $hexInput);
@@ -157416,7 +157132,9 @@
                                 value: value
                             } = args;
                             value = this._currentColor.isValidAlpha(value) ? value : this._currentColor.a;
-                            args.event && this._saveValueChangeEvent(args.event);
+                            if (args.event) {
+                                this._saveValueChangeEvent(args.event)
+                            }
                             this._updateColorTransparency(value);
                             this._placeAlphaChannelHandle()
                         },
@@ -157506,14 +157224,19 @@
                     this._refreshMarkup()
                 }
                 _updateColor(isHex, args) {
-                    let rgba;
+                    let rgba = [];
                     let newColor = "";
                     if (isHex) {
                         newColor = this._validateHex(`#${this._hexInput.option("value")}`)
                     } else {
                         rgba = this._validateRgb();
                         if (this._alphaChannelInput) {
-                            rgba.push(this._alphaChannelInput.option("value"));
+                            const {
+                                value: alphaValue
+                            } = this._alphaChannelInput.option();
+                            const isValidAlpha = void 0 !== alphaValue && this._currentColor.isValidAlpha(alphaValue);
+                            const valueToAdd = isValidAlpha ? alphaValue : this._currentColor.a;
+                            rgba.push(valueToAdd);
                             newColor = `rgba(${rgba.join(", ")})`
                         } else {
                             newColor = `rgb(${rgba.join(", ")})`
@@ -157539,7 +157262,8 @@
                     let {
                         value: b
                     } = this._rgbInputs[2].option();
-                    if (!this._currentColor.isValidRGB(r, g, b)) {
+                    const isInvalidRgb = !this._currentColor.isValidRGB(r, g, b);
+                    if (isInvalidRgb) {
                         r = this._currentColor.r;
                         g = this._currentColor.g;
                         b = this._currentColor.b
@@ -162666,7 +162390,10 @@
                     return this.getWidget()
                 }
                 _updatePopupHeight() {
-                    const dropDownOptionsHeight = (0, _m_utils.getSizeValue)(this.dateBox.option("dropDownOptions.height"));
+                    const {
+                        dropDownOptions: dropDownOptions
+                    } = this.dateBox.option();
+                    const dropDownOptionsHeight = (0, _m_utils.getSizeValue)(null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.height);
                     if (void 0 === dropDownOptionsHeight || "auto" === dropDownOptionsHeight) {
                         this.dateBox._setPopupOption("height", "auto");
                         const popupHeight = (0, _size.getOuterHeight)(this.getWidget().$element());
@@ -170091,7 +169818,7 @@
             var _uiDiagram = _interopRequireDefault(__webpack_require__( /*! ../../ui/diagram/ui.diagram.floating_panel */ 34547));
             var _m_tooltip = _interopRequireDefault(__webpack_require__( /*! ../../ui/m_tooltip */ 3504));
             var _scroll_view = _interopRequireDefault(__webpack_require__( /*! ../../ui/scroll_view/scroll_view */ 71100));
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -170242,7 +169969,7 @@
                 }
                 _renderSearchInput($parent) {
                     const $input = (0, _renderer.default)("<div>").addClass("dx-diagram-toolbox-input").appendTo($parent);
-                    this._searchInput = this._createComponent($input, _m_text_box.default, {
+                    this._searchInput = this._createComponent($input, _text_box.default, {
                         stylingMode: "outlined",
                         placeholder: _message.default.format("dxDiagram-uiSearch"),
                         onValueChanged: data => {
@@ -171840,13 +171567,15 @@
                         editor: editor
                     } = this;
                     const visible = this._isVisible();
-                    const isReadOnly = null === editor || void 0 === editor ? void 0 : editor.option("readOnly");
+                    const {
+                        readOnly: readOnly
+                    } = (null === editor || void 0 === editor ? void 0 : editor.option()) ?? {};
                     const options = {
                         focusStateEnabled: false,
                         hoverStateEnabled: false,
                         activeStateEnabled: false,
                         useInkRipple: false,
-                        disabled: isReadOnly,
+                        disabled: readOnly,
                         visible: visible
                     };
                     this._addTemplate(options);
@@ -171856,24 +171585,39 @@
                     const {
                         editor: editor
                     } = this;
-                    return super._isVisible() && (null === editor || void 0 === editor ? void 0 : editor.option("showDropDownButton"))
+                    const {
+                        showDropDownButton: showDropDownButton
+                    } = (null === editor || void 0 === editor ? void 0 : editor.option()) ?? {};
+                    return super._isVisible() && !!showDropDownButton
                 }
                 _legacyRender($editor, $element, isVisible) {
-                    $editor.toggleClass("dx-dropdowneditor-button-visible", isVisible);
+                    null === $editor || void 0 === $editor || $editor.toggleClass("dx-dropdowneditor-button-visible", isVisible);
                     if ($element) {
                         $element.removeClass("dx-button").removeClass("dx-button-mode-contained").addClass("dx-dropdowneditor-button")
                     }
                 }
                 _isSameTemplate() {
-                    var _this$editor6;
-                    return (null === (_this$editor6 = this.editor) || void 0 === _this$editor6 ? void 0 : _this$editor6.option("dropDownButtonTemplate")) === this.currentTemplate
+                    const {
+                        editor: editor
+                    } = this;
+                    const {
+                        dropDownButtonTemplate: dropDownButtonTemplate
+                    } = (null === editor || void 0 === editor ? void 0 : editor.option()) ?? {};
+                    return dropDownButtonTemplate === this.currentTemplate
                 }
                 _addTemplate(options) {
-                    if (!this._isSameTemplate()) {
-                        var _this$editor7, _this$editor8;
-                        options.template = null === (_this$editor7 = this.editor) || void 0 === _this$editor7 ? void 0 : _this$editor7._getTemplateByOption("dropDownButtonTemplate");
-                        this.currentTemplate = null === (_this$editor8 = this.editor) || void 0 === _this$editor8 ? void 0 : _this$editor8.option("dropDownButtonTemplate")
+                    var _this$editor6;
+                    if (this._isSameTemplate()) {
+                        return
                     }
+                    const {
+                        editor: editor
+                    } = this;
+                    const {
+                        dropDownButtonTemplate: dropDownButtonTemplate
+                    } = (null === editor || void 0 === editor ? void 0 : editor.option()) ?? {};
+                    options.template = null === (_this$editor6 = this.editor) || void 0 === _this$editor6 ? void 0 : _this$editor6._getTemplateByOption("dropDownButtonTemplate");
+                    this.currentTemplate = dropDownButtonTemplate
                 }
                 update() {
                     const shouldUpdate = super.update();
@@ -171911,7 +171655,6 @@
             var _browser = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/browser */ 48314));
             var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
             var _position2 = __webpack_require__( /*! ../../../core/utils/position */ 41639);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
@@ -171919,7 +171662,7 @@
             var _ui2 = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.errors */ 35185));
             var _ui3 = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.widget */ 11118));
             var _m_selectors = __webpack_require__( /*! ../../core/utils/m_selectors */ 62238);
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
             var _m_drop_down_button = _interopRequireDefault(__webpack_require__( /*! ./m_drop_down_button */ 96379));
             var _m_utils = __webpack_require__( /*! ./m_utils */ 6807);
 
@@ -171942,14 +171685,18 @@
             function createTemplateWrapperElement() {
                 return (0, _renderer.default)("<div>").addClass("dx-dropdowneditor-field-template-wrapper")
             }
-            class DropDownEditor extends _m_text_box.default {
+            class DropDownEditor extends _text_box.default {
                 _supportedKeys() {
                     return Object.assign({}, super._supportedKeys(), {
                         tab: e => {
-                            if (!this.option("opened")) {
+                            var _this$_popup;
+                            const {
+                                opened: opened
+                            } = this.option();
+                            if (!opened) {
                                 return
                             }
-                            if (!this._popup.getFocusableElements().length) {
+                            if (!(null !== (_this$_popup = this._popup) && void 0 !== _this$_popup && _this$_popup.getFocusableElements().length)) {
                                 this.close();
                                 return
                             }
@@ -171961,7 +171708,10 @@
                             e.preventDefault()
                         },
                         escape: e => {
-                            if (this.option("opened")) {
+                            const {
+                                opened: opened
+                            } = this.option();
+                            if (opened) {
                                 e.preventDefault()
                             }
                             this.close();
@@ -171990,7 +171740,10 @@
                             return true
                         },
                         enter: e => {
-                            if (this.option("opened")) {
+                            const {
+                                opened: opened
+                            } = this.option();
+                            if (opened) {
                                 e.preventDefault();
                                 this._valueChangeEventHandler(e)
                             }
@@ -172082,7 +171835,9 @@
                         my: my,
                         at: at
                     } = this._getDefaultPopupPosition(isRtlEnabled);
-                    const currentPosition = this.option("popupPosition");
+                    const {
+                        popupPosition: currentPosition
+                    } = this.option();
                     this.option("popupPosition", (0, _extend.extend)({}, currentPosition, {
                         my: my,
                         at: at
@@ -172115,7 +171870,10 @@
                     this._renderOpenedState()
                 }
                 _renderContentImpl() {
-                    if (!this.option("deferRendering")) {
+                    const {
+                        deferRendering: deferRendering
+                    } = this.option();
+                    if (!deferRendering) {
                         this._createPopup()
                     }
                 }
@@ -172193,7 +171951,10 @@
                     }
                 }
                 _renderValue() {
-                    if (this.option("useHiddenSubmitElement")) {
+                    const {
+                        useHiddenSubmitElement: useHiddenSubmitElement
+                    } = this.option();
+                    if (useHiddenSubmitElement) {
                         this._setSubmitValue()
                     }
                     const promise = super._renderValue();
@@ -172228,9 +171989,7 @@
                     if (!fieldTemplate) {
                         return
                     }
-                    if (!this._$templateWrapper) {
-                        this._$templateWrapper = createTemplateWrapperElement().prependTo(this.$element())
-                    }
+                    this._$templateWrapper ?? (this._$templateWrapper = createTemplateWrapperElement().prependTo(this.$element()))
                 }
                 _renderTemplatedField(fieldTemplate, data) {
                     var _this$_$textEditorCon, _this$_$templateWrapp;
@@ -172377,7 +172136,10 @@
                         this._detachFocusOutEvents();
                         _events_engine.default.on(this._inputWrapper(), (0, _index.addNamespace)("focusout", this.NAME), event => {
                             const newTarget = event.relatedTarget;
-                            if (newTarget && this.option("opened")) {
+                            const {
+                                opened: opened
+                            } = this.option();
+                            if (newTarget && opened) {
                                 const isNewTargetOutside = this._isTargetOutOfComponent(newTarget);
                                 if (isNewTargetOutside) {
                                     this.close()
@@ -172392,7 +172154,10 @@
                     return isTargetOutsidePopup
                 }
                 _detachFocusOutEvents() {
-                    isIOs && _events_engine.default.off(this._inputWrapper(), (0, _index.addNamespace)("focusout", this.NAME))
+                    if (!isIOs) {
+                        return
+                    }
+                    _events_engine.default.off(this._inputWrapper(), (0, _index.addNamespace)("focusout", this.NAME))
                 }
                 _getInputClickHandler(openOnFieldClick) {
                     return openOnFieldClick ? e => {
@@ -172414,10 +172179,14 @@
                     return this._input()
                 }
                 _focusInput() {
-                    if (this.option("disabled")) {
+                    const {
+                        disabled: disabled,
+                        focusStateEnabled: focusStateEnabled
+                    } = this.option();
+                    if (disabled) {
                         return false
                     }
-                    if (this.option("focusStateEnabled") && !(0, _m_selectors.focused)(this._input())) {
+                    if (focusStateEnabled && !(0, _m_selectors.focused)(this._input())) {
                         this._resetCaretPosition();
                         _events_engine.default.trigger(this._input(), "focus")
                     }
@@ -172447,16 +172216,21 @@
                     if (!this._focusInput()) {
                         return
                     }
-                    if (!this.option("readOnly")) {
-                        isVisible = arguments.length ? isVisible : !this.option("opened");
-                        this.option("opened", isVisible)
+                    const {
+                        readOnly: readOnly,
+                        opened: opened
+                    } = this.option();
+                    if (!readOnly) {
+                        this.option("opened", isVisible ?? !opened)
                     }
                 }
                 _getControlsAria() {
                     return this._popup && this._popupContentId
                 }
                 _renderOpenedState() {
-                    const opened = this.option("opened");
+                    const {
+                        opened: opened
+                    } = this.option();
                     if (opened) {
                         this._createPopup()
                     }
@@ -172479,7 +172253,8 @@
                     this._setPopupAriaLabel()
                 }
                 _setPopupAriaLabel() {
-                    const $overlayContent = this._popup.$overlayContent();
+                    var _this$_popup2;
+                    const $overlayContent = null === (_this$_popup2 = this._popup) || void 0 === _this$_popup2 ? void 0 : _this$_popup2.$overlayContent();
                     this.setAria("label", "Dropdown", $overlayContent)
                 }
                 _renderPopupContent() {}
@@ -172501,7 +172276,8 @@
                     this._bindInnerWidgetOptions(this._popup, "dropDownOptions")
                 }
                 _attachPopupKeyHandler() {
-                    _events_engine.default.on(this._popup.$overlayContent(), (0, _index.addNamespace)("keydown", this.NAME), e => this._popupKeyHandler(e))
+                    var _this$_popup3;
+                    _events_engine.default.on(null === (_this$_popup3 = this._popup) || void 0 === _this$_popup3 ? void 0 : _this$_popup3.$overlayContent(), (0, _index.addNamespace)("keydown", this.NAME), e => this._popupKeyHandler(e))
                 }
                 _popupKeyHandler(e) {
                     switch ((0, _index.normalizeKeyName)(e)) {
@@ -172531,12 +172307,16 @@
                 }
                 _contentReadyHandler() {}
                 _popupConfig() {
+                    const {
+                        popupPosition: popupPosition,
+                        dropDownOptions: dropDownOptions
+                    } = this.option();
                     const config = {
                         onInitialized: this._getPopupInitializedHandler(),
-                        position: (0, _extend.extend)(this.option("popupPosition"), {
+                        position: (0, _extend.extend)(popupPosition, {
                             of: this.$element()
                         }),
-                        showTitle: this.option("dropDownOptions.showTitle"),
+                        showTitle: null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.showTitle,
                         width: (0, _m_utils.getElementWidth)(this.$element()),
                         height: "auto",
                         shading: false,
@@ -172616,7 +172396,7 @@
                     if (isOverlayFlipped && shouldIndentForLabel && this._label.isVisible()) {
                         const $label = this._label.$element();
                         (0, _translator.move)($popupOverlayContent, {
-                            top: (0, _translator.locate)($popupOverlayContent).top - parseInt($label.css("fontSize"))
+                            top: (0, _translator.locate)($popupOverlayContent).top - parseInt($label.css("fontSize") ?? "0", 10)
                         })
                     }
                 }
@@ -172635,22 +172415,25 @@
                     null === (_this$_validationMess2 = this._validationMessage) || void 0 === _this$_validationMess2 || _this$_validationMess2.option("positionSide", this._getValidationMessagePositionSide())
                 }
                 _getValidationMessagePositionSide() {
-                    var _this$_popup;
+                    var _this$_popup4;
                     const {
                         validationMessagePosition: validationMessagePosition
                     } = this.option();
-                    if ("auto" !== validationMessagePosition) {
+                    if (validationMessagePosition && "auto" !== validationMessagePosition) {
                         return validationMessagePosition
                     }
                     let positionSide = "bottom";
-                    if (null !== (_this$_popup = this._popup) && void 0 !== _this$_popup && _this$_popup.option("visible")) {
+                    if (null !== (_this$_popup4 = this._popup) && void 0 !== _this$_popup4 && _this$_popup4.option("visible")) {
                         const {
                             top: myTop
                         } = _position.default.setup(this.$element());
                         const {
                             top: popupTop
                         } = _position.default.setup(this._popup.$content());
-                        positionSide = myTop + this.option("popupPosition").offset.v > popupTop ? "bottom" : "top"
+                        const {
+                            popupPosition: popupPosition
+                        } = this.option();
+                        positionSide = myTop + popupPosition.offset.v > popupTop ? "bottom" : "top"
                     }
                     return positionSide
                 }
@@ -172661,8 +172444,8 @@
                     const $target = (0, _renderer.default)(target);
                     const dropDownButton = this.getButton("dropDown");
                     const $dropDownButton = null === dropDownButton || void 0 === dropDownButton ? void 0 : dropDownButton.$element();
-                    const isInputClicked = !!$target.closest(this.$element()).length;
-                    const isDropDownButtonClicked = !!$target.closest($dropDownButton).length;
+                    const isInputClicked = Boolean($target.closest(this.$element()).length);
+                    const isDropDownButtonClicked = Boolean($target.closest($dropDownButton).length);
                     const isOutsideClick = !isInputClicked && !isDropDownButtonClicked;
                     return isOutsideClick
                 }
@@ -172676,11 +172459,17 @@
                     this._$popup = void 0;
                     super._clean()
                 }
-                _setPopupOption(optionName, value) {
-                    this._setWidgetOption("_popup", arguments)
+                _setPopupOption() {
+                    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+                        args[_key] = arguments[_key]
+                    }
+                    this._setWidgetOption("_popup", args)
                 }
                 _validatedOpening() {
-                    if (!this.option("readOnly")) {
+                    const {
+                        readOnly: readOnly
+                    } = this.option();
+                    if (!readOnly) {
                         this._toggleOpenState(true)
                     }
                 }
@@ -172691,23 +172480,29 @@
                     return "useButtons" === applyValueMode ? this._popupToolbarItemsConfig() : []
                 }
                 _getFirstPopupElement() {
-                    return (0, _renderer.default)(this._popup.getFocusableElements()).first()
+                    var _this$_popup5;
+                    return (0, _renderer.default)(null === (_this$_popup5 = this._popup) || void 0 === _this$_popup5 ? void 0 : _this$_popup5.getFocusableElements()).first()
                 }
                 _getLastPopupElement() {
-                    return (0, _renderer.default)(this._popup.getFocusableElements()).last()
+                    var _this$_popup6;
+                    return (0, _renderer.default)(null === (_this$_popup6 = this._popup) || void 0 === _this$_popup6 ? void 0 : _this$_popup6.getFocusableElements()).last()
                 }
                 _popupToolbarItemsConfig() {
+                    const {
+                        applyButtonText: applyButtonText,
+                        cancelButtonText: cancelButtonText
+                    } = this.option();
                     const buttonsConfig = [{
                         shortcut: "done",
                         options: {
                             onClick: this._applyButtonHandler.bind(this),
-                            text: this.option("applyButtonText")
+                            text: applyButtonText
                         }
                     }, {
                         shortcut: "cancel",
                         options: {
                             onClick: this._cancelButtonHandler.bind(this),
-                            text: this.option("cancelButtonText")
+                            text: cancelButtonText
                         }
                     }];
                     return this._applyButtonsLocation(buttonsConfig)
@@ -172719,7 +172514,7 @@
                     const resultConfig = buttonsConfig;
                     if ("default" !== buttonsLocation) {
                         const position = (0, _common.splitPair)(buttonsLocation);
-                        (0, _iterator.each)(resultConfig, (_, element) => {
+                        resultConfig.forEach(element => {
                             (0, _extend.extend)(element, {
                                 toolbar: position[0],
                                 location: position[1]
@@ -172728,15 +172523,21 @@
                     }
                     return resultConfig
                 }
-                _applyButtonHandler(args) {
+                _applyButtonHandler(e) {
                     this.close();
-                    if (this.option("focusStateEnabled")) {
+                    const {
+                        focusStateEnabled: focusStateEnabled
+                    } = this.option();
+                    if (focusStateEnabled) {
                         this.focus()
                     }
                 }
                 _cancelButtonHandler() {
                     this.close();
-                    if (this.option("focusStateEnabled")) {
+                    const {
+                        focusStateEnabled: focusStateEnabled
+                    } = this.option();
+                    if (focusStateEnabled) {
                         this.focus()
                     }
                 }
@@ -172749,7 +172550,10 @@
                     }
                 }
                 _renderSubmitElement() {
-                    if (this.option("useHiddenSubmitElement")) {
+                    const {
+                        useHiddenSubmitElement: useHiddenSubmitElement
+                    } = this.option();
+                    if (useHiddenSubmitElement) {
                         this._$submitElement = (0, _renderer.default)("<input>").attr("type", "hidden").appendTo(this.$element())
                     }
                 }
@@ -172760,7 +172564,10 @@
                     this._getSubmitElement().val(value)
                 }
                 _getSubmitElement() {
-                    if (this.option("useHiddenSubmitElement")) {
+                    const {
+                        useHiddenSubmitElement: useHiddenSubmitElement
+                    } = this.option();
+                    if (useHiddenSubmitElement) {
                         return this._$submitElement
                     }
                     return super._getSubmitElement()
@@ -172779,7 +172586,7 @@
                     super._dispose()
                 }
                 _optionChanged(args) {
-                    var _this$_popup2;
+                    var _this$_popup7;
                     const {
                         name: name,
                         value: value
@@ -172789,7 +172596,7 @@
                         case "height":
                             super._optionChanged(args);
                             this._updatePopupWidth();
-                            null === (_this$_popup2 = this._popup) || void 0 === _this$_popup2 || _this$_popup2.repaint();
+                            null === (_this$_popup7 = this._popup) || void 0 === _this$_popup7 || _this$_popup7.repaint();
                             break;
                         case "opened":
                             this._renderOpenedState();
@@ -172876,7 +172683,6 @@
             var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
             var _deferred = __webpack_require__( /*! ../../../core/utils/deferred */ 87739);
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
             var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
@@ -172999,6 +172805,9 @@
                     this._initItems()
                 }
                 _setListFocusedElementOptionChange() {
+                    if (!this._list) {
+                        return
+                    }
                     this._list._updateParentActiveDescendant = this._updateActiveDescendant.bind(this)
                 }
                 _initItems() {
@@ -173056,8 +172865,7 @@
                 }
                 _items() {
                     const items = this._getPlainItems(!this._list && this._dataSource.items());
-                    const availableItems = new _query.default(items).filter("disabled", "<>", true).toArray();
-                    return availableItems
+                    return new _query.default(items).filter("disabled", "<>", true).toArray()
                 }
                 _calcNextItem(step) {
                     const items = this._items();
@@ -173066,39 +172874,33 @@
                 }
                 _getSelectedIndex() {
                     const items = this._items();
-                    const selectedItem = this.option("selectedItem");
-                    let result = -1;
-                    (0, _iterator.each)(items, (index, item) => {
-                        if (this._isValueEquals(item, selectedItem)) {
-                            result = index;
-                            return false
-                        }
-                    });
-                    return result
+                    const {
+                        selectedItem: selectedItem
+                    } = this.option();
+                    return items.findIndex(item => this._isValueEquals(item, selectedItem))
                 }
                 _createPopup() {
+                    var _this$_popup, _this$_popup2;
                     super._createPopup();
                     this._updateCustomBoundaryContainer();
-                    this._popup.$wrapper().addClass(this._popupWrapperClass());
-                    const $popupContent = this._popup.$content();
+                    null === (_this$_popup = this._popup) || void 0 === _this$_popup || null === (_this$_popup = _this$_popup.$wrapper()) || void 0 === _this$_popup || _this$_popup.addClass(this._popupWrapperClass());
+                    const $popupContent = null === (_this$_popup2 = this._popup) || void 0 === _this$_popup2 ? void 0 : _this$_popup2.$content();
                     _events_engine.default.off($popupContent, "mouseup");
                     _events_engine.default.on($popupContent, "mouseup", this._saveFocusOnWidget.bind(this))
                 }
                 _updateCustomBoundaryContainer() {
-                    const customContainer = this.option("dropDownOptions.container");
-                    const $container = customContainer && (0, _renderer.default)(customContainer);
-                    if ($container && $container.length && !(0, _type.isWindow)($container.get(0))) {
+                    const {
+                        dropDownOptions: dropDownOptions
+                    } = this.option();
+                    const customContainer = null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.container;
+                    const $container = (0, _renderer.default)(customContainer);
+                    if ($container.length && !(0, _type.isWindow)($container.get(0))) {
                         const $containerWithParents = [].slice.call($container.parents());
                         $containerWithParents.unshift($container.get(0));
-                        (0, _iterator.each)($containerWithParents, (i, parent) => {
-                            if (parent === (0, _renderer.default)("body").get(0)) {
-                                return false
-                            }
-                            if ("hidden" === window.getComputedStyle(parent).overflowY) {
-                                this._$customBoundaryContainer = (0, _renderer.default)(parent);
-                                return false
-                            }
-                        })
+                        const overflowParent = $containerWithParents.find(parent => parent !== (0, _renderer.default)("body").get(0) && "hidden" === window.getComputedStyle(parent).overflowY);
+                        if (overflowParent) {
+                            this._$customBoundaryContainer = (0, _renderer.default)(overflowParent)
+                        }
                     }
                 }
                 _popupWrapperClass() {
@@ -173123,14 +172925,17 @@
                     return this._loadItem(value).always(callback)
                 }
                 _getItemFromPlain(value, cache) {
-                    let plainItems;
+                    let plainItems = [];
                     let selectedItem;
                     if (cache && "object" !== typeof value) {
                         if (!cache.itemByValue) {
                             cache.itemByValue = {};
                             plainItems = this._getPlainItems();
-                            plainItems.forEach(function(item) {
-                                cache.itemByValue[this._valueGetter(item)] = item
+                            const {
+                                itemByValue: itemByValue
+                            } = cache;
+                            plainItems.forEach(item => {
+                                itemByValue[this._valueGetter(item)] = item
                             }, this)
                         }
                         selectedItem = cache.itemByValue[value]
@@ -173148,27 +172953,27 @@
                 }
                 _loadItem(value, cache) {
                     const selectedItem = this._getItemFromPlain(value, cache);
-                    return void 0 !== selectedItem ? (0, _deferred.Deferred)().resolve(selectedItem).promise() : this._loadValue(value)
-                }
-                _getPlainItems(items) {
-                    let plainItems = [];
-                    const {
-                        grouped: grouped
-                    } = this.option();
-                    items = items || this.option("items") || this._dataSource.items() || [];
-                    for (let i = 0; i < items.length; i++) {
-                        var _items$i;
-                        if (grouped && null !== (_items$i = items[i]) && void 0 !== _items$i && _items$i.items) {
-                            plainItems = plainItems.concat(items[i].items)
-                        } else {
-                            plainItems.push(items[i])
-                        }
+                    if (void 0 !== selectedItem) {
+                        return (0, _deferred.Deferred)().resolve(selectedItem)
                     }
-                    return plainItems
+                    return this._loadValue(value)
+                }
+                _getPlainItems(inputItems) {
+                    const {
+                        grouped: grouped,
+                        items: optionItems
+                    } = this.option();
+                    const items = (Array.isArray(inputItems) ? inputItems : void 0) ?? optionItems ?? this._dataSource.items() ?? [];
+                    return items.flatMap(item => {
+                        const groupedItem = item;
+                        return grouped && groupedItem.items ? groupedItem.items : [item]
+                    })
                 }
                 _updateActiveDescendant($target) {
                     var _this$_list2;
-                    const opened = this.option("opened");
+                    const {
+                        opened: opened
+                    } = this.option();
                     const listFocusedItemId = null === (_this$_list2 = this._list) || void 0 === _this$_list2 ? void 0 : _this$_list2.getFocusedItemId();
                     const isElementOnDom = (0, _renderer.default)(`#${listFocusedItemId}`).length > 0;
                     const activedescendant = opened && isElementOnDom && listFocusedItemId;
@@ -173186,14 +172991,17 @@
                 }
                 _refreshSelected() {
                     const cache = {};
-                    this._listItemElements().each((_, itemElement) => {
+                    const elements = Array.from(this._listItemElements());
+                    elements.forEach(itemElement => {
                         const $itemElement = (0, _renderer.default)(itemElement);
                         const itemValue = this._valueGetter($itemElement.data("dxListItemData"));
                         const isItemSelected = this._isSelectedValue(itemValue, cache);
                         if (isItemSelected) {
-                            this._list.selectItem($itemElement)
+                            var _this$_list3;
+                            null === (_this$_list3 = this._list) || void 0 === _this$_list3 || _this$_list3.selectItem(itemElement)
                         } else {
-                            this._list.unselectItem($itemElement)
+                            var _this$_list4;
+                            null === (_this$_list4 = this._list) || void 0 === _this$_list4 || _this$_list4.unselectItem(itemElement)
                         }
                     })
                 }
@@ -173202,17 +173010,28 @@
                     this._setFocusPolicy()
                 }
                 _setFocusPolicy() {
-                    if (!this.option("focusStateEnabled") || !this._list) {
+                    const {
+                        focusStateEnabled: focusStateEnabled
+                    } = this.option();
+                    if (!focusStateEnabled || !this._list) {
                         return
                     }
                     this._list.option("focusedElement", null)
                 }
                 _isSelectedValue(value, cache) {
-                    return this._isValueEquals(value, this.option("value"))
+                    const {
+                        value: optionValue
+                    } = this.option();
+                    return this._isValueEquals(value, optionValue)
                 }
                 _validateSearchMode() {
-                    const searchMode = this.option("searchMode");
-                    const normalizedSearchMode = searchMode.toLowerCase();
+                    const {
+                        searchMode: searchMode
+                    } = this.option();
+                    if (!searchMode) {
+                        return
+                    }
+                    const normalizedSearchMode = null === searchMode || void 0 === searchMode ? void 0 : searchMode.toLowerCase();
                     if (!SEARCH_MODES.includes(normalizedSearchMode)) {
                         throw _ui2.default.Error("E1019", searchMode)
                     }
@@ -173232,7 +173051,10 @@
                     })
                 }
                 _isCustomValueAllowed() {
-                    return this.option("displayCustomValue")
+                    const {
+                        displayCustomValue: displayCustomValue
+                    } = this.option();
+                    return Boolean(displayCustomValue)
                 }
                 clear() {
                     super.clear();
@@ -173263,8 +173085,9 @@
                     return super._getKeyboardListeners()
                 }
                 _renderList() {
+                    var _this$_popup3;
                     this._listId = `dx-${(new _guid.default)._value}`;
-                    const $list = (0, _renderer.default)("<div>").attr("id", this._listId).appendTo(this._popup.$content());
+                    const $list = (0, _renderer.default)("<div>").attr("id", this._listId).appendTo(null === (_this$_popup3 = this._popup) || void 0 === _this$_popup3 ? void 0 : _this$_popup3.$content());
                     this._$list = $list;
                     this._list = this._createComponent($list, _listEdit.default, this._listConfig());
                     this._refreshList();
@@ -173281,7 +173104,9 @@
                 }
                 _renderOpenedState() {
                     super._renderOpenedState();
-                    this._list && this._updateActiveDescendant();
+                    if (this._list) {
+                        this._updateActiveDescendant()
+                    }
                     this.setAria("owns", this._popup && this._popupContentId)
                 }
                 _getAriaHasPopup() {
@@ -173293,8 +173118,11 @@
                     }
                 }
                 _shouldRefreshDataSource() {
-                    const dataSourceProvided = !!this._list.option("dataSource");
-                    return dataSourceProvided !== this._needPassDataSourceToList()
+                    var _this$_list5;
+                    const {
+                        dataSource: dataSource
+                    } = (null === (_this$_list5 = this._list) || void 0 === _this$_list5 ? void 0 : _this$_list5.option()) ?? {};
+                    return Boolean(dataSource) !== this._needPassDataSourceToList()
                 }
                 _isDesktopDevice() {
                     return "desktop" === _devices.default.real().deviceType
@@ -173332,7 +173160,8 @@
                         hoverStateEnabled: this._isDesktopDevice() ? hoverStateEnabled : false,
                         focusStateEnabled: focusStateEnabled,
                         _onItemsRendered: () => {
-                            this._popup.repaint()
+                            var _this$_popup4;
+                            null === (_this$_popup4 = this._popup) || void 0 === _this$_popup4 || _this$_popup4.repaint()
                         }
                     };
                     if (!this._canListHaveFocus()) {
@@ -173353,9 +173182,9 @@
                 }
                 _getSpecificDataSourceOption() {
                     const {
-                        grouped: grouped
+                        grouped: grouped,
+                        dataSource: dataSource
                     } = this.option();
-                    const dataSource = this.option("dataSource");
                     if (dataSource && grouped) {
                         return (0, _grouped.getDataSourceOptions)(dataSource)
                     }
@@ -173365,16 +173194,26 @@
                     return "raw"
                 }
                 _listContentReadyHandler() {
-                    this._list = this._list || this._$list.dxList("instance");
-                    if (!this.option("deferRendering")) {
+                    var _this$_contentReadyAc;
+                    if (!this._$list) {
+                        return
+                    }
+                    const {
+                        deferRendering: deferRendering
+                    } = this.option();
+                    this._list = _listEdit.default.getInstance(this._$list);
+                    if (!deferRendering) {
                         this._refreshSelected()
                     }
                     this._updatePopupWidth();
                     this._updateListDimensions();
-                    this._contentReadyAction()
+                    null === (_this$_contentReadyAc = this._contentReadyAction) || void 0 === _this$_contentReadyAc || _this$_contentReadyAc.call(this)
                 }
-                _setListOption(optionName, value) {
-                    this._setWidgetOption("_list", arguments)
+                _setListOption() {
+                    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+                        args[_key] = arguments[_key]
+                    }
+                    this._setWidgetOption("_list", args)
                 }
                 _listItemClickAction(e) {
                     this._listItemClickHandler(e);
@@ -173397,14 +173236,21 @@
                     return showDataBeforeSearch || this._isMinSearchLengthExceeded()
                 }
                 _isMinSearchLengthExceeded() {
-                    return this._searchValue().toString().length >= this.option("minSearchLength")
+                    const {
+                        minSearchLength: minSearchLength
+                    } = this.option();
+                    return this._searchValue().toString().length >= (minSearchLength ?? 0)
                 }
                 _needClearFilter() {
                     return this._canKeepDataSource() ? false : this._needPassDataSourceToList()
                 }
                 _canKeepDataSource() {
                     const isMinSearchLengthExceeded = this._isMinSearchLengthExceeded();
-                    return this._dataController.isLoaded() && this.option("showDataBeforeSearch") && this.option("minSearchLength") && !isMinSearchLengthExceeded && !this._isLastMinSearchLengthExceeded
+                    const {
+                        showDataBeforeSearch: showDataBeforeSearch,
+                        minSearchLength: minSearchLength
+                    } = this.option();
+                    return this._dataController.isLoaded() && Boolean(showDataBeforeSearch) && Boolean(minSearchLength) && !isMinSearchLengthExceeded && !this._isLastMinSearchLengthExceeded
                 }
                 _searchValue() {
                     return this._input().val() || ""
@@ -173442,7 +173288,10 @@
                     }
                 }
                 _shouldRenderSearchEvent() {
-                    return this.option("searchEnabled")
+                    const {
+                        searchEnabled: searchEnabled
+                    } = this.option();
+                    return searchEnabled
                 }
                 _refreshEvents() {
                     _events_engine.default.off(this._input(), this._getSearchEvent());
@@ -173459,6 +173308,7 @@
                     } else {
                         return this._isTextComposition
                     }
+                    return
                 }
                 _searchHandler(e, searchValue) {
                     if (this._isTextCompositionInProgress()) {
@@ -173492,16 +173342,21 @@
                     this._filterDataSource(searchValue)
                 }
                 _filterDataSource(searchValue) {
+                    const {
+                        searchExpr: searchExpr
+                    } = this.option();
                     this._clearSearchTimer();
                     const dataController = this._dataController;
-                    dataController.searchExpr(this.option("searchExpr") || this._displayGetterExpr());
+                    dataController.searchExpr(searchExpr ?? this._displayGetterExpr());
                     dataController.searchOperation(this.option("searchMode"));
                     dataController.searchValue(searchValue);
                     dataController.load().done(this._dataSourceFiltered.bind(this, searchValue))
                 }
                 _clearFilter() {
                     const dataController = this._dataController;
-                    dataController.searchValue() && dataController.searchValue(null)
+                    if (dataController.searchValue()) {
+                        dataController.searchValue(null)
+                    }
                 }
                 _dataSourceFiltered(searchValue) {
                     this._isLastMinSearchLengthExceeded = this._isMinSearchLengthExceeded();
@@ -173512,7 +173367,10 @@
                     return this._hasItemsToShow()
                 }
                 _refreshPopupVisibility() {
-                    if (this.option("readOnly") || !this._searchValue()) {
+                    const {
+                        readOnly: readOnly
+                    } = this.option();
+                    if (readOnly || !this._searchValue()) {
                         return
                     }
                     const shouldOpenPopup = this._shouldOpenPopup();
@@ -173529,12 +173387,12 @@
                     if (0 === this._dataController.pageIndex()) {
                         this.option().items = newItems
                     } else {
-                        this.option().items = this.option().items.concat(newItems)
+                        this.option().items = (this.option().items ?? []).concat(newItems)
                     }
                 }
                 _hasItemsToShow() {
                     const dataController = this._dataController;
-                    const resultItems = dataController.items() || [];
+                    const resultItems = dataController.items() ?? [];
                     const resultAmount = resultItems.length;
                     const isMinSearchLengthExceeded = this._needPassDataSourceToList();
                     return !!(isMinSearchLengthExceeded && resultAmount)
@@ -173562,9 +173420,10 @@
                     this._updatePopupMaxHeight()
                 }
                 _needPopupRepaint() {
+                    var _this$_list6;
                     const dataController = this._dataController;
                     const currentPageIndex = dataController.pageIndex();
-                    const needRepaint = (0, _type.isDefined)(this._pageIndex) && currentPageIndex <= this._pageIndex || dataController.isLastPage() && !this._list._scrollViewIsFull();
+                    const needRepaint = (0, _type.isDefined)(this._pageIndex) && currentPageIndex <= this._pageIndex || dataController.isLastPage() && !(null !== (_this$_list6 = this._list) && void 0 !== _this$_list6 && _this$_list6._scrollViewIsFull());
                     this._pageIndex = currentPageIndex;
                     return needRepaint
                 }
@@ -173580,9 +173439,10 @@
                     }
                 }
                 _getMaxHeight() {
+                    var _$element$offset, _$customBoundaryConta;
                     const $element = this.$element();
                     const $customBoundaryContainer = this._$customBoundaryContainer;
-                    const offsetTop = $element.offset().top - ($customBoundaryContainer ? $customBoundaryContainer.offset().top : 0);
+                    const offsetTop = ((null === (_$element$offset = $element.offset()) || void 0 === _$element$offset ? void 0 : _$element$offset.top) ?? 0) - ($customBoundaryContainer ? (null === (_$customBoundaryConta = $customBoundaryContainer.offset()) || void 0 === _$customBoundaryConta ? void 0 : _$customBoundaryConta.top) ?? 0 : 0);
                     const windowHeight = (0, _size.getOuterHeight)(window);
                     const containerHeight = $customBoundaryContainer ? Math.min((0, _size.getOuterHeight)($customBoundaryContainer), windowHeight) : windowHeight;
                     const maxHeight = Math.max(offsetTop, containerHeight - offsetTop - (0, _size.getOuterHeight)($element));
@@ -173600,21 +173460,28 @@
                     super._dispose()
                 }
                 _setCollectionWidgetOption() {
-                    this._setListOption.apply(this, arguments)
+                    this._setListOption(...arguments)
                 }
                 _setSubmitValue() {
-                    const value = this.option("value");
+                    const {
+                        value: value
+                    } = this.option();
                     const submitValue = this._shouldUseDisplayValue(value) ? this._displayGetter(value) : value;
                     this._getSubmitElement().val(submitValue)
                 }
                 _shouldUseDisplayValue(value) {
-                    return "this" === this.option("valueExpr") && (0, _type.isObject)(value)
+                    const {
+                        valueExpr: valueExpr
+                    } = this.option();
+                    return "this" === valueExpr && (0, _type.isObject)(value)
                 }
                 _optionChanged(args) {
                     this._dataExpressionOptionChanged(args);
                     switch (args.name) {
                         case "hoverStateEnabled":
-                            this._isDesktopDevice() && this._setListOption(args.name, args.value);
+                            if (this._isDesktopDevice()) {
+                                this._setListOption(args.name, args.value)
+                            }
                             super._optionChanged(args);
                             break;
                         case "focusStateEnabled":
@@ -173694,19 +173561,18 @@
             exports.getSizeValue = exports.getElementWidth = void 0;
             var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
-            exports.getElementWidth = function($element) {
+            exports.getElementWidth = $element => {
                 if ((0, _window.hasWindow)()) {
                     return (0, _size.getOuterWidth)($element)
                 }
+                return
             };
-            exports.getSizeValue = function(size) {
-                if (null === size) {
-                    size = void 0
+            exports.getSizeValue = size => {
+                const normalized = null === size ? void 0 : size;
+                if ("function" === typeof normalized) {
+                    return normalized()
                 }
-                if ("function" === typeof size) {
-                    size = size()
-                }
-                return size
+                return normalized
             }
         },
         24768(__unused_webpack_module, exports, __webpack_require__) {
@@ -184724,7 +184590,7 @@
             var _m_validation_summary = _interopRequireDefault(__webpack_require__( /*! ../../ui/m_validation_summary */ 31139));
             var _scrollable = _interopRequireDefault(__webpack_require__( /*! ../../ui/scroll_view/scrollable */ 85326));
             var _tab_panel = _interopRequireDefault(__webpack_require__( /*! ../../ui/tab_panel/tab_panel */ 98444));
-            var _m_text_editor = __webpack_require__( /*! ../../ui/text_box/m_text_editor.base */ 34705);
+            var _text_editor = __webpack_require__( /*! ../../ui/text_box/text_editor.base */ 12773);
             var _constants2 = __webpack_require__( /*! ../../ui/toolbar/constants */ 50634);
 
             function _interopRequireDefault(e) {
@@ -185796,7 +185662,7 @@
                     return isChanged
                 }
                 _refresh() {
-                    const editorSelector = `.${_m_text_editor.TEXTEDITOR_CLASS}.${_widget.FOCUSED_STATE_CLASS}:not(.${_m_drop_down_editor.DROP_DOWN_EDITOR_CLASS}) .${_m_text_editor.TEXTEDITOR_INPUT_CLASS}`;
+                    const editorSelector = `.${_text_editor.TEXTEDITOR_CLASS}.${_widget.FOCUSED_STATE_CLASS}:not(.${_m_drop_down_editor.DROP_DOWN_EDITOR_CLASS}) .${_text_editor.TEXTEDITOR_INPUT_CLASS}`;
                     _events_engine.default.trigger(this.$element().find(editorSelector), "change");
                     if (this._isDimensionChangeRefresh) {
                         this._updateLayoutsOnDimensionChange();
@@ -193196,7 +193062,7 @@
                     return f
                 }(e, t)
             }(__webpack_require__( /*! ../../ui/collection/search_box_controller */ 47843));
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
             var _data_converter = _interopRequireDefault(__webpack_require__( /*! ./data_converter */ 88175));
 
             function _interopRequireDefault(e) {
@@ -193204,7 +193070,7 @@
                     default: e
                 }
             }
-            _search_box_controller.default.setEditorClass(_m_text_box.default);
+            _search_box_controller.default.setEditorClass(_text_box.default);
             class DataAdapter {
                 constructor(options) {
                     this.options = {
@@ -197146,7 +197012,7 @@
             });
             exports.default = void 0;
             __webpack_require__( /*! ../../../../ui/select_box */ 60695);
-            __webpack_require__( /*! ../../../ui/color_box/m_color_view */ 98264);
+            __webpack_require__( /*! ../../../ui/color_box/color_view */ 67012);
             __webpack_require__( /*! ../../../../ui/number_box */ 48042);
             __webpack_require__( /*! ../../../../ui/menu */ 1614);
             var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../../../common/core/events/core/events_engine */ 92774));
@@ -197976,7 +197842,7 @@
             var _ai = __webpack_require__( /*! ../../../ui/html_editor/utils/ai */ 39195);
             var _small_screen = __webpack_require__( /*! ../../../ui/html_editor/utils/small_screen */ 59133);
             var _load_indicator2 = __webpack_require__( /*! ../../../ui/load_indicator */ 32677);
-            var _m_text_editor = __webpack_require__( /*! ../../../ui/text_box/m_text_editor.base */ 34705);
+            var _text_editor = __webpack_require__( /*! ../../../ui/text_box/text_editor.base */ 12773);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -198162,7 +198028,7 @@
                     if (this._loadIndicator) {
                         return
                     }
-                    const $inputContainer = this._resultTextArea.$element().find(`.${_m_text_editor.TEXTEDITOR_INPUT_CONTAINER_CLASS}`);
+                    const $inputContainer = this._resultTextArea.$element().find(`.${_text_editor.TEXTEDITOR_INPUT_CONTAINER_CLASS}`);
                     const $indicatorElement = (0, _renderer.default)("<div>").addClass("dx-pending-indicator").appendTo($inputContainer);
                     const options = {
                         animationType: _load_indicator2.AnimationType.Sparkle,
@@ -204230,14 +204096,14 @@
         },
         2308(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
             var _search_box_controller = _interopRequireDefault(__webpack_require__( /*! ../../../ui/collection/search_box_controller */ 47843));
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../../ui/text_box/text_box */ 10908));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
                     default: e
                 }
             }
-            _search_box_controller.default.setEditorClass(_m_text_box.default)
+            _search_box_controller.default.setEditorClass(_text_box.default)
         },
         81400(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
             __webpack_require__( /*! ../../../ui/list/list.edit.decorator.selection */ 77265)
@@ -204688,6 +204554,7 @@
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../core/renderer */ 64553));
             var _deferred = __webpack_require__( /*! ../../core/utils/deferred */ 87739);
             var _extend = __webpack_require__( /*! ../../core/utils/extend */ 52576);
+            var _m_type = __webpack_require__( /*! ../core/utils/m_type */ 39918);
             var _m_drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_list */ 20287));
 
             function _interopRequireDefault(e) {
@@ -204806,13 +204673,21 @@
                     return (0, _deferred.Deferred)().resolve(selectedItem).promise()
                 }
                 _dataSourceOptions() {
+                    const {
+                        maxItemCount: maxItemCount
+                    } = this.option();
                     return {
                         paginate: true,
-                        pageSize: this.option("maxItemCount")
+                        pageSize: maxItemCount
                     }
                 }
                 _searchDataSource(searchValue) {
-                    this._dataSource.pageSize(this.option("maxItemCount"));
+                    const {
+                        maxItemCount: maxItemCount
+                    } = this.option();
+                    if ((0, _m_type.isDefined)(maxItemCount)) {
+                        this._dataSource.pageSize(maxItemCount)
+                    }
                     super._searchDataSource(searchValue);
                     this._clearFocusedItem()
                 }
@@ -205894,7 +205769,7 @@
             var _m_support = _interopRequireDefault(__webpack_require__( /*! ../core/utils/m_support */ 85991));
             var _m_drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_list */ 20287));
             var _m_utils = __webpack_require__( /*! ../ui/drop_down_editor/m_utils */ 6807);
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../ui/text_box/text_box */ 10908));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -206536,7 +206411,7 @@
                             onKeyboardHandled: opts => isKeyboardListeningEnabled && this._list._keyboardHandler(opts),
                             onValueChanged: e => this._searchHandler(e)
                         };
-                        this._searchBox = this._createComponent($searchBox, _m_text_box.default, textBoxOptions);
+                        this._searchBox = this._createComponent($searchBox, _text_box.default, textBoxOptions);
                         this._registerSearchKeyHandlers();
                         $searchWrapper.insertBefore(this._$list);
                         this._setSearchPlaceholder()
@@ -206793,13 +206668,11 @@
                             switch (fullName) {
                                 case "dropDownOptions.width":
                                 case "dropDownOptions.height": {
-                                    const args = {
-                                        name: name,
-                                        fullName: fullName,
+                                    const optionArgs = Object.assign({}, args, {
                                         value: "auto" === value ? this.initialOption("dropDownOptions")[(0, _utils.getFieldName)(fullName)] : value
-                                    };
-                                    this._popupOptionChanged(args);
-                                    this._innerWidgetOptionChanged(this._popup, args);
+                                    });
+                                    this._popupOptionChanged(optionArgs);
+                                    this._innerWidgetOptionChanged(this._popup, optionArgs);
                                     break
                                 }
                                 default:
@@ -207619,7 +207492,10 @@
                     }
                 }
                 _isCustomValueAllowed() {
-                    return this.option("acceptCustomValue") || super._isCustomValueAllowed()
+                    const {
+                        acceptCustomValue: acceptCustomValue
+                    } = this.option();
+                    return Boolean(acceptCustomValue) || super._isCustomValueAllowed()
                 }
                 _displayValue(item) {
                     item = !(0, _type.isDefined)(item) && this._isCustomValueAllowed() ? this.option("value") : item;
@@ -208016,7 +207892,7 @@
                     if (this._needPassDataSourceToList()) {
                         this._wasSearch(true)
                     }
-                    super._searchHandler(arguments)
+                    super._searchHandler(e)
                 }
                 _dataSourceFiltered(searchValue) {
                     super._dataSourceFiltered();
@@ -208037,11 +207913,15 @@
                     return !this._preventSubstitution && this._isInlineAutocompleteEnabled()
                 }
                 _renderInputSubstitution() {
+                    var _this$_list;
                     if (!this._shouldSubstitutionBeRendered()) {
                         delete this._preventSubstitution;
                         return
                     }
-                    const item = this._list && this._getPlainItems(this._list.option("items"))[0];
+                    const {
+                        items: items
+                    } = (null === (_this$_list = this._list) || void 0 === _this$_list ? void 0 : _this$_list.option()) ?? {};
+                    const item = this._list && this._getPlainItems(items)[0];
                     if (!item) {
                         return
                     }
@@ -209321,7 +209201,10 @@
                     if (!this._list) {
                         return []
                     }
-                    return this._getPlainItems(this._list.option("selectedItems")).map(item => this._valueGetter(item))
+                    const {
+                        selectedItems: selectedItems
+                    } = this._list.option();
+                    return this._getPlainItems(selectedItems).map(item => this._valueGetter(item))
                 }
                 _setListDataSource() {
                     const currentValue = this._getValue();
@@ -209468,230 +209351,6 @@
                 }
             }(0, _component_registrator.default)("dxTagBox", TagBox);
             exports.default = TagBox
-        },
-        36234(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = exports.TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = exports.TEXTAREA_CLASS = void 0;
-            var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/core/events_engine */ 92774));
-            var _emitterGesture = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/gesture/emitter.gesture.scroll */ 86548));
-            var _pointer = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/pointer */ 89797));
-            var _index = __webpack_require__( /*! ../../common/core/events/utils/index */ 98834);
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../core/component_registrator */ 92848));
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../core/renderer */ 64553));
-            var _common = __webpack_require__( /*! ../../core/utils/common */ 17781);
-            var _size = __webpack_require__( /*! ../../core/utils/size */ 57653);
-            var _type = __webpack_require__( /*! ../../core/utils/type */ 11528);
-            var _window = __webpack_require__( /*! ../../core/utils/window */ 3104);
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../ui/text_box/m_text_box */ 85968));
-            var _utils = __webpack_require__( /*! ../ui/text_box/utils.scroll */ 38477);
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const TEXTAREA_CLASS = exports.TEXTAREA_CLASS = "dx-textarea";
-            const TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = exports.TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = "dx-texteditor-input-auto-resize";
-            class TextArea extends _m_text_box.default {
-                _getDefaultOptions() {
-                    return Object.assign({}, super._getDefaultOptions(), {
-                        spellcheck: true,
-                        autoResizeEnabled: false,
-                        _shouldAttachKeyboardEvents: false
-                    })
-                }
-                _shouldAttachKeyboardEvents() {
-                    const {
-                        _shouldAttachKeyboardEvents: shouldAttachKeyboardEvents,
-                        readOnly: readOnly
-                    } = this.option();
-                    return shouldAttachKeyboardEvents || !readOnly
-                }
-                _initMarkup() {
-                    this.$element().addClass(TEXTAREA_CLASS);
-                    super._initMarkup();
-                    this.setAria("multiline", "true")
-                }
-                _renderContentImpl() {
-                    this._updateInputHeight();
-                    super._renderContentImpl()
-                }
-                _renderInput() {
-                    super._renderInput();
-                    this._renderScrollHandler()
-                }
-                _createInput() {
-                    const $input = (0, _renderer.default)("<textarea>");
-                    this._applyInputAttributes($input, this.option("inputAttr"));
-                    this._updateInputAutoResizeAppearance($input);
-                    return $input
-                }
-                _setInputMinHeight() {}
-                _renderScrollHandler() {
-                    this._eventY = 0;
-                    const $input = this._input();
-                    const initScrollData = (0, _utils.prepareScrollData)($input, true);
-                    _events_engine.default.on($input, (0, _index.addNamespace)(_emitterGesture.default.init, this.NAME), initScrollData, _common.noop);
-                    _events_engine.default.on($input, (0, _index.addNamespace)(_pointer.default.down, this.NAME), this._pointerDownHandler.bind(this));
-                    _events_engine.default.on($input, (0, _index.addNamespace)(_pointer.default.move, this.NAME), this._pointerMoveHandler.bind(this))
-                }
-                _pointerDownHandler(e) {
-                    this._eventY = (0, _index.eventData)(e).y
-                }
-                _pointerMoveHandler(e) {
-                    const currentEventY = (0, _index.eventData)(e).y;
-                    const delta = this._eventY - currentEventY;
-                    if ((0, _utils.allowScroll)(this._input(), delta)) {
-                        e.isScrollingEvent = true;
-                        e.stopPropagation()
-                    }
-                    this._eventY = currentEventY
-                }
-                _renderDimensions() {
-                    const $element = this.$element();
-                    const element = $element.get(0);
-                    const width = this._getOptionValue("width", element);
-                    const height = this._getOptionValue("height", element);
-                    const minHeight = this.option("minHeight");
-                    const maxHeight = this.option("maxHeight");
-                    $element.css({
-                        minHeight: void 0 !== minHeight ? minHeight : "",
-                        maxHeight: void 0 !== maxHeight ? maxHeight : "",
-                        width: width,
-                        height: height
-                    })
-                }
-                _resetDimensions() {
-                    this.$element().css({
-                        height: "",
-                        minHeight: "",
-                        maxHeight: ""
-                    })
-                }
-                _renderEvents() {
-                    if (this.option("autoResizeEnabled")) {
-                        _events_engine.default.on(this._input(), (0, _index.addNamespace)("input paste", this.NAME), this._updateInputHeight.bind(this))
-                    }
-                    super._renderEvents()
-                }
-                _refreshEvents() {
-                    _events_engine.default.off(this._input(), (0, _index.addNamespace)("input paste", this.NAME));
-                    super._refreshEvents()
-                }
-                _getHeightDifference($input) {
-                    var _this$_$textEditorCon, _this$_$textEditorInp;
-                    const verticalElementOffset = (0, _size.getVerticalOffsets)(this.$element().get(0), false);
-                    const verticalEditorContainerOffset = (0, _size.getVerticalOffsets)(null === (_this$_$textEditorCon = this._$textEditorContainer) || void 0 === _this$_$textEditorCon ? void 0 : _this$_$textEditorCon.get(0), false);
-                    const verticalInputContainerOffsets = (0, _size.getVerticalOffsets)(null === (_this$_$textEditorInp = this._$textEditorInputContainer) || void 0 === _this$_$textEditorInp ? void 0 : _this$_$textEditorInp.get(0), true);
-                    const inputMargin = (0, _size.getElementBoxParams)("height", (0, _window.getWindow)().getComputedStyle($input.get(0))).margin;
-                    const sum = verticalElementOffset + verticalEditorContainerOffset + verticalInputContainerOffsets + inputMargin;
-                    return sum
-                }
-                _updateInputHeight() {
-                    if (!(0, _window.hasWindow)()) {
-                        return
-                    }
-                    const {
-                        autoResizeEnabled: autoResizeEnabled,
-                        height: height,
-                        minHeight: minHeightOptionValue
-                    } = this.option();
-                    const $input = this._input();
-                    const shouldCalculateInputHeight = autoResizeEnabled || void 0 === height && minHeightOptionValue;
-                    if (!shouldCalculateInputHeight) {
-                        $input.css("height", "");
-                        return
-                    }
-                    this._resetDimensions();
-                    this.$element().css("height", (0, _size.getOuterHeight)(this.$element()));
-                    $input.css("height", 0);
-                    const heightDifference = this._getHeightDifference($input);
-                    this._renderDimensions();
-                    const minHeight = this._getBoundaryHeight("minHeight");
-                    const maxHeight = this._getMaxHeight();
-                    let inputHeight = $input[0].scrollHeight;
-                    if (void 0 !== minHeight) {
-                        inputHeight = Math.max(inputHeight, minHeight - heightDifference)
-                    }
-                    if (void 0 !== maxHeight) {
-                        const adjustedMaxHeight = this._getAdjustedMaxHeight(maxHeight, heightDifference);
-                        const needScroll = inputHeight > adjustedMaxHeight;
-                        inputHeight = Math.min(inputHeight, adjustedMaxHeight);
-                        this._updateInputAutoResizeAppearance($input, !needScroll)
-                    }
-                    $input.css("height", inputHeight);
-                    if (autoResizeEnabled) {
-                        this.$element().css("height", "auto")
-                    }
-                }
-                _getAdjustedMaxHeight(maxHeight, heightDifference) {
-                    const adjustedMaxHeight = maxHeight - heightDifference;
-                    return adjustedMaxHeight
-                }
-                _getMaxHeight() {
-                    return this._getBoundaryHeight("maxHeight")
-                }
-                _getBoundaryHeight(optionName) {
-                    const boundaryValue = this.option(optionName);
-                    if ((0, _type.isDefined)(boundaryValue)) {
-                        return "number" === typeof boundaryValue ? boundaryValue : (0, _size.parseHeight)(boundaryValue, this.$element().get(0).parentElement, this.$element().get(0))
-                    }
-                    return
-                }
-                _renderInputType() {}
-                _visibilityChanged(visible) {
-                    if (visible) {
-                        this._updateInputHeight()
-                    }
-                }
-                _updateInputAutoResizeAppearance($input, isAutoResizeEnabled) {
-                    if ($input) {
-                        const autoResizeEnabled = (0, _common.ensureDefined)(isAutoResizeEnabled, Boolean(this.option("autoResizeEnabled")));
-                        $input.toggleClass(TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE, autoResizeEnabled)
-                    }
-                }
-                _dimensionChanged() {
-                    if (this.option("visible")) {
-                        this._updateInputHeight()
-                    }
-                }
-                _optionChanged(args) {
-                    const {
-                        name: name,
-                        value: value
-                    } = args;
-                    switch (name) {
-                        case "_shouldAttachKeyboardEvents":
-                        case "autoResizeEnabled":
-                            this._updateInputAutoResizeAppearance(this._input(), Boolean(value));
-                            this._refreshEvents();
-                            this._renderDimensions();
-                            this._updateInputHeight();
-                            break;
-                        case "value":
-                        case "height":
-                            super._optionChanged(args);
-                            this._updateInputHeight();
-                            break;
-                        case "minHeight":
-                        case "maxHeight":
-                            this._renderDimensions();
-                            this._updateInputHeight();
-                            break;
-                        case "visible":
-                            super._optionChanged(args);
-                            if (value) {
-                                this._updateInputHeight()
-                            }
-                            break;
-                        default:
-                            super._optionChanged(args)
-                    }
-                }
-            }(0, _component_registrator.default)("dxTextArea", TextArea);
-            exports.default = TextArea
         },
         68831(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -215423,7 +215082,7 @@
             var _math = __webpack_require__( /*! ../../../core/utils/math */ 50254);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _m_global_format_config = __webpack_require__( /*! ../../core/m_global_format_config */ 95214);
-            var _m_text_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_editor */ 37932));
+            var _text_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_editor */ 38728));
             var _m_number_box = _interopRequireDefault(__webpack_require__( /*! ./m_number_box.spins */ 1979));
 
             function _interopRequireDefault(e) {
@@ -215434,7 +215093,7 @@
             const math = Math;
             const WIDGET_CLASS = exports.WIDGET_CLASS = "dx-numberbox";
             const FIREFOX_CONTROL_KEYS = ["tab", "del", "backspace", "leftArrow", "rightArrow", "home", "end", "enter"];
-            class NumberBoxBase extends _m_text_editor.default {
+            class NumberBoxBase extends _text_editor.default {
                 _supportedKeys() {
                     return Object.assign({}, super._supportedKeys(), {
                         upArrow(e) {
@@ -233927,7 +233586,231 @@
             (0, _component_registrator.default)("dxTabs", Tabs);
             exports.default = Tabs
         },
-        85968(__unused_webpack_module, exports, __webpack_require__) {
+        8738(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = exports.TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = exports.TEXTAREA_CLASS = void 0;
+            var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/core/events_engine */ 92774));
+            var _emitterGesture = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/gesture/emitter.gesture.scroll */ 86548));
+            var _pointer = _interopRequireDefault(__webpack_require__( /*! ../../common/core/events/pointer */ 89797));
+            var _index = __webpack_require__( /*! ../../common/core/events/utils/index */ 98834);
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../core/component_registrator */ 92848));
+            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../core/renderer */ 64553));
+            var _common = __webpack_require__( /*! ../../core/utils/common */ 17781);
+            var _size = __webpack_require__( /*! ../../core/utils/size */ 57653);
+            var _type = __webpack_require__( /*! ../../core/utils/type */ 11528);
+            var _window = __webpack_require__( /*! ../../core/utils/window */ 3104);
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../ui/text_box/text_box */ 10908));
+            var _utils = __webpack_require__( /*! ../ui/text_box/utils.scroll */ 38477);
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            const TEXTAREA_CLASS = exports.TEXTAREA_CLASS = "dx-textarea";
+            const TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = exports.TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE = "dx-texteditor-input-auto-resize";
+            class TextArea extends _text_box.default {
+                _getDefaultOptions() {
+                    return Object.assign({}, super._getDefaultOptions(), {
+                        spellcheck: true,
+                        autoResizeEnabled: false,
+                        _shouldAttachKeyboardEvents: false
+                    })
+                }
+                _shouldAttachKeyboardEvents() {
+                    const {
+                        _shouldAttachKeyboardEvents: shouldAttachKeyboardEvents,
+                        readOnly: readOnly
+                    } = this.option();
+                    return shouldAttachKeyboardEvents || !readOnly
+                }
+                _initMarkup() {
+                    this.$element().addClass(TEXTAREA_CLASS);
+                    super._initMarkup();
+                    this.setAria("multiline", "true")
+                }
+                _renderContentImpl() {
+                    this._updateInputHeight();
+                    super._renderContentImpl()
+                }
+                _renderInput() {
+                    super._renderInput();
+                    this._renderScrollHandler()
+                }
+                _createInput() {
+                    const $input = (0, _renderer.default)("<textarea>");
+                    this._applyInputAttributes($input, this.option("inputAttr"));
+                    this._updateInputAutoResizeAppearance($input);
+                    return $input
+                }
+                _setInputMinHeight() {}
+                _renderScrollHandler() {
+                    this._eventY = 0;
+                    const $input = this._input();
+                    const initScrollData = (0, _utils.prepareScrollData)($input, true);
+                    _events_engine.default.on($input, (0, _index.addNamespace)(_emitterGesture.default.init, this.NAME), initScrollData, _common.noop);
+                    _events_engine.default.on($input, (0, _index.addNamespace)(_pointer.default.down, this.NAME), this._pointerDownHandler.bind(this));
+                    _events_engine.default.on($input, (0, _index.addNamespace)(_pointer.default.move, this.NAME), this._pointerMoveHandler.bind(this))
+                }
+                _pointerDownHandler(e) {
+                    this._eventY = (0, _index.eventData)(e).y
+                }
+                _pointerMoveHandler(e) {
+                    const currentEventY = (0, _index.eventData)(e).y;
+                    const delta = this._eventY - currentEventY;
+                    if ((0, _utils.allowScroll)(this._input(), delta)) {
+                        e.isScrollingEvent = true;
+                        e.stopPropagation()
+                    }
+                    this._eventY = currentEventY
+                }
+                _renderDimensions() {
+                    const $element = this.$element();
+                    const element = $element.get(0);
+                    const width = this._getOptionValue("width", element);
+                    const height = this._getOptionValue("height", element);
+                    const minHeight = this.option("minHeight");
+                    const maxHeight = this.option("maxHeight");
+                    $element.css({
+                        minHeight: void 0 !== minHeight ? minHeight : "",
+                        maxHeight: void 0 !== maxHeight ? maxHeight : "",
+                        width: width,
+                        height: height
+                    })
+                }
+                _resetDimensions() {
+                    this.$element().css({
+                        height: "",
+                        minHeight: "",
+                        maxHeight: ""
+                    })
+                }
+                _renderEvents() {
+                    if (this.option("autoResizeEnabled")) {
+                        _events_engine.default.on(this._input(), (0, _index.addNamespace)("input paste", this.NAME), this._updateInputHeight.bind(this))
+                    }
+                    super._renderEvents()
+                }
+                _refreshEvents() {
+                    _events_engine.default.off(this._input(), (0, _index.addNamespace)("input paste", this.NAME));
+                    super._refreshEvents()
+                }
+                _getHeightDifference($input) {
+                    var _this$_$textEditorCon, _this$_$textEditorInp;
+                    const verticalElementOffset = (0, _size.getVerticalOffsets)(this.$element().get(0), false);
+                    const verticalEditorContainerOffset = (0, _size.getVerticalOffsets)(null === (_this$_$textEditorCon = this._$textEditorContainer) || void 0 === _this$_$textEditorCon ? void 0 : _this$_$textEditorCon.get(0), false);
+                    const verticalInputContainerOffsets = (0, _size.getVerticalOffsets)(null === (_this$_$textEditorInp = this._$textEditorInputContainer) || void 0 === _this$_$textEditorInp ? void 0 : _this$_$textEditorInp.get(0), true);
+                    const inputMargin = (0, _size.getElementBoxParams)("height", (0, _window.getWindow)().getComputedStyle($input.get(0))).margin;
+                    const sum = verticalElementOffset + verticalEditorContainerOffset + verticalInputContainerOffsets + inputMargin;
+                    return sum
+                }
+                _updateInputHeight() {
+                    if (!(0, _window.hasWindow)()) {
+                        return
+                    }
+                    const {
+                        autoResizeEnabled: autoResizeEnabled,
+                        height: height,
+                        minHeight: minHeightOptionValue
+                    } = this.option();
+                    const $input = this._input();
+                    const shouldCalculateInputHeight = autoResizeEnabled || void 0 === height && minHeightOptionValue;
+                    if (!shouldCalculateInputHeight) {
+                        $input.css("height", "");
+                        return
+                    }
+                    this._resetDimensions();
+                    this.$element().css("height", (0, _size.getOuterHeight)(this.$element()));
+                    $input.css("height", 0);
+                    const heightDifference = this._getHeightDifference($input);
+                    this._renderDimensions();
+                    const minHeight = this._getBoundaryHeight("minHeight");
+                    const maxHeight = this._getMaxHeight();
+                    let inputHeight = $input[0].scrollHeight;
+                    if (void 0 !== minHeight) {
+                        inputHeight = Math.max(inputHeight, minHeight - heightDifference)
+                    }
+                    if (void 0 !== maxHeight) {
+                        const adjustedMaxHeight = this._getAdjustedMaxHeight(maxHeight, heightDifference);
+                        const needScroll = inputHeight > adjustedMaxHeight;
+                        inputHeight = Math.min(inputHeight, adjustedMaxHeight);
+                        this._updateInputAutoResizeAppearance($input, !needScroll)
+                    }
+                    $input.css("height", inputHeight);
+                    if (autoResizeEnabled) {
+                        this.$element().css("height", "auto")
+                    }
+                }
+                _getAdjustedMaxHeight(maxHeight, heightDifference) {
+                    const adjustedMaxHeight = maxHeight - heightDifference;
+                    return adjustedMaxHeight
+                }
+                _getMaxHeight() {
+                    return this._getBoundaryHeight("maxHeight")
+                }
+                _getBoundaryHeight(optionName) {
+                    const boundaryValue = this.option(optionName);
+                    if ((0, _type.isDefined)(boundaryValue)) {
+                        return "number" === typeof boundaryValue ? boundaryValue : (0, _size.parseHeight)(boundaryValue, this.$element().get(0).parentElement, this.$element().get(0))
+                    }
+                    return
+                }
+                _renderInputType() {}
+                _visibilityChanged(visible) {
+                    if (visible) {
+                        this._updateInputHeight()
+                    }
+                }
+                _updateInputAutoResizeAppearance($input, isAutoResizeEnabled) {
+                    if ($input) {
+                        const autoResizeEnabled = (0, _common.ensureDefined)(isAutoResizeEnabled, Boolean(this.option("autoResizeEnabled")));
+                        $input.toggleClass(TEXTEDITOR_INPUT_CLASS_AUTO_RESIZE, autoResizeEnabled)
+                    }
+                }
+                _dimensionChanged() {
+                    if (this.option("visible")) {
+                        this._updateInputHeight()
+                    }
+                }
+                _optionChanged(args) {
+                    const {
+                        name: name,
+                        value: value
+                    } = args;
+                    switch (name) {
+                        case "_shouldAttachKeyboardEvents":
+                        case "autoResizeEnabled":
+                            this._updateInputAutoResizeAppearance(this._input(), Boolean(value));
+                            this._refreshEvents();
+                            this._renderDimensions();
+                            this._updateInputHeight();
+                            break;
+                        case "value":
+                        case "height":
+                            super._optionChanged(args);
+                            this._updateInputHeight();
+                            break;
+                        case "minHeight":
+                        case "maxHeight":
+                            this._renderDimensions();
+                            this._updateInputHeight();
+                            break;
+                        case "visible":
+                            super._optionChanged(args);
+                            if (value) {
+                                this._updateInputHeight()
+                            }
+                            break;
+                        default:
+                            super._optionChanged(args)
+                    }
+                }
+            }(0, _component_registrator.default)("dxTextArea", TextArea);
+            exports.default = TextArea
+        },
+        10908(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -234056,7 +233939,7 @@
             }(0, _component_registrator.default)("dxTextBox", TextBox);
             exports.default = TextBox
         },
-        34705(__unused_webpack_module, exports, __webpack_require__) {
+        12773(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -234909,21 +234792,6 @@
             }
             exports.default = TextEditorBase
         },
-        37932(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _text_editor = _interopRequireDefault(__webpack_require__( /*! ./text_editor.mask */ 25728));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }(0, _component_registrator.default)("dxTextEditor", _text_editor.default);
-            exports.default = _text_editor.default
-        },
         54239(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -234998,6 +234866,21 @@
                 }
             }
             exports.default = ClearButton
+        },
+        38728(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _text_editor = _interopRequireDefault(__webpack_require__( /*! ./text_editor.mask */ 25728));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }(0, _component_registrator.default)("dxTextEditor", _text_editor.default);
+            exports.default = _text_editor.default
         },
         60172(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -235183,7 +235066,7 @@
             var _string = __webpack_require__( /*! ../../../core/utils/string */ 54497);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _m_selectors = __webpack_require__( /*! ../../core/utils/m_selectors */ 62238);
-            var _m_text_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_editor.base */ 34705));
+            var _text_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_editor.base */ 12773));
             var _text_editorMask = __webpack_require__( /*! ../../ui/text_box/text_editor.mask.rule */ 42482);
             var _text_editorMask2 = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_editor.mask.strategy */ 73445));
             var _utils = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/utils.caret */ 99621));
@@ -235210,7 +235093,7 @@
                 A: char => isLiteralChar(char) || isNumericChar(char),
                 a: char => isLiteralChar(char) || isNumericChar(char) || isSpaceChar(char)
             };
-            class TextEditorMask extends _m_text_editor.default {
+            class TextEditorMask extends _text_editor.default {
                 _getDefaultOptions() {
                     return Object.assign({}, super._getDefaultOptions(), {
                         mask: "",
@@ -241112,7 +240995,7 @@
             var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _search_box_controller = _interopRequireDefault(__webpack_require__( /*! ../../ui/collection/search_box_controller */ 47843));
-            var _m_text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/m_text_box */ 85968));
+            var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
             var _tree_view = _interopRequireDefault(__webpack_require__( /*! ../../ui/tree_view/tree_view.base */ 55785));
 
             function _interopRequireDefault(e) {
@@ -241121,7 +241004,7 @@
                 }
             }
             const TREEVIEW_CLASS_PREFIX = exports.TREEVIEW_CLASS_PREFIX = "dx-treeview";
-            _search_box_controller.default.setEditorClass(_m_text_box.default);
+            _search_box_controller.default.setEditorClass(_text_box.default);
             class TreeViewSearch extends _tree_view.default {
                 _getDefaultOptions() {
                     return Object.assign({}, super._getDefaultOptions(), {
@@ -295890,7 +295773,7 @@
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
             exports.version = "26.1.2";
-            exports.fullVersion = "26.1.2.26147-2018"
+            exports.fullVersion = "26.1.2.26154-1935"
         },
         48367(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "c", {
@@ -296778,11 +296661,11 @@
         },
         87928(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_color_box = (e = __webpack_require__( /*! ../__internal/ui/color_box/m_color_box */ 26988), e && e.__esModule ? e : {
+            var _color_box = (e = __webpack_require__( /*! ../__internal/ui/color_box/color_box */ 15648), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_color_box.default;
+            exports.default = _color_box.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -297566,11 +297449,11 @@
         },
         23116(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_text_area = (e = __webpack_require__( /*! ../__internal/ui/m_text_area */ 36234), e && e.__esModule ? e : {
+            var _text_area = (e = __webpack_require__( /*! ../__internal/ui/text_area */ 8738), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_text_area.default;
+            exports.default = _text_area.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -297586,11 +297469,11 @@
         },
         20098(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_text_box = (e = __webpack_require__( /*! ../../__internal/ui/text_box/m_text_box */ 85968), e && e.__esModule ? e : {
+            var _text_box = (e = __webpack_require__( /*! ../../__internal/ui/text_box/text_box */ 10908), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_text_box.default;
+            exports.default = _text_box.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },

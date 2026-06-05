@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.js)
-* Version: 26.1.3-build-26148-1205
+* Version: 26.1.3-build-26155-2028
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */

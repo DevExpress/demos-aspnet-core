@@ -5,7 +5,7 @@
     </PropertyGroup>
 	
     <ItemGroup>
-        <PackageReference Include="DevExpress.AspNetCore.RichEdit" VersionOverride="26.1.2-beta-26148" />
+        <PackageReference Include="DevExpress.AspNetCore.RichEdit" VersionOverride="26.1.2-beta-26156" />
         <PackageReference Include="BuildBundlerMinifier" />
         <PackageReference Include="CommonMark.NET" />
     </ItemGroup>

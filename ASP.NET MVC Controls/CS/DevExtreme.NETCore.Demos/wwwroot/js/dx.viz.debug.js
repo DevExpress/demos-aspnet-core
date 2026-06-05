@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.viz.debug.js)
- * Version: 26.1.3-build-26147-2018
- * Build date: Wed May 27 2026
+ * Version: 26.1.3-build-26154-1935
+ * Build date: Wed Jun 03 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -33043,7 +33043,8 @@
                     this._handler = void 0
                 },
                 process(e) {
-                    this._handler(createKeyDownOptions(e))
+                    var _this$_handler;
+                    null === (_this$_handler = this._handler) || void 0 === _this$_handler || _this$_handler.call(this, createKeyDownOptions(e))
                 },
                 toggleProcessing(_ref) {
                     let {
@@ -40097,6 +40098,7 @@
                 value: true
             });
             exports.default = void 0;
+            exports.isDateType = isDateType;
             var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/events/core/events_engine */ 92774));
             var _date = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/date */ 38662));
             var _data_source = _interopRequireDefault(__webpack_require__( /*! ../../../common/data/data_source */ 14479));
@@ -40136,6 +40138,10 @@
                 minute: value => value && value.getMinutes(),
                 second: value => value && value.getSeconds()
             };
+
+            function isDateType(dataType) {
+                return "date" === dataType || "datetime" === dataType
+            }
             const getIntervalSelector = function() {
                 const data = arguments[1];
                 const value = this.calculateCellValue(data);
@@ -40151,10 +40157,6 @@
                     return Math.floor(Number(value) / groupInterval) * groupInterval
                 }
             };
-
-            function isDateType(dataType) {
-                return "date" === dataType || "datetime" === dataType
-            }
             const getGlobalFormat = dataType => {
                 const globalFormat = (0, _m_global_format_config.getGlobalFormatByDataType)(dataType);
                 if (!globalFormat) {
@@ -42240,7 +42242,7 @@
             function isIntegerBetweenMinAndMax(number, min, max) {
                 min = min || 0;
                 max = max || 255;
-                if (number % 1 !== 0 || number < min || number > max || "number" !== typeof number || isNaN(number)) {
+                if ("number" !== typeof number || number % 1 !== 0 || number < min || number > max || isNaN(number)) {
                     return false
                 }
                 return true
@@ -42616,7 +42618,8 @@
                     }
                 }
                 _stopAnimator() {
-                    this._scrollAnimator.stop()
+                    var _this$_scrollAnimator;
+                    null === (_this$_scrollAnimator = this._scrollAnimator) || void 0 === _this$_scrollAnimator || _this$_scrollAnimator.stop()
                 }
                 _addWidgetPrefix(className) {
                     const componentName = this.NAME;
@@ -105019,7 +105022,7 @@
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
             exports.version = "26.1.2";
-            exports.fullVersion = "26.1.2.26147-2018"
+            exports.fullVersion = "26.1.2.26154-1935"
         },
         48367(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "c", {
