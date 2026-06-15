@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.viz.debug.js)
- * Version: 26.1.3-build-26154-1935
- * Build date: Wed Jun 03 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -46799,8 +46799,8 @@
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
-            var _swatch_container = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/swatch_container */ 40954));
             var _m_window = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/m_window */ 14470));
+            var _swatch_container = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/swatch_container */ 40954));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -97349,7 +97349,7 @@
             exports.default = dxTreeMap;
             dxTreeMap.addPlugin(_data_source.plugin)
         },
-        11197(__unused_webpack_module, exports, __webpack_require__) {
+        33578(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -105021,8 +105021,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.2";
-            exports.fullVersion = "26.1.2.26154-1935"
+            exports.version = "26.1.3";
+            exports.fullVersion = "26.1.3"
         },
         48367(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "c", {
@@ -106290,7 +106290,7 @@
         },
         61015(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _tree_map = (e = __webpack_require__( /*! ../__internal/viz/tree_map/tree_map */ 11197), e && e.__esModule ? e : {
+            var _tree_map = (e = __webpack_require__( /*! ../__internal/viz/tree_map/tree_map */ 33578), e && e.__esModule ? e : {
                 default: e
             });
             var e;

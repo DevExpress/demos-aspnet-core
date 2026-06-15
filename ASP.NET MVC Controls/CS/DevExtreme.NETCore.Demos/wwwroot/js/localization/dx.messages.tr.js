@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.tr.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Gönder",
             "dxNumberBox-invalidValueMessage": "Değer bir sayı olmalı",
             "dxNumberBox-noDataText": "Veri yok",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Yapay Zeka Asistanı",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "İstek devam ediyor",
+            "dxDataGrid-aiAssistantProcessingMessage": "İşleniyor...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "İstek işlenemedi",
+            "dxDataGrid-aiAssistantAbortMessage": "İstek durduruldu.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Başarılı",
+            "dxDataGrid-aiAssistantErrorMessage": "Hata",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Yürütme kesintiye uğradı",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Yürütme zaten devam ediyor. Lütfen bekleyin.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "İstek zaten devam ediyor. Lütfen bekleyin.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Yapay zeka hizmetinden geçersiz yanıt. Lütfen tekrar deneyin.",
+            "dxDataGrid-aiAssistantClearButtonText": "Temizle",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Yeniden oluştur",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Yapay Zeka Asistanı sohbetini kapatmak devam eden istekleri iptal eder. Sohbeti kapatmak istiyor musunuz?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Sohbet boş",
+            "dxDataGrid-aiChatEmptyViewPrompt": "Yapay Zeka Asistanı sorularınızı yanıtlamaya hazır.",
             "dxDataGrid-aiPromptEditorTitle": "Yapay Zeka İstek Düzenleyicisi",
             "dxDataGrid-aiPromptEditorPlaceholder": "Sütun değerlerini oluşturmak için yapay zekaya istek gönderin...",
             "dxDataGrid-aiPromptEditorApplyButton": "Uygula",

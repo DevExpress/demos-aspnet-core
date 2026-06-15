@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.ai-integration.debug.js)
- * Version: 26.1.3-build-26154-1935
- * Build date: Wed Jun 03 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -1886,8 +1886,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.2";
-            exports.fullVersion = "26.1.2.26154-1935"
+            exports.version = "26.1.3";
+            exports.fullVersion = "26.1.3"
         },
         35185(module, exports, __webpack_require__) {
             exports.default = void 0;

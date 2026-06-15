@@ -39,12 +39,12 @@
 
             fields.Add()
                 .DataField("[Ship Date].[Calendar Year]")
-                .FilterValues(new[] { "[Ship Date].[Calendar Year].&[2004]" })
+                .FilterValues(new[] { "[Ship Date].[Calendar Year].&[2024]" })
                 .Area(PivotGridArea.Filter);
         })
         .Store(s => s.Xmla()
             .Url("https://demos.devexpress.com/Services/OLAP/msmdpump.dll")
-            .Catalog("Adventure Works DW Standard Edition")
+            .Catalog("Adventure Works DW Standard Edition 2026")
             .Cube("Adventure Works")
         )
     )

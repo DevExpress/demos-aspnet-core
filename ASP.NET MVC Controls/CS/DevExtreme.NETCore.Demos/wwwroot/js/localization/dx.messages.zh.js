@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.zh.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "提交",
             "dxNumberBox-invalidValueMessage": "值必须是一个数字",
             "dxNumberBox-noDataText": "无数据",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "AI 助手",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "请求正在处理中",
+            "dxDataGrid-aiAssistantProcessingMessage": "处理中...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "请求处理失败",
+            "dxDataGrid-aiAssistantAbortMessage": "请求已停止。",
+            "dxDataGrid-aiAssistantSuccessMessage": "成功",
+            "dxDataGrid-aiAssistantErrorMessage": "错误",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "执行已中断",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "执行已在进行中，请稍候。",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "请求已在进行中，请稍候。",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "发生意外错误，请重试。",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "AI 服务返回了无效的响应，请重试。",
+            "dxDataGrid-aiAssistantClearButtonText": "清除",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "重新生成",
+            "dxDataGrid-aiAssistantAbortConfirmText": "关闭 AI 助手对话将中止正在进行的请求。是否关闭对话？",
+            "dxDataGrid-aiAChatEmptyViewMessage": "对话为空",
+            "dxDataGrid-aiChatEmptyViewPrompt": "AI 助手已准备好回答您的问题。",
             "dxDataGrid-aiPromptEditorTitle": "AI 提示编辑器",
             "dxDataGrid-aiPromptEditorPlaceholder": "提示 AI 生成列值...",
             "dxDataGrid-aiPromptEditorApplyButton": "应用",

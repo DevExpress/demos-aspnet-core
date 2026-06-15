@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.nb.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Send inn",
             "dxNumberBox-invalidValueMessage": "Verdien må være et tall",
             "dxNumberBox-noDataText": "Ingen data",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "AI-assistent",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Forespørsel pågår",
+            "dxDataGrid-aiAssistantProcessingMessage": "Behandler...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Kunne ikke behandle forespørsel",
+            "dxDataGrid-aiAssistantAbortMessage": "Forespørsel stoppet.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Vellykket",
+            "dxDataGrid-aiAssistantErrorMessage": "Feil",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Utføring avbrutt",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Utføring pågår allerede. Vent litt.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Forespørsel pågår allerede. Vent litt.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "En uventet feil oppstod. Prøv igjen.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Ugyldig svar fra AI-tjenesten. Prøv igjen.",
+            "dxDataGrid-aiAssistantClearButtonText": "Tøm",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Generer på nytt",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Lukking av AI-assistent-chatten avbryter pågående forespørsler. Vil du lukke chatten?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Chatten er tom",
+            "dxDataGrid-aiChatEmptyViewPrompt": "AI-assistenten er klar til å svare på spørsmålene dine.",
             "dxDataGrid-aiPromptEditorTitle": "Redaktør for AI-prompt",
             "dxDataGrid-aiPromptEditorPlaceholder": "Bruk AI for å generere kolonneverdier...",
             "dxDataGrid-aiPromptEditorApplyButton": "Bruk",
@@ -560,7 +560,7 @@
             "dxHtmlEditor-borderStyleRidge": "ridge",
             "dxHtmlEditor-borderStyleInset": "inset",
             "dxHtmlEditor-borderStyleOutset": "outset",
-            "dxHtmlEditor-aiDialogTitle": "AI Assistant",
+            "dxHtmlEditor-aiDialogTitle": "AI-assistent",
             "dxHtmlEditor-aiDialogError": "Noe gikk galt. Prøv igjen.",
             "dxHtmlEditor-aiDialogCanceled": "Generering avbrutt",
             "dxHtmlEditor-aiReplace": "Erstatt",
@@ -796,7 +796,7 @@
             "dxDiagram-shapeArrowLeftRight": "Venstre høyre pil",
             "dxDiagram-shapeProcess": "Prosess",
             "dxDiagram-shapeDecision": "Avgjørelse",
-            "dxDiagram-shapeTerminator": "Terminator",
+            "dxDiagram-shapeTerminator": "Terminal",
             "dxDiagram-shapePredefinedProcess": "Forhåndsdefinert prosess",
             "dxDiagram-shapeDocument": "Dokument",
             "dxDiagram-shapeMultipleDocuments": "Flere dokumenter",

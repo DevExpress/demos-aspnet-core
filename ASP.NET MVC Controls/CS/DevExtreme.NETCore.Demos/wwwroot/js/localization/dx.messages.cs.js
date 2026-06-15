@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.cs.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -24,7 +24,7 @@
             "Yes": "Ano",
             "No": "Ne",
             "Cancel": "Zrušit",
-            "CheckState": "Check state",
+            "CheckState": "Stav zaškrtnutí",
             "Close": "Zavřít",
             "Clear": "Smazat",
             "Done": "Hotovo",
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Odeslat",
             "dxNumberBox-invalidValueMessage": "Hodnota musí být číslo",
             "dxNumberBox-noDataText": "Žádná data",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Asistent AI",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Probíhá zpracování požadavku",
+            "dxDataGrid-aiAssistantProcessingMessage": "Zpracovávám...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Zpracování požadavku se nezdařilo",
+            "dxDataGrid-aiAssistantAbortMessage": "Požadavek zastaven.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Úspěch",
+            "dxDataGrid-aiAssistantErrorMessage": "Chyba",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Provádění přerušeno",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Provádění již probíhá. Počkejte prosím.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Požadavek již probíhá. Počkejte prosím.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Došlo k neočekávané chybě. Zkuste to znovu.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Neplatná odpověď od služby AI. Zkuste to znovu.",
+            "dxDataGrid-aiAssistantClearButtonText": "Vymazat",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Znovu vygenerovat",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Uzavřením chatu Asistenta AI se přeruší probíhající požadavky. Chcete chat zavřít?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Chat je prázdný",
+            "dxDataGrid-aiChatEmptyViewPrompt": "Asistent AI je připraven odpovídat na vaše dotazy.",
             "dxDataGrid-aiPromptEditorTitle": "Editor výzev AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Vyzvěte AI k vygenerování hodnot sloupců...",
             "dxDataGrid-aiPromptEditorApplyButton": "Použít",
@@ -689,7 +689,7 @@
             "dxFileManager-notificationProgressPanelEmptyListText": "Žádná operace",
             "dxFileManager-notificationProgressPanelOperationCanceled": "Stornováno",
             "dxDiagram-categoryGeneral": "Obecné",
-            "dxDiagram-categoryFlowchart": "Flowchart",
+            "dxDiagram-categoryFlowchart": "Vývojový diagram",
             "dxDiagram-categoryOrgChart": "Organizační graf",
             "dxDiagram-categoryContainers": "Kontejnery",
             "dxDiagram-categoryCustom": "Vlastní",

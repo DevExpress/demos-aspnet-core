@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.all.debug.js)
- * Version: 26.1.3-build-26154-1935
- * Build date: Wed Jun 03 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -58227,8 +58227,10 @@
                     }
                 }
                 dispose() {
+                    var _this$aiChatInstance3;
                     this.unsubscribeMessageStorePush();
                     this.messageStore = void 0;
+                    null === (_this$aiChatInstance3 = this.aiChatInstance) || void 0 === _this$aiChatInstance3 || _this$aiChatInstance3.dispose();
                     super.dispose()
                 }
                 optionChanged(args) {
@@ -58244,8 +58246,8 @@
                         const popupOptionsChanged = (0, _utils.isTitleOption)(args.fullName, args.value) || (0, _utils.isPopupOptions)(args.fullName, args.value);
                         const chatOptionsChanged = (0, _utils.isChatOptions)(args.fullName, args.value);
                         if (popupOptionsChanged || chatOptionsChanged) {
-                            var _this$aiChatInstance3;
-                            null === (_this$aiChatInstance3 = this.aiChatInstance) || void 0 === _this$aiChatInstance3 || _this$aiChatInstance3.updateOptions(this.getAIChatConfig(), popupOptionsChanged, chatOptionsChanged)
+                            var _this$aiChatInstance4;
+                            null === (_this$aiChatInstance4 = this.aiChatInstance) || void 0 === _this$aiChatInstance4 || _this$aiChatInstance4.updateOptions(this.getAIChatConfig(), popupOptionsChanged, chatOptionsChanged)
                         }
                         args.handled = true
                     } else {
@@ -58259,16 +58261,16 @@
                     return !!this.option("aiAssistant.enabled")
                 }
                 isShown() {
-                    var _this$aiChatInstance4;
-                    return (null === (_this$aiChatInstance4 = this.aiChatInstance) || void 0 === _this$aiChatInstance4 ? void 0 : _this$aiChatInstance4.isShown()) ?? false
+                    var _this$aiChatInstance5;
+                    return (null === (_this$aiChatInstance5 = this.aiChatInstance) || void 0 === _this$aiChatInstance5 ? void 0 : _this$aiChatInstance5.isShown()) ?? false
                 }
                 hide() {
-                    var _this$aiChatInstance5;
-                    return (null === (_this$aiChatInstance5 = this.aiChatInstance) || void 0 === _this$aiChatInstance5 ? void 0 : _this$aiChatInstance5.hide()) ?? Promise.resolve(false)
+                    var _this$aiChatInstance6;
+                    return (null === (_this$aiChatInstance6 = this.aiChatInstance) || void 0 === _this$aiChatInstance6 ? void 0 : _this$aiChatInstance6.hide()) ?? Promise.resolve(false)
                 }
                 toggle() {
-                    var _this$aiChatInstance6;
-                    return (null === (_this$aiChatInstance6 = this.aiChatInstance) || void 0 === _this$aiChatInstance6 ? void 0 : _this$aiChatInstance6.toggle()) ?? Promise.resolve(false)
+                    var _this$aiChatInstance7;
+                    return (null === (_this$aiChatInstance7 = this.aiChatInstance) || void 0 === _this$aiChatInstance7 ? void 0 : _this$aiChatInstance7.toggle()) ?? Promise.resolve(false)
                 }
             }
             exports.AIAssistantView = AIAssistantView
@@ -58408,7 +58410,7 @@
             }).strict();
             exports.columnsReorderCommand = (0, _defineGridCommand.defineGridCommand)({
                 name: "columnsReorder",
-                description: "Move a column to a new visible position. visibleIndex is the 0-based target slot among visible columns. When two columns share the same visibleIndex, the moved column is placed before the existing one in that slot. Therefore, to place a column AFTER a column at index N, set visibleIndex to N+1. To place it BEFORE a column at index N, set visibleIndex to N. Example: columns are Product(0), Amount(1), Region(2), Sector(3), SaleDate(4), Customer(5). To move Product between SaleDate and Customer, set visibleIndex=5.",
+                description: "Move a column to a new visible position. visibleIndex is the 0-based target slot among visible columns. When two columns share the same visibleIndex, the moved column is placed before the existing one in that slot. POSITIONING RULES \u2014 always compute from the CURRENT visibleIndex values in the context; the rules below hold regardless of where the moved column currently is. BEFORE: to place a column before a column at visibleIndex N, set visibleIndex=N. AFTER: to place a column after a column at visibleIndex N, ALWAYS set visibleIndex=N+1, never N. FIRST: to move a column to the first position (beginning), set visibleIndex=0. LAST: to move a column to the last position (end), set visibleIndex to the highest visibleIndex among visible columns PLUS ONE (i.e. the count of visible columns); using the last column's own visibleIndex is WRONG \u2014 it would place the column before the last one. Example: columns are Product(0), Amount(1), Region(2), Sector(3), SaleDate(4), Customer(5). To move Product after SaleDate (between SaleDate and Customer), set visibleIndex=5. To move Amount to the last position, set visibleIndex=6 (not 5). SWAP RULE: when the user asks to swap, exchange, switch, or replace the positions of two columns, return exactly two columnsReorder actions built from the columns' CURRENT visibleIndex values in the context, with no +1 adjustment: first move the column with the SMALLER visibleIndex to the other column's visibleIndex, then move the column with the LARGER visibleIndex to the first column's original visibleIndex. The action order matters. Example: with Product(0), Amount(1), Region(2), to swap Region and Product return [{dataField: \"Product\", visibleIndex: 2}, {dataField: \"Region\", visibleIndex: 0}].",
                 schema: columnsReorderCommandSchema,
                 execute: (component, _ref2) => {
                     let {
@@ -58550,7 +58552,7 @@
             }).strict();
             exports.filterValueCommand = (0, _defineGridCommand.defineGridCommand)({
                 name: "filterValue",
-                description: 'Apply a filter expression to the grid. Replaces any existing filter; pass null for expression to clear. The expression is a flat node list: {"rootId":id,"nodes":[...]}. Each node is {"id":<unique string like "n1">,"expr":<expression>}, where "expr" is one of: basic {"type":"basic","field":dataField,"operator":op,"value":val}, combined {"type":"combined","combiner":"and"|"or","leftId":nodeId,"rightId":nodeId}, negated {"type":"negated","expressionId":nodeId}. "rootId" MUST be the "id" of the outermost node (the top of the expression tree) and must match one of the node ids exactly \u2014 never invent a value like "root". Every "leftId"/"rightId"/"expressionId" must also match a node "id". Ids must be unique and must not form cycles. The "field" is the column dataField (not the caption). Supported operators: "=", "<>", "<", "<=", ">", ">=", "contains", "notcontains", "startswith", "endswith". DATE VALUES: When a value is a date or datetime, always use "YYYY-MM-DDTHH:mm:ss" format without timezone suffix, e.g. "2024-05-10T00:00:00" for midnight or "2024-05-10T14:30:00" for a specific time. Always include the "T" and time part. Do NOT use date-only format like "2024-05-10" without time. Do NOT append "Z" or any timezone offset unless the user explicitly requests it. Do NOT use natural language for dates. To express "not and" / "not or", add a negated node whose expressionId points at a combined node. Example for name = "Alpha" AND age > 10 (rootId is "n3", the combined node): {"rootId":"n3","nodes":[{"id":"n1","expr":{"type":"basic","field":"name","operator":"=","value":"Alpha"}},{"id":"n2","expr":{"type":"basic","field":"age","operator":">","value":10}},{"id":"n3","expr":{"type":"combined","combiner":"and","leftId":"n1","rightId":"n2"}}]}.',
+                description: 'Apply a filter expression to the grid. Replaces any existing filter; pass null for expression to clear. The expression is a flat node list: {"rootId":id,"nodes":[...]}. Each node is {"id":<unique string like "n1">,"expr":<expression>}, where "expr" is one of: basic {"type":"basic","field":dataField,"operator":op,"value":val}, combined {"type":"combined","combiner":"and"|"or","leftId":nodeId,"rightId":nodeId}, negated {"type":"negated","expressionId":nodeId}. "rootId" MUST be the "id" of the outermost node (the top of the expression tree) and must match one of the node ids exactly \u2014 never invent a value like "root". Every "leftId"/"rightId"/"expressionId" must also match a node "id". Ids must be unique and must not form cycles. The "field" of every basic expression MUST be the dataField of a column that exists in the grid (not the caption); the column may be hidden, but it must exist. Never filter on a field that has no corresponding column. Supported operators: "=", "<>", "<", "<=", ">", ">=", "contains", "notcontains", "startswith", "endswith". DATE VALUES: When a value is a date or datetime, always use "YYYY-MM-DDTHH:mm:ss" format without timezone suffix, e.g. "2024-05-10T00:00:00" for midnight or "2024-05-10T14:30:00" for a specific time. Always include the "T" and time part. Do NOT use date-only format like "2024-05-10" without time. Do NOT append "Z" or any timezone offset unless the user explicitly requests it. Do NOT use natural language for dates. To express "not and" / "not or", add a negated node whose expressionId points at a combined node. Example for name = "Alpha" AND age > 10 (rootId is "n3", the combined node): {"rootId":"n3","nodes":[{"id":"n1","expr":{"type":"basic","field":"name","operator":"=","value":"Alpha"}},{"id":"n2","expr":{"type":"basic","field":"age","operator":">","value":10}},{"id":"n3","expr":{"type":"combined","combiner":"and","leftId":"n1","rightId":"n2"}}]}.',
                 schema: filterValueCommandSchema,
                 execute: (component, _ref) => {
                     let {
@@ -58584,8 +58586,11 @@
                                         } = node;
                                         switch (expr.type) {
                                             case "basic": {
-                                                const dataType = component.columnOption(expr.field, "dataType");
-                                                const resolved = (0, _utils.resolveFilterValue)(dataType, expr.value);
+                                                const column = component.columnOption(expr.field);
+                                                if (!(0, _type.isDefined)(column)) {
+                                                    throw new Error(`Unknown column: ${expr.field}`)
+                                                }
+                                                const resolved = (0, _utils.resolveFilterValue)(column.dataType, expr.value);
                                                 return [expr.field, expr.operator, resolved]
                                             }
                                             case "combined":
@@ -58621,7 +58626,7 @@
             });
             exports.clearFilterCommand = (0, _defineGridCommand.defineGridCommand)({
                 name: "clearFilter",
-                description: "Clear all filters",
+                description: "Clear all filters. There is no way to clear a filter for an individual column. If the user wants to clear a filter for a specific column, all filters must be cleared.",
                 schema: _zod.z.object({}).strict(),
                 execute: (component, _ref2) => {
                     let {
@@ -58736,7 +58741,7 @@
             var _searching = __webpack_require__( /*! ./searching */ 54616);
             var _selection = __webpack_require__( /*! ./selection */ 44650);
             var _sorting = __webpack_require__( /*! ./sorting */ 54352);
-            exports.coreCommands = [_columns.columnsPinningCommand, _columns.columnsReorderCommand, _columns.columnsResizeCommand, _columns.columnsVisibilityCommand, _filtering.clearFilterCommand, _filtering.filterValueCommand, _focus.focusRowByIndexCommand, _focus.focusRowByKeyCommand, _paging.pageIndexCommand, _paging.pageSizeCommand, _paging.pagingCommand, _searching.searchingCommand, _selection.clearSelectionCommand, _selection.deselectAllCommand, _selection.selectAllCommand, _selection.selectByIndexesCommand, _selection.selectByKeysCommand, _sorting.clearSortingCommand, _sorting.sortingCommand]
+            exports.coreCommands = [_columns.columnsPinningCommand, _columns.columnsReorderCommand, _columns.columnsResizeCommand, _columns.columnsVisibilityCommand, _filtering.clearFilterCommand, _filtering.filterValueCommand, _focus.focusRowByIndexCommand, _focus.focusRowByKeyCommand, _paging.pageIndexCommand, _paging.pageSizeCommand, _paging.pagingCommand, _searching.searchingCommand, _selection.clearSelectionCommand, _selection.deselectAllCommand, _selection.selectAllCommand, _selection.selectionByIndexesCommand, _selection.selectByKeysCommand, _sorting.clearSortingCommand, _sorting.sortingCommand]
         },
         83838(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -58860,7 +58865,7 @@
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
-            exports.selectByKeysCommand = exports.selectByIndexesCommand = exports.selectAllCommand = exports.deselectAllCommand = exports.clearSelectionCommand = void 0;
+            exports.selectionByIndexesCommand = exports.selectByKeysCommand = exports.selectAllCommand = exports.deselectAllCommand = exports.clearSelectionCommand = void 0;
             var _zod = __webpack_require__( /*! zod */ 19949);
             var _defineGridCommand = __webpack_require__( /*! ./defineGridCommand */ 72340);
             var _utils = __webpack_require__( /*! ./utils */ 42157);
@@ -58896,14 +58901,85 @@
                     }
                 }
             });
-            const selectByIndexesCommandSchema = _zod.z.object({
+            const selectionByIndexesCommandSchema = _zod.z.object({
                 indexes: _zod.z.array(_zod.z.number().int().min(1)).min(1),
-                mode: _zod.z.enum(["select", "deselect"])
+                mode: _zod.z.enum(["select", "deselect"]),
+                scope: _zod.z.enum(["allPages", "page"])
             }).strict();
-            exports.selectByIndexesCommand = (0, _defineGridCommand.defineGridCommand)({
-                name: "selectByIndexes",
-                description: 'Select or deselect specific rows by their 1-based indexes within the current page. Index 1 is the first row on the visible page; group/header rows are not addressable. Set mode to "deselect" to remove the listed rows from the current selection (e.g. "unselect row 1"); set it to "select" to select them. When mode is "select", the listed rows replace the current selection. To target rows that are not on the current page, use selectByKeys, or call pageIndex first to switch the page. To clear selection only within the current selectAll scope, use deselectAll; to clear selection across all pages regardless of selectAllMode, use clearSelection.',
-                schema: selectByIndexesCommandSchema,
+            const pickKeysByIndex = (keys, indexes) => {
+                const normalizedRowIndexes = indexes.map(index => index - 1);
+                const allIndexesValid = normalizedRowIndexes.every(index => index < keys.length);
+                if (!allIndexesValid) {
+                    return null
+                }
+                return normalizedRowIndexes.map(index => keys[index])
+            };
+            const resolveKeysFromAllPages = (component, indexes) => {
+                var _dataController$dataS;
+                const dataController = component.getController("data");
+                const isRemotePaging = !!(null !== (_dataController$dataS = dataController.dataSource()) && void 0 !== _dataController$dataS && null !== (_dataController$dataS = _dataController$dataS.remoteOperations()) && void 0 !== _dataController$dataS && _dataController$dataS.paging);
+                return isRemotePaging ? (async (component, indexes) => {
+                    const dataSource = component.getDataSource();
+                    const store = null === dataSource || void 0 === dataSource ? void 0 : dataSource.store();
+                    if (!dataSource || !store) {
+                        return null
+                    }
+                    const keyExpr = component.option("keyExpr") ?? store.key();
+                    if (!keyExpr) {
+                        return null
+                    }
+                    const grouping = dataSource.group();
+                    const isGrouped = Array.isArray(grouping) ? grouping.length > 0 : !!grouping;
+                    if (isGrouped) {
+                        return null
+                    }
+                    const dataController = component.getController("data");
+                    const filter = dataController.getCombinedFilter(true);
+                    const baseLoadOptions = Object.assign({}, dataSource.loadOptions(), {
+                        filter: filter
+                    });
+                    const windows = (0, _utils.splitIntoLoadWindows)(indexes, 5 * dataSource.pageSize());
+                    const loadedWindows = await Promise.all(windows.map(window => {
+                        const skip = window[0] - 1;
+                        const take = window[window.length - 1] - window[0] + 1;
+                        return store.load(Object.assign({}, baseLoadOptions, {
+                            skip: skip,
+                            take: take
+                        })).then(result => {
+                            const rows = Array.isArray(result) ? result : result.data;
+                            return {
+                                window: window,
+                                rows: rows
+                            }
+                        })
+                    }));
+                    const keys = [];
+                    for (const {
+                            window: window,
+                            rows: rows
+                        }
+                        of loadedWindows) {
+                        if (!Array.isArray(rows)) {
+                            return null
+                        }
+                        for (const index of window) {
+                            const row = rows[index - window[0]];
+                            if (void 0 === row) {
+                                return null
+                            }
+                            keys.push(store.keyOf(row))
+                        }
+                    }
+                    return keys
+                })(component, indexes) : (async (component, indexes) => {
+                    const keys = await component.getController("data").getAllDataRowKeys();
+                    return pickKeysByIndex(keys, indexes)
+                })(component, indexes)
+            };
+            exports.selectionByIndexesCommand = (0, _defineGridCommand.defineGridCommand)({
+                name: "selectionByIndexes",
+                description: 'Select or deselect rows by their 1-based indexes. Indexes start at 1: "the first row" is index 1 and "the 5th row" is index 5. Do NOT use 0-based counting here, this command is 1-based. Always set scope to choose how indexes are interpreted: "allPages" \u2014 indexes are positions within the currently filtered and sorted dataset, NOT limited to the current page; index 1 is the first row of the dataset, regardless of pageIndex/pageSize. Use this when the user does NOT explicitly refer to the visible page (e.g. "select rows 1 to 100"). "page" \u2014 indexes are positions within the currently rendered page; index 1 is the first data row on the visible page and group/header rows are not counted. Use this ONLY when the user explicitly mentions the current/visible page (e.g. "select the first 3 rows on the current page", "deselect row 2 on this page"). Set mode to "select" to add the listed rows to the current selection (multiple calls accumulate, so previously selected ranges are kept); set mode to "deselect" to remove the listed rows from the current selection (e.g. "unselect row 1"). To clear selection only within the current selectAll scope, use deselectAll; to clear selection across all pages regardless of selectAllMode, use clearSelection. To target rows by key value rather than by index, use selectByKeys.',
+                schema: selectionByIndexesCommandSchema,
                 execute: (component, _ref2) => {
                     let {
                         success: success,
@@ -58912,31 +58988,25 @@
                     return async args => {
                         const rowIndexes = args.indexes.join(", ");
                         const action = "deselect" === args.mode ? "Deselect" : "Select";
-                        const defaultMessage = `${action} row(s) number ${rowIndexes} on the current page.`;
+                        const scopeSuffix = "page" === args.scope ? " on the current page" : "";
+                        const defaultMessage = `${action} row(s) number ${rowIndexes}${scopeSuffix}.`;
                         if ("none" === component.option("selection.mode")) {
                             return failure(defaultMessage)
                         }
-                        const items = component.getController("data").items();
-                        const normalizedRowIndexes = args.indexes.map(index => index - 1);
-                        const allIndexesValid = normalizedRowIndexes.every(index => {
-                            var _items$index;
-                            return "data" === (null === (_items$index = items[index]) || void 0 === _items$index ? void 0 : _items$index.rowType)
-                        });
-                        if (!allIndexesValid) {
-                            return failure(defaultMessage)
-                        }
                         try {
-                            switch (args.mode) {
-                                case "deselect": {
-                                    const itemKeys = normalizedRowIndexes.map(index => items[index].key);
-                                    await component.deselectRows(itemKeys);
-                                    break
-                                }
-                                case "select":
-                                    await component.selectRowsByIndexes(normalizedRowIndexes);
-                                    break;
-                                default:
-                                    return failure(defaultMessage)
+                            const keys = "page" === args.scope ? ((component, indexes) => {
+                                const items = component.getController("data").items();
+                                const dataItems = items.filter(item => "data" === item.rowType);
+                                const dataKeys = dataItems.map(item => item.key);
+                                return pickKeysByIndex(dataKeys, indexes)
+                            })(component, args.indexes) : await resolveKeysFromAllPages(component, args.indexes);
+                            if (null === keys) {
+                                return failure(defaultMessage)
+                            }
+                            if ("deselect" === args.mode) {
+                                await component.deselectRows(keys)
+                            } else {
+                                await component.selectRows(keys, true)
                             }
                             return success(defaultMessage)
                         } catch {
@@ -59089,6 +59159,7 @@
                 }
                 return value
             };
+            exports.splitIntoLoadWindows = void 0;
             var _type = __webpack_require__( /*! ../../../../../core/utils/type */ 11528);
             var _date = __webpack_require__( /*! ../../../../core/utils/date */ 55594);
             var _m_utils = __webpack_require__( /*! ../../../../grids/grid_core/m_utils */ 53226);
@@ -59121,6 +59192,19 @@
                     return false
                 }
                 return keyExpr.every(field => field in key)
+            };
+            exports.splitIntoLoadWindows = (indexes, maxWindowSize) => {
+                const sorted = [...new Set(indexes)].sort((a, b) => a - b);
+                const windows = [];
+                sorted.forEach(index => {
+                    const current = windows.at(-1);
+                    if (current && index - current[0] + 1 <= maxWindowSize) {
+                        current.push(index)
+                    } else {
+                        windows.push([index])
+                    }
+                });
+                return windows
             }
         },
         34686(__unused_webpack_module, exports) {
@@ -59610,6 +59694,7 @@
                         container: container,
                         createComponent: createComponent
                     } = options;
+                    this.updateClearChatButtonDisabled = this.updateClearChatButtonDisabled.bind(this);
                     container.addClass(_const2.CLASSES.aiChat);
                     this.popupInstance = createComponent(container, _m_popup.default, this.getPopupConfig())
                 }
@@ -59649,7 +59734,9 @@
                         toolbarItems: clearChatButton ? [clearChatButton] : void 0,
                         contentTemplate: $container => {
                             const $editorContainer = (0, _renderer.default)("<div>").addClass(_const2.CLASSES.aiChatContent).appendTo($container);
-                            this.chatInstance = this.options.createComponent($editorContainer, _chat.default, this.getChatConfig())
+                            this.chatInstance = this.options.createComponent($editorContainer, _chat.default, this.getChatConfig());
+                            this.rebindChatDataSource();
+                            this.updateClearChatButtonDisabled()
                         }
                     }, this.options.popupOptions)
                 }
@@ -59661,6 +59748,7 @@
                         cssClass: `${_const2.CLASSES.clearChatButton}`,
                         options: {
                             icon: _const2.CLEAR_CHAT_ICON,
+                            disabled: true,
                             hint: _message.default.format("dxDataGrid-aiAssistantClearButtonText"),
                             onClick: () => {
                                 this.clear()
@@ -59752,6 +59840,11 @@
                     var _this$clearChatButton;
                     null === (_this$clearChatButton = this.clearChatButtonInstance) || void 0 === _this$clearChatButton || _this$clearChatButton.option("disabled", disabled)
                 }
+                updateClearChatButtonDisabled() {
+                    var _this$chatDataSource, _this$chatDataSource$;
+                    const hasMessages = ((null === (_this$chatDataSource = this.chatDataSource) || void 0 === _this$chatDataSource || null === (_this$chatDataSource$ = _this$chatDataSource.items) || void 0 === _this$chatDataSource$ ? void 0 : _this$chatDataSource$.call(_this$chatDataSource)) ?? []).length > 0;
+                    this.setClearChatButtonDisabled(this.disabled || !hasMessages)
+                }
                 setChatSuggestionsDisabled(disabled) {
                     var _this$chatInstance3;
                     null === (_this$chatInstance3 = this.chatInstance) || void 0 === _this$chatInstance3 || _this$chatInstance3.option({
@@ -59760,14 +59853,33 @@
                         }
                     })
                 }
+                subscribeDataSourceChanges() {
+                    var _this$chatDataSource2;
+                    null === (_this$chatDataSource2 = this.chatDataSource) || void 0 === _this$chatDataSource2 || _this$chatDataSource2.on("changed", this.updateClearChatButtonDisabled)
+                }
+                unsubscribeDataSourceChanges() {
+                    var _this$chatDataSource3;
+                    null === (_this$chatDataSource3 = this.chatDataSource) || void 0 === _this$chatDataSource3 || _this$chatDataSource3.off("changed", this.updateClearChatButtonDisabled)
+                }
+                rebindChatDataSource() {
+                    var _this$chatInstance4;
+                    this.unsubscribeDataSourceChanges();
+                    this.chatDataSource = null === (_this$chatInstance4 = this.chatInstance) || void 0 === _this$chatInstance4 ? void 0 : _this$chatInstance4.getDataSource();
+                    this.subscribeDataSourceChanges()
+                }
                 updateOptions(options, updatePopup, updateChat) {
                     this.options = options;
                     if (updatePopup) {
                         this.popupInstance.option(this.options.popupOptions)
                     }
                     if (updateChat && this.options.chatOptions) {
-                        var _this$chatInstance4;
-                        null === (_this$chatInstance4 = this.chatInstance) || void 0 === _this$chatInstance4 || _this$chatInstance4.option(this.options.chatOptions)
+                        var _this$chatInstance5;
+                        null === (_this$chatInstance5 = this.chatInstance) || void 0 === _this$chatInstance5 || _this$chatInstance5.option(this.options.chatOptions);
+                        const hasDataSourceOption = Object.hasOwn(this.options.chatOptions, "dataSource");
+                        if (hasDataSourceOption) {
+                            this.rebindChatDataSource();
+                            this.updateClearChatButtonDisabled()
+                        }
                     }
                 }
                 toggle() {
@@ -59781,15 +59893,15 @@
                     return !!(null !== (_this$popupInstance = this.popupInstance) && void 0 !== _this$popupInstance && _this$popupInstance.option("visible"))
                 }
                 setDisabled(disabled) {
-                    var _this$chatInstance5;
+                    var _this$chatInstance6;
                     if (this.disabled === disabled) {
                         return
                     }
                     this.disabled = disabled;
-                    null === (_this$chatInstance5 = this.chatInstance) || void 0 === _this$chatInstance5 || _this$chatInstance5.$element().toggleClass(_const2.CLASSES.disabled, disabled);
+                    null === (_this$chatInstance6 = this.chatInstance) || void 0 === _this$chatInstance6 || _this$chatInstance6.$element().toggleClass(_const2.CLASSES.disabled, disabled);
                     this.setTextAreaDisabled(disabled);
                     this.setSpeechToTextDisabled(disabled);
-                    this.setClearChatButtonDisabled(disabled);
+                    this.updateClearChatButtonDisabled();
                     this.setChatSuggestionsDisabled(disabled)
                 }
                 renderAIMessage(message, container) {
@@ -59800,15 +59912,21 @@
                     this.renderMessageStateContent($content, message)
                 }
                 clear() {
-                    var _this$chatInstance6;
-                    const dataSource = null === (_this$chatInstance6 = this.chatInstance) || void 0 === _this$chatInstance6 ? void 0 : _this$chatInstance6.getDataSource();
-                    const store = null === dataSource || void 0 === dataSource ? void 0 : dataSource.store();
+                    var _this$chatDataSource4, _this$chatDataSource5;
+                    const store = null === (_this$chatDataSource4 = this.chatDataSource) || void 0 === _this$chatDataSource4 ? void 0 : _this$chatDataSource4.store();
                     null === store || void 0 === store || store.clear();
-                    null === dataSource || void 0 === dataSource || dataSource.reload()
+                    null === (_this$chatDataSource5 = this.chatDataSource) || void 0 === _this$chatDataSource5 || _this$chatDataSource5.reload()
                 }
                 getUserId() {
                     var _this$chatInstance7;
                     return (null === (_this$chatInstance7 = this.chatInstance) || void 0 === _this$chatInstance7 ? void 0 : _this$chatInstance7.option("user.id")) ?? ""
+                }
+                dispose() {
+                    var _this$chatInstance8;
+                    this.unsubscribeDataSourceChanges();
+                    this.chatDataSource = void 0;
+                    null === (_this$chatInstance8 = this.chatInstance) || void 0 === _this$chatInstance8 || _this$chatInstance8.dispose();
+                    this.popupInstance.dispose()
                 }
             }
         },
@@ -67149,11 +67267,12 @@
                     if (void 0 !== value) {
                         const oldValue = that._getPagingOptionValue(optionName);
                         if (oldValue !== value) {
-                            if ("pageSize" === optionName) {
-                                dataSource.pageIndex(0)
+                            that._skipProcessingPagingChange = true;
+                            if ("pageSize" === optionName && 0 === value) {
+                                dataSource.pageIndex(0);
+                                that.option("paging.pageIndex", 0)
                             }
                             dataSource[optionName](value);
-                            that._skipProcessingPagingChange = true;
                             that.option(`paging.${optionName}`, value);
                             that._skipProcessingPagingChange = false;
                             const pageIndex = dataSource.pageIndex();
@@ -67191,11 +67310,7 @@
                     this._validatingController = this.getController("validating");
                     this._isPaging = false;
                     this._currentOperationTypes = null;
-                    this._dataChangedHandler = e => {
-                        this._currentOperationTypes = this._dataSource.operationTypes();
-                        this._handleDataChanged(e);
-                        this._currentOperationTypes = null
-                    };
+                    this._dataChangedHandler = this._handleDataChanged.bind(this);
                     this._columnsChangedHandler = this._handleColumnsChanged.bind(this);
                     this._loadingChangedHandler = this._handleLoadingChanged.bind(this);
                     this._loadErrorHandler = this._handleLoadError.bind(this);
@@ -67459,6 +67574,7 @@
                                 _ui.default.log("W1005", that.component.NAME);
                                 that._applyFilter()
                             } else {
+                                this._currentOperationTypes = dataSource.operationTypes();
                                 that.updateItems(e, true)
                             }
                         }).fail(() => {
@@ -67912,6 +68028,8 @@
                     const dataSource = this._dataSource;
                     const changeType = change.changeType || "refresh";
                     change.changeType = changeType;
+                    change.operationTypes ?? (change.operationTypes = this._currentOperationTypes);
+                    this._currentOperationTypes = null;
                     if (dataSource) {
                         const cachedProcessedItems = this._cachedProcessedItems;
                         if (change.useProcessedItemsCache && cachedProcessedItems) {
@@ -67960,42 +68078,39 @@
                         })
                     }
                 }
-                updateItems(change, isDataChanged) {
-                    change = change || {};
-                    const that = this;
-                    change.isFirstRender = !that.changed.fired();
-                    if (void 0 !== that._repaintChangesOnly) {
-                        change.repaintChangesOnly = change.repaintChangesOnly ?? that._repaintChangesOnly;
-                        change.needUpdateDimensions = change.needUpdateDimensions || that._needUpdateDimensions
+                updateItems() {
+                    let change = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+                    let isDataChanged = arguments.length > 1 ? arguments[1] : void 0;
+                    change.isFirstRender = !this.changed.fired();
+                    if (void 0 !== this._repaintChangesOnly) {
+                        change.repaintChangesOnly ?? (change.repaintChangesOnly = this._repaintChangesOnly);
+                        change.needUpdateDimensions = change.needUpdateDimensions || this._needUpdateDimensions
                     } else if (change.changes) {
-                        change.repaintChangesOnly = that.option("repaintChangesOnly")
+                        change.repaintChangesOnly = this.option("repaintChangesOnly")
                     } else if (isDataChanged) {
-                        const operationTypes = that.dataSource().operationTypes();
-                        change.repaintChangesOnly = operationTypes && !operationTypes.grouping && !operationTypes.filtering && that.option("repaintChangesOnly");
+                        const operationTypes = this.dataSource().operationTypes();
                         change.isDataChanged = true;
+                        change.repaintChangesOnly = operationTypes && !operationTypes.grouping && !operationTypes.filtering && this.option("repaintChangesOnly");
                         if (operationTypes && (operationTypes.reload || operationTypes.paging || operationTypes.groupExpanding)) {
                             change.needUpdateDimensions = true
                         }
                     }
-                    if (that._updateLockCount && !change.cancel) {
-                        that._changes.push(change);
+                    if (this._updateLockCount && !change.cancel) {
+                        this._changes.push(change);
                         return
                     }
-                    that._updateItemsCore(change);
+                    this._updateItemsCore(change);
                     if (change.cancel) {
                         return
                     }
-                    that._fireChanged(change)
+                    this._fireChanged(change)
                 }
                 loadingOperationTypes() {
                     const dataSource = this.dataSource();
                     return dataSource && dataSource.loadingOperationTypes() || {}
                 }
                 _fireChanged(change) {
-                    if (this._currentOperationTypes) {
-                        change.operationTypes = this._currentOperationTypes;
-                        this._currentOperationTypes = null
-                    }(0, _common.deferRender)(() => {
+                    (0, _common.deferRender)(() => {
                         this.changed.fire(change)
                     })
                 }
@@ -68214,6 +68329,9 @@
                         d.resolve([])
                     }
                     return d
+                }
+                getAllDataRowKeys() {
+                    return Promise.resolve(this.loadAll(void 0)).then(items => items.filter(item => "data" === item.rowType).map(item => item.key))
                 }
                 getKeyByRowIndex(rowIndex, byLoaded) {
                     const item = this.items(byLoaded)[rowIndex];
@@ -91496,17 +91614,17 @@
                         skipForCurrentPage: Math.max(0, skipForCurrentPage)
                     }
                 }
-                _updateVisiblePageIndex(currentPageIndex) {
+                _updateVisiblePageIndex(value) {
                     if (!this._rowsScrollController) {
                         return
                     }
-                    if ((0, _type.isDefined)(currentPageIndex)) {
-                        this._silentOption("paging.pageIndex", currentPageIndex);
+                    if ((0, _type.isDefined)(value)) {
+                        this._silentOption("paging.pageIndex", value);
                         this.pageChanged.fire();
                         return
                     }
-                    const viewPortItemIndex = this._rowsScrollController.getViewportItemIndex();
-                    const newPageIndex = Math.floor(viewPortItemIndex / this.pageSize());
+                    const viewportItemIndex = this._rowsScrollController.getViewportItemIndex();
+                    const newPageIndex = Math.floor(viewportItemIndex / this.pageSize());
                     if (this.pageIndex() !== newPageIndex) {
                         this._silentOption("paging.pageIndex", newPageIndex);
                         this.updateItems({
@@ -101635,11 +101753,14 @@
                         }
                     });
                     (0, _index.effect)(() => {
-                        this.selectionHelper.value;
+                        const selectionHelper = this.selectionHelper.value;
                         const isLoaded = this.dataController.isLoaded.value;
                         if (isLoaded) {
-                            const selectedCardKeys = this.selectedCardKeys.peek();
-                            this.selectCards(selectedCardKeys)
+                            const keys = this.selectedCardKeys.value;
+                            const hasExactSelectedItems = null === selectionHelper || void 0 === selectionHelper ? void 0 : selectionHelper.hasExactSelectedItems(keys);
+                            if (!hasExactSelectedItems) {
+                                this.selectCards(keys)
+                            }
                         }
                     });
                     (0, _index.effect)(() => {
@@ -106379,6 +106500,7 @@
                         (0, _iterator.each)(that._dataChangedHandlers, (_, func) => {
                             func()
                         });
+                        that.restoreFieldFocus();
                         that._fireContentReadyAction();
                         that._skipStateChange = true;
                         that.option("state", that._dataSource.state());
@@ -106804,6 +106926,7 @@
             exports.default = exports.FieldChooserBase = void 0;
             var _click = __webpack_require__( /*! ../../../../common/core/events/click */ 64044);
             var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../../../common/core/events/core/events_engine */ 92774));
+            var _index = __webpack_require__( /*! ../../../../common/core/events/utils/index */ 98834);
             var _message = _interopRequireDefault(__webpack_require__( /*! ../../../../common/core/localization/message */ 4671));
             var _array_store = _interopRequireDefault(__webpack_require__( /*! ../../../../common/data/array_store */ 80556));
             var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../../core/component_registrator */ 92848));
@@ -106852,6 +106975,10 @@
             }
             const mixinWidget = (0, _m_header_filter_core.headerFilterMixin)((0, _m_sorting_mixin.default)((0, _m_column_state_mixin.default)(_ui.default)));
             class FieldChooserBase extends mixinWidget {
+                constructor() {
+                    super(...arguments);
+                    this._focusedFieldIndex = -1
+                }
                 _getDefaultOptions() {
                     return Object.assign({}, super._getDefaultOptions(), {
                         allowFieldDragging: true,
@@ -106922,7 +107049,7 @@
                     const that = this;
                     const caption = field.caption ?? field.dataField ?? "";
                     const $fieldContent = (0, _renderer.default)("<div>").addClass(_const.CLASSES.area.fieldContent).text(caption);
-                    const $fieldElement = (0, _renderer.default)("<div>").addClass(_const.CLASSES.area.field).addClass(_const.CLASSES.area.box).data("field", field).append($fieldContent);
+                    const $fieldElement = (0, _renderer.default)("<div>").addClass(_const.CLASSES.area.field).addClass(_const.CLASSES.area.box).attr("tabIndex", 0).data("field", field).append($fieldContent);
                     const mainGroupField = getMainGroupField(that._dataSource, field);
                     if ("data" !== field.area) {
                         if (field.allowSorting) {
@@ -107068,93 +107195,135 @@
                     }
                 }
                 subscribeToEvents(element) {
-                    const that = this;
-                    const func = function(e) {
+                    const fieldSelector = `.${_const.CLASSES.area.field}.${_const.CLASSES.area.box}`;
+                    const targetElement = element ?? this.$element();
+                    const handler = e => {
+                        const shouldHandle = e.type === _click.name || "keydown" === e.type && ("Enter" === e.key || " " === e.key);
+                        if (!shouldHandle) {
+                            return
+                        }
                         const field = (0, _renderer.default)(e.currentTarget).data("field");
-                        const mainGroupField = (0, _extend.extend)(true, {}, getMainGroupField(that._dataSource, field));
                         const isHeaderFilter = (0, _renderer.default)(e.target).hasClass(_const.CLASSES.headerFilter);
-                        const dataSource = that._dataSource;
-                        const type = mainGroupField.groupName ? "tree" : "list";
-                        const paginate = dataSource.paginate() && "list" === type;
                         if (isHeaderFilter) {
-                            that._headerFilterView.showHeaderFilterMenu((0, _renderer.default)(e.currentTarget), (0, _extend.extend)(mainGroupField, {
-                                type: type,
-                                encodeHtml: that.option("encodeHtml"),
-                                dataSource: {
-                                    useDefaultSearch: !paginate,
-                                    load(options) {
-                                        const {
-                                            userData: userData
-                                        } = options;
-                                        if (userData.store) {
-                                            return userData.store.load(options)
-                                        }
-                                        const d = new _deferred.Deferred;
-                                        dataSource.getFieldValues(mainGroupField.index, that.option("headerFilter.showRelevantValues"), paginate ? options : void 0).done(data => {
-                                            const emptyValue = that.option("headerFilter.texts.emptyValue");
-                                            data.forEach(element => {
-                                                if (!element.text) {
-                                                    element.text = emptyValue
-                                                }
-                                            });
-                                            if (paginate) {
-                                                d.resolve(data)
-                                            } else {
-                                                userData.store = new _array_store.default(data);
-                                                userData.store.load(options).done(d.resolve).fail(d.reject)
-                                            }
-                                        }).fail(d.reject);
-                                        return d
-                                    },
-                                    postProcess(data) {
-                                        ! function(groupItems, field) {
-                                            const filterValues = [];
-                                            const isTree = !!field.groupName;
-                                            const isExcludeFilterType = "exclude" === field.filterType;
-                                            if (field.filterValues) {
-                                                (0, _iterator.each)(field.filterValues, (_, filterValue) => {
-                                                    filterValues.push(Array.isArray(filterValue) ? filterValue.join("/") : null === filterValue || void 0 === filterValue ? void 0 : filterValue.valueOf())
-                                                })
-                                            }(0, _m_widget_utils.foreachTree)(groupItems, items => {
-                                                var _item$value;
-                                                const item = items[0];
-                                                const path = (0, _m_widget_utils.createPath)(items);
-                                                const preparedFilterValueByText = isTree ? (0, _iterator.map)(items, item => item.text).reverse().join("/") : item.text;
-                                                item.value = isTree ? path.slice(0) : item.key || item.value;
-                                                const preparedFilterValue = isTree ? path.join("/") : null === (_item$value = item.value) || void 0 === _item$value ? void 0 : _item$value.valueOf();
-                                                if (item.children) {
-                                                    item.items = item.children;
-                                                    item.children = null
-                                                }(0, _m_header_filter_core.updateHeaderFilterItemSelectionState)(item, item.key && filterValues.includes(preparedFilterValueByText) || filterValues.includes(preparedFilterValue), isExcludeFilterType)
-                                            })
-                                        }(data, mainGroupField);
-                                        return data
-                                    }
-                                },
-                                apply() {
-                                    that._applyChanges([mainGroupField], {
-                                        filterValues: this.filterValues,
-                                        filterType: this.filterType
-                                    })
-                                }
-                            }))
+                            e.preventDefault();
+                            this.handleHeaderFilterIconClick(e, field)
                         } else if (field.allowSorting && "data" !== field.area) {
-                            const isRemoteSort = that.option("remoteSort");
-                            const sortOrder = (0, _utils.reverseSortOrder)(field.sortOrder);
-                            if (isRemoteSort) {
-                                that._applyChanges([field], {
-                                    sortOrder: sortOrder
-                                })
-                            } else {
-                                that._applyLocalSortChanges(field.index, sortOrder)
-                            }
+                            e.preventDefault();
+                            this.handleFieldClick(field)
                         }
                     };
-                    if (element) {
-                        _events_engine.default.on(element, _click.name, `.${_const.CLASSES.area.field}.${_const.CLASSES.area.box}`, func);
-                        return
+                    _events_engine.default.on(targetElement, (0, _index.addNamespace)(_click.name, "dxPivotGridFieldChooserBase"), fieldSelector, handler);
+                    _events_engine.default.on(targetElement, (0, _index.addNamespace)("keydown", "dxPivotGridFieldChooserBase"), fieldSelector, handler);
+                    _events_engine.default.on(targetElement, (0, _index.addNamespace)("focusin", "dxPivotGridFieldChooserBase"), fieldSelector, e => {
+                        const $field = (0, _renderer.default)(e.currentTarget);
+                        const field = $field.data("field");
+                        if (!field) {
+                            return
+                        }
+                        this._focusedFieldIndex = field.index
+                    });
+                    _events_engine.default.on(targetElement, (0, _index.addNamespace)("focusout", "dxPivotGridFieldChooserBase"), fieldSelector, e => {
+                        const relatedTarget = e.relatedTarget;
+                        if (relatedTarget) {
+                            this._focusedFieldIndex = -1
+                        }
+                    })
+                }
+                restoreFieldFocus() {
+                    if (-1 !== this._focusedFieldIndex) {
+                        this.focusFieldElement(this._focusedFieldIndex)
                     }
-                    _events_engine.default.on(that.$element(), _click.name, `.${_const.CLASSES.area.field}.${_const.CLASSES.area.box}`, func)
+                }
+                handleHeaderFilterIconClick(e, field) {
+                    const that = this;
+                    const mainGroupField = (0, _extend.extend)(true, {}, getMainGroupField(that._dataSource, field));
+                    const type = mainGroupField.groupName ? "tree" : "list";
+                    const paginate = this._dataSource.paginate() && "list" === type;
+                    this._headerFilterView.showHeaderFilterMenu((0, _renderer.default)(e.currentTarget), (0, _extend.extend)(mainGroupField, {
+                        type: type,
+                        encodeHtml: this.option("encodeHtml"),
+                        dataSource: {
+                            useDefaultSearch: !paginate,
+                            load(options) {
+                                const {
+                                    userData: userData
+                                } = options;
+                                if (userData.store) {
+                                    return userData.store.load(options)
+                                }
+                                const d = new _deferred.Deferred;
+                                that._dataSource.getFieldValues(mainGroupField.index, that.option("headerFilter.showRelevantValues"), paginate ? options : void 0).done(data => {
+                                    const emptyValue = that.option("headerFilter.texts.emptyValue");
+                                    data.forEach(element => {
+                                        if (!element.text) {
+                                            element.text = emptyValue
+                                        }
+                                    });
+                                    if (paginate) {
+                                        d.resolve(data)
+                                    } else {
+                                        userData.store = new _array_store.default(data);
+                                        userData.store.load(options).done(d.resolve).fail(d.reject)
+                                    }
+                                }).fail(d.reject);
+                                return d
+                            },
+                            postProcess(data) {
+                                ! function(groupItems, field) {
+                                    const filterValues = [];
+                                    const isTree = !!field.groupName;
+                                    const isExcludeFilterType = "exclude" === field.filterType;
+                                    if (field.filterValues) {
+                                        (0, _iterator.each)(field.filterValues, (_, filterValue) => {
+                                            filterValues.push(Array.isArray(filterValue) ? filterValue.join("/") : null === filterValue || void 0 === filterValue ? void 0 : filterValue.valueOf())
+                                        })
+                                    }(0, _m_widget_utils.foreachTree)(groupItems, items => {
+                                        var _item$value;
+                                        const item = items[0];
+                                        const path = (0, _m_widget_utils.createPath)(items);
+                                        const preparedFilterValueByText = isTree ? (0, _iterator.map)(items, item => item.text).reverse().join("/") : item.text;
+                                        item.value = isTree ? path.slice(0) : item.key || item.value;
+                                        const preparedFilterValue = isTree ? path.join("/") : null === (_item$value = item.value) || void 0 === _item$value ? void 0 : _item$value.valueOf();
+                                        if (item.children) {
+                                            item.items = item.children;
+                                            item.children = null
+                                        }(0, _m_header_filter_core.updateHeaderFilterItemSelectionState)(item, item.key && filterValues.includes(preparedFilterValueByText) || filterValues.includes(preparedFilterValue), isExcludeFilterType)
+                                    })
+                                }(data, mainGroupField);
+                                return data
+                            }
+                        },
+                        onHidden: () => {
+                            this.focusFieldElement(field.index)
+                        },
+                        apply() {
+                            that._focusedFieldIndex = field.index;
+                            that._applyChanges([mainGroupField], {
+                                filterValues: this.filterValues,
+                                filterType: this.filterType
+                            })
+                        }
+                    }))
+                }
+                handleFieldClick(field) {
+                    const isRemoteSort = this.option("remoteSort");
+                    const sortOrder = (0, _utils.reverseSortOrder)(field.sortOrder);
+                    if (isRemoteSort) {
+                        this._applyChanges([field], {
+                            sortOrder: sortOrder
+                        })
+                    } else {
+                        this._applyLocalSortChanges(field.index, sortOrder)
+                    }
+                }
+                focusFieldElement(fieldIndex) {
+                    const fieldElements = this.$element().find(`.${_const.CLASSES.area.field}.${_const.CLASSES.area.box}`).get();
+                    null === fieldElements || void 0 === fieldElements || fieldElements.forEach(fieldElement => {
+                        const field = (0, _renderer.default)(fieldElement).data("field");
+                        if (field.index === fieldIndex) {
+                            fieldElement.focus()
+                        }
+                    })
                 }
                 _initTemplates() {}
                 addWidgetPrefix(className) {
@@ -108944,7 +109113,9 @@
                     this._filterFields.render(filterHeaderContainer, dataSource.getAreaFields("filter"));
                     this._dataFields = this._dataFields || new _m_fields_area.FieldsArea(this, "data");
                     this._dataFields.render(dataHeaderContainer, dataSource.getAreaFields("data"));
-                    this.$element().dxPivotGridFieldChooserBase("instance").renderSortable()
+                    const fieldChooser = this.$element().dxPivotGridFieldChooserBase("instance");
+                    fieldChooser.renderSortable();
+                    fieldChooser.restoreFieldFocus()
                 }
                 _createTableElement() {
                     const $table = (0, _renderer.default)("<table>").css({
@@ -109245,6 +109416,8 @@
                             _deferred.when.apply(_renderer.default, updateScrollableResults).done(() => {
                                 that._updateScrollPosition(that._columnsArea, that._rowsArea, that._dataArea, true);
                                 that._subscribeToEvents(that._columnsArea, that._rowsArea, that._dataArea);
+                                const fieldChooser = that.$element().dxPivotGridFieldChooserBase("instance");
+                                fieldChooser.restoreFieldFocus();
                                 d.resolve()
                             })
                         })
@@ -112046,6 +112219,34 @@
                 XmlaStore: XmlaStore
             }
         },
+        73491(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
+            var _message = _interopRequireDefault(__webpack_require__( /*! ../../../../common/core/localization/message */ 4671));
+            var _ai_assistant_controller = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_controller */ 73443);
+            var _ai_assistant_view = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_view */ 950);
+            var _ai_assistant_view_controller = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_view_controller */ 26369);
+            var _m_core = _interopRequireDefault(__webpack_require__( /*! ../m_core */ 99477));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            _m_core.default.registerModule("aiAssistant", {
+                defaultOptions: () => ({
+                    aiAssistant: {
+                        enabled: false,
+                        title: _message.default.format("dxDataGrid-aiAssistantTitle")
+                    }
+                }),
+                controllers: {
+                    aiAssistant: _ai_assistant_controller.AIAssistantController,
+                    aiAssistantViewController: _ai_assistant_view_controller.AIAssistantViewController
+                },
+                views: {
+                    aiAssistantView: _ai_assistant_view.AIAssistantView
+                }
+            })
+        },
         46331(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -112213,6 +112414,14 @@
                 }
                 forEachNode() {
                     this._dataSource.forEachNode.apply(this, arguments)
+                }
+                getAllDataRowKeys() {
+                    var _this$_dataSource;
+                    const keys = [];
+                    null === (_this$_dataSource = this._dataSource) || void 0 === _this$_dataSource || _this$_dataSource.forEachNode(node => {
+                        keys.push(node.key)
+                    });
+                    return Promise.resolve(keys)
                 }
             }
             exports.TreeListDataController = TreeListDataController;
@@ -113539,7 +113748,7 @@
             __webpack_require__( /*! ./m_focus */ 4788);
             __webpack_require__( /*! ./module_not_extended/row_dragging */ 40190);
             __webpack_require__( /*! ./module_not_extended/toast */ 60446);
-            __webpack_require__( /*! ./module_not_extended/ai_assistant */ 15300);
+            __webpack_require__( /*! ./ai_assistant/ai_assistant */ 73491);
             exports.default = _m_widget_base.default
         },
         7444(__unused_webpack_module, exports, __webpack_require__) {
@@ -113616,34 +113825,6 @@
             });
             var e;
             _m_core.default.registerModule("adaptivity", _m_adaptivity.adaptivityModule)
-        },
-        15300(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
-            var _message = _interopRequireDefault(__webpack_require__( /*! ../../../../common/core/localization/message */ 4671));
-            var _ai_assistant_controller = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_controller */ 73443);
-            var _ai_assistant_view = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_view */ 950);
-            var _ai_assistant_view_controller = __webpack_require__( /*! ../../../grids/grid_core/ai_assistant/ai_assistant_view_controller */ 26369);
-            var _m_core = _interopRequireDefault(__webpack_require__( /*! ../m_core */ 99477));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            _m_core.default.registerModule("aiAssistant", {
-                defaultOptions: () => ({
-                    aiAssistant: {
-                        enabled: false,
-                        title: _message.default.format("dxDataGrid-aiAssistantTitle")
-                    }
-                }),
-                controllers: {
-                    aiAssistant: _ai_assistant_controller.AIAssistantController,
-                    aiAssistantViewController: _ai_assistant_view_controller.AIAssistantViewController
-                },
-                views: {
-                    aiAssistantView: _ai_assistant_view.AIAssistantView
-                }
-            })
         },
         71132(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
             var _index = __webpack_require__( /*! ../../../grids/grid_core/ai_column/index */ 6549);
@@ -119812,7 +119993,7 @@
             var _form = _interopRequireDefault(__webpack_require__( /*! ../../../ui/form */ 74075));
             var _themes = __webpack_require__( /*! ../../../ui/themes */ 52071);
             var _m_date_serialization = __webpack_require__( /*! ../../core/utils/m_date_serialization */ 62897);
-            var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906));
+            var _drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/drop_down_editor */ 57574));
             var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
             var _constants = __webpack_require__( /*! ../utils/options/constants */ 46912);
             var _appointment_groups_utils = __webpack_require__( /*! ../utils/resource_manager/appointment_groups_utils */ 11649);
@@ -120512,7 +120693,7 @@
                 }
                 showRecurrenceGroup() {
                     const repeatEditor = this.dxForm.getEditor("repeatEditor");
-                    if (repeatEditor instanceof _m_drop_down_editor.default) {
+                    if (repeatEditor instanceof _drop_down_editor.default) {
                         repeatEditor.close()
                     }
                     this.updateAnimationOffset();
@@ -120735,7 +120916,7 @@
             var _ui = _interopRequireDefault(__webpack_require__( /*! ../../../ui/popup/ui.popup */ 10720));
             var _themes = __webpack_require__( /*! ../../../ui/themes */ 52071);
             var _ui2 = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.errors */ 35185));
-            var _m_loading = __webpack_require__( /*! ../m_loading */ 73922);
+            var _loading = __webpack_require__( /*! ../loading */ 68046);
             var _appointment_adapter = __webpack_require__( /*! ../utils/appointment_adapter/appointment_adapter */ 36791);
             var _appointment_groups_utils = __webpack_require__( /*! ../utils/resource_manager/appointment_groups_utils */ 11649);
 
@@ -120942,7 +121123,7 @@
                         const appointment = clonedAdapter.source;
                         return this.config.onSave(appointment)
                     }).then(() => {
-                        (0, _m_loading.hide)()
+                        (0, _loading.hide)().catch(_common.noop)
                     }).catch(_common.noop)
                 }
                 saveButtonClickHandler(e) {
@@ -120959,13 +121140,13 @@
                 }
                 showLoadPanel() {
                     var _this$popupInstance2;
-                    const container = null === (_this$popupInstance2 = this.popupInstance) || void 0 === _this$popupInstance2 ? void 0 : _this$popupInstance2.$overlayContent();
-                    (0, _m_loading.show)({
+                    const container = null === (_this$popupInstance2 = this.popupInstance) || void 0 === _this$popupInstance2 ? void 0 : _this$popupInstance2.$overlayContent().get(0);
+                    (0, _loading.show)({
                         container: container,
                         position: {
                             of: container
                         }
-                    })
+                    }).catch(_common.noop)
                 }
                 tryLockSaveChanges() {
                     if (!this.state.saveChangesLocker) {
@@ -121660,21 +121841,21 @@
                 default: e
             });
             var e;
-            var _m_classes = __webpack_require__( /*! ../../m_classes */ 80126);
+            var _classes = __webpack_require__( /*! ../../classes */ 95685);
             var _m_appointment = __webpack_require__( /*! ./m_appointment */ 198);
             class AgendaAppointment extends _m_appointment.Appointment {
                 get coloredElement() {
-                    return this.$element().find(`.${_m_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_MARKER}`)
+                    return this.$element().find(`.${_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_MARKER}`)
                 }
                 _renderResourceList() {
                     const resourceManager = this.option("getResourceManager")();
                     void resourceManager.getAppointmentResourcesValues(this.rawAppointment).then(list => {
-                        const parent = this.$element().find(`.${_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS}`);
-                        const container = (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST).appendTo(parent);
+                        const parent = this.$element().find(`.${_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS}`);
+                        const container = (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST).appendTo(parent);
                         list.forEach(item => {
-                            const itemContainer = (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST_ITEM).appendTo(container);
+                            const itemContainer = (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST_ITEM).appendTo(container);
                             (0, _renderer.default)("<div>").text(`${item.label}:`).appendTo(itemContainer);
-                            (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST_ITEM_VALUE).text(item.values.join(", ")).appendTo(itemContainer)
+                            (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_RESOURCE_LIST_ITEM_VALUE).text(item.values.join(", ")).appendTo(itemContainer)
                         })
                     })
                 }
@@ -121701,7 +121882,7 @@
             var _extend = __webpack_require__( /*! ../../../../core/utils/extend */ 52576);
             var _resizable = _interopRequireDefault(__webpack_require__( /*! ../../../../ui/resizable */ 28416));
             var _m_tooltip = __webpack_require__( /*! ../../../ui/tooltip/m_tooltip */ 33476);
-            var _m_classes = __webpack_require__( /*! ../../m_classes */ 80126);
+            var _classes = __webpack_require__( /*! ../../classes */ 95685);
             var _validate_rule = __webpack_require__( /*! ../../recurrence/validate_rule */ 25152);
             var _text_utils = __webpack_require__( /*! ./text_utils */ 46942);
 
@@ -121833,7 +122014,7 @@
                     resourceManager.getAppointmentColor(appointmentConfig).then(color => {
                         if (color) {
                             this.coloredElement.css("backgroundColor", color);
-                            this.coloredElement.addClass(_m_classes.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS)
+                            this.coloredElement.addClass(_classes.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS)
                         }
                     })
                 }
@@ -121841,7 +122022,7 @@
                     const $element = this.$element();
                     $element.attr("aria-label", (0, _text_utils.getAriaLabel)(this.option()));
                     void(0, _text_utils.getAriaDescription)(this.option()).then(text => {
-                        const $description = $element.find(`.${_m_classes.APPOINTMENT_CONTENT_CLASSES.ARIA_DESCRIPTION}`);
+                        const $description = $element.find(`.${_classes.APPOINTMENT_CONTENT_CLASSES.ARIA_DESCRIPTION}`);
                         if (!text || !$description.length) {
                             return
                         }
@@ -121865,7 +122046,7 @@
                 _renderEmptyClass() {
                     const geometry = this.option("geometry");
                     if (geometry.empty || this.option("isCompact")) {
-                        this.$element().addClass(_m_classes.EMPTY_APPOINTMENT_CLASS)
+                        this.$element().addClass(_classes.EMPTY_APPOINTMENT_CLASS)
                     }
                 }
                 _renderReducedAppointment() {
@@ -121873,11 +122054,11 @@
                     if (!reducedPart) {
                         return
                     }
-                    this.$element().toggleClass(_m_classes.REDUCED_APPOINTMENT_CLASS, true).toggleClass(_m_classes.REDUCED_APPOINTMENT_PARTS_CLASSES[reducedPart], true);
+                    this.$element().toggleClass(_classes.REDUCED_APPOINTMENT_CLASS, true).toggleClass(_classes.REDUCED_APPOINTMENT_PARTS_CLASSES[reducedPart], true);
                     this._renderAppointmentReducedIcon()
                 }
                 _renderAppointmentReducedIcon() {
-                    const $icon = (0, _renderer.default)("<div>").addClass(_m_classes.REDUCED_APPOINTMENT_ICON).appendTo(this.$element());
+                    const $icon = (0, _renderer.default)("<div>").addClass(_classes.REDUCED_APPOINTMENT_ICON).appendTo(this.$element());
                     _events_engine.default.off($icon, REDUCED_APPOINTMENT_POINTERENTER_EVENT_NAME);
                     _events_engine.default.on($icon, REDUCED_APPOINTMENT_POINTERENTER_EVENT_NAME, () => {
                         (0, _m_tooltip.show)({
@@ -121891,19 +122072,19 @@
                     })
                 }
                 _renderAllDayClass() {
-                    this.$element().toggleClass(_m_classes.ALL_DAY_APPOINTMENT_CLASS, Boolean(this.option("allDay")))
+                    this.$element().toggleClass(_classes.ALL_DAY_APPOINTMENT_CLASS, Boolean(this.option("allDay")))
                 }
                 _renderDragSourceClass() {
-                    this.$element().toggleClass(_m_classes.APPOINTMENT_DRAG_SOURCE_CLASS, Boolean(this.option("isDragSource")))
+                    this.$element().toggleClass(_classes.APPOINTMENT_DRAG_SOURCE_CLASS, Boolean(this.option("isDragSource")))
                 }
                 _renderRecurrenceClass() {
                     const rule = this.dataAccessors.get("recurrenceRule", this.rawAppointment);
                     if ((0, _validate_rule.validateRRule)(rule)) {
-                        this.$element().addClass(_m_classes.RECURRENCE_APPOINTMENT_CLASS)
+                        this.$element().addClass(_classes.RECURRENCE_APPOINTMENT_CLASS)
                     }
                 }
                 _renderDirection() {
-                    this.$element().addClass(_m_classes.DIRECTION_APPOINTMENT_CLASSES[this.option("direction")])
+                    this.$element().addClass(_classes.DIRECTION_APPOINTMENT_CLASSES[this.option("direction")])
                 }
                 _createResizingConfig() {
                     const config = "vertical" === this.option("direction") ? this._getVerticalResizingRule() : this._getHorizontalResizingRule();
@@ -122016,8 +122197,8 @@
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _date2 = __webpack_require__( /*! ../../core/utils/date */ 55594);
             var _collection_widget = _interopRequireDefault(__webpack_require__( /*! ../../ui/collection/collection_widget.edit */ 79839));
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
             var _constants = __webpack_require__( /*! ../constants */ 25307);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
             var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
             var _appointment_adapter = __webpack_require__( /*! ../utils/appointment_adapter/appointment_adapter */ 36791);
             var _get_targeted_appointment = __webpack_require__( /*! ../utils/get_targeted_appointment */ 31985);
@@ -122325,7 +122506,7 @@
                     return result
                 }
                 _itemClass() {
-                    return _m_classes.APPOINTMENT_ITEM_CLASS
+                    return _classes.APPOINTMENT_ITEM_CLASS
                 }
                 _itemContainer() {
                     const $container = super._itemContainer();
@@ -122366,7 +122547,7 @@
                     const formatText = this.invoke("createFormattedDateText", appointment, targetedAppointmentData, appointment.allDay ? _m_text_utils.DateFormatType.DATE : _m_text_utils.DateFormatType.TIME);
                     $container.append(this.isAgendaView ? (0, _m_appointment_layout.createAgendaAppointmentLayout)(formatText, config) : (0, _m_appointment_layout.createAppointmentLayout)(formatText, config));
                     if (!this.isAgendaView) {
-                        $container.parent().prepend((0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.STRIP))
+                        $container.parent().prepend((0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.STRIP))
                     }
                 }
                 _executeItemRenderAction(index, itemData, itemElement) {
@@ -122464,7 +122645,7 @@
                         index: index
                     } = renderArgs;
                     const parent = (0, _renderer.default)(container).parent();
-                    parent.prepend((0, _renderer.default)("<span>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.ARIA_DESCRIPTION).attr("hidden", true));
+                    parent.prepend((0, _renderer.default)("<span>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.ARIA_DESCRIPTION).attr("hidden", true));
                     return itemTemplate.render({
                         model: {
                             appointmentData: itemData,
@@ -122493,7 +122674,7 @@
                 }
                 renderAgendaAppointment(element, settings) {
                     if (settings.isLastInGroup) {
-                        element.addClass(_m_classes.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS)
+                        element.addClass(_classes.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS)
                     }
                     const {
                         groups: groups,
@@ -122832,7 +123013,7 @@
                     this._kbn.focus()
                 }
                 _removeDragSourceClassFromDraggedAppointment() {
-                    const $appointments = this._itemElements().filter(`.${_m_classes.APPOINTMENT_DRAG_SOURCE_CLASS}`);
+                    const $appointments = this._itemElements().filter(`.${_classes.APPOINTMENT_DRAG_SOURCE_CLASS}`);
                     $appointments.each((_, element) => {
                         const appointmentInstance = (0, _renderer.default)(element).dxSchedulerAppointment("instance");
                         appointmentInstance.option("isDragSource", false)
@@ -122893,7 +123074,7 @@
             var _message = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/message */ 4671));
             var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -122904,27 +123085,27 @@
             const recurringText = _message.default.format("dxScheduler-appointmentAriaLabel-recurring");
             exports.createAppointmentLayout = (formatText, config) => {
                 const result = (0, _renderer.default)(_dom_adapter.default.createDocumentFragment());
-                (0, _renderer.default)("<div>").text(formatText.text).addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_TITLE).appendTo(result);
+                (0, _renderer.default)("<div>").text(formatText.text).addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_TITLE).appendTo(result);
                 if (config.html) {
                     result.html(config.html)
                 }
-                const $contentDetails = (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS).appendTo(result);
-                (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_DATE).text(formatText.formatDate).appendTo($contentDetails);
-                config.isRecurrence && (0, _renderer.default)("<span>").addClass(`${_m_classes.APPOINTMENT_CONTENT_CLASSES.RECURRING_ICON} dx-icon-repeat`).attr("aria-label", recurringText).attr("role", "img").appendTo(result);
-                config.isAllDay && (0, _renderer.default)("<div>").text(allDayText).addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.ALL_DAY_CONTENT).prependTo($contentDetails);
+                const $contentDetails = (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS).appendTo(result);
+                (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_DATE).text(formatText.formatDate).appendTo($contentDetails);
+                config.isRecurrence && (0, _renderer.default)("<span>").addClass(`${_classes.APPOINTMENT_CONTENT_CLASSES.RECURRING_ICON} dx-icon-repeat`).attr("aria-label", recurringText).attr("role", "img").appendTo(result);
+                config.isAllDay && (0, _renderer.default)("<div>").text(allDayText).addClass(_classes.APPOINTMENT_CONTENT_CLASSES.ALL_DAY_CONTENT).prependTo($contentDetails);
                 return result
             };
             exports.createAgendaAppointmentLayout = (formatText, config) => {
                 const result = (0, _renderer.default)(_dom_adapter.default.createDocumentFragment());
                 const leftLayoutContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-agenda-appointment-left-layout").appendTo(result);
                 const rightLayoutContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-agenda-appointment-right-layout").appendTo(result);
-                const marker = (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_MARKER).appendTo(leftLayoutContainer);
-                config.isRecurrence && (0, _renderer.default)("<span>").addClass(`${_m_classes.APPOINTMENT_CONTENT_CLASSES.RECURRING_ICON} dx-icon-repeat`).attr("aria-label", recurringText).appendTo(marker);
-                (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_TITLE).text(formatText.text).appendTo(rightLayoutContainer);
-                const additionalContainer = (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS).appendTo(rightLayoutContainer);
-                (0, _renderer.default)("<div>").addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_DATE).text(formatText.formatDate).appendTo(additionalContainer);
+                const marker = (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.AGENDA_MARKER).appendTo(leftLayoutContainer);
+                config.isRecurrence && (0, _renderer.default)("<span>").addClass(`${_classes.APPOINTMENT_CONTENT_CLASSES.RECURRING_ICON} dx-icon-repeat`).attr("aria-label", recurringText).appendTo(marker);
+                (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_TITLE).text(formatText.text).appendTo(rightLayoutContainer);
+                const additionalContainer = (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_CONTENT_DETAILS).appendTo(rightLayoutContainer);
+                (0, _renderer.default)("<div>").addClass(_classes.APPOINTMENT_CONTENT_CLASSES.APPOINTMENT_DATE).text(formatText.formatDate).appendTo(additionalContainer);
                 if (config.isAllDay) {
-                    (0, _renderer.default)("<div>").text(allDayText).addClass(_m_classes.APPOINTMENT_CONTENT_CLASSES.ALL_DAY_CONTENT).prependTo(additionalContainer)
+                    (0, _renderer.default)("<div>").text(allDayText).addClass(_classes.APPOINTMENT_CONTENT_CLASSES.ALL_DAY_CONTENT).prependTo(additionalContainer)
                 }
                 return result
             }
@@ -124686,6 +124867,55 @@
                 }
             }
         },
+        95685(__unused_webpack_module, exports) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.VIRTUAL_CELL_CLASS = exports.VERTICAL_GROUP_COUNT_CLASSES = exports.TIME_PANEL_CLASS = exports.REDUCED_APPOINTMENT_PARTS_CLASSES = exports.REDUCED_APPOINTMENT_ICON = exports.REDUCED_APPOINTMENT_CLASS = exports.RECURRENCE_APPOINTMENT_CLASS = exports.LAST_GROUP_CELL_CLASS = exports.HEADER_CURRENT_TIME_CELL_CLASS = exports.GROUP_ROW_CLASS = exports.GROUP_HEADER_CONTENT_CLASS = exports.FIXED_CONTAINER_CLASS = exports.FIRST_GROUP_CELL_CLASS = exports.EMPTY_APPOINTMENT_CLASS = exports.DIRECTION_APPOINTMENT_CLASSES = exports.DATE_TABLE_ROW_CLASS = exports.DATE_TABLE_CLASS = exports.APPOINTMENT_ITEM_CLASS = exports.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS = exports.APPOINTMENT_DRAG_SOURCE_CLASS = exports.APPOINTMENT_CONTENT_CLASSES = exports.ALL_DAY_APPOINTMENT_CLASS = exports.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS = void 0;
+            exports.FIXED_CONTAINER_CLASS = "dx-scheduler-fixed-appointments";
+            exports.REDUCED_APPOINTMENT_CLASS = "dx-scheduler-appointment-reduced";
+            exports.REDUCED_APPOINTMENT_ICON = "dx-scheduler-appointment-reduced-icon";
+            exports.RECURRENCE_APPOINTMENT_CLASS = "dx-scheduler-appointment-recurrence";
+            exports.EMPTY_APPOINTMENT_CLASS = "dx-scheduler-appointment-empty";
+            exports.ALL_DAY_APPOINTMENT_CLASS = "dx-scheduler-all-day-appointment";
+            exports.REDUCED_APPOINTMENT_PARTS_CLASSES = {
+                head: "dx-scheduler-appointment-head",
+                body: "dx-scheduler-appointment-body",
+                tail: "dx-scheduler-appointment-tail"
+            };
+            exports.DIRECTION_APPOINTMENT_CLASSES = {
+                horizontal: "dx-scheduler-appointment-horizontal",
+                vertical: "dx-scheduler-appointment-vertical"
+            };
+            exports.APPOINTMENT_DRAG_SOURCE_CLASS = "dx-scheduler-appointment-drag-source";
+            exports.APPOINTMENT_ITEM_CLASS = "dx-scheduler-appointment";
+            exports.APPOINTMENT_CONTENT_CLASSES = {
+                APPOINTMENT_CONTENT_DETAILS: "dx-scheduler-appointment-content-details",
+                RECURRING_ICON: "dx-scheduler-appointment-recurrence-icon",
+                APPOINTMENT_TITLE: "dx-scheduler-appointment-title",
+                APPOINTMENT_DATE: "dx-scheduler-appointment-content-date",
+                ALL_DAY_CONTENT: "dx-scheduler-appointment-content-allday",
+                ARIA_DESCRIPTION: "dx-scheduler-appointment-aria-description",
+                ITEM: "dx-scheduler-appointment",
+                STRIP: "dx-scheduler-appointment-strip",
+                AGENDA_MARKER: "dx-scheduler-agenda-appointment-marker",
+                AGENDA_RESOURCE_LIST: "dx-scheduler-appointment-resource-list",
+                AGENDA_RESOURCE_LIST_ITEM: "dx-scheduler-appointment-resource-item",
+                AGENDA_RESOURCE_LIST_ITEM_VALUE: "dx-scheduler-appointment-resource-item-value"
+            };
+            exports.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS = "dx-scheduler-last-in-date-agenda-appointment";
+            exports.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS = "dx-scheduler-appointment-has-resource-color";
+            exports.HEADER_CURRENT_TIME_CELL_CLASS = "dx-scheduler-header-panel-current-time-cell";
+            exports.VIRTUAL_CELL_CLASS = "dx-scheduler-virtual-cell";
+            exports.TIME_PANEL_CLASS = "dx-scheduler-time-panel";
+            exports.DATE_TABLE_CLASS = "dx-scheduler-date-table";
+            exports.DATE_TABLE_ROW_CLASS = "dx-scheduler-date-table-row";
+            exports.GROUP_ROW_CLASS = "dx-scheduler-group-row";
+            exports.GROUP_HEADER_CONTENT_CLASS = "dx-scheduler-group-header-content";
+            exports.LAST_GROUP_CELL_CLASS = "dx-scheduler-last-group-cell";
+            exports.FIRST_GROUP_CELL_CLASS = "dx-scheduler-first-group-cell";
+            exports.VERTICAL_GROUP_COUNT_CLASSES = ["dx-scheduler-group-column-count-one", "dx-scheduler-group-column-count-two", "dx-scheduler-group-column-count-three"]
+        },
         25307(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -125674,6 +125904,48 @@
                 }, item)
             }
         },
+        68046(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.hide = function() {
+                if (!loading) {
+                    return Promise.resolve(void 0)
+                }
+                const instance = loading;
+                return instance.hide().then(result => {
+                    if (loading === instance) {
+                        removeLoadPanel()
+                    }
+                    return result
+                })
+            };
+            exports.show = function(options) {
+                removeLoadPanel();
+                loading = (options => {
+                    const $container = (0, _renderer.default)("<div>").appendTo((null === options || void 0 === options ? void 0 : options.container) ?? (0, _view_port.value)());
+                    return new _load_panel.default($container.get(0), options)
+                })(options);
+                return loading.show()
+            };
+            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../core/renderer */ 64553));
+            var _view_port = __webpack_require__( /*! ../../core/utils/view_port */ 55355);
+            var _load_panel = _interopRequireDefault(__webpack_require__( /*! ../../ui/load_panel */ 31876));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            let loading = null;
+            const removeLoadPanel = () => {
+                if (!loading) {
+                    return
+                }
+                loading.$element().remove();
+                loading = null
+            }
+        },
         80621(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -125866,55 +126138,6 @@
                 }
             }
         },
-        80126(__unused_webpack_module, exports) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.VIRTUAL_CELL_CLASS = exports.VERTICAL_GROUP_COUNT_CLASSES = exports.TIME_PANEL_CLASS = exports.REDUCED_APPOINTMENT_PARTS_CLASSES = exports.REDUCED_APPOINTMENT_ICON = exports.REDUCED_APPOINTMENT_CLASS = exports.RECURRENCE_APPOINTMENT_CLASS = exports.LAST_GROUP_CELL_CLASS = exports.HEADER_CURRENT_TIME_CELL_CLASS = exports.GROUP_ROW_CLASS = exports.GROUP_HEADER_CONTENT_CLASS = exports.FIXED_CONTAINER_CLASS = exports.FIRST_GROUP_CELL_CLASS = exports.EMPTY_APPOINTMENT_CLASS = exports.DIRECTION_APPOINTMENT_CLASSES = exports.DATE_TABLE_ROW_CLASS = exports.DATE_TABLE_CLASS = exports.APPOINTMENT_ITEM_CLASS = exports.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS = exports.APPOINTMENT_DRAG_SOURCE_CLASS = exports.APPOINTMENT_CONTENT_CLASSES = exports.ALL_DAY_APPOINTMENT_CLASS = exports.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS = void 0;
-            exports.FIXED_CONTAINER_CLASS = "dx-scheduler-fixed-appointments";
-            exports.REDUCED_APPOINTMENT_CLASS = "dx-scheduler-appointment-reduced";
-            exports.REDUCED_APPOINTMENT_ICON = "dx-scheduler-appointment-reduced-icon";
-            exports.RECURRENCE_APPOINTMENT_CLASS = "dx-scheduler-appointment-recurrence";
-            exports.EMPTY_APPOINTMENT_CLASS = "dx-scheduler-appointment-empty";
-            exports.ALL_DAY_APPOINTMENT_CLASS = "dx-scheduler-all-day-appointment";
-            exports.REDUCED_APPOINTMENT_PARTS_CLASSES = {
-                head: "dx-scheduler-appointment-head",
-                body: "dx-scheduler-appointment-body",
-                tail: "dx-scheduler-appointment-tail"
-            };
-            exports.DIRECTION_APPOINTMENT_CLASSES = {
-                horizontal: "dx-scheduler-appointment-horizontal",
-                vertical: "dx-scheduler-appointment-vertical"
-            };
-            exports.APPOINTMENT_DRAG_SOURCE_CLASS = "dx-scheduler-appointment-drag-source";
-            exports.APPOINTMENT_ITEM_CLASS = "dx-scheduler-appointment";
-            exports.APPOINTMENT_CONTENT_CLASSES = {
-                APPOINTMENT_CONTENT_DETAILS: "dx-scheduler-appointment-content-details",
-                RECURRING_ICON: "dx-scheduler-appointment-recurrence-icon",
-                APPOINTMENT_TITLE: "dx-scheduler-appointment-title",
-                APPOINTMENT_DATE: "dx-scheduler-appointment-content-date",
-                ALL_DAY_CONTENT: "dx-scheduler-appointment-content-allday",
-                ARIA_DESCRIPTION: "dx-scheduler-appointment-aria-description",
-                ITEM: "dx-scheduler-appointment",
-                STRIP: "dx-scheduler-appointment-strip",
-                AGENDA_MARKER: "dx-scheduler-agenda-appointment-marker",
-                AGENDA_RESOURCE_LIST: "dx-scheduler-appointment-resource-list",
-                AGENDA_RESOURCE_LIST_ITEM: "dx-scheduler-appointment-resource-item",
-                AGENDA_RESOURCE_LIST_ITEM_VALUE: "dx-scheduler-appointment-resource-item-value"
-            };
-            exports.AGENDA_LAST_IN_DATE_APPOINTMENT_CLASS = "dx-scheduler-last-in-date-agenda-appointment";
-            exports.APPOINTMENT_HAS_RESOURCE_COLOR_CLASS = "dx-scheduler-appointment-has-resource-color";
-            exports.HEADER_CURRENT_TIME_CELL_CLASS = "dx-scheduler-header-panel-current-time-cell";
-            exports.VIRTUAL_CELL_CLASS = "dx-scheduler-virtual-cell";
-            exports.TIME_PANEL_CLASS = "dx-scheduler-time-panel";
-            exports.DATE_TABLE_CLASS = "dx-scheduler-date-table";
-            exports.DATE_TABLE_ROW_CLASS = "dx-scheduler-date-table-row";
-            exports.GROUP_ROW_CLASS = "dx-scheduler-group-row";
-            exports.GROUP_HEADER_CONTENT_CLASS = "dx-scheduler-group-header-content";
-            exports.LAST_GROUP_CELL_CLASS = "dx-scheduler-last-group-cell";
-            exports.FIRST_GROUP_CELL_CLASS = "dx-scheduler-first-group-cell";
-            exports.VERTICAL_GROUP_COUNT_CLASSES = ["dx-scheduler-group-column-count-one", "dx-scheduler-group-column-count-two", "dx-scheduler-group-column-count-three"]
-        },
         64787(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -126076,42 +126299,6 @@
                 }
             }
         },
-        73922(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.hide = function() {
-                if (!loading) {
-                    return (new _deferred.Deferred).resolve()
-                }
-                return loading.hide().done(removeLoadPanel).promise()
-            };
-            exports.show = function(options) {
-                removeLoadPanel();
-                loading = function(options) {
-                    return new _load_panel.default((0, _renderer.default)("<div>").appendTo(options && options.container || (0, _view_port.value)()), options)
-                }(options);
-                return loading.show()
-            };
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../core/renderer */ 64553));
-            var _deferred = __webpack_require__( /*! ../../core/utils/deferred */ 87739);
-            var _view_port = __webpack_require__( /*! ../../core/utils/view_port */ 55355);
-            var _load_panel = _interopRequireDefault(__webpack_require__( /*! ../../ui/load_panel */ 31876));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            let loading = null;
-            const removeLoadPanel = function() {
-                if (!loading) {
-                    return
-                }
-                loading.$element().remove();
-                loading = null
-            }
-        },
         21155(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -126149,8 +126336,8 @@
             var _appointments = __webpack_require__( /*! ./appointments_new/appointments */ 30820);
             var _widget_notify_scheduler = _interopRequireDefault(__webpack_require__( /*! ./base/widget_notify_scheduler */ 60336));
             var _header = __webpack_require__( /*! ./header/header */ 41089);
+            var _loading = __webpack_require__( /*! ./loading */ 68046);
             var _m_compact_appointments_helper = __webpack_require__( /*! ./m_compact_appointments_helper */ 64787);
-            var _m_loading = __webpack_require__( /*! ./m_loading */ 73922);
             var _m_subscribes = _interopRequireDefault(__webpack_require__( /*! ./m_subscribes */ 58713));
             var _m_utils = __webpack_require__( /*! ./m_utils */ 5327);
             var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ./m_utils_time_zone */ 18648));
@@ -126171,13 +126358,13 @@
             var _resource_manager = __webpack_require__( /*! ./utils/resource_manager/resource_manager */ 42409);
             var _appointments_layout_manager = _interopRequireDefault(__webpack_require__( /*! ./view_model/appointments_layout_manager */ 67673));
             var _m_appointment_data_source = __webpack_require__( /*! ./view_model/m_appointment_data_source */ 61526);
-            var _m_agenda = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_agenda */ 11129));
-            var _m_timeline_day = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_timeline_day */ 52515));
-            var _m_timeline_month = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_timeline_month */ 23791));
-            var _m_timeline_week = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_timeline_week */ 10621));
-            var _m_work_space_day = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_work_space_day */ 83216));
-            var _m_work_space_month = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_work_space_month */ 3416));
-            var _m_work_space_week = _interopRequireDefault(__webpack_require__( /*! ./workspaces/m_work_space_week */ 23276));
+            var _agenda = _interopRequireDefault(__webpack_require__( /*! ./workspaces/agenda */ 11197));
+            var _timeline_day = _interopRequireDefault(__webpack_require__( /*! ./workspaces/timeline_day */ 20647));
+            var _timeline_month = _interopRequireDefault(__webpack_require__( /*! ./workspaces/timeline_month */ 14891));
+            var _timeline_week = _interopRequireDefault(__webpack_require__( /*! ./workspaces/timeline_week */ 63913));
+            var _work_space_day = _interopRequireDefault(__webpack_require__( /*! ./workspaces/work_space_day */ 58084));
+            var _work_space_month = _interopRequireDefault(__webpack_require__( /*! ./workspaces/work_space_month */ 88036));
+            var _work_space_week = _interopRequireDefault(__webpack_require__( /*! ./workspaces/work_space_week */ 85688));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -126188,39 +126375,39 @@
             const POPUP_DIALOG_CLASS = exports.POPUP_DIALOG_CLASS = "dx-dialog";
             const VIEWS_CONFIG = {
                 day: {
-                    workSpace: _m_work_space_day.default,
+                    workSpace: _work_space_day.default,
                     renderingStrategy: "vertical"
                 },
                 week: {
-                    workSpace: _m_work_space_week.default,
+                    workSpace: _work_space_week.default,
                     renderingStrategy: "vertical"
                 },
                 workWeek: {
-                    workSpace: _m_work_space_week.default,
+                    workSpace: _work_space_week.default,
                     renderingStrategy: "vertical"
                 },
                 month: {
-                    workSpace: _m_work_space_month.default,
+                    workSpace: _work_space_month.default,
                     renderingStrategy: "horizontalMonth"
                 },
                 timelineDay: {
-                    workSpace: _m_timeline_day.default,
+                    workSpace: _timeline_day.default,
                     renderingStrategy: "horizontal"
                 },
                 timelineWeek: {
-                    workSpace: _m_timeline_week.default,
+                    workSpace: _timeline_week.default,
                     renderingStrategy: "horizontal"
                 },
                 timelineWorkWeek: {
-                    workSpace: _m_timeline_week.default,
+                    workSpace: _timeline_week.default,
                     renderingStrategy: "horizontal"
                 },
                 timelineMonth: {
-                    workSpace: _m_timeline_month.default,
+                    workSpace: _timeline_month.default,
                     renderingStrategy: "horizontalMonthLine"
                 },
                 agenda: {
-                    workSpace: _m_agenda.default,
+                    workSpace: _agenda.default,
                     renderingStrategy: "agenda"
                 }
             };
@@ -126637,18 +126824,20 @@
                     const result = new _deferred.Deferred;
                     if (this._dataSource) {
                         this._dataSource.load().done(() => {
-                            (0, _m_loading.hide)();
+                            (0, _loading.hide)().catch(_common.noop);
                             this._fireContentReadyAction(result)
                         }).fail(() => {
-                            (0, _m_loading.hide)();
+                            (0, _loading.hide)().catch(_common.noop);
                             result.reject()
                         });
-                        this._dataSource.isLoading() && (0, _m_loading.show)({
-                            container: this.$element(),
-                            position: {
-                                of: this.$element()
-                            }
-                        })
+                        if (this._dataSource.isLoading()) {
+                            (0, _loading.show)({
+                                container: this.$element().get(0),
+                                position: {
+                                    of: this.$element()
+                                }
+                            }).catch(_common.noop)
+                        }
                     } else {
                         this._fireContentReadyAction(result)
                     }
@@ -128308,13 +128497,10 @@
                         return templateCallbacks
                     }
                     makeGroupedTable(type, groups, cssClasses, cellCount, cellTemplate, rowCount, groupByDate) {
-                        let rows = [];
                         if (type === this.VERTICAL) {
-                            rows = this.makeVerticalGroupedRows(groups, cssClasses, cellTemplate, rowCount)
-                        } else {
-                            rows = this.makeHorizontalGroupedRows(groups, cssClasses, cellCount, cellTemplate, groupByDate)
+                            return this.makeVerticalGroupedRows(groups, cssClasses, cellTemplate, rowCount)
                         }
-                        return rows
+                        return this.makeHorizontalGroupedRows(groups, cssClasses, cellCount, cellTemplate, groupByDate)
                     }
                     makeGroupedTableFromJSON(tree, config) {
                         let table;
@@ -131345,8 +131531,8 @@
             var _date2 = _interopRequireDefault(__webpack_require__( /*! ../../../../core/utils/date */ 41380));
             var _type = __webpack_require__( /*! ../../../../core/utils/type */ 11528);
             var _date3 = __webpack_require__( /*! ../../../core/utils/date */ 55594);
+            var _classes = __webpack_require__( /*! ../../classes */ 95685);
             var _constants = __webpack_require__( /*! ../../constants */ 25307);
-            var _m_classes = __webpack_require__( /*! ../../m_classes */ 80126);
             var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../../m_utils_time_zone */ 18648));
             var _constants_view = __webpack_require__( /*! ../../utils/options/constants_view */ 43582);
 
@@ -131396,11 +131582,11 @@
             exports.getVerticalGroupCountClass = groups => {
                 switch (null === groups || void 0 === groups ? void 0 : groups.length) {
                     case 1:
-                        return _m_classes.VERTICAL_GROUP_COUNT_CLASSES[0];
+                        return _classes.VERTICAL_GROUP_COUNT_CLASSES[0];
                     case 2:
-                        return _m_classes.VERTICAL_GROUP_COUNT_CLASSES[1];
+                        return _classes.VERTICAL_GROUP_COUNT_CLASSES[1];
                     case 3:
-                        return _m_classes.VERTICAL_GROUP_COUNT_CLASSES[2];
+                        return _classes.VERTICAL_GROUP_COUNT_CLASSES[2];
                     default:
                         return
                 }
@@ -137336,6 +137522,440 @@
                 }, [])
             }
         },
+        11197(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/date */ 38662));
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
+            var _element = __webpack_require__( /*! ../../../core/element */ 61404);
+            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
+            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
+            var _date2 = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
+            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
+            var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
+            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
+            var _widget = __webpack_require__( /*! ../../core/widget/widget */ 89275);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
+            var _m_table_creator = _interopRequireDefault(__webpack_require__( /*! ../m_table_creator */ 92201));
+            var _index = __webpack_require__( /*! ../r1/utils/index */ 34396);
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _agenda_group_utils = __webpack_require__( /*! ../utils/resource_manager/agenda_group_utils */ 80915);
+            var _m_work_space = _interopRequireDefault(__webpack_require__( /*! ./m_work_space */ 45277));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            const {
+                tableCreator: tableCreator
+            } = _m_table_creator.default;
+            class SchedulerAgenda extends _m_work_space.default {
+                constructor() {
+                    super(...arguments);
+                    this.rows = [];
+                    this.$rows = []
+                }
+                _activeStateUnit() {
+                    return _widget.EMPTY_ACTIVE_STATE_UNIT
+                }
+                get type() {
+                    return _constants_view.VIEWS.AGENDA
+                }
+                getStartViewDate() {
+                    return this.startViewDate
+                }
+                _init() {
+                    super._init()
+                }
+                _getDefaultOptions() {
+                    return (0, _extend.extend)(super._getDefaultOptions(), {
+                        agendaDuration: 7,
+                        rowHeight: 60,
+                        noDataText: ""
+                    })
+                }
+                _optionChanged(args) {
+                    const {
+                        name: name
+                    } = args;
+                    const {
+                        value: value
+                    } = args;
+                    switch (name) {
+                        case "agendaDuration":
+                            break;
+                        case "noDataText":
+                        case "rowHeight":
+                            this.recalculateAgenda(this.rows);
+                            break;
+                        case "groups":
+                            if (!Array.isArray(value) || !value.length) {
+                                if (this.$groupTable) {
+                                    this.$groupTable.remove();
+                                    this.$groupTable = null;
+                                    this.detachGroupCountClass()
+                                }
+                            } else if (!this.$groupTable) {
+                                this.initGroupTable();
+                                if (this.$groupTable) {
+                                    this.$dateTableScrollable.$content().prepend(this.$groupTable)
+                                }
+                            }
+                            super._optionChanged(args);
+                            break;
+                        default:
+                            super._optionChanged(args)
+                    }
+                }
+                _renderFocusState() {
+                    return (0, _common.noop)()
+                }
+                _renderFocusTarget() {
+                    return (0, _common.noop)()
+                }
+                _cleanFocusState() {
+                    return (0, _common.noop)()
+                }
+                supportAllDayRow() {
+                    return false
+                }
+                isVerticalGroupedWorkSpace() {
+                    return false
+                }
+                getElementClass() {
+                    return "dx-scheduler-agenda"
+                }
+                getRowCount() {
+                    return this.option("agendaDuration")
+                }
+                getCellCount() {
+                    return 1
+                }
+                getTimePanelRowCount() {
+                    return this.option("agendaDuration")
+                }
+                renderAllDayPanel() {
+                    return (0, _common.noop)()
+                }
+                updateAllDayVisibility() {
+                    return (0, _common.noop)()
+                }
+                initWorkSpaceUnits() {
+                    this.initGroupTable();
+                    this.$timePanel = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass(_classes.TIME_PANEL_CLASS);
+                    this.$dateTable = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass(_classes.DATE_TABLE_CLASS);
+                    this.$dateTableScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-scrollable-content");
+                    this.$dateTableContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-container")
+                }
+                initGroupTable() {
+                    const groups = this.option("groups");
+                    if (null !== groups && void 0 !== groups && groups.length) {
+                        this.$groupTable = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass("dx-scheduler-group-table")
+                    }
+                }
+                renderView() {
+                    this.startViewDate = _index.agendaUtils.calculateStartViewDate(this.option("currentDate"), this.option("startDayHour"));
+                    this.rows = []
+                }
+                recalculateAgenda(rows) {
+                    let cellTemplates = [];
+                    this.cleanView();
+                    if (this.rowsIsEmpty(rows)) {
+                        this.renderNoData();
+                        return
+                    }
+                    this.rows = rows;
+                    if (this.$groupTable) {
+                        cellTemplates = this.renderGroupHeader();
+                        this.setGroupHeaderCellsHeight()
+                    }
+                    this.renderTimePanel();
+                    this.renderDateTable();
+                    this.applyCellTemplates(cellTemplates);
+                    this.$dateTableScrollable.update()
+                }
+                renderNoData() {
+                    this.$noDataContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-agenda-nodata").html(this.option("noDataText"));
+                    this.$dateTableScrollable.$content().append(this.$noDataContainer)
+                }
+                setTableSizes() {
+                    return (0, _common.noop)()
+                }
+                toggleHorizontalScrollClass() {
+                    return (0, _common.noop)()
+                }
+                needCreateCrossScrolling() {
+                    return false
+                }
+                setGroupHeaderCellsHeight() {
+                    const $cells = this.getGroupHeaderCells().filter((_, element) => !element.getAttribute("rowSpan"));
+                    const rows = this.removeEmptyRows(this.rows);
+                    if (!rows.length) {
+                        return
+                    }
+                    for (let i = 0; i < $cells.length; i += 1) {
+                        const $cellContent = $cells.eq(i).find(".dx-scheduler-group-header-content");
+                        (0, _size.setOuterHeight)($cellContent, this.getGroupRowHeight(rows[i]))
+                    }
+                }
+                rowsIsEmpty(rows) {
+                    return rows.every(groupRow => groupRow.every(cell => !cell))
+                }
+                attachGroupCountClass() {
+                    const className = (0, _index.getVerticalGroupCountClass)(this.option("groups"));
+                    if (className) {
+                        this.$element().addClass(className)
+                    }
+                }
+                removeEmptyRows(rows) {
+                    return rows.filter(row => {
+                        return row.length && !(data = row, !data.some(value => value > 0));
+                        var data
+                    })
+                }
+                getGroupHeaderContainer() {
+                    return this.$groupTable
+                }
+                makeGroupRows() {
+                    const resourceManager = this.option("getResourceManager")();
+                    const allAppointments = this.option("getFilteredItems")();
+                    const tree = (0, _agenda_group_utils.reduceResourcesTree)(resourceManager.resourceById, resourceManager.groupsTree, allAppointments);
+                    const cellTemplate = this.option("resourceCellTemplate");
+                    const getGroupHeaderContentClass = _classes.GROUP_HEADER_CONTENT_CLASS;
+                    const cellTemplates = [];
+                    const table = tableCreator.makeGroupedTableFromJSON(tree, {
+                        cellTag: "th",
+                        groupTableClass: "dx-scheduler-group-table",
+                        groupRowClass: _classes.GROUP_ROW_CLASS,
+                        groupCellClass: this.getGroupHeaderClass(),
+                        groupCellCustomContent(cell, cellTextElement, index, node) {
+                            const container = _dom_adapter.default.createElement("div");
+                            container.className = getGroupHeaderContentClass;
+                            const value = node.grouped[node.resourceIndex];
+                            const resource = resourceManager.resourceById[node.resourceIndex];
+                            const resourceData = null === resource || void 0 === resource ? void 0 : resource.data.find(rItem => resource.dataAccessor.get("id", rItem) === value);
+                            const resourceItem = null === resource || void 0 === resource ? void 0 : resource.items.find(rItem => rItem.id === value);
+                            if (null !== cellTemplate && void 0 !== cellTemplate && cellTemplate.render) {
+                                cellTemplates.push(cellTemplate.render.bind(cellTemplate, {
+                                    model: {
+                                        data: resourceData,
+                                        id: value,
+                                        color: null === resourceItem || void 0 === resourceItem ? void 0 : resourceItem.color,
+                                        text: cellTextElement.textContent
+                                    },
+                                    container: (0, _element.getPublicElement)((0, _renderer.default)(container)),
+                                    index: index
+                                }))
+                            } else {
+                                const contentWrapper = _dom_adapter.default.createElement("div");
+                                contentWrapper.appendChild(cellTextElement);
+                                container.appendChild(contentWrapper)
+                            }
+                            cell.appendChild(container)
+                        },
+                        cellTemplate: cellTemplate
+                    });
+                    return {
+                        elements: (0, _renderer.default)(table).find(`.${_classes.GROUP_ROW_CLASS}`),
+                        cellTemplates: cellTemplates
+                    }
+                }
+                cleanView() {
+                    this.$dateTable.empty();
+                    this.$timePanel.empty();
+                    if (this.$groupTable) {
+                        this.$groupTable.empty()
+                    }
+                    if (this.$noDataContainer) {
+                        this.$noDataContainer.empty();
+                        this.$noDataContainer.remove();
+                        delete this.$noDataContainer
+                    }
+                }
+                createWorkSpaceElements() {
+                    this.createWorkSpaceStaticElements()
+                }
+                createWorkSpaceStaticElements() {
+                    this.$dateTableContainer.append(this.$dateTable);
+                    this.$dateTableScrollable.$content().append(this.$dateTableScrollableContent);
+                    if (this.$groupTable) {
+                        this.$dateTableScrollableContent.prepend(this.$groupTable)
+                    }
+                    this.$dateTableScrollableContent.append(this.$timePanel, this.$dateTableContainer);
+                    this.$element().append(this.$dateTableScrollable.$element())
+                }
+                renderDateTable() {
+                    this.renderTableBody({
+                        container: (0, _element.getPublicElement)(this.$dateTable),
+                        rowClass: _classes.DATE_TABLE_ROW_CLASS,
+                        cellClass: this.getDateTableCellClass()
+                    })
+                }
+                attachTablesEvents() {
+                    return (0, _common.noop)()
+                }
+                attachEvents() {
+                    return (0, _common.noop)()
+                }
+                isIndicationAvailable() {
+                    return false
+                }
+                prepareCellTemplateOptions(text, date, rowIndex, $cell) {
+                    const leaf = this.resourceManager.groupsLeafs[rowIndex];
+                    const groups = (null === leaf || void 0 === leaf ? void 0 : leaf.grouped) ?? {};
+                    const groupIndex = null === leaf || void 0 === leaf ? void 0 : leaf.groupIndex;
+                    return {
+                        model: {
+                            text: text,
+                            date: date,
+                            groups: groups,
+                            groupIndex: groupIndex
+                        },
+                        container: (0, _element.getPublicElement)($cell),
+                        index: rowIndex
+                    }
+                }
+                renderTableBody(options, delayCellTemplateRendering) {
+                    const cellTemplates = [];
+                    const cellTemplateOpt = options.cellTemplate;
+                    this.$rows = [];
+                    let i = 0;
+                    const fillTableBody = (rowIndex, rowSize) => {
+                        if (rowSize) {
+                            var _options$getStartDate;
+                            const date = null === (_options$getStartDate = options.getStartDate) || void 0 === _options$getStartDate ? void 0 : _options$getStartDate.call(options, rowIndex);
+                            let cellDateNumber = "";
+                            let cellDayName = "";
+                            const $row = (0, _renderer.default)("<tr>");
+                            const $td = (0, _renderer.default)("<td>");
+                            (0, _size.setHeight)($td, this.getRowHeight(rowSize));
+                            if (date) {
+                                cellDateNumber = String(_date.default.format(date, "d"));
+                                cellDayName = String(_date.default.format(date, _index.formatWeekday))
+                            }
+                            if (null !== cellTemplateOpt && void 0 !== cellTemplateOpt && cellTemplateOpt.render) {
+                                const templateOptions = this.prepareCellTemplateOptions(`${cellDateNumber} ${cellDayName}`, date, i, $td);
+                                cellTemplates.push(cellTemplateOpt.render.bind(cellTemplateOpt, templateOptions))
+                            } else if (cellDateNumber && cellDayName) {
+                                $td.addClass("dx-scheduler-agenda-date").text(`${cellDateNumber} ${cellDayName}`)
+                            }
+                            if (options.rowClass) {
+                                $row.addClass(options.rowClass)
+                            }
+                            if (options.cellClass) {
+                                $td.addClass(options.cellClass)
+                            }
+                            $row.append($td);
+                            this.$rows.push($row)
+                        }
+                    };
+                    for (i = 0; i < this.rows.length; i += 1) {
+                        (0, _iterator.each)(this.rows[i], fillTableBody);
+                        this.setLastRowClass()
+                    }(0, _renderer.default)(options.container).append((0, _renderer.default)("<tbody>").append(this.$rows));
+                    this.applyCellTemplates(cellTemplates)
+                }
+                setLastRowClass() {
+                    if (this.rows.length > 1 && this.$rows.length) {
+                        const $lastRow = this.$rows[this.$rows.length - 1];
+                        $lastRow.addClass("dx-scheduler-date-table-last-row")
+                    }
+                }
+                renderTimePanel() {
+                    this.renderTableBody({
+                        container: (0, _element.getPublicElement)(this.$timePanel),
+                        rowCount: this.getTimePanelRowCount(),
+                        cellCount: 1,
+                        rowClass: "dx-scheduler-time-panel-row",
+                        cellClass: "dx-scheduler-time-panel-cell",
+                        cellTemplate: this.option("dateCellTemplate"),
+                        getStartDate: this.getTimePanelStartDate.bind(this)
+                    })
+                }
+                getTimePanelStartDate(rowIndex) {
+                    return _index.agendaUtils.getDateByIndex(this.getStartViewDate(), rowIndex)
+                }
+                getRowHeight(rowSize) {
+                    const baseHeight = this.option("rowHeight");
+                    const innerOffset = 5 * (rowSize - 1);
+                    return rowSize ? baseHeight * rowSize + innerOffset + 20 : 0
+                }
+                getGroupRowHeight(groupRows) {
+                    if (!groupRows) {
+                        return 0
+                    }
+                    return groupRows.reduce((result, groupRow) => result + this.getRowHeight(groupRow), 0)
+                }
+                renderAgendaLayout(appointments) {
+                    this.renderView();
+                    const rows = _index.agendaUtils.calculateRows(appointments, this.option("agendaDuration"), this.getStartViewDate(), this.resourceManager.groupCount());
+                    this.recalculateAgenda(rows)
+                }
+                getAgendaVerticalStepHeight() {
+                    return this.option("rowHeight")
+                }
+                getEndViewDate() {
+                    return _index.agendaUtils.calculateEndViewDate(this.getStartViewDate(), this.option("endDayHour"), this.option("agendaDuration"))
+                }
+                getEndViewDateByEndDayHour() {
+                    return this.getEndViewDate()
+                }
+                updateScrollPosition(date) {
+                    const newDate = this.timeZoneCalculator.createDate(date, "toGrid");
+                    if (this.needUpdateScrollPosition(newDate)) {
+                        this.scrollTo(newDate)
+                    }
+                }
+                needUpdateScrollPosition(date) {
+                    const bounds = this.getVisibleBounds();
+                    const hours = date.getHours();
+                    const minutes = date.getMinutes();
+                    let isUpdateNeeded = false;
+                    if (hours < bounds.top.hours || hours > bounds.bottom.hours) {
+                        isUpdateNeeded = true
+                    }
+                    if (hours === bounds.top.hours && minutes < bounds.top.minutes) {
+                        isUpdateNeeded = true
+                    }
+                    if (hours === bounds.bottom.hours && minutes > bounds.bottom.minutes) {
+                        isUpdateNeeded = true
+                    }
+                    return isUpdateNeeded
+                }
+                renovatedRenderSupported() {
+                    return false
+                }
+                isVirtualScrolling() {
+                    return false
+                }
+                getTotalViewDuration() {
+                    return _date2.default.dateToMilliseconds("day") * this.option("intervalCount")
+                }
+                getDOMElementsMetaData() {
+                    return {
+                        dateTableCellsMeta: [
+                            [{
+                                top: 0,
+                                left: 0,
+                                width: 0,
+                                height: 0
+                            }]
+                        ],
+                        allDayPanelCellsMeta: [{
+                            top: 0,
+                            left: 0,
+                            width: 0,
+                            height: 0
+                        }]
+                    }
+                }
+            }(0, _component_registrator.default)("dxSchedulerAgenda", SchedulerAgenda);
+            exports.default = SchedulerAgenda
+        },
         79674(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -137584,446 +138204,6 @@
                     return getAllDayHeight(showAllDayPanel, false, this.DOMMetaData)
                 }
             }
-        },
-        11129(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/localization/date */ 38662));
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
-            var _element = __webpack_require__( /*! ../../../core/element */ 61404);
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
-            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
-            var _date2 = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
-            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
-            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
-            var _widget = __webpack_require__( /*! ../../core/widget/widget */ 89275);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
-            var _m_table_creator = _interopRequireDefault(__webpack_require__( /*! ../m_table_creator */ 92201));
-            var _index = __webpack_require__( /*! ../r1/utils/index */ 34396);
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _agenda_group_utils = __webpack_require__( /*! ../utils/resource_manager/agenda_group_utils */ 80915);
-            var _m_work_space = _interopRequireDefault(__webpack_require__( /*! ./m_work_space */ 45277));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const {
-                tableCreator: tableCreator
-            } = _m_table_creator.default;
-            class SchedulerAgenda extends _m_work_space.default {
-                constructor() {
-                    super(...arguments);
-                    this.rows = []
-                }
-                _activeStateUnit() {
-                    return _widget.EMPTY_ACTIVE_STATE_UNIT
-                }
-                get type() {
-                    return _constants_view.VIEWS.AGENDA
-                }
-                getStartViewDate() {
-                    return this.startViewDate
-                }
-                _init() {
-                    super._init()
-                }
-                _getDefaultOptions() {
-                    return (0, _extend.extend)(super._getDefaultOptions(), {
-                        agendaDuration: 7,
-                        rowHeight: 60,
-                        noDataText: ""
-                    })
-                }
-                _optionChanged(args) {
-                    const {
-                        name: name
-                    } = args;
-                    const {
-                        value: value
-                    } = args;
-                    switch (name) {
-                        case "agendaDuration":
-                            break;
-                        case "noDataText":
-                        case "rowHeight":
-                            this.recalculateAgenda(this.rows);
-                            break;
-                        case "groups":
-                            if (!(null !== value && void 0 !== value && value.length)) {
-                                if (this.$groupTable) {
-                                    this.$groupTable.remove();
-                                    this.$groupTable = null;
-                                    this.detachGroupCountClass()
-                                }
-                            } else if (!this.$groupTable) {
-                                this.initGroupTable();
-                                this.$dateTableScrollable.$content().prepend(this.$groupTable)
-                            }
-                            super._optionChanged(args);
-                            break;
-                        default:
-                            super._optionChanged(args)
-                    }
-                }
-                _renderFocusState() {
-                    return (0, _common.noop)()
-                }
-                _renderFocusTarget() {
-                    return (0, _common.noop)()
-                }
-                _cleanFocusState() {
-                    return (0, _common.noop)()
-                }
-                supportAllDayRow() {
-                    return false
-                }
-                isVerticalGroupedWorkSpace() {
-                    return false
-                }
-                getElementClass() {
-                    return "dx-scheduler-agenda"
-                }
-                getRowCount() {
-                    return this.option("agendaDuration")
-                }
-                getCellCount() {
-                    return 1
-                }
-                getTimePanelRowCount() {
-                    return this.option("agendaDuration")
-                }
-                renderAllDayPanel() {
-                    return (0, _common.noop)()
-                }
-                updateAllDayVisibility() {
-                    return (0, _common.noop)()
-                }
-                initWorkSpaceUnits() {
-                    this.initGroupTable();
-                    this.$timePanel = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass(_m_classes.TIME_PANEL_CLASS);
-                    this.$dateTable = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass(_m_classes.DATE_TABLE_CLASS);
-                    this.$dateTableScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-scrollable-content");
-                    this.$dateTableContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-container")
-                }
-                initGroupTable() {
-                    const groups = this.option("groups");
-                    if (null !== groups && void 0 !== groups && groups.length) {
-                        this.$groupTable = (0, _renderer.default)("<table>").attr("aria-hidden", true).addClass("dx-scheduler-group-table")
-                    }
-                }
-                renderView() {
-                    this.startViewDate = _index.agendaUtils.calculateStartViewDate(this.option("currentDate"), this.option("startDayHour"));
-                    this.rows = []
-                }
-                recalculateAgenda(rows) {
-                    let cellTemplates = [];
-                    this.cleanView();
-                    if (this.rowsIsEmpty(rows)) {
-                        this.renderNoData();
-                        return
-                    }
-                    this.rows = rows;
-                    if (this.$groupTable) {
-                        cellTemplates = this.renderGroupHeader();
-                        this.setGroupHeaderCellsHeight()
-                    }
-                    this.renderTimePanel();
-                    this.renderDateTable();
-                    this.applyCellTemplates(cellTemplates);
-                    this.$dateTableScrollable.update()
-                }
-                renderNoData() {
-                    this.$noDataContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-agenda-nodata").html(this.option("noDataText"));
-                    this.$dateTableScrollable.$content().append(this.$noDataContainer)
-                }
-                setTableSizes() {
-                    return (0, _common.noop)()
-                }
-                toggleHorizontalScrollClass() {
-                    return (0, _common.noop)()
-                }
-                createCrossScrollingConfig(argument) {
-                    return (0, _common.noop)()
-                }
-                setGroupHeaderCellsHeight() {
-                    const $cells = this.getGroupHeaderCells().filter((_, element) => !element.getAttribute("rowSpan"));
-                    const rows = this.removeEmptyRows(this.rows);
-                    if (!rows.length) {
-                        return
-                    }
-                    for (let i = 0; i < $cells.length; i++) {
-                        const $cellContent = $cells.eq(i).find(".dx-scheduler-group-header-content");
-                        (0, _size.setOuterHeight)($cellContent, this.getGroupRowHeight(rows[i]))
-                    }
-                }
-                rowsIsEmpty(rows) {
-                    let result = true;
-                    for (let i = 0; i < rows.length; i++) {
-                        const groupRow = rows[i];
-                        for (let j = 0; j < groupRow.length; j++) {
-                            if (groupRow[j]) {
-                                result = false;
-                                break
-                            }
-                        }
-                    }
-                    return result
-                }
-                attachGroupCountClass() {
-                    const className = (0, _index.getVerticalGroupCountClass)(this.option("groups"));
-                    this.$element().addClass(className)
-                }
-                removeEmptyRows(rows) {
-                    const result = [];
-                    const isEmpty = function(data) {
-                        return !data.some(value => value > 0)
-                    };
-                    for (let i = 0; i < rows.length; i++) {
-                        if (rows[i].length && !isEmpty(rows[i])) {
-                            result.push(rows[i])
-                        }
-                    }
-                    return result
-                }
-                getGroupHeaderContainer() {
-                    return this.$groupTable
-                }
-                makeGroupRows() {
-                    const resourceManager = this.option("getResourceManager")();
-                    const allAppointments = this.option("getFilteredItems")();
-                    const tree = (0, _agenda_group_utils.reduceResourcesTree)(resourceManager.resourceById, resourceManager.groupsTree, allAppointments);
-                    const cellTemplate = this.option("resourceCellTemplate");
-                    const getGroupHeaderContentClass = _m_classes.GROUP_HEADER_CONTENT_CLASS;
-                    const cellTemplates = [];
-                    const table = tableCreator.makeGroupedTableFromJSON(tree, {
-                        cellTag: "th",
-                        groupTableClass: "dx-scheduler-group-table",
-                        groupRowClass: _m_classes.GROUP_ROW_CLASS,
-                        groupCellClass: this.getGroupHeaderClass(),
-                        groupCellCustomContent(cell, cellTextElement, index, node) {
-                            const container = _dom_adapter.default.createElement("div");
-                            container.className = getGroupHeaderContentClass;
-                            const value = node.grouped[node.resourceIndex];
-                            const resource = resourceManager.resourceById[node.resourceIndex];
-                            const resourceData = null === resource || void 0 === resource ? void 0 : resource.data.find(rItem => resource.dataAccessor.get("id", rItem) === value);
-                            const resourceItem = null === resource || void 0 === resource ? void 0 : resource.items.find(rItem => rItem.id === value);
-                            if (null !== cellTemplate && void 0 !== cellTemplate && cellTemplate.render) {
-                                cellTemplates.push(cellTemplate.render.bind(cellTemplate, {
-                                    model: {
-                                        data: resourceData,
-                                        id: value,
-                                        color: null === resourceItem || void 0 === resourceItem ? void 0 : resourceItem.color,
-                                        text: cellTextElement.textContent
-                                    },
-                                    container: (0, _element.getPublicElement)((0, _renderer.default)(container)),
-                                    index: index
-                                }))
-                            } else {
-                                const contentWrapper = _dom_adapter.default.createElement("div");
-                                contentWrapper.appendChild(cellTextElement);
-                                container.appendChild(contentWrapper)
-                            }
-                            cell.appendChild(container)
-                        },
-                        cellTemplate: cellTemplate
-                    });
-                    return {
-                        elements: (0, _renderer.default)(table).find(`.${_m_classes.GROUP_ROW_CLASS}`),
-                        cellTemplates: cellTemplates
-                    }
-                }
-                cleanView() {
-                    this.$dateTable.empty();
-                    this.$timePanel.empty();
-                    if (this.$groupTable) {
-                        this.$groupTable.empty()
-                    }
-                    if (this.$noDataContainer) {
-                        this.$noDataContainer.empty();
-                        this.$noDataContainer.remove();
-                        delete this.$noDataContainer
-                    }
-                }
-                createWorkSpaceElements() {
-                    this.createWorkSpaceStaticElements()
-                }
-                createWorkSpaceStaticElements() {
-                    this.$dateTableContainer.append(this.$dateTable);
-                    this.$dateTableScrollable.$content().append(this.$dateTableScrollableContent);
-                    if (this.$groupTable) {
-                        this.$dateTableScrollableContent.prepend(this.$groupTable)
-                    }
-                    this.$dateTableScrollableContent.append(this.$timePanel, this.$dateTableContainer);
-                    this.$element().append(this.$dateTableScrollable.$element())
-                }
-                renderDateTable() {
-                    this.renderTableBody({
-                        container: (0, _element.getPublicElement)(this.$dateTable),
-                        rowClass: _m_classes.DATE_TABLE_ROW_CLASS,
-                        cellClass: this.getDateTableCellClass()
-                    })
-                }
-                attachTablesEvents() {
-                    return (0, _common.noop)()
-                }
-                attachEvents() {
-                    return (0, _common.noop)()
-                }
-                isIndicationAvailable() {
-                    return false
-                }
-                prepareCellTemplateOptions(text, date, rowIndex, $cell) {
-                    const leaf = this.resourceManager.groupsLeafs[rowIndex];
-                    const groups = (null === leaf || void 0 === leaf ? void 0 : leaf.grouped) ?? {};
-                    const groupIndex = null === leaf || void 0 === leaf ? void 0 : leaf.groupIndex;
-                    return {
-                        model: {
-                            text: text,
-                            date: date,
-                            groups: groups,
-                            groupIndex: groupIndex
-                        },
-                        container: (0, _element.getPublicElement)($cell),
-                        index: rowIndex
-                    }
-                }
-                renderTableBody(options, delayCellTemplateRendering) {
-                    const cellTemplates = [];
-                    const cellTemplateOpt = options.cellTemplate;
-                    this.$rows = [];
-                    let i;
-                    const fillTableBody = function(rowIndex, rowSize) {
-                        if (rowSize) {
-                            let date;
-                            let cellDateNumber;
-                            let cellDayName;
-                            const $row = (0, _renderer.default)("<tr>");
-                            const $td = (0, _renderer.default)("<td>");
-                            (0, _size.setHeight)($td, this.getRowHeight(rowSize));
-                            if (options.getStartDate) {
-                                var _options$getStartDate;
-                                date = null === (_options$getStartDate = options.getStartDate) || void 0 === _options$getStartDate ? void 0 : _options$getStartDate.call(options, rowIndex);
-                                cellDateNumber = _date.default.format(date, "d");
-                                cellDayName = _date.default.format(date, _index.formatWeekday)
-                            }
-                            if (null !== cellTemplateOpt && void 0 !== cellTemplateOpt && cellTemplateOpt.render) {
-                                const templateOptions = this.prepareCellTemplateOptions(`${cellDateNumber} ${cellDayName}`, date, i, $td);
-                                cellTemplates.push(cellTemplateOpt.render.bind(cellTemplateOpt, templateOptions))
-                            } else if (cellDateNumber && cellDayName) {
-                                $td.addClass("dx-scheduler-agenda-date").text(`${cellDateNumber} ${cellDayName}`)
-                            }
-                            if (options.rowClass) {
-                                $row.addClass(options.rowClass)
-                            }
-                            if (options.cellClass) {
-                                $td.addClass(options.cellClass)
-                            }
-                            $row.append($td);
-                            this.$rows.push($row)
-                        }
-                    }.bind(this);
-                    for (i = 0; i < this.rows.length; i++) {
-                        (0, _iterator.each)(this.rows[i], fillTableBody);
-                        this.setLastRowClass()
-                    }(0, _renderer.default)(options.container).append((0, _renderer.default)("<tbody>").append(this.$rows));
-                    this.applyCellTemplates(cellTemplates)
-                }
-                setLastRowClass() {
-                    if (this.rows.length > 1 && this.$rows.length) {
-                        const $lastRow = this.$rows[this.$rows.length - 1];
-                        $lastRow.addClass("dx-scheduler-date-table-last-row")
-                    }
-                }
-                renderTimePanel() {
-                    this.renderTableBody({
-                        container: (0, _element.getPublicElement)(this.$timePanel),
-                        rowCount: this.getTimePanelRowCount(),
-                        cellCount: 1,
-                        rowClass: "dx-scheduler-time-panel-row",
-                        cellClass: "dx-scheduler-time-panel-cell",
-                        cellTemplate: this.option("dateCellTemplate"),
-                        getStartDate: this.getTimePanelStartDate.bind(this)
-                    })
-                }
-                getTimePanelStartDate(rowIndex) {
-                    return _index.agendaUtils.getDateByIndex(this.getStartViewDate(), rowIndex)
-                }
-                getRowHeight(rowSize) {
-                    const baseHeight = this.option("rowHeight");
-                    const innerOffset = 5 * (rowSize - 1);
-                    return rowSize ? baseHeight * rowSize + innerOffset + 20 : 0
-                }
-                getGroupRowHeight(groupRows) {
-                    if (!groupRows) {
-                        return
-                    }
-                    let result = 0;
-                    for (let i = 0; i < groupRows.length; i++) {
-                        result += this.getRowHeight(groupRows[i])
-                    }
-                    return result
-                }
-                renderAgendaLayout(appointments) {
-                    this.renderView();
-                    const rows = _index.agendaUtils.calculateRows(appointments, this.option("agendaDuration"), this.getStartViewDate(), this.resourceManager.groupCount());
-                    this.recalculateAgenda(rows)
-                }
-                getAgendaVerticalStepHeight() {
-                    return this.option("rowHeight")
-                }
-                getEndViewDate() {
-                    return _index.agendaUtils.calculateEndViewDate(this.getStartViewDate(), this.option("endDayHour"), this.option("agendaDuration"))
-                }
-                getEndViewDateByEndDayHour() {
-                    return this.getEndViewDate()
-                }
-                updateScrollPosition(date) {
-                    const newDate = this.timeZoneCalculator.createDate(date, "toGrid");
-                    const bounds = this.getVisibleBounds();
-                    const startDateHour = newDate.getHours();
-                    const startDateMinutes = newDate.getMinutes();
-                    if (this.needUpdateScrollPosition(startDateHour, startDateMinutes, bounds, newDate)) {
-                        this.scrollTo(newDate)
-                    }
-                }
-                needUpdateScrollPosition(hours, minutes, bounds, newData) {
-                    let isUpdateNeeded = false;
-                    if (hours < bounds.top.hours || hours > bounds.bottom.hours) {
-                        isUpdateNeeded = true
-                    }
-                    if (hours === bounds.top.hours && minutes < bounds.top.minutes) {
-                        isUpdateNeeded = true
-                    }
-                    if (hours === bounds.bottom.hours && minutes > bounds.top.minutes) {
-                        isUpdateNeeded = true
-                    }
-                    return isUpdateNeeded
-                }
-                renovatedRenderSupported() {
-                    return false
-                }
-                isVirtualScrolling() {
-                    return false
-                }
-                getTotalViewDuration() {
-                    return _date2.default.dateToMilliseconds("day") * this.option("intervalCount")
-                }
-                getDOMElementsMetaData() {
-                    return {
-                        dateTableCellsMeta: [
-                            [{}]
-                        ],
-                        allDayPanelCellsMeta: [{}]
-                    }
-                }
-            }(0, _component_registrator.default)("dxSchedulerAgenda", SchedulerAgenda);
-            exports.default = SchedulerAgenda
         },
         46380(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -138284,446 +138464,6 @@
                     this.focusedCell = null
                 }
             }
-        },
-        90214(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
-            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
-            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
-            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
-            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
-            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
-            var _m_global_format_config = __webpack_require__( /*! ../../core/m_global_format_config */ 95214);
-            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
-            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
-            var _m_table_creator = _interopRequireDefault(__webpack_require__( /*! ../m_table_creator */ 92201));
-            var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
-            var _current_time_shader_horizontal = _interopRequireDefault(__webpack_require__( /*! ../shaders/current_time_shader_horizontal */ 35577));
-            var _skipped_days = __webpack_require__( /*! ../utils/skipped_days */ 70620);
-            var _m_work_space_indicator = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_indicator */ 6523));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const {
-                tableCreator: tableCreator
-            } = _m_table_creator.default;
-            const toMs = _date.default.dateToMilliseconds;
-            class SchedulerTimeline extends _m_work_space_indicator.default {
-                constructor() {
-                    super(...arguments);
-                    this.viewDirection = "horizontal"
-                }
-                get verticalGroupTableClass() {
-                    return "dx-scheduler-group-table"
-                }
-                get renovatedHeaderPanelComponent() {
-                    return _index.HeaderPanelTimelineComponent
-                }
-                getGroupTableWidth() {
-                    return this.$sidebarTable ? (0, _size.getOuterWidth)(this.$sidebarTable) : 0
-                }
-                getTotalRowCount(groupCount) {
-                    if (this.isHorizontalGroupedWorkSpace()) {
-                        return this.getRowCount()
-                    }
-                    groupCount = groupCount || 1;
-                    return this.getRowCount() * groupCount
-                }
-                getFormat() {
-                    return (0, _m_global_format_config.getGlobalFormatByDataType)("time") || "shorttime"
-                }
-                getWorkSpaceHeight() {
-                    if (this.option("crossScrollingEnabled") && (0, _window.hasWindow)()) {
-                        return (0, _position.getBoundingRect)(this.$dateTable.get(0)).height
-                    }
-                    return (0, _position.getBoundingRect)(this.$element().get(0)).height
-                }
-                dateTableScrollableConfig() {
-                    const config = super.dateTableScrollableConfig();
-                    const timelineConfig = {
-                        direction: "horizontal"
-                    };
-                    return this.option("crossScrollingEnabled") ? config : (0, _extend.extend)(config, timelineConfig)
-                }
-                needCreateCrossScrolling() {
-                    return true
-                }
-                headerScrollableConfig() {
-                    const config = super.headerScrollableConfig();
-                    return (0, _extend.extend)(config, {
-                        scrollByContent: true
-                    })
-                }
-                supportAllDayRow() {
-                    return false
-                }
-                getGroupHeaderContainer() {
-                    if (this.isHorizontalGroupedWorkSpace()) {
-                        return this.$thead
-                    }
-                    return this.$sidebarTable
-                }
-                insertAllDayRowsIntoDateTable() {
-                    return false
-                }
-                needRenderWeekHeader() {
-                    return false
-                }
-                incrementDate(date) {
-                    const skippedDays = this.option("skippedDays") ?? [];
-                    const nextDate = new Date(date);
-                    nextDate.setDate(nextDate.getDate() + 1);
-                    const nextVisibleDate = (0, _skipped_days.getFirstVisibleDate)(nextDate, skippedDays, currentDate => {
-                        const result = new Date(currentDate);
-                        result.setDate(result.getDate() + 1);
-                        return result
-                    });
-                    date.setTime(nextVisibleDate.getTime())
-                }
-                getIndicationCellCount() {
-                    const timeDiff = this.getTimeDiff();
-                    return this.calculateDurationInCells(timeDiff)
-                }
-                getTimeDiff() {
-                    let today = this.getToday();
-                    const date = this.getIndicationFirstViewDate();
-                    const startViewDate = this.getStartViewDate();
-                    const dayLightOffset = _m_utils_time_zone.default.getDaylightOffsetInMs(startViewDate, today);
-                    if (dayLightOffset) {
-                        today = new Date(today.getTime() + dayLightOffset)
-                    }
-                    return today.getTime() - date.getTime()
-                }
-                calculateDurationInCells(timeDiff) {
-                    const today = this.getToday();
-                    const differenceInDays = Math.floor(timeDiff / toMs("day"));
-                    const skippedDaysCount = this.getSkippedDaysCount(this.getIndicationFirstViewDate(), differenceInDays);
-                    let duration = (timeDiff - differenceInDays * toMs("day") - this.option("startDayHour") * toMs("hour")) / this.getCellDuration();
-                    if (today.getHours() > this.option("endDayHour")) {
-                        duration = this.getCellCountInDay()
-                    }
-                    if (duration < 0) {
-                        duration = 0
-                    }
-                    return (differenceInDays - skippedDaysCount) * this.getCellCountInDay() + duration
-                }
-                getIndicationWidth() {
-                    if (this.isGroupedByDate()) {
-                        const cellCount = this.getIndicationCellCount();
-                        const integerPart = Math.floor(cellCount);
-                        const fractionPart = cellCount - integerPart;
-                        return this.getCellWidth() * (integerPart * this.getGroupCount() + fractionPart)
-                    }
-                    return this.getIndicationCellCount() * this.getCellWidth()
-                }
-                isVerticalShader() {
-                    return false
-                }
-                isCurrentTimeHeaderCell() {
-                    return false
-                }
-                setTableSizes() {
-                    super.setTableSizes();
-                    const minHeight = this.getWorkSpaceMinHeight();
-                    (0, _size.setHeight)(this.$sidebarTable, minHeight);
-                    (0, _size.setHeight)(this.$dateTable, minHeight);
-                    this.virtualScrollingDispatcher.updateDimensions()
-                }
-                getWorkSpaceMinHeight() {
-                    let minHeight = this.getWorkSpaceHeight();
-                    const workspaceContainerHeight = (0, _size.getOuterHeight)(this.$flexContainer, true);
-                    if (minHeight < workspaceContainerHeight) {
-                        minHeight = workspaceContainerHeight
-                    }
-                    return minHeight
-                }
-                getCellCoordinatesByIndex(index) {
-                    return {
-                        columnIndex: index % this.getCellCount(),
-                        rowIndex: 0
-                    }
-                }
-                getCellElementByPosition(cellCoordinates, groupIndex) {
-                    const indexes = this.groupedStrategy.prepareCellIndexes(cellCoordinates, groupIndex);
-                    return this.$dateTable.find("tr").eq(indexes.rowIndex).find("td").eq(indexes.columnIndex)
-                }
-                getWorkSpaceWidth() {
-                    return (0, _size.getOuterWidth)(this.$dateTable, true)
-                }
-                getIndicationFirstViewDate() {
-                    return _date.default.trimTime(new Date(this.getStartViewDate()))
-                }
-                getIntervalBetween(currentDate, allDay) {
-                    const startDayHour = this.option("startDayHour");
-                    const endDayHour = this.option("endDayHour");
-                    const firstViewDate = this.getStartViewDate();
-                    const firstViewDateTime = firstViewDate.getTime();
-                    const hiddenInterval = (24 - endDayHour + startDayHour) * toMs("hour");
-                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
-                    const apptStart = currentDate.getTime();
-                    const fullInterval = apptStart - firstViewDateTime - timeZoneOffset;
-                    const fullDays = Math.floor(fullInterval / toMs("day"));
-                    const tailDuration = fullInterval - fullDays * toMs("day");
-                    let tailDelta = 0;
-                    const skippedDaysCount = this.getSkippedDaysCount(firstViewDate, fullDays);
-                    const cellCount = this.getCellCountInDay() * (fullDays - skippedDaysCount);
-                    const gapBeforeAppt = apptStart - _date.default.trimTime(new Date(currentDate)).getTime();
-                    let result = cellCount * this.option("hoursInterval") * toMs("hour");
-                    if (!allDay) {
-                        const hour = currentDate.getHours();
-                        switch (true) {
-                            case hour < startDayHour:
-                                tailDelta = tailDuration - hiddenInterval + gapBeforeAppt;
-                                break;
-                            case hour >= startDayHour && hour < endDayHour:
-                                tailDelta = tailDuration;
-                                break;
-                            case hour >= endDayHour:
-                                tailDelta = tailDuration - (gapBeforeAppt - endDayHour * toMs("hour"));
-                                break;
-                            case !fullDays:
-                                result = fullInterval
-                        }
-                        result += tailDelta
-                    }
-                    return result
-                }
-                getAllDayContainer() {
-                    return null
-                }
-                getTimePanelWidth() {
-                    return 0
-                }
-                getIntervalDuration(allDay) {
-                    return this.getCellDuration()
-                }
-                getCellMinWidth() {
-                    return 0
-                }
-                getWorkSpaceLeftOffset() {
-                    return 0
-                }
-                renderRAllDayPanel() {}
-                renderRTimeTable() {}
-                generateRenderOptions(argument) {
-                    const options = super.generateRenderOptions(true);
-                    return Object.assign({}, options, {
-                        isGenerateWeekDaysHeaderData: this.needRenderWeekHeader(),
-                        getDateForHeaderText: _index2.timelineWeekUtils.getDateForHeaderText
-                    })
-                }
-                _init() {
-                    super._init();
-                    this.$element().addClass("dx-scheduler-timeline");
-                    this.$sidebarTable = (0, _renderer.default)("<div>").addClass("dx-scheduler-group-table")
-                }
-                getDefaultGroupStrategy() {
-                    return "vertical"
-                }
-                toggleGroupingDirectionClass() {
-                    this.$element().toggleClass("dx-scheduler-work-space-horizontal-grouped", this.isHorizontalGroupedWorkSpace())
-                }
-                _getDefaultOptions() {
-                    return (0, _extend.extend)(super._getDefaultOptions(), {
-                        groupOrientation: "vertical"
-                    })
-                }
-                createWorkSpaceElements() {
-                    this.createWorkSpaceScrollableElements()
-                }
-                updateAllDayVisibility() {
-                    return (0, _common.noop)()
-                }
-                getDateHeaderTemplate() {
-                    return this.option("timeCellTemplate")
-                }
-                renderView() {
-                    this.renderWorkSpace();
-                    this.virtualScrollingDispatcher.updateDimensions();
-                    this.shader = new _current_time_shader_horizontal.default(this);
-                    this.$sidebarTable.appendTo(this.$sidebarScrollable.$content());
-                    if (this.isVerticalGroupedWorkSpace()) {
-                        this.renderRGroupPanel()
-                    }
-                    this.updateHeaderEmptyCellWidth()
-                }
-                setHorizontalGroupHeaderCellsHeight() {
-                    return (0, _common.noop)()
-                }
-                getTimePanelCells() {
-                    return this.$element().find(".dx-scheduler-header-panel-cell:not(.dx-scheduler-header-panel-week-cell)")
-                }
-                getCurrentTimePanelCellIndices() {
-                    const columnCountPerGroup = this.getCellCount();
-                    const today = this.getToday();
-                    const index = this.getCellIndexByDate(today);
-                    const {
-                        columnIndex: currentTimeColumnIndex
-                    } = this.getCellCoordinatesByIndex(index);
-                    if (void 0 === currentTimeColumnIndex) {
-                        return []
-                    }
-                    const horizontalGroupCount = this.isHorizontalGroupedWorkSpace() && !this.isGroupedByDate() ? this.getGroupCount() : 1;
-                    return [...new Array(horizontalGroupCount)].map((_, groupIndex) => columnCountPerGroup * groupIndex + currentTimeColumnIndex)
-                }
-                renderIndicator(height, rtlOffset, $container, groupCount) {
-                    let $indicator;
-                    const width = this.getIndicationWidth();
-                    if ("vertical" === this.option("groupOrientation")) {
-                        $indicator = this.createIndicator($container);
-                        (0, _size.setHeight)($indicator, (0, _position.getBoundingRect)($container.get(0)).height);
-                        $indicator.css("left", rtlOffset ? rtlOffset - width : width)
-                    } else {
-                        for (let i = 0; i < groupCount; i++) {
-                            const offset = this.isGroupedByDate() ? i * this.getCellWidth() : this.getCellCount() * this.getCellWidth() * i;
-                            $indicator = this.createIndicator($container);
-                            (0, _size.setHeight)($indicator, (0, _position.getBoundingRect)($container.get(0)).height);
-                            $indicator.css("left", rtlOffset ? rtlOffset - width - offset : width + offset)
-                        }
-                    }
-                }
-                makeGroupRows(groups, groupByDate) {
-                    const tableCreatorStrategy = "vertical" === this.option("groupOrientation") ? tableCreator.VERTICAL : tableCreator.HORIZONTAL;
-                    return tableCreator.makeGroupedTable(tableCreatorStrategy, groups, {
-                        groupRowClass: _m_classes.GROUP_ROW_CLASS,
-                        groupHeaderRowClass: _m_classes.GROUP_ROW_CLASS,
-                        groupHeaderClass: this.getGroupHeaderClass.bind(this),
-                        groupHeaderContentClass: _m_classes.GROUP_HEADER_CONTENT_CLASS
-                    }, this.getCellCount() || 1, this.option("resourceCellTemplate"), this.getTotalRowCount(this.getGroupCount()), groupByDate)
-                }
-            }(0, _component_registrator.default)("dxSchedulerTimeline", SchedulerTimeline);
-            exports.default = SchedulerTimeline
-        },
-        52515(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_timeline = _interopRequireDefault(__webpack_require__( /*! ./m_timeline */ 90214));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            class SchedulerTimelineDay extends _m_timeline.default {
-                get type() {
-                    return _constants_view.VIEWS.TIMELINE_DAY
-                }
-                getElementClass() {
-                    return "dx-scheduler-timeline-day"
-                }
-                needRenderWeekHeader() {
-                    return this.isWorkSpaceWithCount()
-                }
-            }(0, _component_registrator.default)("dxSchedulerTimelineDay", SchedulerTimelineDay);
-            exports.default = SchedulerTimelineDay
-        },
-        23791(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
-            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
-            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_timeline = _interopRequireDefault(__webpack_require__( /*! ./m_timeline */ 90214));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            class SchedulerTimelineMonth extends _m_timeline.default {
-                constructor() {
-                    super(...arguments);
-                    this.viewDirection = "horizontal"
-                }
-                get type() {
-                    return _constants_view.VIEWS.TIMELINE_MONTH
-                }
-                get renovatedHeaderPanelComponent() {
-                    return _index.HeaderPanelComponent
-                }
-                renderView() {
-                    super.renderView();
-                    this.updateScrollable()
-                }
-                getElementClass() {
-                    return "dx-scheduler-timeline-month"
-                }
-                getDateHeaderTemplate() {
-                    return this.option("dateCellTemplate")
-                }
-                calculateDurationInCells(timeDiff) {
-                    return timeDiff / this.getCellDuration()
-                }
-                isIndicatorVisible() {
-                    return true
-                }
-                getFormat() {
-                    return _index2.formatWeekdayAndDay
-                }
-                getIntervalBetween(currentDate) {
-                    const firstViewDate = this.getStartViewDate();
-                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
-                    return currentDate.getTime() - (firstViewDate.getTime() - 36e5 * this.option("startDayHour")) - timeZoneOffset
-                }
-                getViewStartByOptions() {
-                    return _index2.monthUtils.getViewStartByOptions(this.option("startDate"), this.option("currentDate"), this.option("intervalCount"), _date.default.getFirstMonthDate(this.option("startDate")))
-                }
-                generateRenderOptions() {
-                    const options = super.generateRenderOptions(true);
-                    return Object.assign({}, options, {
-                        getDateForHeaderText: (_, date) => date
-                    })
-                }
-                keepOriginalHours() {
-                    return true
-                }
-            }(0, _component_registrator.default)("dxSchedulerTimelineMonth", SchedulerTimelineMonth);
-            exports.default = SchedulerTimelineMonth
-        },
-        10621(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_timeline = _interopRequireDefault(__webpack_require__( /*! ./m_timeline */ 90214));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            class SchedulerTimelineWeek extends _m_timeline.default {
-                get type() {
-                    return this.option("type") ?? _constants_view.VIEWS.TIMELINE_WEEK
-                }
-                getElementClass() {
-                    return this.type === _constants_view.VIEWS.TIMELINE_WORK_WEEK ? "dx-scheduler-timeline-work-week" : "dx-scheduler-timeline-week"
-                }
-                needRenderWeekHeader() {
-                    return true
-                }
-            }
-            exports.default = SchedulerTimelineWeek;
-            (0, _component_registrator.default)("dxSchedulerTimelineWeek", SchedulerTimelineWeek)
         },
         65874(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -139341,10 +139081,10 @@
             var _index2 = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
             var _index3 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
             var _scrollable = _interopRequireDefault(__webpack_require__( /*! ../../ui/scroll_view/scrollable */ 85326));
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
             var _constants = __webpack_require__( /*! ../constants */ 25307);
             var _global_cache = __webpack_require__( /*! ../global_cache */ 23710);
             var _m_appointment_drag_behavior = _interopRequireDefault(__webpack_require__( /*! ../m_appointment_drag_behavior */ 80621));
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
             var _m_compact_appointments_helper = __webpack_require__( /*! ../m_compact_appointments_helper */ 64787);
             var _m_table_creator = _interopRequireDefault(__webpack_require__( /*! ../m_table_creator */ 92201));
             var _m_utils = __webpack_require__( /*! ../m_utils */ 5327);
@@ -139387,7 +139127,7 @@
             const SCHEDULER_CELL_DXPOINTERMOVE_EVENT_NAME = (0, _index.addNamespace)(_pointer.default.move, "dxSchedulerDateTable");
             const DAY_MS = toMs("day");
             const HOUR_MS = toMs("hour");
-            const DRAG_AND_DROP_SELECTOR = `.${_m_classes.DATE_TABLE_CLASS} td, .dx-scheduler-all-day-table td`;
+            const DRAG_AND_DROP_SELECTOR = `.${_classes.DATE_TABLE_CLASS} td, .dx-scheduler-all-day-table td`;
             const CELL_SELECTOR = `.${DATE_TABLE_CELL_CLASS}, .${ALL_DAY_TABLE_CELL_CLASS}`;
             const DEFAULT_WORKSPACE_RENDER_OPTIONS = {
                 renderComponents: {
@@ -139569,7 +139309,7 @@
                         isMultiSelectionAllowed: isMultiSelectionAllowed,
                         currentCellData: currentCellData,
                         focusedCellData: focusedCellData,
-                        isVirtualCell: $cell.hasClass(_m_classes.VIRTUAL_CELL_CLASS)
+                        isVirtualCell: $cell.hasClass(_classes.VIRTUAL_CELL_CLASS)
                     });
                     this.processNextSelectedCell(nextFocusedCellData, focusedCellData, isMultiSelectionAllowed && isMultiSelection)
                 }
@@ -139672,10 +139412,10 @@
                             let {
                                 component: component
                             } = _ref;
-                            const useKeyboardDisabled = false === component.option("useKeyboard");
-                            const useNativeEnabled = true === component.option("useNative");
+                            const useKeyboardDisabled = false === (null === component || void 0 === component ? void 0 : component.option().useKeyboard);
+                            const useNativeEnabled = true === (null === component || void 0 === component ? void 0 : component.option().useNative);
                             if (useKeyboardDisabled && useNativeEnabled) {
-                                (0, _renderer.default)(component.container()).attr("tabindex", -1)
+                                (0, _renderer.default)(null === component || void 0 === component ? void 0 : component.container()).attr("tabindex", -1)
                             }
                         },
                         onOptionChanged: _ref2 => {
@@ -139684,7 +139424,7 @@
                                 value: value,
                                 component: component
                             } = _ref2;
-                            const useKeyboardDisabled = false === component.option("useKeyboard");
+                            const useKeyboardDisabled = false === component.option().useKeyboard;
                             if (useKeyboardDisabled && "useNative" === fullName && true === value) {
                                 (0, _renderer.default)(component.container()).attr("tabindex", -1)
                             }
@@ -139711,13 +139451,20 @@
                     return {
                         direction: "both",
                         onScroll: event => {
-                            null === onScroll || void 0 === onScroll || onScroll();
-                            this.scrollSync.sidebar({
-                                top: event.scrollOffset.top
-                            });
-                            this.scrollSync.header({
-                                left: event.scrollOffset.left
-                            })
+                            var _event$scrollOffset, _event$scrollOffset2;
+                            null === onScroll || void 0 === onScroll || onScroll(event);
+                            const top = null === (_event$scrollOffset = event.scrollOffset) || void 0 === _event$scrollOffset ? void 0 : _event$scrollOffset.top;
+                            const left = null === (_event$scrollOffset2 = event.scrollOffset) || void 0 === _event$scrollOffset2 ? void 0 : _event$scrollOffset2.left;
+                            if (void 0 !== top) {
+                                this.scrollSync.sidebar({
+                                    top: top
+                                })
+                            }
+                            if (void 0 !== left) {
+                                this.scrollSync.header({
+                                    left: left
+                                })
+                            }
                         },
                         onEnd: () => {
                             this.option("onScrollEnd")()
@@ -139828,8 +139575,9 @@
                 isGroupedAllDayPanel() {
                     return (0, _index3.calculateIsGroupedAllDayPanel)(this.option("groups").length, this.option("groupOrientation"), this.isAllDayPanelVisible)
                 }
-                generateRenderOptions(isProvideVirtualCellsWidth) {
+                generateRenderOptions() {
                     var _this$getToday;
+                    let isProvideVirtualCellsWidth = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : false;
                     const groupCount = this.getGroupCount();
                     const groupOrientation = groupCount > 0 ? this.option("groupOrientation") : this.getDefaultGroupStrategy();
                     const options = Object.assign({
@@ -140242,7 +139990,7 @@
                     return this.domGetDateCell(indexes)
                 }
                 domGetDateCell(position) {
-                    return this.$dateTable.find("tr:not(.dx-scheduler-virtual-row)").eq(position.rowIndex).find(`td:not(.${_m_classes.VIRTUAL_CELL_CLASS})`).eq(position.columnIndex)
+                    return this.$dateTable.find("tr:not(.dx-scheduler-virtual-row)").eq(position.rowIndex).find(`td:not(.${_classes.VIRTUAL_CELL_CLASS})`).eq(position.columnIndex)
                 }
                 domGetAllDayPanelCell(columnIndex) {
                     return this.$allDayPanel.find("tr").eq(0).find("td").eq(columnIndex)
@@ -140263,13 +140011,13 @@
                     return this.$element().find(`.${cellClass}`)
                 }
                 getFirstAndLastDataTableCell() {
-                    const selector = this.isVirtualScrolling() ? `.${DATE_TABLE_CELL_CLASS}, .${_m_classes.VIRTUAL_CELL_CLASS}` : `.${DATE_TABLE_CELL_CLASS}`;
+                    const selector = this.isVirtualScrolling() ? `.${DATE_TABLE_CELL_CLASS}, .${_classes.VIRTUAL_CELL_CLASS}` : `.${DATE_TABLE_CELL_CLASS}`;
                     const $cells = this.$element().find(selector);
                     return [$cells[0], $cells[$cells.length - 1]]
                 }
                 getAllCells(allDay) {
                     if (this.isVerticalGroupedWorkSpace()) {
-                        return this.$dateTable.find(`td:not(.${_m_classes.VIRTUAL_CELL_CLASS})`)
+                        return this.$dateTable.find(`td:not(.${_classes.VIRTUAL_CELL_CLASS})`)
                     }
                     const cellClass = allDay && this.supportAllDayRow() ? ALL_DAY_TABLE_CELL_CLASS : DATE_TABLE_CELL_CLASS;
                     return this.$element().find(`.${cellClass}`)
@@ -140880,7 +140628,7 @@
                     this.createDragBehaviorBase($targetElement, $rootElement, options)
                 }
                 createDragBehaviorBase(targetElement, rootElement, options) {
-                    const container = this.$element().find(`.${_m_classes.FIXED_CONTAINER_CLASS}`);
+                    const container = this.$element().find(`.${_classes.FIXED_CONTAINER_CLASS}`);
                     this.dragBehavior.addTo(targetElement, createDragBehaviorConfig(container, rootElement, this.isDefaultDraggingMode, this.dragBehavior, () => {
                         if (!this.isDefaultDraggingMode) {
                             this.preventDefaultDragging = false
@@ -140903,7 +140651,7 @@
                     this.virtualScrollingDispatcher.dispose()
                 }
                 _getDefaultOptions() {
-                    return (0, _extend.extend)(super._getDefaultOptions(), {
+                    const defaultOptions = (0, _extend.extend)(super._getDefaultOptions(), {
                         currentDate: new Date,
                         intervalCount: 1,
                         startDate: null,
@@ -140937,15 +140685,16 @@
                         allDayPanelMode: "all",
                         height: void 0,
                         draggingMode: "outlook",
-                        onScrollEnd: () => {},
+                        onScrollEnd: _common.noop,
                         getHeaderHeight: void 0,
-                        renderAppointments: () => {},
-                        onShowAllDayPanel: () => {},
-                        onSelectedCellsClick: () => {},
+                        renderAppointments: _common.noop,
+                        onShowAllDayPanel: _common.noop,
+                        onSelectedCellsClick: _common.noop,
                         timeZoneCalculator: void 0,
                         schedulerHeight: void 0,
                         schedulerWidth: void 0
-                    })
+                    });
+                    return defaultOptions
                 }
                 _optionChanged(args) {
                     switch (args.name) {
@@ -141148,13 +140897,13 @@
                     this.$thead = (0, _renderer.default)("<thead>").appendTo(this.$headerPanel);
                     this.$headerPanelEmptyCell = (0, _renderer.default)("<div>").addClass("dx-scheduler-header-panel-empty-cell");
                     this.$allDayTable = (0, _renderer.default)("<table>").attr("aria-hidden", true);
-                    this.$fixedContainer = (0, _renderer.default)("<div>").addClass(_m_classes.FIXED_CONTAINER_CLASS);
+                    this.$fixedContainer = (0, _renderer.default)("<div>").addClass(_classes.FIXED_CONTAINER_CLASS);
                     this.$allDayContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-all-day-appointments");
                     this.$dateTableScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-scrollable-content");
                     this.$sidebarScrollableContent = (0, _renderer.default)("<div>").addClass("dx-scheduler-side-bar-scrollable-content");
                     this.initAllDayPanelElements();
                     this.createRAllDayPanelElements();
-                    this.$timePanel = (0, _renderer.default)("<table>").addClass(_m_classes.TIME_PANEL_CLASS).attr("aria-hidden", true);
+                    this.$timePanel = (0, _renderer.default)("<table>").addClass(_classes.TIME_PANEL_CLASS).attr("aria-hidden", true);
                     this.$dateTable = (0, _renderer.default)("<table>").attr("aria-hidden", true);
                     this.$dateTableContainer = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-table-container");
                     this.$groupTable = (0, _renderer.default)("<div>").addClass("dx-scheduler-work-space-vertical-group-table")
@@ -141245,7 +140994,7 @@
                     this.scrollSync.sidebar = (0, _scroll.getMemoizeScrollTo)(() => this.$sidebarScrollable)
                 }
                 attachTableClasses() {
-                    this.addTableClass(this.$dateTable, _m_classes.DATE_TABLE_CLASS);
+                    this.addTableClass(this.$dateTable, _classes.DATE_TABLE_CLASS);
                     if (this.isVerticalGroupedWorkSpace()) {
                         const groupCount = this.getGroupCount();
                         for (let i = 0; i < groupCount; i++) {
@@ -141314,7 +141063,7 @@
                     return (0, _common.noop)()
                 }
                 detachGroupCountClass() {
-                    _m_classes.VERTICAL_GROUP_COUNT_CLASSES.forEach(className => {
+                    _classes.VERTICAL_GROUP_COUNT_CLASSES.forEach(className => {
                         this.$element().removeClass(className)
                     })
                 }
@@ -141429,10 +141178,10 @@
                 makeGroupRows(groups, groupByDate) {
                     const tableCreatorStrategy = this.isVerticalGroupedWorkSpace() ? tableCreator.VERTICAL : tableCreator.HORIZONTAL;
                     return tableCreator.makeGroupedTable(tableCreatorStrategy, groups, {
-                        groupHeaderRowClass: _m_classes.GROUP_ROW_CLASS,
-                        groupRowClass: _m_classes.GROUP_ROW_CLASS,
+                        groupHeaderRowClass: _classes.GROUP_ROW_CLASS,
+                        groupRowClass: _classes.GROUP_ROW_CLASS,
                         groupHeaderClass: this.getGroupHeaderClass.bind(this),
-                        groupHeaderContentClass: _m_classes.GROUP_HEADER_CONTENT_CLASS
+                        groupHeaderContentClass: _classes.GROUP_HEADER_CONTENT_CLASS
                     }, this.getCellCount() || 1, this.option("resourceCellTemplate"), this.getGroupCount(), groupByDate)
                 }
                 getGroupsForDateHeaderTemplate(templateIndex) {
@@ -141575,44 +141324,13 @@
                             enableDefaultDragging()
                         }
                         removeDroppableCellClass();
-                        null === (_e$itemElement = e.itemElement) || void 0 === _e$itemElement || null === (_e$itemElement$remove = _e$itemElement.removeClass) || void 0 === _e$itemElement$remove || _e$itemElement$remove.call(_e$itemElement, _m_classes.APPOINTMENT_DRAG_SOURCE_CLASS)
+                        null === (_e$itemElement = e.itemElement) || void 0 === _e$itemElement || null === (_e$itemElement$remove = _e$itemElement.removeClass) || void 0 === _e$itemElement$remove || _e$itemElement$remove.call(_e$itemElement, _classes.APPOINTMENT_DRAG_SOURCE_CLASS)
                     },
                     cursorOffset: cursorOffset,
                     filter: options.filter
                 }
             };
             exports.default = SchedulerWorkSpace
-        },
-        83216(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_work_space_vertical = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_vertical */ 19402));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            class SchedulerWorkSpaceDay extends _m_work_space_vertical.default {
-                get type() {
-                    return _constants_view.VIEWS.DAY
-                }
-                getElementClass() {
-                    return "dx-scheduler-work-space-day"
-                }
-                renderRHeaderPanel() {
-                    if (1 === this.option("intervalCount")) {
-                        super.renderRHeaderPanel(false)
-                    } else {
-                        super.renderRHeaderPanel(true)
-                    }
-                }
-            }(0, _component_registrator.default)("dxSchedulerWorkSpaceDay", SchedulerWorkSpaceDay);
-            exports.default = SchedulerWorkSpaceDay
         },
         24005(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -141621,7 +141339,7 @@
             exports.default = void 0;
             var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
             var _const = __webpack_require__( /*! ../../scheduler/workspaces/const */ 79674);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
             exports.default = class {
                 constructor(_workSpace) {
                     this._workSpace = _workSpace
@@ -141756,29 +141474,29 @@
                 }
                 addLastGroupCellClass(cellClass, index, applyUnconditionally) {
                     if (applyUnconditionally) {
-                        return `${cellClass} ${_m_classes.LAST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.LAST_GROUP_CELL_CLASS}`
                     }
                     const groupByDate = this._workSpace.isGroupedByDate();
                     if (groupByDate) {
                         if (index % this._workSpace.getGroupCount() === 0) {
-                            return `${cellClass} ${_m_classes.LAST_GROUP_CELL_CLASS}`
+                            return `${cellClass} ${_classes.LAST_GROUP_CELL_CLASS}`
                         }
                     } else if (index % this._workSpace.getCellCount() === 0) {
-                        return `${cellClass} ${_m_classes.LAST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.LAST_GROUP_CELL_CLASS}`
                     }
                     return cellClass
                 }
                 addFirstGroupCellClass(cellClass, index, applyUnconditionally) {
                     if (applyUnconditionally) {
-                        return `${cellClass} ${_m_classes.FIRST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.FIRST_GROUP_CELL_CLASS}`
                     }
                     const groupByDate = this._workSpace.isGroupedByDate();
                     if (groupByDate) {
                         if ((index - 1) % this._workSpace.getGroupCount() === 0) {
-                            return `${cellClass} ${_m_classes.FIRST_GROUP_CELL_CLASS}`
+                            return `${cellClass} ${_classes.FIRST_GROUP_CELL_CLASS}`
                         }
                     } else if ((index - 1) % this._workSpace.getCellCount() === 0) {
-                        return `${cellClass} ${_m_classes.FIRST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.FIRST_GROUP_CELL_CLASS}`
                     }
                     return cellClass
                 }
@@ -141792,8 +141510,8 @@
             var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
             var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
             var _const = __webpack_require__( /*! ../../scheduler/workspaces/const */ 79674);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
             var _global_cache = __webpack_require__( /*! ../global_cache */ 23710);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
             exports.default = class {
                 constructor(_workSpace) {
                     this._workSpace = _workSpace;
@@ -141921,373 +141639,17 @@
                 }
                 addLastGroupCellClass(cellClass, index) {
                     if (index % this._workSpace.getRowCount() === 0) {
-                        return `${cellClass} ${_m_classes.LAST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.LAST_GROUP_CELL_CLASS}`
                     }
                     return cellClass
                 }
                 addFirstGroupCellClass(cellClass, index) {
                     if ((index - 1) % this._workSpace.getRowCount() === 0) {
-                        return `${cellClass} ${_m_classes.FIRST_GROUP_CELL_CLASS}`
+                        return `${cellClass} ${_classes.FIRST_GROUP_CELL_CLASS}`
                     }
                     return cellClass
                 }
             }
-        },
-        6523(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
-            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
-            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
-            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
-            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
-            var _date2 = __webpack_require__( /*! ../../core/utils/date */ 55594);
-            var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _m_classes = __webpack_require__( /*! ../m_classes */ 80126);
-            var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
-            var _m_work_space = _interopRequireDefault(__webpack_require__( /*! ./m_work_space */ 45277));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const toMs = _date.default.dateToMilliseconds;
-            class SchedulerWorkSpaceIndicator extends _m_work_space.default {
-                getToday() {
-                    const viewOffset = this.option("viewOffset");
-                    const today = (0, _index.getToday)(this.option("indicatorTime"), this.timeZoneCalculator);
-                    return _date2.dateUtilsTs.addOffsets(today, -viewOffset)
-                }
-                isIndicationOnView() {
-                    if (this.option("showCurrentTimeIndicator")) {
-                        const today = this.getToday();
-                        const endViewDate = _date.default.trimTime(this.getEndViewDate());
-                        return _date.default.dateInRange(today, this.getStartViewDate(), new Date(endViewDate.getTime() + toMs("day")))
-                    }
-                    return false
-                }
-                isIndicationAvailable() {
-                    if (!(0, _window.hasWindow)()) {
-                        return false
-                    }
-                    const today = this.getToday();
-                    return today >= _date.default.trimTime(new Date(this.getStartViewDate()))
-                }
-                isIndicatorVisible() {
-                    const today = this.getToday();
-                    const endViewDate = new Date(this.getEndViewDate().getTime() + toMs("minute") - 1);
-                    const firstViewDate = new Date(this.getStartViewDate());
-                    firstViewDate.setFullYear(today.getFullYear(), today.getMonth(), today.getDate());
-                    endViewDate.setFullYear(today.getFullYear(), today.getMonth(), today.getDate());
-                    return _date.default.dateInRange(today, firstViewDate, endViewDate)
-                }
-                renderIndicator(height, rtlOffset, $container, groupCount) {
-                    const groupedByDate = this.isGroupedByDate();
-                    const repeatCount = groupedByDate ? 1 : groupCount;
-                    for (let i = 0; i < repeatCount; i++) {
-                        const $indicator = this.createIndicator($container);
-                        (0, _size.setWidth)($indicator, groupedByDate ? this.getCellWidth() * groupCount : this.getCellWidth());
-                        this.groupedStrategy.shiftIndicator($indicator, height, rtlOffset, i)
-                    }
-                }
-                createIndicator($container) {
-                    const $indicator = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-time-indicator");
-                    $container.append($indicator);
-                    return $indicator
-                }
-                getRtlOffset(width) {
-                    return this.option("rtlEnabled") ? (0, _position.getBoundingRect)(this.$dateTableScrollable.$content().get(0)).width - this.getTimePanelWidth() - width : 0
-                }
-                setIndicationUpdateInterval() {
-                    if (!this.option("showCurrentTimeIndicator") || 0 === this.option("indicatorUpdateInterval")) {
-                        return
-                    }
-                    this.clearIndicatorUpdateInterval();
-                    this.indicatorInterval = setInterval(() => {
-                        this.renderCurrentDateTimeIndication()
-                    }, this.option("indicatorUpdateInterval"))
-                }
-                clearIndicatorUpdateInterval() {
-                    if (this.indicatorInterval) {
-                        clearInterval(this.indicatorInterval);
-                        delete this.indicatorInterval
-                    }
-                }
-                isVerticalShader() {
-                    return true
-                }
-                getIndicationWidth() {
-                    const cellCount = this.getCellCount();
-                    const cellSpan = Math.min(this.getIndicatorDaysSpan(), cellCount);
-                    const width = cellSpan * this.getCellWidth();
-                    const maxWidth = this.getCellWidth() * cellCount;
-                    return Math.min(width, maxWidth)
-                }
-                getIndicatorOffset() {
-                    const cellSpan = this.getIndicatorDaysSpan() - 1;
-                    const offset = cellSpan * this.getCellWidth();
-                    return offset
-                }
-                getIndicatorDaysSpan() {
-                    const today = this.getToday();
-                    const viewStartTime = this.getStartViewDate().getTime();
-                    let timeDiff = today.getTime() - viewStartTime;
-                    if ((this.option("skippedDays") ?? []).length > 0) {
-                        const skippedDaysDuration = this.getSkippedDaysCount(this.getStartViewDate(), Math.round(timeDiff / toMs("day"))) * toMs("day");
-                        timeDiff -= skippedDaysDuration
-                    }
-                    return Math.ceil((timeDiff + 1) / toMs("day"))
-                }
-                getIndicationHeight() {
-                    const today = _m_utils_time_zone.default.getDateWithoutTimezoneChange(this.getToday());
-                    const cellHeight = this.getCellHeight();
-                    const date = new Date(this.getStartViewDate());
-                    if (this.isIndicationOnView()) {
-                        date.setFullYear(today.getFullYear(), today.getMonth(), today.getDate())
-                    }
-                    const duration = today.getTime() - date.getTime();
-                    const cellCount = duration / this.getCellDuration();
-                    return cellCount * cellHeight
-                }
-                _dispose() {
-                    this.clearIndicatorUpdateInterval();
-                    super._dispose.apply(this, arguments)
-                }
-                renderCurrentDateTimeIndication() {
-                    this.renderCurrentDateTimeLineAndShader();
-                    this.renderWorkSpace({
-                        generateNewData: true,
-                        renderComponents: {
-                            header: true,
-                            timePanel: true
-                        }
-                    })
-                }
-                renderCurrentDateTimeLineAndShader() {
-                    var _this$shader;
-                    this.cleanDateTimeIndicator();
-                    null === (_this$shader = this.shader) || void 0 === _this$shader || _this$shader.clean();
-                    this.renderDateTimeIndication()
-                }
-                isCurrentTimeHeaderCell(headerIndex) {
-                    if (this.isIndicationOnView()) {
-                        const {
-                            completeDateHeaderMap: completeDateHeaderMap
-                        } = this.viewDataProvider;
-                        const date = completeDateHeaderMap[completeDateHeaderMap.length - 1][headerIndex].startDate;
-                        return _date.default.sameDate(date, this.getToday())
-                    }
-                    return false
-                }
-                getHeaderPanelCellClass(i) {
-                    const cellClass = super.getHeaderPanelCellClass(i);
-                    if (this.isCurrentTimeHeaderCell(i)) {
-                        return `${cellClass} ${_m_classes.HEADER_CURRENT_TIME_CELL_CLASS}`
-                    }
-                    return cellClass
-                }
-                cleanView() {
-                    super.cleanView();
-                    this.cleanDateTimeIndicator()
-                }
-                _dimensionChanged() {
-                    super._dimensionChanged();
-                    this.renderCurrentDateTimeLineAndShader()
-                }
-                cleanDateTimeIndicator() {
-                    this.$element().find(".dx-scheduler-date-time-indicator").remove()
-                }
-                cleanWorkSpace() {
-                    super.cleanWorkSpace();
-                    this.renderDateTimeIndication();
-                    this.setIndicationUpdateInterval()
-                }
-                _optionChanged(args) {
-                    switch (args.name) {
-                        case "showCurrentTimeIndicator":
-                        case "indicatorTime":
-                            this.cleanWorkSpace();
-                            break;
-                        case "indicatorUpdateInterval":
-                            this.setIndicationUpdateInterval();
-                            break;
-                        case "showAllDayPanel":
-                        case "allDayExpanded":
-                        case "crossScrollingEnabled":
-                            super._optionChanged(args);
-                            this.renderCurrentDateTimeIndication();
-                            break;
-                        case "shadeUntilCurrentTime":
-                            this.renderCurrentDateTimeIndication();
-                            break;
-                        default:
-                            super._optionChanged(args)
-                    }
-                }
-                _getDefaultOptions() {
-                    return (0, _extend.extend)(super._getDefaultOptions(), {
-                        showCurrentTimeIndicator: true,
-                        indicatorTime: new Date,
-                        indicatorUpdateInterval: 5 * toMs("minute"),
-                        shadeUntilCurrentTime: true
-                    })
-                }
-                getCurrentTimePanelCellIndices() {
-                    const rowCountPerGroup = this.getTimePanelRowCount();
-                    const today = this.getToday();
-                    const index = this.getCellIndexByDate(today);
-                    const {
-                        rowIndex: currentTimeRowIndex
-                    } = this.getCellCoordinatesByIndex(index);
-                    if (void 0 === currentTimeRowIndex) {
-                        return []
-                    }
-                    let cellIndices;
-                    if (0 === currentTimeRowIndex) {
-                        cellIndices = [currentTimeRowIndex]
-                    } else {
-                        cellIndices = currentTimeRowIndex % 2 === 0 ? [currentTimeRowIndex - 1, currentTimeRowIndex] : [currentTimeRowIndex, currentTimeRowIndex + 1]
-                    }
-                    const verticalGroupCount = this.isVerticalGroupedWorkSpace() ? this.getGroupCount() : 1;
-                    return [...new Array(verticalGroupCount)].reduce((currentIndices, _, groupIndex) => [...currentIndices, ...cellIndices.map(cellIndex => rowCountPerGroup * groupIndex + cellIndex)], [])
-                }
-                renderDateTimeIndication() {
-                    if (!this.isIndicationAvailable()) {
-                        return
-                    }
-                    if (this.option("shadeUntilCurrentTime")) {
-                        this.shader.render(this.isHorizontalGroupedWorkSpace(), this.getGroupCount() || 1, this.getCellCount())
-                    }
-                    if (!this.isIndicationOnView() || !this.isIndicatorVisible()) {
-                        return
-                    }
-                    const groupCount = this.getGroupCount() || 1;
-                    const $container = this.$dateTableScrollable.$content();
-                    const height = this.getIndicationHeight();
-                    const rtlOffset = this.getRtlOffset(this.getCellWidth());
-                    this.renderIndicator(height, rtlOffset, $container, groupCount)
-                }
-            }(0, _component_registrator.default)("dxSchedulerWorkSpace", SchedulerWorkSpaceIndicator);
-            exports.default = SchedulerWorkSpaceIndicator
-        },
-        3416(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
-            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
-            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
-            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
-            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
-            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _m_utils = __webpack_require__( /*! ../m_utils */ 5327);
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_work_space_indicator = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_indicator */ 6523));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const toMs = _date.default.dateToMilliseconds;
-            class SchedulerWorkSpaceMonth extends _m_work_space_indicator.default {
-                get type() {
-                    return _constants_view.VIEWS.MONTH
-                }
-                getElementClass() {
-                    return "dx-scheduler-work-space-month"
-                }
-                getFormat() {
-                    return _index2.formatWeekday
-                }
-                getIntervalBetween(currentDate) {
-                    const firstViewDate = this.getStartViewDate();
-                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
-                    return currentDate.getTime() - (firstViewDate.getTime() - 36e5 * this.option("startDayHour")) - timeZoneOffset
-                }
-                getDateGenerationOptions() {
-                    return Object.assign({}, super.getDateGenerationOptions(), {
-                        cellCountInDay: 1
-                    })
-                }
-                getCellWidth() {
-                    return this.cache.memo("cellWidth", () => {
-                        let averageWidth = 0;
-                        const cells = this.getCells().slice(0, 7);
-                        cells.each((index, element) => {
-                            averageWidth += (0, _window.hasWindow)() ? (0, _position.getBoundingRect)(element).width : 0
-                        });
-                        return 0 === cells.length ? void 0 : averageWidth / 7
-                    })
-                }
-                insertAllDayRowsIntoDateTable() {
-                    return false
-                }
-                getCellCoordinatesByIndex(index) {
-                    const rowIndex = Math.floor(index / this.getCellCount());
-                    const columnIndex = index - this.getCellCount() * rowIndex;
-                    return {
-                        rowIndex: rowIndex,
-                        columnIndex: columnIndex
-                    }
-                }
-                needCreateCrossScrolling() {
-                    return this.option("crossScrollingEnabled") || this.isVerticalGroupedWorkSpace()
-                }
-                getViewStartByOptions() {
-                    return _index2.monthUtils.getViewStartByOptions(this.option("startDate"), this.option("currentDate"), this.option("intervalCount"), _date.default.getFirstMonthDate(this.option("startDate")))
-                }
-                updateIndex(index) {
-                    return index
-                }
-                isIndicationAvailable() {
-                    return false
-                }
-                getIntervalDuration() {
-                    return toMs("day")
-                }
-                getTimePanelWidth() {
-                    return 0
-                }
-                supportAllDayRow() {
-                    return false
-                }
-                keepOriginalHours() {
-                    return true
-                }
-                getWorkSpaceLeftOffset() {
-                    return 0
-                }
-                needApplyCollectorOffset() {
-                    return true
-                }
-                getHeaderDate() {
-                    return this.getViewStartByOptions()
-                }
-                renderRAllDayPanel() {}
-                renderRTimeTable() {}
-                renderRDateTable() {
-                    _m_utils.utils.renovation.renderComponent(this, this.$dateTable, _index.DateTableMonthComponent, "renovatedDateTable", this.getRDateTableProps())
-                }
-                createWorkSpaceElements() {
-                    if (this.isVerticalGroupedWorkSpace()) {
-                        this.createWorkSpaceScrollableElements()
-                    } else {
-                        super.createWorkSpaceElements()
-                    }
-                }
-                updateAllDayVisibility() {
-                    return (0, _common.noop)()
-                }
-            }(0, _component_registrator.default)("dxSchedulerWorkSpaceMonth", SchedulerWorkSpaceMonth);
-            exports.default = SchedulerWorkSpaceMonth
         },
         19402(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -142295,11 +141657,11 @@
             });
             exports.default = void 0;
             var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _m_work_space_indicator = (e = __webpack_require__( /*! ./m_work_space_indicator */ 6523), e && e.__esModule ? e : {
+            var _work_space_indicator = (e = __webpack_require__( /*! ./work_space_indicator */ 3095), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            class SchedulerWorkspaceVertical extends _m_work_space_indicator.default {
+            class SchedulerWorkspaceVertical extends _work_space_indicator.default {
                 getFormat() {
                     return _index.formatWeekdayAndDay
                 }
@@ -142315,33 +141677,449 @@
             }
             exports.default = SchedulerWorkspaceVertical
         },
-        23276(__unused_webpack_module, exports, __webpack_require__) {
+        51690(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
             exports.default = void 0;
             var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
-            var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
-            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
-            var _m_work_space_vertical = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_vertical */ 19402));
+            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
+            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
+            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
+            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
+            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
+            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
+            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
+            var _m_global_format_config = __webpack_require__( /*! ../../core/m_global_format_config */ 95214);
+            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
+            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
+            var _m_table_creator = _interopRequireDefault(__webpack_require__( /*! ../m_table_creator */ 92201));
+            var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
+            var _current_time_shader_horizontal = _interopRequireDefault(__webpack_require__( /*! ../shaders/current_time_shader_horizontal */ 35577));
+            var _skipped_days = __webpack_require__( /*! ../utils/skipped_days */ 70620);
+            var _work_space_indicator = _interopRequireDefault(__webpack_require__( /*! ./work_space_indicator */ 3095));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
                     default: e
                 }
             }
-            class SchedulerWorkSpaceWeek extends _m_work_space_vertical.default {
+            const {
+                tableCreator: tableCreator
+            } = _m_table_creator.default;
+            const toMs = _date.default.dateToMilliseconds;
+            class SchedulerTimeline extends _work_space_indicator.default {
+                constructor() {
+                    super(...arguments);
+                    this.viewDirection = "horizontal"
+                }
+                get verticalGroupTableClass() {
+                    return "dx-scheduler-group-table"
+                }
+                get renovatedHeaderPanelComponent() {
+                    return _index.HeaderPanelTimelineComponent
+                }
+                getGroupTableWidth() {
+                    return this.$sidebarTable ? (0, _size.getOuterWidth)(this.$sidebarTable) : 0
+                }
+                getTotalRowCount(groupCount, includeAllDayPanelRows) {
+                    if (this.isHorizontalGroupedWorkSpace()) {
+                        return this.getRowCount()
+                    }
+                    const totalGroupCount = groupCount || 1;
+                    return this.getRowCount() * totalGroupCount
+                }
+                getFormat() {
+                    return (0, _m_global_format_config.getGlobalFormatByDataType)("time") || "shorttime"
+                }
+                getWorkSpaceHeight() {
+                    if (this.option("crossScrollingEnabled") && (0, _window.hasWindow)()) {
+                        return (0, _position.getBoundingRect)(this.$dateTable.get(0)).height
+                    }
+                    return (0, _position.getBoundingRect)(this.$element().get(0)).height
+                }
+                dateTableScrollableConfig() {
+                    const config = super.dateTableScrollableConfig();
+                    const timelineConfig = {
+                        direction: "horizontal"
+                    };
+                    return this.option("crossScrollingEnabled") ? config : (0, _extend.extend)(config, timelineConfig)
+                }
+                needCreateCrossScrolling() {
+                    return true
+                }
+                headerScrollableConfig() {
+                    const config = super.headerScrollableConfig();
+                    return (0, _extend.extend)(config, {
+                        scrollByContent: true
+                    })
+                }
+                supportAllDayRow() {
+                    return false
+                }
+                getGroupHeaderContainer() {
+                    if (this.isHorizontalGroupedWorkSpace()) {
+                        return this.$thead
+                    }
+                    return this.$sidebarTable
+                }
+                insertAllDayRowsIntoDateTable() {
+                    return false
+                }
+                needRenderWeekHeader() {
+                    return false
+                }
+                incrementDate(date) {
+                    const skippedDays = this.option("skippedDays") ?? [];
+                    const nextDate = new Date(date);
+                    nextDate.setDate(nextDate.getDate() + 1);
+                    const nextVisibleDate = (0, _skipped_days.getFirstVisibleDate)(nextDate, skippedDays, currentDate => {
+                        const result = new Date(currentDate);
+                        result.setDate(result.getDate() + 1);
+                        return result
+                    });
+                    date.setTime(nextVisibleDate.getTime())
+                }
+                getIndicationCellCount() {
+                    const timeDiff = this.getTimeDiff();
+                    return this.calculateDurationInCells(timeDiff)
+                }
+                getTimeDiff() {
+                    let today = this.getToday();
+                    const date = this.getIndicationFirstViewDate();
+                    const startViewDate = this.getStartViewDate();
+                    const dayLightOffset = _m_utils_time_zone.default.getDaylightOffsetInMs(startViewDate, today);
+                    if (dayLightOffset) {
+                        today = new Date(today.getTime() + dayLightOffset)
+                    }
+                    return today.getTime() - date.getTime()
+                }
+                calculateDurationInCells(timeDiff) {
+                    const today = this.getToday();
+                    const differenceInDays = Math.floor(timeDiff / toMs("day"));
+                    const skippedDaysCount = this.getSkippedDaysCount(this.getIndicationFirstViewDate(), differenceInDays);
+                    let duration = (timeDiff - differenceInDays * toMs("day") - this.option("startDayHour") * toMs("hour")) / this.getCellDuration();
+                    if (today.getHours() > this.option("endDayHour")) {
+                        duration = this.getCellCountInDay()
+                    }
+                    if (duration < 0) {
+                        duration = 0
+                    }
+                    return (differenceInDays - skippedDaysCount) * this.getCellCountInDay() + duration
+                }
+                getIndicationWidth() {
+                    if (this.isGroupedByDate()) {
+                        const cellCount = this.getIndicationCellCount();
+                        const integerPart = Math.floor(cellCount);
+                        const fractionPart = cellCount - integerPart;
+                        return this.getCellWidth() * (integerPart * this.getGroupCount() + fractionPart)
+                    }
+                    return this.getIndicationCellCount() * this.getCellWidth()
+                }
+                isVerticalShader() {
+                    return false
+                }
+                isCurrentTimeHeaderCell() {
+                    return false
+                }
+                setTableSizes() {
+                    super.setTableSizes();
+                    const minHeight = this.getWorkSpaceMinHeight();
+                    (0, _size.setHeight)(this.$sidebarTable, minHeight);
+                    (0, _size.setHeight)(this.$dateTable, minHeight);
+                    this.virtualScrollingDispatcher.updateDimensions()
+                }
+                getWorkSpaceMinHeight() {
+                    let minHeight = this.getWorkSpaceHeight();
+                    const workspaceContainerHeight = (0, _size.getOuterHeight)(this.$flexContainer, true);
+                    if (minHeight < workspaceContainerHeight) {
+                        minHeight = workspaceContainerHeight
+                    }
+                    return minHeight
+                }
+                getCellCoordinatesByIndex(index) {
+                    return {
+                        columnIndex: index % this.getCellCount(),
+                        rowIndex: 0
+                    }
+                }
+                getCellElementByPosition(cellCoordinates, groupIndex) {
+                    const indexes = this.groupedStrategy.prepareCellIndexes(cellCoordinates, groupIndex);
+                    return this.$dateTable.find("tr").eq(indexes.rowIndex).find("td").eq(indexes.columnIndex)
+                }
+                getWorkSpaceWidth() {
+                    return (0, _size.getOuterWidth)(this.$dateTable, true)
+                }
+                getIndicationFirstViewDate() {
+                    return _date.default.trimTime(new Date(this.getStartViewDate()))
+                }
+                getIntervalBetween(currentDate, allDay) {
+                    const startDayHour = this.option("startDayHour");
+                    const endDayHour = this.option("endDayHour");
+                    const firstViewDate = this.getStartViewDate();
+                    const firstViewDateTime = firstViewDate.getTime();
+                    const hiddenInterval = (24 - endDayHour + startDayHour) * toMs("hour");
+                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
+                    const apptStart = currentDate.getTime();
+                    const fullInterval = apptStart - firstViewDateTime - timeZoneOffset;
+                    const fullDays = Math.floor(fullInterval / toMs("day"));
+                    const tailDuration = fullInterval - fullDays * toMs("day");
+                    let tailDelta = 0;
+                    const skippedDaysCount = this.getSkippedDaysCount(firstViewDate, fullDays);
+                    const cellCount = this.getCellCountInDay() * (fullDays - skippedDaysCount);
+                    const gapBeforeAppt = apptStart - _date.default.trimTime(new Date(currentDate)).getTime();
+                    let result = cellCount * this.option("hoursInterval") * toMs("hour");
+                    if (!allDay) {
+                        const hour = currentDate.getHours();
+                        switch (true) {
+                            case hour < startDayHour:
+                                tailDelta = tailDuration - hiddenInterval + gapBeforeAppt;
+                                break;
+                            case hour >= startDayHour && hour < endDayHour:
+                                tailDelta = tailDuration;
+                                break;
+                            case hour >= endDayHour:
+                                tailDelta = tailDuration - (gapBeforeAppt - endDayHour * toMs("hour"));
+                                break;
+                            case !fullDays:
+                                result = fullInterval
+                        }
+                        result += tailDelta
+                    }
+                    return result
+                }
+                getAllDayContainer() {
+                    return null
+                }
+                getTimePanelWidth() {
+                    return 0
+                }
+                getIntervalDuration(allDay) {
+                    return this.getCellDuration()
+                }
+                getCellMinWidth() {
+                    return 0
+                }
+                getWorkSpaceLeftOffset() {
+                    return 0
+                }
+                renderRAllDayPanel() {}
+                renderRTimeTable() {}
+                generateRenderOptions(isProvideVirtualCellsWidth) {
+                    const options = super.generateRenderOptions(isProvideVirtualCellsWidth ?? true);
+                    return Object.assign({}, options, {
+                        isGenerateWeekDaysHeaderData: this.needRenderWeekHeader(),
+                        getDateForHeaderText: _index2.timelineWeekUtils.getDateForHeaderText
+                    })
+                }
+                _init() {
+                    super._init();
+                    this.$element().addClass("dx-scheduler-timeline");
+                    this.$sidebarTable = (0, _renderer.default)("<div>").addClass("dx-scheduler-group-table")
+                }
+                getDefaultGroupStrategy() {
+                    return "vertical"
+                }
+                toggleGroupingDirectionClass() {
+                    this.$element().toggleClass("dx-scheduler-work-space-horizontal-grouped", this.isHorizontalGroupedWorkSpace())
+                }
+                _getDefaultOptions() {
+                    return (0, _extend.extend)(super._getDefaultOptions(), {
+                        groupOrientation: "vertical"
+                    })
+                }
+                createWorkSpaceElements() {
+                    this.createWorkSpaceScrollableElements()
+                }
+                updateAllDayVisibility() {
+                    return (0, _common.noop)()
+                }
+                getDateHeaderTemplate() {
+                    return this.option("timeCellTemplate")
+                }
+                renderView() {
+                    this.renderWorkSpace();
+                    this.virtualScrollingDispatcher.updateDimensions();
+                    this.shader = new _current_time_shader_horizontal.default(this);
+                    this.$sidebarTable.appendTo(this.$sidebarScrollable.$content());
+                    if (this.isVerticalGroupedWorkSpace()) {
+                        this.renderRGroupPanel()
+                    }
+                    this.updateHeaderEmptyCellWidth()
+                }
+                setHorizontalGroupHeaderCellsHeight() {
+                    return (0, _common.noop)()
+                }
+                getTimePanelCells() {
+                    return this.$element().find(".dx-scheduler-header-panel-cell:not(.dx-scheduler-header-panel-week-cell)")
+                }
+                getCurrentTimePanelCellIndices() {
+                    const columnCountPerGroup = this.getCellCount();
+                    const today = this.getToday();
+                    const index = this.getCellIndexByDate(today);
+                    const {
+                        columnIndex: currentTimeColumnIndex
+                    } = this.getCellCoordinatesByIndex(index);
+                    if (void 0 === currentTimeColumnIndex) {
+                        return []
+                    }
+                    const horizontalGroupCount = this.isHorizontalGroupedWorkSpace() && !this.isGroupedByDate() ? this.getGroupCount() : 1;
+                    return [...new Array(horizontalGroupCount)].map((_, groupIndex) => columnCountPerGroup * groupIndex + currentTimeColumnIndex)
+                }
+                renderIndicator(height, rtlOffset, $container, groupCount) {
+                    let $indicator;
+                    const width = this.getIndicationWidth();
+                    if ("vertical" === this.option("groupOrientation")) {
+                        $indicator = this.createIndicator($container);
+                        (0, _size.setHeight)($indicator, (0, _position.getBoundingRect)($container.get(0)).height);
+                        $indicator.css("left", rtlOffset ? rtlOffset - width : width)
+                    } else {
+                        for (let i = 0; i < groupCount; i += 1) {
+                            const offset = this.isGroupedByDate() ? i * this.getCellWidth() : this.getCellCount() * this.getCellWidth() * i;
+                            $indicator = this.createIndicator($container);
+                            (0, _size.setHeight)($indicator, (0, _position.getBoundingRect)($container.get(0)).height);
+                            $indicator.css("left", rtlOffset ? rtlOffset - width - offset : width + offset)
+                        }
+                    }
+                }
+                makeGroupRows(groups, groupByDate) {
+                    const tableCreatorStrategy = "vertical" === this.option("groupOrientation") ? tableCreator.VERTICAL : tableCreator.HORIZONTAL;
+                    return tableCreator.makeGroupedTable(tableCreatorStrategy, groups, {
+                        groupRowClass: _classes.GROUP_ROW_CLASS,
+                        groupHeaderRowClass: _classes.GROUP_ROW_CLASS,
+                        groupHeaderClass: this.getGroupHeaderClass.bind(this),
+                        groupHeaderContentClass: _classes.GROUP_HEADER_CONTENT_CLASS
+                    }, this.getCellCount() || 1, this.option("resourceCellTemplate"), this.getTotalRowCount(this.getGroupCount()), groupByDate)
+                }
+            }(0, _component_registrator.default)("dxSchedulerTimeline", SchedulerTimeline);
+            exports.default = SchedulerTimeline
+        },
+        20647(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _timeline = _interopRequireDefault(__webpack_require__( /*! ./timeline */ 51690));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            class SchedulerTimelineDay extends _timeline.default {
                 get type() {
-                    return this.option("type") ?? _constants_view.VIEWS.WEEK
+                    return _constants_view.VIEWS.TIMELINE_DAY
                 }
                 getElementClass() {
-                    return this.type === _constants_view.VIEWS.WORK_WEEK ? "dx-scheduler-work-space-work-week" : "dx-scheduler-work-space-week"
+                    return "dx-scheduler-timeline-day"
                 }
-                calculateViewStartDate() {
-                    return _index.weekUtils.calculateViewStartDate(this.option("startDate"), this.firstDayOfWeek())
+                needRenderWeekHeader() {
+                    return this.isWorkSpaceWithCount()
                 }
-            }(0, _component_registrator.default)("dxSchedulerWorkSpaceWeek", SchedulerWorkSpaceWeek);
-            exports.default = SchedulerWorkSpaceWeek
+            }(0, _component_registrator.default)("dxSchedulerTimelineDay", SchedulerTimelineDay);
+            exports.default = SchedulerTimelineDay
+        },
+        14891(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
+            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
+            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _timeline = _interopRequireDefault(__webpack_require__( /*! ./timeline */ 51690));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            class SchedulerTimelineMonth extends _timeline.default {
+                constructor() {
+                    super(...arguments);
+                    this.viewDirection = "horizontal"
+                }
+                get type() {
+                    return _constants_view.VIEWS.TIMELINE_MONTH
+                }
+                get renovatedHeaderPanelComponent() {
+                    return _index.HeaderPanelComponent
+                }
+                renderView() {
+                    super.renderView();
+                    this.updateScrollable()
+                }
+                getElementClass() {
+                    return "dx-scheduler-timeline-month"
+                }
+                getDateHeaderTemplate() {
+                    return this.option("dateCellTemplate")
+                }
+                calculateDurationInCells(timeDiff) {
+                    return timeDiff / this.getCellDuration()
+                }
+                isIndicatorVisible() {
+                    return true
+                }
+                getFormat() {
+                    return _index2.formatWeekdayAndDay
+                }
+                getIntervalBetween(currentDate) {
+                    const firstViewDate = this.getStartViewDate();
+                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
+                    const startDayHour = this.option("startDayHour");
+                    return currentDate.getTime() - (firstViewDate.getTime() - 36e5 * startDayHour) - timeZoneOffset
+                }
+                getViewStartByOptions() {
+                    const currentDate = this.option("currentDate") ?? new Date;
+                    const startDate = this.option("startDate") ?? currentDate;
+                    const firstMonthDate = _date.default.getFirstMonthDate(startDate) ?? startDate;
+                    return _index2.monthUtils.getViewStartByOptions(startDate, currentDate, this.option("intervalCount"), firstMonthDate)
+                }
+                generateRenderOptions() {
+                    const options = super.generateRenderOptions(true);
+                    return Object.assign({}, options, {
+                        getDateForHeaderText: (_, date) => date
+                    })
+                }
+                keepOriginalHours() {
+                    return true
+                }
+            }(0, _component_registrator.default)("dxSchedulerTimelineMonth", SchedulerTimelineMonth);
+            exports.default = SchedulerTimelineMonth
+        },
+        63913(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _timeline = _interopRequireDefault(__webpack_require__( /*! ./timeline */ 51690));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            class SchedulerTimelineWeek extends _timeline.default {
+                get type() {
+                    return this.option("type") ?? _constants_view.VIEWS.TIMELINE_WEEK
+                }
+                getElementClass() {
+                    return this.type === _constants_view.VIEWS.TIMELINE_WORK_WEEK ? "dx-scheduler-timeline-work-week" : "dx-scheduler-timeline-week"
+                }
+                needRenderWeekHeader() {
+                    return true
+                }
+            }
+            exports.default = SchedulerTimelineWeek;
+            (0, _component_registrator.default)("dxSchedulerTimelineWeek", SchedulerTimelineWeek)
         },
         82274(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -144338,6 +144116,421 @@
                 generator.skippedDays = defaultViewOptions ? defaultViewOptions.skippedDays : [];
                 return generator
             }
+        },
+        58084(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _m_work_space_vertical = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_vertical */ 19402));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            class SchedulerWorkSpaceDay extends _m_work_space_vertical.default {
+                get type() {
+                    return _constants_view.VIEWS.DAY
+                }
+                getElementClass() {
+                    return "dx-scheduler-work-space-day"
+                }
+                renderRHeaderPanel() {
+                    if (1 === this.option("intervalCount")) {
+                        super.renderRHeaderPanel(false)
+                    } else {
+                        super.renderRHeaderPanel(true)
+                    }
+                }
+            }(0, _component_registrator.default)("dxSchedulerWorkSpaceDay", SchedulerWorkSpaceDay);
+            exports.default = SchedulerWorkSpaceDay
+        },
+        3095(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
+            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
+            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
+            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
+            var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
+            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
+            var _date2 = __webpack_require__( /*! ../../core/utils/date */ 55594);
+            var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
+            var _classes = __webpack_require__( /*! ../classes */ 95685);
+            var _m_utils_time_zone = _interopRequireDefault(__webpack_require__( /*! ../m_utils_time_zone */ 18648));
+            var _m_work_space = _interopRequireDefault(__webpack_require__( /*! ./m_work_space */ 45277));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            const toMs = _date.default.dateToMilliseconds;
+            class SchedulerWorkSpaceIndicator extends _m_work_space.default {
+                getToday() {
+                    const viewOffset = this.option("viewOffset");
+                    const today = (0, _index.getToday)(this.option("indicatorTime"), this.timeZoneCalculator);
+                    return _date2.dateUtilsTs.addOffsets(today, -viewOffset)
+                }
+                isIndicationOnView() {
+                    if (this.option("showCurrentTimeIndicator")) {
+                        const today = this.getToday();
+                        const endViewDate = _date.default.trimTime(this.getEndViewDate());
+                        return _date.default.dateInRange(today, this.getStartViewDate(), new Date(endViewDate.getTime() + toMs("day")))
+                    }
+                    return false
+                }
+                isIndicationAvailable() {
+                    if (!(0, _window.hasWindow)()) {
+                        return false
+                    }
+                    const today = this.getToday();
+                    return today >= _date.default.trimTime(new Date(this.getStartViewDate()))
+                }
+                isIndicatorVisible() {
+                    const today = this.getToday();
+                    const endViewDate = new Date(this.getEndViewDate().getTime() + toMs("minute") - 1);
+                    const firstViewDate = new Date(this.getStartViewDate());
+                    firstViewDate.setFullYear(today.getFullYear(), today.getMonth(), today.getDate());
+                    endViewDate.setFullYear(today.getFullYear(), today.getMonth(), today.getDate());
+                    return _date.default.dateInRange(today, firstViewDate, endViewDate)
+                }
+                renderIndicator(height, rtlOffset, $container, groupCount) {
+                    const groupedByDate = this.isGroupedByDate();
+                    const repeatCount = groupedByDate ? 1 : groupCount;
+                    for (let i = 0; i < repeatCount; i += 1) {
+                        const $indicator = this.createIndicator($container);
+                        (0, _size.setWidth)($indicator, groupedByDate ? this.getCellWidth() * groupCount : this.getCellWidth());
+                        this.groupedStrategy.shiftIndicator($indicator, height, rtlOffset, i)
+                    }
+                }
+                createIndicator($container) {
+                    const $indicator = (0, _renderer.default)("<div>").addClass("dx-scheduler-date-time-indicator");
+                    $container.append($indicator);
+                    return $indicator
+                }
+                getRtlOffset(width) {
+                    return this.option("rtlEnabled") ? (0, _position.getBoundingRect)(this.$dateTableScrollable.$content().get(0)).width - this.getTimePanelWidth() - width : 0
+                }
+                setIndicationUpdateInterval() {
+                    if (!this.option("showCurrentTimeIndicator") || 0 === this.option("indicatorUpdateInterval")) {
+                        return
+                    }
+                    this.clearIndicatorUpdateInterval();
+                    this.indicatorInterval = setInterval(() => {
+                        this.renderCurrentDateTimeIndication()
+                    }, this.option("indicatorUpdateInterval"))
+                }
+                clearIndicatorUpdateInterval() {
+                    if (this.indicatorInterval) {
+                        clearInterval(this.indicatorInterval);
+                        delete this.indicatorInterval
+                    }
+                }
+                isVerticalShader() {
+                    return true
+                }
+                getIndicationWidth() {
+                    const cellCount = this.getCellCount();
+                    const cellSpan = Math.min(this.getIndicatorDaysSpan(), cellCount);
+                    const width = cellSpan * this.getCellWidth();
+                    const maxWidth = this.getCellWidth() * cellCount;
+                    return Math.min(width, maxWidth)
+                }
+                getIndicatorOffset() {
+                    const cellSpan = this.getIndicatorDaysSpan() - 1;
+                    const offset = cellSpan * this.getCellWidth();
+                    return offset
+                }
+                getIndicatorDaysSpan() {
+                    const today = this.getToday();
+                    const viewStartTime = this.getStartViewDate().getTime();
+                    let timeDiff = today.getTime() - viewStartTime;
+                    if ((this.option("skippedDays") ?? []).length > 0) {
+                        const skippedDaysDuration = this.getSkippedDaysCount(this.getStartViewDate(), Math.round(timeDiff / toMs("day"))) * toMs("day");
+                        timeDiff -= skippedDaysDuration
+                    }
+                    return Math.ceil((timeDiff + 1) / toMs("day"))
+                }
+                getIndicationHeight() {
+                    const today = _m_utils_time_zone.default.getDateWithoutTimezoneChange(this.getToday());
+                    const cellHeight = this.getCellHeight();
+                    const date = new Date(this.getStartViewDate());
+                    if (this.isIndicationOnView()) {
+                        date.setFullYear(today.getFullYear(), today.getMonth(), today.getDate())
+                    }
+                    const duration = today.getTime() - date.getTime();
+                    const cellCount = duration / this.getCellDuration();
+                    return cellCount * cellHeight
+                }
+                _dispose() {
+                    this.clearIndicatorUpdateInterval();
+                    super._dispose()
+                }
+                renderCurrentDateTimeIndication() {
+                    this.renderCurrentDateTimeLineAndShader();
+                    this.renderWorkSpace({
+                        generateNewData: true,
+                        renderComponents: {
+                            header: true,
+                            timePanel: true
+                        }
+                    })
+                }
+                renderCurrentDateTimeLineAndShader() {
+                    var _this$shader;
+                    this.cleanDateTimeIndicator();
+                    null === (_this$shader = this.shader) || void 0 === _this$shader || _this$shader.clean();
+                    this.renderDateTimeIndication()
+                }
+                isCurrentTimeHeaderCell(headerIndex) {
+                    if (this.isIndicationOnView()) {
+                        const {
+                            completeDateHeaderMap: completeDateHeaderMap
+                        } = this.viewDataProvider;
+                        const date = completeDateHeaderMap[completeDateHeaderMap.length - 1][headerIndex].startDate;
+                        return _date.default.sameDate(date, this.getToday())
+                    }
+                    return false
+                }
+                getHeaderPanelCellClass(i) {
+                    const cellClass = super.getHeaderPanelCellClass(i);
+                    if (this.isCurrentTimeHeaderCell(i)) {
+                        return `${cellClass} ${_classes.HEADER_CURRENT_TIME_CELL_CLASS}`
+                    }
+                    return cellClass
+                }
+                cleanView() {
+                    super.cleanView();
+                    this.cleanDateTimeIndicator()
+                }
+                _dimensionChanged() {
+                    super._dimensionChanged();
+                    this.renderCurrentDateTimeLineAndShader()
+                }
+                cleanDateTimeIndicator() {
+                    this.$element().find(".dx-scheduler-date-time-indicator").remove()
+                }
+                cleanWorkSpace() {
+                    super.cleanWorkSpace();
+                    this.renderDateTimeIndication();
+                    this.setIndicationUpdateInterval()
+                }
+                _optionChanged(args) {
+                    switch (args.name) {
+                        case "showCurrentTimeIndicator":
+                        case "indicatorTime":
+                            this.cleanWorkSpace();
+                            break;
+                        case "indicatorUpdateInterval":
+                            this.setIndicationUpdateInterval();
+                            break;
+                        case "showAllDayPanel":
+                        case "allDayExpanded":
+                        case "crossScrollingEnabled":
+                            super._optionChanged(args);
+                            this.renderCurrentDateTimeIndication();
+                            break;
+                        case "shadeUntilCurrentTime":
+                            this.renderCurrentDateTimeIndication();
+                            break;
+                        default:
+                            super._optionChanged(args)
+                    }
+                }
+                _getDefaultOptions() {
+                    return (0, _extend.extend)(super._getDefaultOptions(), {
+                        showCurrentTimeIndicator: true,
+                        indicatorTime: new Date,
+                        indicatorUpdateInterval: 5 * toMs("minute"),
+                        shadeUntilCurrentTime: true
+                    })
+                }
+                getCurrentTimePanelCellIndices() {
+                    const rowCountPerGroup = this.getTimePanelRowCount();
+                    const today = this.getToday();
+                    const index = this.getCellIndexByDate(today);
+                    const {
+                        rowIndex: currentTimeRowIndex
+                    } = this.getCellCoordinatesByIndex(index);
+                    if (void 0 === currentTimeRowIndex) {
+                        return []
+                    }
+                    let cellIndices = [currentTimeRowIndex];
+                    if (0 !== currentTimeRowIndex) {
+                        cellIndices = currentTimeRowIndex % 2 === 0 ? [currentTimeRowIndex - 1, currentTimeRowIndex] : [currentTimeRowIndex, currentTimeRowIndex + 1]
+                    }
+                    const verticalGroupCount = this.isVerticalGroupedWorkSpace() ? this.getGroupCount() : 1;
+                    return [...new Array(verticalGroupCount)].reduce((currentIndices, _, groupIndex) => [...currentIndices, ...cellIndices.map(cellIndex => rowCountPerGroup * groupIndex + cellIndex)], [])
+                }
+                renderDateTimeIndication() {
+                    if (!this.isIndicationAvailable()) {
+                        return
+                    }
+                    if (this.option("shadeUntilCurrentTime")) {
+                        this.shader.render(this.isHorizontalGroupedWorkSpace(), this.getGroupCount() || 1, this.getCellCount())
+                    }
+                    if (!this.isIndicationOnView() || !this.isIndicatorVisible()) {
+                        return
+                    }
+                    const groupCount = this.getGroupCount() || 1;
+                    const $container = this.$dateTableScrollable.$content();
+                    const height = this.getIndicationHeight();
+                    const rtlOffset = this.getRtlOffset(this.getCellWidth());
+                    this.renderIndicator(height, rtlOffset, $container, groupCount)
+                }
+            }(0, _component_registrator.default)("dxSchedulerWorkSpace", SchedulerWorkSpaceIndicator);
+            exports.default = SchedulerWorkSpaceIndicator
+        },
+        88036(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _common = __webpack_require__( /*! ../../../core/utils/common */ 17781);
+            var _date = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/date */ 41380));
+            var _position = __webpack_require__( /*! ../../../core/utils/position */ 41639);
+            var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
+            var _index = __webpack_require__( /*! ../../scheduler/r1/components/index */ 19747);
+            var _index2 = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
+            var _m_utils = __webpack_require__( /*! ../m_utils */ 5327);
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _work_space_indicator = _interopRequireDefault(__webpack_require__( /*! ./work_space_indicator */ 3095));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            const toMs = _date.default.dateToMilliseconds;
+            class SchedulerWorkSpaceMonth extends _work_space_indicator.default {
+                get type() {
+                    return _constants_view.VIEWS.MONTH
+                }
+                getElementClass() {
+                    return "dx-scheduler-work-space-month"
+                }
+                getFormat() {
+                    return _index2.formatWeekday
+                }
+                getIntervalBetween(currentDate) {
+                    const firstViewDate = this.getStartViewDate();
+                    const timeZoneOffset = _date.default.getTimezonesDifference(firstViewDate, currentDate);
+                    const startDayHour = this.option("startDayHour");
+                    return currentDate.getTime() - (firstViewDate.getTime() - 36e5 * startDayHour) - timeZoneOffset
+                }
+                getDateGenerationOptions() {
+                    return Object.assign({}, super.getDateGenerationOptions(), {
+                        cellCountInDay: 1
+                    })
+                }
+                getCellWidth() {
+                    const cellWidth = this.cache.memo("cellWidth", () => {
+                        let averageWidth = 0;
+                        const cells = this.getCells().slice(0, 7);
+                        cells.each((index, element) => {
+                            averageWidth += (0, _window.hasWindow)() ? (0, _position.getBoundingRect)(element).width : 0
+                        });
+                        return 0 === cells.length ? void 0 : averageWidth / 7
+                    });
+                    return cellWidth
+                }
+                insertAllDayRowsIntoDateTable() {
+                    return false
+                }
+                getCellCoordinatesByIndex(index) {
+                    const rowIndex = Math.floor(index / this.getCellCount());
+                    const columnIndex = index - this.getCellCount() * rowIndex;
+                    return {
+                        rowIndex: rowIndex,
+                        columnIndex: columnIndex
+                    }
+                }
+                needCreateCrossScrolling() {
+                    return this.option("crossScrollingEnabled") || this.isVerticalGroupedWorkSpace()
+                }
+                getViewStartByOptions() {
+                    return _index2.monthUtils.getViewStartByOptions(this.option("startDate"), this.option("currentDate"), this.option("intervalCount"), _date.default.getFirstMonthDate(this.option("startDate")))
+                }
+                updateIndex(index) {
+                    return index
+                }
+                isIndicationAvailable() {
+                    return false
+                }
+                getIntervalDuration() {
+                    return toMs("day")
+                }
+                getTimePanelWidth() {
+                    return 0
+                }
+                supportAllDayRow() {
+                    return false
+                }
+                keepOriginalHours() {
+                    return true
+                }
+                getWorkSpaceLeftOffset() {
+                    return 0
+                }
+                needApplyCollectorOffset() {
+                    return true
+                }
+                getHeaderDate() {
+                    return this.getViewStartByOptions()
+                }
+                renderRAllDayPanel() {}
+                renderRTimeTable() {}
+                renderRDateTable() {
+                    _m_utils.utils.renovation.renderComponent(this, this.$dateTable, _index.DateTableMonthComponent, "renovatedDateTable", this.getRDateTableProps())
+                }
+                createWorkSpaceElements() {
+                    if (this.isVerticalGroupedWorkSpace()) {
+                        this.createWorkSpaceScrollableElements()
+                    } else {
+                        super.createWorkSpaceElements()
+                    }
+                }
+                updateAllDayVisibility() {
+                    return (0, _common.noop)()
+                }
+            }(0, _component_registrator.default)("dxSchedulerWorkSpaceMonth", SchedulerWorkSpaceMonth);
+            exports.default = SchedulerWorkSpaceMonth
+        },
+        85688(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
+            var _index = __webpack_require__( /*! ../../scheduler/r1/utils/index */ 34396);
+            var _constants_view = __webpack_require__( /*! ../utils/options/constants_view */ 43582);
+            var _m_work_space_vertical = _interopRequireDefault(__webpack_require__( /*! ./m_work_space_vertical */ 19402));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            class SchedulerWorkSpaceWeek extends _m_work_space_vertical.default {
+                get type() {
+                    return this.option("type") ?? _constants_view.VIEWS.WEEK
+                }
+                getElementClass() {
+                    return this.type === _constants_view.VIEWS.WORK_WEEK ? "dx-scheduler-work-space-work-week" : "dx-scheduler-work-space-week"
+                }
+                calculateViewStartDate() {
+                    return _index.weekUtils.calculateViewStartDate(this.option("startDate"), this.firstDayOfWeek())
+                }
+            }(0, _component_registrator.default)("dxSchedulerWorkSpaceWeek", SchedulerWorkSpaceWeek);
+            exports.default = SchedulerWorkSpaceWeek
         },
         41581(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -156202,7 +156395,7 @@
             var _component_registrator = _interopRequireDefault(__webpack_require__( /*! ../../../core/component_registrator */ 92848));
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _m_color = _interopRequireDefault(__webpack_require__( /*! ../../m_color */ 54699));
-            var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906));
+            var _drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/drop_down_editor */ 57574));
             var _color_view = _interopRequireDefault(__webpack_require__( /*! ./color_view */ 67012));
 
             function _interopRequireDefault(e) {
@@ -156217,7 +156410,7 @@
                 makeTransparentBackground: colorEditorPrototype._makeTransparentBackground.bind(colorEditorPrototype),
                 makeRgba: colorEditorPrototype._makeRgba.bind(colorEditorPrototype)
             };
-            class ColorBox extends _m_drop_down_editor.default {
+            class ColorBox extends _drop_down_editor.default {
                 _supportedKeys() {
                     const arrowHandler = e => {
                         e.stopPropagation();
@@ -158974,7 +159167,7 @@
             var _support = __webpack_require__( /*! ../../../core/utils/support */ 4785);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
-            var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906));
+            var _drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/drop_down_editor */ 57574));
             var _date_utils = _interopRequireDefault(__webpack_require__( /*! ./date_utils */ 45854));
             var _m_date_boxStrategy = _interopRequireDefault(__webpack_require__( /*! ./m_date_box.strategy.calendar */ 49403));
             var _m_date_boxStrategy2 = _interopRequireDefault(__webpack_require__( /*! ./m_date_box.strategy.calendar_with_time */ 34092));
@@ -159011,7 +159204,7 @@
                 CalendarWithTime: _m_date_boxStrategy2.default,
                 List: _m_date_boxStrategy4.default
             };
-            class DateBox extends _m_drop_down_editor.default {
+            class DateBox extends _drop_down_editor.default {
                 _supportedKeys() {
                     return Object.assign({}, super._supportedKeys(), this._strategy.supportedKeys())
                 }
@@ -162146,7 +162339,7 @@
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
             var _m_global_format_config = __webpack_require__( /*! ../../core/m_global_format_config */ 95214);
-            var _m_utils = __webpack_require__( /*! ../../ui/drop_down_editor/m_utils */ 6807);
+            var _utils = __webpack_require__( /*! ../../ui/drop_down_editor/utils */ 51939);
             var _listEdit = _interopRequireDefault(__webpack_require__( /*! ../../ui/list/list.edit.search */ 51802));
             var _date_utils = _interopRequireDefault(__webpack_require__( /*! ./date_utils */ 45854));
             var _m_date_box = _interopRequireDefault(__webpack_require__( /*! ./m_date_box.strategy */ 19127));
@@ -162393,7 +162586,7 @@
                     const {
                         dropDownOptions: dropDownOptions
                     } = this.dateBox.option();
-                    const dropDownOptionsHeight = (0, _m_utils.getSizeValue)(null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.height);
+                    const dropDownOptionsHeight = (0, _utils.getSizeValue)(null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.height);
                     if (void 0 === dropDownOptionsHeight || "auto" === dropDownOptionsHeight) {
                         this.dateBox._setPopupOption("height", "auto");
                         const popupHeight = (0, _size.getOuterHeight)(this.getWidget().$element());
@@ -162871,7 +163064,7 @@
             var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
             var _editor = _interopRequireDefault(__webpack_require__( /*! ../../../ui/editor/editor */ 78694));
             var _themes = __webpack_require__( /*! ../../../ui/themes */ 52071);
-            var _m_drop_down_button = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_button */ 96379));
+            var _drop_down_button = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/drop_down_button */ 5167));
             var _text_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_editor.clear */ 54239));
             var _index2 = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/texteditor_button_collection/index */ 14354));
             var _m_date_range = __webpack_require__( /*! ./m_date_range.utils */ 96375);
@@ -163065,7 +163258,7 @@
                         Ctor: _text_editor.default
                     }, {
                         name: "dropDown",
-                        Ctor: _m_drop_down_button.default
+                        Ctor: _drop_down_button.default
                     }]
                 }
                 _initMarkup() {
@@ -171496,7 +171689,7 @@
             }
             exports.default = ShrinkStrategy
         },
-        96379(__unused_webpack_module, exports, __webpack_require__) {
+        5167(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -171635,7 +171828,7 @@
             }
             exports.default = DropDownButton
         },
-        28906(__unused_webpack_module, exports, __webpack_require__) {
+        57574(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -171663,8 +171856,8 @@
             var _ui3 = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.widget */ 11118));
             var _m_selectors = __webpack_require__( /*! ../../core/utils/m_selectors */ 62238);
             var _text_box = _interopRequireDefault(__webpack_require__( /*! ../../ui/text_box/text_box */ 10908));
-            var _m_drop_down_button = _interopRequireDefault(__webpack_require__( /*! ./m_drop_down_button */ 96379));
-            var _m_utils = __webpack_require__( /*! ./m_utils */ 6807);
+            var _drop_down_button = _interopRequireDefault(__webpack_require__( /*! ./drop_down_button */ 5167));
+            var _utils = __webpack_require__( /*! ./utils */ 51939);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -171754,7 +171947,7 @@
                 _getDefaultButtons() {
                     return super._getDefaultButtons().concat([{
                         name: "dropDown",
-                        Ctor: _m_drop_down_button.default
+                        Ctor: _drop_down_button.default
                     }])
                 }
                 _getDefaultOptions() {
@@ -172317,7 +172510,7 @@
                             of: this.$element()
                         }),
                         showTitle: null === dropDownOptions || void 0 === dropDownOptions ? void 0 : dropDownOptions.showTitle,
-                        width: (0, _m_utils.getElementWidth)(this.$element()),
+                        width: (0, _utils.getElementWidth)(this.$element()),
                         height: "auto",
                         shading: false,
                         hideOnParentScroll: true,
@@ -172375,7 +172568,7 @@
                     var _this$_options$cache;
                     const width = null === (_this$_options$cache = this._options.cache("dropDownOptions")) || void 0 === _this$_options$cache ? void 0 : _this$_options$cache.width;
                     if (void 0 === width) {
-                        this._setPopupOption("width", (0, _m_utils.getElementWidth)(this.$element()))
+                        this._setPopupOption("width", (0, _utils.getElementWidth)(this.$element()))
                     }
                 }
                 _popupPositionedHandler(e) {
@@ -172666,7 +172859,7 @@
             }(0, _component_registrator.default)("dxDropDownEditor", DropDownEditor);
             exports.default = DropDownEditor
         },
-        20287(__unused_webpack_module, exports, __webpack_require__) {
+        30955(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -172689,7 +172882,7 @@
             var _ui = _interopRequireDefault(__webpack_require__( /*! ../../../ui/editor/ui.data_expression */ 7632));
             var _ui2 = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.errors */ 35185));
             var _grouped = __webpack_require__( /*! ../../data/data_converter/grouped */ 40375);
-            var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906));
+            var _drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/drop_down_editor/drop_down_editor */ 57574));
             var _listEdit = _interopRequireDefault(__webpack_require__( /*! ../../ui/list/list.edit.search */ 51802));
 
             function _interopRequireDefault(e) {
@@ -172700,7 +172893,7 @@
             const window = (0, _window.getWindow)();
             const SEARCH_MODES = ["startswith", "contains", "endwith", "notcontains"];
             const useCompositionEvents = "android" !== _devices.default.real().platform;
-            class DropDownList extends _m_drop_down_editor.default {
+            class DropDownList extends _drop_down_editor.default {
                 _supportedKeys() {
                     const parentSupportedKeys = super._supportedKeys();
                     return Object.assign({}, parentSupportedKeys, {
@@ -173554,7 +173747,7 @@
             (0, _component_registrator.default)("dxDropDownList", DropDownList);
             exports.default = DropDownList
         },
-        6807(__unused_webpack_module, exports, __webpack_require__) {
+        51939(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -184575,7 +184768,7 @@
                     return f
                 }(e, t)
             }(__webpack_require__( /*! ../../core/widget/widget */ 89275));
-            var _m_drop_down_editor = __webpack_require__( /*! ../../ui/drop_down_editor/m_drop_down_editor */ 28906);
+            var _drop_down_editor = __webpack_require__( /*! ../../ui/drop_down_editor/drop_down_editor */ 57574);
             var _editor = _interopRequireDefault(__webpack_require__( /*! ../../ui/editor/editor */ 24768));
             var _label = __webpack_require__( /*! ../../ui/form/components/label */ 38145);
             var _constants = __webpack_require__( /*! ../../ui/form/constants */ 96891);
@@ -185662,7 +185855,7 @@
                     return isChanged
                 }
                 _refresh() {
-                    const editorSelector = `.${_text_editor.TEXTEDITOR_CLASS}.${_widget.FOCUSED_STATE_CLASS}:not(.${_m_drop_down_editor.DROP_DOWN_EDITOR_CLASS}) .${_text_editor.TEXTEDITOR_INPUT_CLASS}`;
+                    const editorSelector = `.${_text_editor.TEXTEDITOR_CLASS}.${_widget.FOCUSED_STATE_CLASS}:not(.${_drop_down_editor.DROP_DOWN_EDITOR_CLASS}) .${_text_editor.TEXTEDITOR_INPUT_CLASS}`;
                     _events_engine.default.trigger(this.$element().find(editorSelector), "change");
                     if (this._isDimensionChangeRefresh) {
                         this._updateLayoutsOnDimensionChange();
@@ -204555,14 +204748,14 @@
             var _deferred = __webpack_require__( /*! ../../core/utils/deferred */ 87739);
             var _extend = __webpack_require__( /*! ../../core/utils/extend */ 52576);
             var _m_type = __webpack_require__( /*! ../core/utils/m_type */ 39918);
-            var _m_drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_list */ 20287));
+            var _drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/drop_down_list */ 30955));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
                     default: e
                 }
             }
-            class Autocomplete extends _m_drop_down_list.default {
+            class Autocomplete extends _drop_down_list.default {
                 _supportedKeys() {
                     let item = this._list ? this._list.option("focusedElement") : null;
                     const parent = super._supportedKeys();
@@ -204758,7 +204951,7 @@
             var _type = __webpack_require__( /*! ../../core/utils/type */ 11528);
             var _ui = _interopRequireDefault(__webpack_require__( /*! ../../ui/editor/ui.data_expression */ 7632));
             var _m_selectors = __webpack_require__( /*! ../core/utils/m_selectors */ 62238);
-            var _m_drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_editor */ 28906));
+            var _drop_down_editor = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/drop_down_editor */ 57574));
             var _utils = __webpack_require__( /*! ../ui/overlay/utils */ 37185);
 
             function _interopRequireDefault(e) {
@@ -204769,7 +204962,7 @@
             const {
                 getActiveElement: getActiveElement
             } = _dom_adapter.default;
-            class DropDownBox extends _m_drop_down_editor.default {
+            class DropDownBox extends _drop_down_editor.default {
                 _supportedKeys() {
                     return Object.assign({}, super._supportedKeys(), {
                         tab(e) {
@@ -205036,7 +205229,7 @@
             var _data_controller = _interopRequireDefault(__webpack_require__( /*! ../../data_controller */ 14531));
             var _button_group = _interopRequireDefault(__webpack_require__( /*! ../../ui/button_group */ 17809));
             var _widget = _interopRequireDefault(__webpack_require__( /*! ../core/widget/widget */ 89275));
-            var _m_utils = __webpack_require__( /*! ../ui/drop_down_editor/m_utils */ 6807);
+            var _utils = __webpack_require__( /*! ../ui/drop_down_editor/utils */ 51939);
             var _listEdit = _interopRequireDefault(__webpack_require__( /*! ../ui/list/list.edit.search */ 51802));
             var _m_popup = _interopRequireDefault(__webpack_require__( /*! ../ui/popup/m_popup */ 43864));
 
@@ -205348,7 +205541,7 @@
                                 to: 0
                             }
                         },
-                        width: (0, _m_utils.getElementWidth)(this.$element()),
+                        width: (0, _utils.getElementWidth)(this.$element()),
                         height: "auto",
                         shading: false,
                         position: {
@@ -205453,7 +205646,7 @@
                     var _this$_options$cache;
                     const cachedWidth = null === (_this$_options$cache = this._options.cache("dropDownOptions")) || void 0 === _this$_options$cache ? void 0 : _this$_options$cache.width;
                     if (void 0 === cachedWidth) {
-                        this._setPopupOption("width", (0, _m_utils.getElementWidth)(this.$element()))
+                        this._setPopupOption("width", (0, _utils.getElementWidth)(this.$element()))
                     }
                 }
                 _setPopupOption(optionName, value) {
@@ -205767,8 +205960,8 @@
             var _ui = _interopRequireDefault(__webpack_require__( /*! ../../ui/popover/ui.popover */ 98894));
             var _themes = __webpack_require__( /*! ../../ui/themes */ 52071);
             var _m_support = _interopRequireDefault(__webpack_require__( /*! ../core/utils/m_support */ 85991));
-            var _m_drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_list */ 20287));
-            var _m_utils = __webpack_require__( /*! ../ui/drop_down_editor/m_utils */ 6807);
+            var _drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/drop_down_list */ 30955));
+            var _utils2 = __webpack_require__( /*! ../ui/drop_down_editor/utils */ 51939);
             var _text_box = _interopRequireDefault(__webpack_require__( /*! ../ui/text_box/text_box */ 10908));
 
             function _interopRequireDefault(e) {
@@ -205777,7 +205970,7 @@
                 }
             }
             const window = (0, _window.getWindow)();
-            class Lookup extends _m_drop_down_list.default {
+            class Lookup extends _drop_down_list.default {
                 _supportedKeys() {
                     return Object.assign({}, super._supportedKeys(), {
                         space(e) {
@@ -205899,7 +206092,7 @@
                                 shading: false,
                                 showTitle: false,
                                 height: () => this._getPopupHeight(),
-                                width: () => (0, _m_utils.getElementWidth)(this.$element())
+                                width: () => (0, _utils2.getElementWidth)(this.$element())
                             }
                         }
                     }])
@@ -207206,7 +207399,7 @@
             var _extend = __webpack_require__( /*! ../../core/utils/extend */ 52576);
             var _iterator = __webpack_require__( /*! ../../core/utils/iterator */ 21274);
             var _type = __webpack_require__( /*! ../../core/utils/type */ 11528);
-            var _m_drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/m_drop_down_list */ 20287));
+            var _drop_down_list = _interopRequireDefault(__webpack_require__( /*! ../ui/drop_down_editor/drop_down_list */ 30955));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -207214,7 +207407,7 @@
                 }
             }
             const SELECTBOX_CLASS = exports.SELECTBOX_CLASS = "dx-selectbox";
-            class SelectBox extends _m_drop_down_list.default {
+            class SelectBox extends _drop_down_list.default {
                 _supportedKeys() {
                     const that = this;
                     const parent = super._supportedKeys();
@@ -217782,8 +217975,8 @@
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
-            var _swatch_container = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/swatch_container */ 40954));
             var _m_window = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/m_window */ 14470));
+            var _swatch_container = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/swatch_container */ 40954));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -218162,8 +218355,8 @@
             var _window = __webpack_require__( /*! ../../../core/utils/window */ 3104);
             var _themes = __webpack_require__( /*! ../../../ui/themes */ 52071);
             var _ui = _interopRequireDefault(__webpack_require__( /*! ../../../ui/widget/ui.errors */ 35185));
+            var _popover_position_controller = __webpack_require__( /*! ../../ui/popover/popover_position_controller */ 72379);
             var _m_popup = _interopRequireDefault(__webpack_require__( /*! ../../ui/popup/m_popup */ 43864));
-            var _popover_position_controller = __webpack_require__( /*! ./popover_position_controller */ 72379);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -218234,12 +218427,12 @@
                             animation: null
                         }
                     }, {
-                        device: () => (0, _themes.isMaterialBased)(),
+                        device: () => (0, _themes.isMaterialBased)((0, _themes.current)()),
                         options: {
                             useFlatToolbarButtons: true
                         }
                     }, {
-                        device: () => (0, _themes.isMaterial)(),
+                        device: () => (0, _themes.isMaterial)((0, _themes.current)()),
                         options: {
                             useDefaultToolbarButtons: true,
                             showCloseButton: false
@@ -218286,8 +218479,11 @@
                     _events_engine.default.off(_dom_adapter.default.getDocument(), eventName, this._documentEscapeKeyHandler)
                 }
                 _render() {
-                    super._render.apply(this, arguments);
-                    this._detachEvents(this.option("target"));
+                    super._render();
+                    const {
+                        target: target
+                    } = this.option();
+                    this._detachEvents(target);
                     this._attachEvents();
                     this._detachHoverableOverlay();
                     this._attachHoverableOverlay()
@@ -218424,7 +218620,8 @@
                     return (0, _type.isObject)(optionValue) ? optionValue.name : optionValue
                 }
                 _getEventName(optionName) {
-                    const optionValue = this.option(optionName);
+                    const options = this.option();
+                    const optionValue = options[optionName];
                     return this._getEventNameByOption(optionValue)
                 }
                 _getEventDelay(optionName) {
@@ -218446,18 +218643,21 @@
                     const {
                         target: target
                     } = this.option();
+                    if (!target) {
+                        return true
+                    }
                     return !(0, _renderer.default)(e.target).closest(target).length
                 }
-                _animate(animation) {
+                _animate(animation, completeCallback, startCallback) {
                     if (null !== animation && void 0 !== animation && animation.to && "object" === typeof animation.to) {
                         (0, _extend.extend)(animation.to, {
                             position: this._getContainerPosition()
                         })
                     }
-                    super._animate.apply(this, arguments)
+                    super._animate(animation, completeCallback, startCallback)
                 }
                 _stopAnimation() {
-                    super._stopAnimation.apply(this, arguments)
+                    super._stopAnimation()
                 }
                 _renderTopToolbar() {
                     var _this$$wrapper2;
@@ -218480,7 +218680,7 @@
                     this._togglePositionClass(`dx-position-${positionSide}`);
                     this._toggleFlippedClass(resultLocation.h.flip, resultLocation.v.flip);
                     const isArrowVisible = this._isHorizontalSide() || this._isVerticalSide();
-                    if (isArrowVisible) {
+                    if (isArrowVisible && positionSide && "center" !== positionSide) {
                         this._renderArrowPosition(positionSide)
                     }
                 }
@@ -218508,8 +218708,10 @@
                         (0, _size.setWidth)(this.$overlayContent(), newContainerWidth)
                     }
                     if (containerLocation.v.oversize > 0 && this._isVerticalSide() && !containerLocation.v.fit) {
-                        const newOverlayContentHeight = (0, _size.getHeight)(this.$overlayContent()) - containerLocation.v.oversize;
-                        const newPopupContentHeight = (0, _size.getHeight)(this.$content()) - containerLocation.v.oversize;
+                        const overlayContentHeight = (0, _size.getHeight)(this.$overlayContent());
+                        const contentHeight = (0, _size.getHeight)(this.$content());
+                        const newOverlayContentHeight = overlayContentHeight - containerLocation.v.oversize;
+                        const newPopupContentHeight = contentHeight - containerLocation.v.oversize;
                         (0, _size.setHeight)(this.$overlayContent(), newOverlayContentHeight);
                         (0, _size.setHeight)(this.$content(), newPopupContentHeight)
                     }
@@ -218566,7 +218768,7 @@
                     const targetSize = targetElement && !targetElement.preventDefault ? (0, _position2.getBoundingRect)(targetElement)[sizeProperty] : 0;
                     const min = Math.max(contentLocation, targetLocation);
                     const max = Math.min(contentLocation + contentSize, targetLocation + targetSize);
-                    let arrowLocation;
+                    let arrowLocation = 0;
                     const {
                         arrowPosition: arrowPosition
                     } = this.option();
@@ -218637,10 +218839,13 @@
                     this._clearEventTimeout("hide")
                 }
                 _clean() {
+                    const {
+                        target: target
+                    } = this.option();
                     this._detachEscapeKeyHandler();
-                    this._detachEvents(this.option("target"));
+                    this._detachEvents(target);
                     this._detachHoverableOverlay();
-                    super._clean.apply(this, arguments)
+                    super._clean()
                 }
                 _dispose() {
                     this._detachEscapeKeyHandler();
@@ -218694,11 +218899,15 @@
                             this._clearEventTimeout(value ? "show" : "hide");
                             super._optionChanged(args);
                             break;
-                        case "disabled":
-                            this._detachEvents(this.option("target"));
+                        case "disabled": {
+                            const {
+                                target: target
+                            } = this.option();
+                            this._detachEvents(target);
                             this._attachEvents();
                             super._optionChanged(args);
-                            break;
+                            break
+                        }
                         default:
                             super._optionChanged(args)
                     }
@@ -218725,7 +218934,7 @@
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
             var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
-            var _overlay_position_controller = __webpack_require__( /*! ../../ui/overlay/overlay_position_controller */ 46967);
+            var _popup_position_controller = __webpack_require__( /*! ../../ui/popup/popup_position_controller */ 31523);
             var _utils = __webpack_require__( /*! ../../ui/resizable/utils */ 25056);
             const WEIGHT_OF_SIDES = {
                 left: -1,
@@ -218760,9 +218969,9 @@
                 h: 10,
                 v: 10
             };
-            const isCommonPosition = position => (0, _type.isString)(position);
+            const isCommonPosition = position => (0, _type.isString)(position) && Object.prototype.hasOwnProperty.call(POPOVER_POSITION_ALIASES, position);
             exports.isCommonPosition = isCommonPosition;
-            class PopoverPositionController extends _overlay_position_controller.OverlayPositionController {
+            class PopoverPositionController extends _popup_position_controller.PopupPositionController {
                 constructor(params) {
                     super(params);
                     const superProperties = this._properties;
@@ -218828,7 +219037,10 @@
                 }
                 _getContentBorderWidth(side) {
                     var _this$_$content;
-                    const borderWidth = side ? (null === (_this$_$content = this._$content) || void 0 === _this$_$content ? void 0 : _this$_$content.css(_utils.borderWidthStyles[side])) ?? "" : "";
+                    if (!side || "center" === side) {
+                        return 0
+                    }
+                    const borderWidth = (null === (_this$_$content = this._$content) || void 0 === _this$_$content ? void 0 : _this$_$content.css(_utils.borderWidthStyles[side])) ?? "";
                     return parseInt(borderWidth, 10) || 0
                 }
                 _isPopoverInside() {
@@ -218865,8 +219077,13 @@
                 }
                 _positionToObject(position) {
                     if (isCommonPosition(position)) {
-                        const configuration = Object.assign({}, POPOVER_POSITION_ALIASES[position]);
-                        return configuration
+                        return Object.assign({}, POPOVER_POSITION_ALIASES[position])
+                    }
+                    if ((0, _type.isString)(position)) {
+                        return {
+                            my: position,
+                            at: position
+                        }
                     }
                     return position
                 }
@@ -218959,9 +219176,9 @@
                     return f
                 }(e, t)
             }(__webpack_require__( /*! ../../ui/overlay/z_index */ 27869));
-            var _m_popup_drag = _interopRequireDefault(__webpack_require__( /*! ./m_popup_drag */ 26513));
-            var _m_popup_overflow_manager = __webpack_require__( /*! ./m_popup_overflow_manager */ 27129);
-            var _popup_position_controller = __webpack_require__( /*! ./popup_position_controller */ 31523);
+            var _m_popup_drag = _interopRequireDefault(__webpack_require__( /*! ../../ui/popup/m_popup_drag */ 26513));
+            var _m_popup_overflow_manager = __webpack_require__( /*! ../../ui/popup/m_popup_overflow_manager */ 27129);
+            var _popup_position_controller = __webpack_require__( /*! ../../ui/popup/popup_position_controller */ 31523);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -219039,7 +219256,8 @@
                     })
                 }
                 _defaultOptionsRules() {
-                    return super._defaultOptionsRules().concat([{
+                    const defaultOptionsRules = super._defaultOptionsRules();
+                    const popupSpecificDefaultOptionsRules = [{
                         device: {
                             platform: "ios"
                         },
@@ -219081,7 +219299,8 @@
                             useDefaultToolbarButtons: true,
                             showCloseButton: false
                         }
-                    }])
+                    }];
+                    return [...defaultOptionsRules, ...popupSpecificDefaultOptionsRules]
                 }
                 _iosAnimation() {
                     return {
@@ -219122,7 +219341,10 @@
                     }
                 }
                 _androidAnimation() {
-                    return this.option("fullScreen") ? {
+                    const {
+                        fullScreen: fullScreen
+                    } = this.option();
+                    return fullScreen ? {
                         show: {
                             type: "slide",
                             duration: 300,
@@ -219206,7 +219428,9 @@
                     }
                 }
                 _isShowAnimationResizing() {
-                    const animation = this.option("animation");
+                    const {
+                        animation: animation
+                    } = this.option();
                     return ["to", "from"].some(prop => {
                         var _animation$show;
                         const config = null === animation || void 0 === animation || null === (_animation$show = animation.show) || void 0 === _animation$show ? void 0 : _animation$show[prop];
@@ -219219,7 +219443,10 @@
                 }
                 _observeContentResize(shouldObserve) {
                     var _this$_$content2;
-                    if (!this.option("useResizeObserver")) {
+                    const {
+                        useResizeObserver: useResizeObserver
+                    } = this.option();
+                    if (!useResizeObserver) {
                         return
                     }
                     const contentElement = null === (_this$_$content2 = this._$content) || void 0 === _this$_$content2 ? void 0 : _this$_$content2.get(0);
@@ -219236,12 +219463,16 @@
                     const contentBox = null === (_entry$contentBoxSize = entry.contentBoxSize) || void 0 === _entry$contentBoxSize ? void 0 : _entry$contentBoxSize[0];
                     if (contentBox) {
                         var _this$_renderedDimens, _this$_renderedDimens2;
-                        return parseInt(contentBox.inlineSize, 10) === (null === (_this$_renderedDimens = this._renderedDimensions) || void 0 === _this$_renderedDimens ? void 0 : _this$_renderedDimens.width) && parseInt(contentBox.blockSize, 10) === (null === (_this$_renderedDimens2 = this._renderedDimensions) || void 0 === _this$_renderedDimens2 ? void 0 : _this$_renderedDimens2.height)
+                        const isWidthEqualContentBoxInlineSize = parseInt(String(contentBox.inlineSize), 10) === (null === (_this$_renderedDimens = this._renderedDimensions) || void 0 === _this$_renderedDimens ? void 0 : _this$_renderedDimens.width);
+                        const isHeightEqualContentBoxBlockSize = parseInt(String(contentBox.blockSize), 10) === (null === (_this$_renderedDimens2 = this._renderedDimensions) || void 0 === _this$_renderedDimens2 ? void 0 : _this$_renderedDimens2.height);
+                        return isWidthEqualContentBoxInlineSize && isHeightEqualContentBoxBlockSize
                     }
                     const {
                         contentRect: contentRect
                     } = entry;
-                    return parseInt(contentRect.width, 10) === (null === (_this$_renderedDimens3 = this._renderedDimensions) || void 0 === _this$_renderedDimens3 ? void 0 : _this$_renderedDimens3.width) && parseInt(contentRect.height, 10) === (null === (_this$_renderedDimens4 = this._renderedDimensions) || void 0 === _this$_renderedDimens4 ? void 0 : _this$_renderedDimens4.height)
+                    const isWidthEqualContentBoxWidth = parseInt(String(contentRect.width), 10) === (null === (_this$_renderedDimens3 = this._renderedDimensions) || void 0 === _this$_renderedDimens3 ? void 0 : _this$_renderedDimens3.width);
+                    const isHeightEqualContentBoxHeight = parseInt(String(contentRect.height), 10) === (null === (_this$_renderedDimens4 = this._renderedDimensions) || void 0 === _this$_renderedDimens4 ? void 0 : _this$_renderedDimens4.height);
+                    return isWidthEqualContentBoxWidth && isHeightEqualContentBoxHeight
                 }
                 _renderContent() {
                     super._renderContent();
@@ -219552,10 +219783,17 @@
                     if ((0, _themes.isFluent)((0, _themes.current)())) {
                         return "done" === shortcut ? "contained" : "outlined"
                     }
-                    return this.option("useFlatToolbarButtons") ? "text" : "contained"
+                    const {
+                        useFlatToolbarButtons: useFlatToolbarButtons
+                    } = this.option();
+                    return useFlatToolbarButtons ? "text" : "contained"
                 }
                 _getToolbarButtonType(shortcut) {
-                    if ((0, _themes.isFluent)((0, _themes.current)()) && "done" === shortcut || this.option("useDefaultToolbarButtons")) {
+                    const isFluentTheme = (0, _themes.isFluent)((0, _themes.current)());
+                    const {
+                        useDefaultToolbarButtons: useDefaultToolbarButtons
+                    } = this.option();
+                    if (isFluentTheme && "done" === shortcut || useDefaultToolbarButtons) {
                         return "default"
                     }
                     return "normal"
@@ -219582,11 +219820,12 @@
                     }
                 }
                 _createToolbarItemAction(clickAction) {
-                    return this._createAction(clickAction, {
+                    const action = this._createAction(clickAction, {
                         afterExecute(e) {
                             e.component.hide()
                         }
-                    })
+                    });
+                    return action
                 }
                 _getToolbarName() {
                     return "dxToolbarBase"
@@ -219619,7 +219858,10 @@
                 }
                 _toggleContentScrollClass() {
                     var _this$$content2;
-                    const isNativeScrollingEnabled = !this.option("preventScrollEvents");
+                    const {
+                        preventScrollEvents: preventScrollEvents
+                    } = this.option();
+                    const isNativeScrollingEnabled = !preventScrollEvents;
                     null === (_this$$content2 = this.$content()) || void 0 === _this$$content2 || _this$$content2.toggleClass(POPUP_CONTENT_SCROLLABLE_CLASS, isNativeScrollingEnabled)
                 }
                 _getPositionControllerConfig() {
@@ -219682,7 +219924,10 @@
                     }
                 }
                 _cacheDimensions() {
-                    if (!this.option("useResizeObserver")) {
+                    const {
+                        useResizeObserver: useResizeObserver
+                    } = this.option();
+                    if (!useResizeObserver) {
                         return
                     }
                     this._renderedDimensions = {
@@ -219737,6 +219982,10 @@
                     }
                     this._resizable = this._createComponent(this._$content, _resizable.default, {
                         handles: this.option("resizeEnabled") ? "all" : "none",
+                        minHeight: 100,
+                        minWidth: 100,
+                        area: this._positionController.$dragResizeContainer,
+                        keepAspectRatio: false,
                         onResizeStart: e => {
                             var _this$_actions, _this$_actions$onResi;
                             this._observeContentResize(false);
@@ -219750,11 +219999,7 @@
                         onResizeEnd: e => {
                             this._resizeEndHandler(e);
                             this._observeContentResize(true)
-                        },
-                        minHeight: 100,
-                        minWidth: 100,
-                        area: this._positionController.$dragResizeContainer,
-                        keepAspectRatio: false
+                        }
                     })
                 }
                 _resizeEndHandler(e) {
@@ -219784,9 +220029,12 @@
                     this._setHeightClasses(this.$overlayContent(), currentHeightStrategyClass)
                 }
                 _chooseHeightStrategy(overlayContent) {
+                    const {
+                        autoResizeEnabled: autoResizeEnabled
+                    } = this.option();
                     const isAutoWidth = "auto" === overlayContent.style.width || "" === overlayContent.style.width;
                     let currentHeightStrategyClass = HEIGHT_STRATEGIES.static;
-                    if (this._isAutoHeight() && this.option("autoResizeEnabled")) {
+                    if (this._isAutoHeight() && autoResizeEnabled) {
                         if (isAutoWidth) {
                             currentHeightStrategyClass = HEIGHT_STRATEGIES.inherit
                         } else {
@@ -219855,7 +220103,10 @@
                     return super._isAllWindowCovered() || Boolean(fullScreen)
                 }
                 _renderDimensions() {
-                    if (this.option("fullScreen")) {
+                    const {
+                        fullScreen: fullScreen
+                    } = this.option();
+                    if (fullScreen) {
                         this.$overlayContent().css({
                             width: "100%",
                             height: "100%",
@@ -219892,7 +220143,10 @@
                     this.$overlayContent().toggleClass("dx-popup-fullscreen-width", isFullScreen)
                 }
                 _toggleSafariScrolling() {
-                    if (!this.option("enableBodyScroll")) {
+                    const {
+                        enableBodyScroll: enableBodyScroll
+                    } = this.option();
+                    if (!enableBodyScroll) {
                         return
                     }
                     super._toggleSafariScrolling()
@@ -219936,7 +220190,7 @@
                             break;
                         case "enableBodyScroll":
                             if (this.option("visible")) {
-                                this._toggleBodyScroll(value)
+                                this._toggleBodyScroll(Boolean(value))
                             }
                             break;
                         case "showTitle":
@@ -220056,7 +220310,7 @@
             var _translator = __webpack_require__( /*! ../../../common/core/animation/translator */ 88603);
             var _events_engine = _interopRequireDefault(__webpack_require__( /*! ../../../common/core/events/core/events_engine */ 92774));
             var _drag = __webpack_require__( /*! ../../../common/core/events/drag */ 59144);
-            var _index = __webpack_require__( /*! ../../../common/core/events/utils/index */ 98834);
+            var _utils = __webpack_require__( /*! ../../../common/core/events/utils */ 98834);
             var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
             var _math = __webpack_require__( /*! ../../../core/utils/math */ 50254);
             var _size = __webpack_require__( /*! ../../../core/utils/size */ 57653);
@@ -220068,16 +220322,17 @@
                 }
             }
             exports.default = class {
-                constructor(config) {
-                    this.init(config)
+                constructor(configuration) {
+                    this._namespace = "overlayDrag";
+                    this.init(configuration)
                 }
-                init(_ref) {
-                    let {
-                        dragEnabled: dragEnabled,
-                        handle: handle,
+                init(configuration) {
+                    const {
+                        positionController: positionController,
                         draggableElement: draggableElement,
-                        positionController: positionController
-                    } = _ref;
+                        handle: handle,
+                        dragEnabled: dragEnabled
+                    } = configuration;
                     this._positionController = positionController;
                     this._draggableElement = draggableElement;
                     this._handle = handle;
@@ -220119,9 +220374,9 @@
                     _events_engine.default.off(this._handle, eventNames.endEventName)
                 }
                 _getEventNames() {
-                    const startEventName = (0, _index.addNamespace)(_drag.start, "overlayDrag");
-                    const updateEventName = (0, _index.addNamespace)(_drag.move, "overlayDrag");
-                    const endEventName = (0, _index.addNamespace)(_drag.end, "overlayDrag");
+                    const startEventName = (0, _utils.addNamespace)(_drag.start, this._namespace);
+                    const updateEventName = (0, _utils.addNamespace)(_drag.move, this._namespace);
+                    const endEventName = (0, _utils.addNamespace)(_drag.end, this._namespace);
                     return {
                         startEventName: startEventName,
                         updateEventName: updateEventName,
@@ -220141,16 +220396,18 @@
                     e.maxRightOffset = allowedOffsets.right
                 }
                 _dragUpdateHandler(e) {
+                    var _this$_prevOffset, _this$_prevOffset2;
                     const targetOffset = {
-                        top: e.offset.y - this._prevOffset.y,
-                        left: e.offset.x - this._prevOffset.x
+                        top: e.offset.y - ((null === (_this$_prevOffset = this._prevOffset) || void 0 === _this$_prevOffset ? void 0 : _this$_prevOffset.y) ?? 0),
+                        left: e.offset.x - ((null === (_this$_prevOffset2 = this._prevOffset) || void 0 === _this$_prevOffset2 ? void 0 : _this$_prevOffset2.x) ?? 0)
                     };
                     this._moveByOffset(targetOffset);
                     this._prevOffset = e.offset
                 }
                 _dragEndHandler(event) {
-                    this._positionController.dragHandled();
-                    this._positionController.detectVisualPositionChange(event)
+                    var _this$_positionContro, _this$_positionContro2;
+                    null === (_this$_positionContro = this._positionController) || void 0 === _this$_positionContro || _this$_positionContro.dragHandled();
+                    null === (_this$_positionContro2 = this._positionController) || void 0 === _this$_positionContro2 || _this$_positionContro2.detectVisualPositionChange(event)
                 }
                 _moveTo(top, left, e) {
                     if (!this._dragEnabled) {
@@ -220170,8 +220427,9 @@
                     }
                 }
                 _getContainerDimensions() {
+                    var _this$_positionContro3;
                     const document = _dom_adapter.default.getDocument();
-                    const container = this._positionController.$dragResizeContainer.get(0);
+                    const container = null === (_this$_positionContro3 = this._positionController) || void 0 === _this$_positionContro3 || null === (_this$_positionContro3 = _this$_positionContro3.$dragResizeContainer) || void 0 === _this$_positionContro3 ? void 0 : _this$_positionContro3.get(0);
                     let containerWidth = (0, _size.getOuterWidth)(container);
                     let containerHeight = (0, _size.getOuterHeight)(container);
                     if ((0, _type.isWindow)(container)) {
@@ -220184,7 +220442,8 @@
                     }
                 }
                 _getContainerPosition() {
-                    const container = this._positionController.$dragResizeContainer.get(0);
+                    var _this$_positionContro4;
+                    const container = null === (_this$_positionContro4 = this._positionController) || void 0 === _this$_positionContro4 || null === (_this$_positionContro4 = _this$_positionContro4.$dragResizeContainer) || void 0 === _this$_positionContro4 ? void 0 : _this$_positionContro4.get(0);
                     return (0, _type.isWindow)(container) ? {
                         top: 0,
                         left: 0
@@ -220197,18 +220456,18 @@
                     const containerDimensions = this._getContainerDimensions();
                     const elementDimensions = this._getElementDimensions();
                     return {
-                        x: containerDimensions.width - elementDimensions.width,
-                        y: containerDimensions.height - elementDimensions.height
+                        x: containerDimensions.width - (elementDimensions.width ?? 0),
+                        y: containerDimensions.height - (elementDimensions.height ?? 0)
                     }
                 }
                 _getOuterDelta() {
                     const {
-                        width: width,
-                        height: height
+                        width: width = 0,
+                        height: height = 0
                     } = this._getElementDimensions();
                     const {
-                        outsideDragFactor: outsideDragFactor
-                    } = this._positionController;
+                        outsideDragFactor: outsideDragFactor = 0
+                    } = this._positionController ?? {};
                     return {
                         x: width * outsideDragFactor,
                         y: height * outsideDragFactor
@@ -220223,9 +220482,10 @@
                     }
                 }
                 _getElementDimensions() {
+                    var _this$_draggableEleme, _this$_draggableEleme2;
                     return {
-                        width: this._draggableElement.offsetWidth,
-                        height: this._draggableElement.offsetHeight
+                        width: null === (_this$_draggableEleme = this._draggableElement) || void 0 === _this$_draggableEleme ? void 0 : _this$_draggableEleme.offsetWidth,
+                        height: null === (_this$_draggableEleme2 = this._draggableElement) || void 0 === _this$_draggableEleme2 ? void 0 : _this$_draggableEleme2.offsetHeight
                     }
                 }
                 _getAllowedOffsets() {
@@ -220383,8 +220643,8 @@
             var _translator = __webpack_require__( /*! ../../../common/core/animation/translator */ 88603);
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _view_port = __webpack_require__( /*! ../../../core/utils/view_port */ 55355);
-            var _overlay_position_controller = __webpack_require__( /*! ../../ui/overlay/overlay_position_controller */ 46967);
             var _m_window = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/m_window */ 14470));
+            var _overlay_position_controller = __webpack_require__( /*! ../../ui/overlay/overlay_position_controller */ 46967);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -225829,6 +226089,19 @@
                 }
                 loadSelectedItemsWithFilter() {
                     return this._selectionStrategy.loadSelectedItemsWithFilter()
+                }
+                hasExactSelectedItems(keys) {
+                    const {
+                        selectedItems: selectedItems,
+                        keyOf: keyOf
+                    } = this.options;
+                    if (keys.length === selectedItems.length) {
+                        return keys.every(key => selectedItems.some(item => {
+                            const isKeysEqual = this._selectionStrategy.equalKeys(keyOf(item), key);
+                            return isKeysEqual
+                        }))
+                    }
+                    return false
                 }
             }
         },
@@ -287843,7 +288116,7 @@
             exports.default = dxTreeMap;
             dxTreeMap.addPlugin(_data_source.plugin)
         },
-        11197(__unused_webpack_module, exports, __webpack_require__) {
+        33578(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -295772,8 +296045,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.2";
-            exports.fullVersion = "26.1.2.26154-1935"
+            exports.version = "26.1.3";
+            exports.fullVersion = "26.1.3"
         },
         48367(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "c", {
@@ -296796,11 +297069,11 @@
         },
         99142(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_drop_down_editor = (e = __webpack_require__( /*! ../../__internal/ui/drop_down_editor/m_drop_down_editor */ 28906), e && e.__esModule ? e : {
+            var _drop_down_editor = (e = __webpack_require__( /*! ../../__internal/ui/drop_down_editor/drop_down_editor */ 57574), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_drop_down_editor.default;
+            exports.default = _drop_down_editor.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -298137,7 +298410,7 @@
         },
         61015(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _tree_map = (e = __webpack_require__( /*! ../__internal/viz/tree_map/tree_map */ 11197), e && e.__esModule ? e : {
+            var _tree_map = (e = __webpack_require__( /*! ../__internal/viz/tree_map/tree_map */ 33578), e && e.__esModule ? e : {
                 default: e
             });
             var e;

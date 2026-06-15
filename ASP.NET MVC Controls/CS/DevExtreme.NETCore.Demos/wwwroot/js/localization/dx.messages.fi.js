@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fi.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Lähetä",
             "dxNumberBox-invalidValueMessage": "Arvon on oltava numero",
             "dxNumberBox-noDataText": "Ei tietoja",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Tekoälyavustaja",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Pyyntö käynnissä",
+            "dxDataGrid-aiAssistantProcessingMessage": "Käsitellään...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Pyynnön käsittely epäonnistui",
+            "dxDataGrid-aiAssistantAbortMessage": "Pyyntö pysäytetty.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Onnistui",
+            "dxDataGrid-aiAssistantErrorMessage": "Virhe",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Suoritus keskeytyi",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Suoritus on jo käynnissä. Odota.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Pyyntö on jo käynnissä. Odota.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Tapahtui odottamaton virhe. Yritä uudelleen.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Virheellinen vastaus tekoälypalvelulta. Yritä uudelleen.",
+            "dxDataGrid-aiAssistantClearButtonText": "Tyhjennä",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Luo uudelleen",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Tekoälyavustajan chatin sulkeminen keskeyttää käynnissä olevat pyynnöt. Haluatko sulkea chatin?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Chat on tyhjä",
+            "dxDataGrid-aiChatEmptyViewPrompt": "Tekoälyavustaja on valmis vastaamaan kysymyksiisi.",
             "dxDataGrid-aiPromptEditorTitle": "AI-kehotemuokkain",
             "dxDataGrid-aiPromptEditorPlaceholder": "Pyydä AI:ta luomaan sarakkeen arvot...",
             "dxDataGrid-aiPromptEditorApplyButton": "Käytä",

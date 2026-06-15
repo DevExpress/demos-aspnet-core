@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.uk.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -109,28 +109,28 @@
             "dxSwitch-switchedOffText": "ВИМК.",
             "dxForm-optionalMark": "необов'язково",
             "dxForm-requiredMessage": "{0} — обов'язкове поле",
-            "dxForm-smartPasteButtonText": "Smart Paste",
+            "dxForm-smartPasteButtonText": "Розумне вставлення",
             "dxForm-resetButtonText": "Скинути",
             "dxForm-submitButtonText": "Надіслати",
             "dxNumberBox-invalidValueMessage": "Значення має бути числом",
             "dxNumberBox-noDataText": "Немає даних",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Помічник ШІ",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Запит виконується",
+            "dxDataGrid-aiAssistantProcessingMessage": "Обробка...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Не вдалося обробити запит",
+            "dxDataGrid-aiAssistantAbortMessage": "Запит зупинено.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Успішно",
+            "dxDataGrid-aiAssistantErrorMessage": "Помилка",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Виконання перервано",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Операція вже виконується. Зачекайте.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Запит уже виконується. Зачекайте.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Сталася непередбачена помилка. Спробуйте ще раз.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Некоректна відповідь від служби ШІ. Спробуйте ще раз.",
+            "dxDataGrid-aiAssistantClearButtonText": "Очистити",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Створити знову",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Закриття чату помічника ШІ перерве поточні запити. Закрити чат?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Чат порожній",
+            "dxDataGrid-aiChatEmptyViewPrompt": "Помічник ШІ готовий відповісти на ваші запитання.",
             "dxDataGrid-aiPromptEditorTitle": "Редактор запитів AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Опишіть, які значення має згенерувати AI...",
             "dxDataGrid-aiPromptEditorApplyButton": "Застосувати",

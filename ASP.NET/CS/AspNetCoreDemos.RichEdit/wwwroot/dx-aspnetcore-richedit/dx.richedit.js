@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.js)
-* Version: 26.1.3-build-26148-0103
+* Version: 26.1.3
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -8,7 +8,7 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 8424:
+/***/ 4417:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -245,7 +245,7 @@ exports.Browser = Browser;
 
 /***/ }),
 
-/***/ 815:
+/***/ 185:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -316,7 +316,7 @@ exports.tL = EmptyBatchUpdatableObject;
 
 /***/ }),
 
-/***/ 2751:
+/***/ 404:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -466,7 +466,7 @@ exports.W = ChunkedText;
 
 /***/ }),
 
-/***/ 5091:
+/***/ 3286:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -517,14 +517,14 @@ exports.S = DelayedActionManager;
 
 /***/ }),
 
-/***/ 8612:
+/***/ 3921:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.G = void 0;
-var touch_1 = __webpack_require__(1065);
+var touch_1 = __webpack_require__(900);
 var DomEventHandler = (function () {
     function DomEventHandler(element, eventName, handler, options) {
         if (options === void 0) { options = true; }
@@ -568,7 +568,7 @@ exports.G = DomEventHandlersHolder;
 
 /***/ }),
 
-/***/ 3393:
+/***/ 3306:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -620,7 +620,7 @@ exports.Flag = Flag;
 
 /***/ }),
 
-/***/ 5807:
+/***/ 4150:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -655,13 +655,13 @@ __webpack_unused_export__ = Initialize;
 
 /***/ }),
 
-/***/ 3196:
+/***/ 9517:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ExtendedMinMax = exports.ExtendedMax = exports.ExtendedMin = exports.MinMaxNumber = exports.MinMax = void 0;
-var tslib_1 = __webpack_require__(9860);
+var tslib_1 = __webpack_require__(2841);
 var MinMax = (function () {
     function MinMax(minElement, maxElement) {
         this.minElement = minElement;
@@ -716,7 +716,7 @@ exports.ExtendedMinMax = ExtendedMinMax;
 
 /***/ }),
 
-/***/ 3635:
+/***/ 434:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -760,7 +760,7 @@ exports.B = Stack;
 
 /***/ }),
 
-/***/ 9500:
+/***/ 8995:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -906,7 +906,7 @@ exports.Z = UnitConverter;
 
 /***/ }),
 
-/***/ 3105:
+/***/ 5944:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -933,7 +933,7 @@ exports.Int32Constants = Int32Constants;
 
 /***/ }),
 
-/***/ 1405:
+/***/ 7654:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -956,14 +956,14 @@ exports.I = Errors;
 
 /***/ }),
 
-/***/ 8077:
+/***/ 3758:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.y = void 0;
-var tslib_1 = __webpack_require__(9860);
+var tslib_1 = __webpack_require__(2841);
 var DateTimeFieldFormatter = (function () {
     function DateTimeFieldFormatter(options) {
         this.AMPMKeyword = 'am/pm';
@@ -1209,7 +1209,7 @@ var YearFormattingItem = (function (_super) {
 
 /***/ }),
 
-/***/ 9168:
+/***/ 6577:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -1253,15 +1253,15 @@ exports.DateUtils = DateUtils;
 
 /***/ }),
 
-/***/ 7956:
+/***/ 4373:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.DateFormatter = void 0;
-var string_1 = __webpack_require__(8882);
-var string_2 = __webpack_require__(4989);
-var date_utils_1 = __webpack_require__(9168);
+var string_1 = __webpack_require__(6753);
+var string_2 = __webpack_require__(8282);
+var date_utils_1 = __webpack_require__(6577);
 var DateFormatter = (function () {
     function DateFormatter(options) {
         this.date = new Date(2000, 0, 1);
@@ -1781,17 +1781,17 @@ exports.DateFormatter = DateFormatter;
 
 /***/ }),
 
-/***/ 997:
+/***/ 9686:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.d = void 0;
-var tslib_1 = __webpack_require__(9860);
-var date_1 = __webpack_require__(7956);
-var number_1 = __webpack_require__(3421);
-var string_1 = __webpack_require__(8065);
+var tslib_1 = __webpack_require__(2841);
+var date_1 = __webpack_require__(4373);
+var number_1 = __webpack_require__(9936);
+var string_1 = __webpack_require__(452);
 var SimpleFormattersManager = (function () {
     function SimpleFormattersManager(options) {
         this.options = options;
@@ -1821,7 +1821,7 @@ exports.d = SimpleFormattersManager;
 
 /***/ }),
 
-/***/ 3421:
+/***/ 9936:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2667,14 +2667,14 @@ exports.NumberFormatter = NumberFormatter;
 
 /***/ }),
 
-/***/ 8065:
+/***/ 452:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.StringFormatter = void 0;
-var date_1 = __webpack_require__(7956);
-var date_utils_1 = __webpack_require__(9168);
+var date_1 = __webpack_require__(4373);
+var date_utils_1 = __webpack_require__(6577);
 var StringFormatter = (function () {
     function StringFormatter(dateFormatter, numberFormatter) {
         this.activeDateFormat = null;
@@ -2811,15 +2811,15 @@ exports.StringFormatter = StringFormatter;
 
 /***/ }),
 
-/***/ 5226:
+/***/ 2205:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.e = void 0;
-var tslib_1 = __webpack_require__(9860);
-var offsets_1 = __webpack_require__(8601);
+var tslib_1 = __webpack_require__(2841);
+var offsets_1 = __webpack_require__(6298);
 var Margins = (function (_super) {
     tslib_1.__extends(Margins, _super);
     function Margins() {
@@ -2838,7 +2838,7 @@ exports.e = Margins;
 
 /***/ }),
 
-/***/ 4496:
+/***/ 1315:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2862,7 +2862,7 @@ exports.Metrics = Metrics;
 
 /***/ }),
 
-/***/ 8601:
+/***/ 6298:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2976,7 +2976,7 @@ exports.Offsets = Offsets;
 
 /***/ }),
 
-/***/ 5327:
+/***/ 4264:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3056,18 +3056,18 @@ exports.Point = Point;
 
 /***/ }),
 
-/***/ 63:
+/***/ 7328:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.wA = exports.tS = void 0;
-var tslib_1 = __webpack_require__(9860);
-var point_1 = __webpack_require__(5327);
-var vector_1 = __webpack_require__(4166);
-var segment_1 = __webpack_require__(476);
-var polygonal_chain_1 = __webpack_require__(3530);
+var tslib_1 = __webpack_require__(2841);
+var point_1 = __webpack_require__(4264);
+var vector_1 = __webpack_require__(3127);
+var segment_1 = __webpack_require__(5571);
+var polygonal_chain_1 = __webpack_require__(3885);
 var Polygon = (function (_super) {
     tslib_1.__extends(Polygon, _super);
     function Polygon() {
@@ -3126,17 +3126,17 @@ var CollisionResult;
 
 /***/ }),
 
-/***/ 3530:
+/***/ 3885:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.PolygonalChain = void 0;
-var list_1 = __webpack_require__(2892);
-var point_1 = __webpack_require__(5327);
-var rectangle_1 = __webpack_require__(4412);
-var segment_1 = __webpack_require__(476);
-var vector_1 = __webpack_require__(4166);
+var list_1 = __webpack_require__(6535);
+var point_1 = __webpack_require__(4264);
+var rectangle_1 = __webpack_require__(9575);
+var segment_1 = __webpack_require__(5571);
+var vector_1 = __webpack_require__(3127);
 var PolygonalChain = (function () {
     function PolygonalChain(points) {
         this.points = [];
@@ -3186,17 +3186,17 @@ exports.PolygonalChain = PolygonalChain;
 
 /***/ }),
 
-/***/ 4412:
+/***/ 9575:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.RectangleDeviation = exports.HitTestDeviation = exports.Rectangle = void 0;
-var flag_1 = __webpack_require__(3393);
-var algorithms_1 = __webpack_require__(2095);
-var fixed_1 = __webpack_require__(2871);
-var point_1 = __webpack_require__(5327);
-var size_1 = __webpack_require__(3844);
+var flag_1 = __webpack_require__(3306);
+var algorithms_1 = __webpack_require__(4524);
+var fixed_1 = __webpack_require__(2174);
+var point_1 = __webpack_require__(4264);
+var size_1 = __webpack_require__(4741);
 var Rectangle = (function () {
     function Rectangle(x, y, width, height) {
         this.x = x;
@@ -3506,16 +3506,16 @@ exports.RectangleDeviation = RectangleDeviation;
 
 /***/ }),
 
-/***/ 476:
+/***/ 5571:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Segment = void 0;
-var math_1 = __webpack_require__(594);
-var metrics_1 = __webpack_require__(4496);
-var point_1 = __webpack_require__(5327);
-var rectangle_1 = __webpack_require__(4412);
+var math_1 = __webpack_require__(7177);
+var metrics_1 = __webpack_require__(1315);
+var point_1 = __webpack_require__(4264);
+var rectangle_1 = __webpack_require__(9575);
 var Segment = (function () {
     function Segment(startPoint, endPoint) {
         this.startPoint = startPoint;
@@ -3602,7 +3602,7 @@ exports.Segment = Segment;
 
 /***/ }),
 
-/***/ 3844:
+/***/ 4741:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3672,7 +3672,7 @@ exports.Size = Size;
 
 /***/ }),
 
-/***/ 4166:
+/***/ 3127:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3739,16 +3739,16 @@ exports.Vector = Vector;
 
 /***/ }),
 
-/***/ 2095:
+/***/ 4524:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IntervalAlgorithms = void 0;
-var list_1 = __webpack_require__(2892);
-var search_1 = __webpack_require__(124);
-var fixed_1 = __webpack_require__(2871);
-var collector_1 = __webpack_require__(5725);
+var list_1 = __webpack_require__(6535);
+var search_1 = __webpack_require__(9451);
+var fixed_1 = __webpack_require__(2174);
+var collector_1 = __webpack_require__(4474);
 var IntervalAlgorithms = (function () {
     function IntervalAlgorithms() {
     }
@@ -3908,15 +3908,15 @@ exports.IntervalAlgorithms = IntervalAlgorithms;
 
 /***/ }),
 
-/***/ 6299:
+/***/ 6576:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.m = void 0;
-var tslib_1 = __webpack_require__(9860);
-var mutable_1 = __webpack_require__(2807);
+var tslib_1 = __webpack_require__(2841);
+var mutable_1 = __webpack_require__(6990);
 var BoundaryInterval = (function (_super) {
     tslib_1.__extends(BoundaryInterval, _super);
     function BoundaryInterval(start, end) {
@@ -3981,7 +3981,7 @@ exports.m = BoundaryInterval;
 
 /***/ }),
 
-/***/ 7446:
+/***/ 1511:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4031,14 +4031,14 @@ exports.ConstInterval = ConstInterval;
 
 /***/ }),
 
-/***/ 2871:
+/***/ 2174:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FixedInterval = void 0;
-var tslib_1 = __webpack_require__(9860);
-var mutable_1 = __webpack_require__(2807);
+var tslib_1 = __webpack_require__(2841);
+var mutable_1 = __webpack_require__(6990);
 var FixedInterval = (function (_super) {
     tslib_1.__extends(FixedInterval, _super);
     function FixedInterval(start, length) {
@@ -4102,14 +4102,14 @@ exports.FixedInterval = FixedInterval;
 
 /***/ }),
 
-/***/ 2807:
+/***/ 6990:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MutableInterval = void 0;
-var tslib_1 = __webpack_require__(9860);
-var const_1 = __webpack_require__(7446);
+var tslib_1 = __webpack_require__(2841);
+var const_1 = __webpack_require__(1511);
 var MutableInterval = (function (_super) {
     tslib_1.__extends(MutableInterval, _super);
     function MutableInterval() {
@@ -4127,13 +4127,13 @@ exports.MutableInterval = MutableInterval;
 
 /***/ }),
 
-/***/ 5725:
+/***/ 4474:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsCollector = void 0;
-var intervals_1 = __webpack_require__(2428);
+var intervals_1 = __webpack_require__(9219);
 var SparseIntervalsCollector = (function () {
     function SparseIntervalsCollector(template) {
         this.intervals = [];
@@ -4157,14 +4157,14 @@ exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
 /***/ }),
 
-/***/ 2428:
+/***/ 9219:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervals = void 0;
-var iterator_1 = __webpack_require__(1454);
-var objects_iterator_1 = __webpack_require__(149);
+var iterator_1 = __webpack_require__(167);
+var objects_iterator_1 = __webpack_require__(8952);
 var SparseIntervals = (function () {
     function SparseIntervals(list) {
         if (list === void 0) { list = []; }
@@ -4207,7 +4207,7 @@ exports.SparseIntervals = SparseIntervals;
 
 /***/ }),
 
-/***/ 1454:
+/***/ 167:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4271,14 +4271,14 @@ exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
 /***/ }),
 
-/***/ 7974:
+/***/ 9641:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.i = void 0;
-var map_iterator_1 = __webpack_require__(891);
+var map_iterator_1 = __webpack_require__(5714);
 var SparseIntervalsMapCollector = (function () {
     function SparseIntervalsMapCollector(cmp, template) {
         this.intervals = [];
@@ -4306,13 +4306,13 @@ exports.i = SparseIntervalsMapCollector;
 
 /***/ }),
 
-/***/ 891:
+/***/ 5714:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsMapIterator = void 0;
-var intervals_1 = __webpack_require__(2428);
+var intervals_1 = __webpack_require__(9219);
 var SparseIntervalsMapIterator = (function () {
     function SparseIntervalsMapIterator(intervals, valMap) {
         this.sparseIntervals = new intervals_1.SparseIntervals(intervals);
@@ -4352,14 +4352,14 @@ exports.SparseIntervalsMapIterator = SparseIntervalsMapIterator;
 
 /***/ }),
 
-/***/ 149:
+/***/ 8952:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseObjectsIterator = void 0;
-var tslib_1 = __webpack_require__(9860);
-var iterator_1 = __webpack_require__(1454);
+var tslib_1 = __webpack_require__(2841);
+var iterator_1 = __webpack_require__(167);
 var SparseObjectsIterator = (function (_super) {
     tslib_1.__extends(SparseObjectsIterator, _super);
     function SparseObjectsIterator(sparseIntervals, objects) {
@@ -4377,16 +4377,16 @@ exports.SparseObjectsIterator = SparseObjectsIterator;
 
 /***/ }),
 
-/***/ 8541:
+/***/ 7094:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.o = void 0;
-var browser_1 = __webpack_require__(8424);
-var dom_1 = __webpack_require__(750);
-var plugin_helper_1 = __webpack_require__(6199);
+var browser_1 = __webpack_require__(4417);
+var dom_1 = __webpack_require__(7203);
+var plugin_helper_1 = __webpack_require__(7846);
 var PdfHelperFrame = (function () {
     function PdfHelperFrame(container, frameClassName) {
         this.helperFrame = null;
@@ -4471,13 +4471,13 @@ exports.o = PdfHelperFrame;
 
 /***/ }),
 
-/***/ 6199:
+/***/ 7846:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.PdfPluginHelper = void 0;
-var browser_1 = __webpack_require__(8424);
+var browser_1 = __webpack_require__(4417);
 var PdfPluginHelper = (function () {
     function PdfPluginHelper() {
     }
@@ -4533,14 +4533,14 @@ exports.PdfPluginHelper = PdfPluginHelper;
 
 /***/ }),
 
-/***/ 3887:
+/***/ 7816:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.h = void 0;
-var browser_1 = __webpack_require__(8424);
+var browser_1 = __webpack_require__(4417);
 var AttrUtils = (function () {
     function AttrUtils() {
     }
@@ -4621,14 +4621,14 @@ exports.h = AttrUtils;
 
 /***/ }),
 
-/***/ 807:
+/***/ 2844:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Base64Utils = void 0;
-var file_1 = __webpack_require__(1930);
-var mime_type_1 = __webpack_require__(3233);
+var file_1 = __webpack_require__(5785);
+var mime_type_1 = __webpack_require__(2244);
 var Base64Utils = (function () {
     function Base64Utils() {
     }
@@ -4693,14 +4693,14 @@ exports.Base64Utils = Base64Utils;
 
 /***/ }),
 
-/***/ 9553:
+/***/ 468:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.T = void 0;
-var string_1 = __webpack_require__(4989);
+var string_1 = __webpack_require__(8282);
 var ColorUtils = (function () {
     function ColorUtils() {
     }
@@ -4853,13 +4853,13 @@ exports.T = ColorUtils;
 
 /***/ }),
 
-/***/ 961:
+/***/ 826:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.numberToStringHex = exports.numberToStringBin = exports.isOdd = exports.isEven = exports.isNonNullString = exports.isString = exports.isNumber = exports.boolToString = exports.boolToInt = exports.isDefined = void 0;
-var string_1 = __webpack_require__(4989);
+var string_1 = __webpack_require__(8282);
 function isDefined(value) {
     return value !== undefined && value !== null;
 }
@@ -4906,7 +4906,7 @@ exports.numberToStringHex = numberToStringHex;
 
 /***/ }),
 
-/***/ 3262:
+/***/ 8147:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4945,14 +4945,14 @@ exports.Equals = Equals;
 
 /***/ }),
 
-/***/ 2382:
+/***/ 7339:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.p = void 0;
-var browser_1 = __webpack_require__(8424);
+var browser_1 = __webpack_require__(4417);
 var DataTransferUtils = (function () {
     function DataTransferUtils() {
     }
@@ -4991,16 +4991,16 @@ exports.p = DataTransferUtils;
 
 /***/ }),
 
-/***/ 750:
+/***/ 7203:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.DomUtils = void 0;
-var browser_1 = __webpack_require__(8424);
-var common_1 = __webpack_require__(961);
-var math_1 = __webpack_require__(594);
-var string_1 = __webpack_require__(4989);
+var browser_1 = __webpack_require__(4417);
+var common_1 = __webpack_require__(826);
+var math_1 = __webpack_require__(7177);
+var string_1 = __webpack_require__(8282);
 var DomUtils = (function () {
     function DomUtils() {
     }
@@ -5468,7 +5468,7 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
 
 /***/ }),
 
-/***/ 9030:
+/***/ 7077:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -5517,7 +5517,7 @@ exports.EncodeUtils = EncodeUtils;
 
 /***/ }),
 
-/***/ 4057:
+/***/ 8510:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -5555,17 +5555,17 @@ exports.h = EnumUtils;
 
 /***/ }),
 
-/***/ 8451:
+/***/ 542:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.Z = void 0;
-var browser_1 = __webpack_require__(8424);
-var common_1 = __webpack_require__(961);
-var dom_1 = __webpack_require__(750);
-var touch_1 = __webpack_require__(1065);
+var browser_1 = __webpack_require__(4417);
+var common_1 = __webpack_require__(826);
+var dom_1 = __webpack_require__(7203);
+var touch_1 = __webpack_require__(900);
 var EvtUtils = (function () {
     function EvtUtils() {
     }
@@ -5664,15 +5664,15 @@ exports.Z = EvtUtils;
 
 /***/ }),
 
-/***/ 1930:
+/***/ 5785:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FileUtils = void 0;
-var browser_1 = __webpack_require__(8424);
-var base64_1 = __webpack_require__(807);
-var common_1 = __webpack_require__(961);
+var browser_1 = __webpack_require__(4417);
+var base64_1 = __webpack_require__(2844);
+var common_1 = __webpack_require__(826);
 var FileUtils = (function () {
     function FileUtils() {
     }
@@ -5734,7 +5734,7 @@ exports.FileUtils = FileUtils;
 
 /***/ }),
 
-/***/ 7100:
+/***/ 8549:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -5772,16 +5772,16 @@ __webpack_unused_export__ = checkFont;
 
 /***/ }),
 
-/***/ 6537:
+/***/ 9068:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.DD = exports.xH = exports.lW = void 0;
-var browser_1 = __webpack_require__(8424);
-var encode_1 = __webpack_require__(9030);
-var string_1 = __webpack_require__(4989);
+var browser_1 = __webpack_require__(4417);
+var encode_1 = __webpack_require__(7077);
+var string_1 = __webpack_require__(8282);
 var KeyUtils = (function () {
     function KeyUtils() {
     }
@@ -6054,14 +6054,14 @@ var KeyCode;
 
 /***/ }),
 
-/***/ 2892:
+/***/ 6535:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ListUtils = void 0;
-var min_max_1 = __webpack_require__(3196);
-var comparers_1 = __webpack_require__(3262);
+var min_max_1 = __webpack_require__(9517);
+var comparers_1 = __webpack_require__(8147);
 var ListUtils = (function () {
     function ListUtils() {
     }
@@ -6509,15 +6509,15 @@ exports.ListUtils = ListUtils;
 
 /***/ }),
 
-/***/ 6290:
+/***/ 7261:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.l = void 0;
-var constants_1 = __webpack_require__(3105);
-var min_max_1 = __webpack_require__(3196);
+var constants_1 = __webpack_require__(5944);
+var min_max_1 = __webpack_require__(9517);
 var NumberMapUtils = (function () {
     function NumberMapUtils() {
     }
@@ -6742,14 +6742,14 @@ exports.l = NumberMapUtils;
 
 /***/ }),
 
-/***/ 8882:
+/***/ 6753:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.StringMapUtils = void 0;
-var min_max_1 = __webpack_require__(3196);
-var constants_1 = __webpack_require__(3105);
+var min_max_1 = __webpack_require__(9517);
+var constants_1 = __webpack_require__(5944);
 var StringMapUtils = (function () {
     function StringMapUtils() {
     }
@@ -6973,13 +6973,13 @@ exports.StringMapUtils = StringMapUtils;
 
 /***/ }),
 
-/***/ 594:
+/***/ 7177:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MathUtils = void 0;
-var list_1 = __webpack_require__(2892);
+var list_1 = __webpack_require__(6535);
 var MathUtils = (function () {
     function MathUtils() {
     }
@@ -7034,7 +7034,7 @@ exports.MathUtils = MathUtils;
 
 /***/ }),
 
-/***/ 3233:
+/***/ 2244:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7173,14 +7173,14 @@ exports.MimeTypeUtils = MimeTypeUtils;
 
 /***/ }),
 
-/***/ 188:
+/***/ 9965:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.E = void 0;
-var browser_1 = __webpack_require__(8424);
+var browser_1 = __webpack_require__(4417);
 var PopupUtils = (function () {
     function PopupUtils() {
     }
@@ -7197,7 +7197,7 @@ exports.E = PopupUtils;
 
 /***/ }),
 
-/***/ 124:
+/***/ 9451:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7271,7 +7271,7 @@ exports.SearchUtils = SearchUtils;
 
 /***/ }),
 
-/***/ 4989:
+/***/ 8282:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7396,14 +7396,14 @@ exports.StringUtils = StringUtils;
 
 /***/ }),
 
-/***/ 1065:
+/***/ 900:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.TouchUtils = void 0;
-var browser_1 = __webpack_require__(8424);
-var common_1 = __webpack_require__(961);
+var browser_1 = __webpack_require__(4417);
+var common_1 = __webpack_require__(826);
 var TouchUtils = (function () {
     function TouchUtils() {
     }
@@ -7441,16 +7441,16 @@ exports.TouchUtils = TouchUtils;
 
 /***/ }),
 
-/***/ 1927:
+/***/ 6738:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.s = void 0;
-var browser_1 = __webpack_require__(8424);
-var common_1 = __webpack_require__(961);
-var string_1 = __webpack_require__(4989);
+var browser_1 = __webpack_require__(4417);
+var common_1 = __webpack_require__(826);
+var string_1 = __webpack_require__(8282);
 var javascriptPrefix = 'javascript:';
 var Url = (function () {
     function Url() {
@@ -7547,7 +7547,7 @@ exports.s = Url;
 
 /***/ }),
 
-/***/ 9860:
+/***/ 2841:
 /***/ (function(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
@@ -7950,14 +7950,14 @@ __webpack_require__.d(events_namespaceObject, {
   ViewTypeChangedEventArgs: function() { return ViewTypeChangedEventArgs; }
 });
 
-// NAMESPACE OBJECT: ./node_modules/devextreme/esm/common/core/localization/date.js
+// NAMESPACE OBJECT: ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/date.js
 var core_localization_date_namespaceObject = {};
 __webpack_require__.r(core_localization_date_namespaceObject);
 __webpack_require__.d(core_localization_date_namespaceObject, {
   "default": function() { return core_localization_date; }
 });
 
-// NAMESPACE OBJECT: ./node_modules/devextreme/esm/common/core/localization/number.js
+// NAMESPACE OBJECT: ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/number.js
 var core_localization_number_namespaceObject = {};
 __webpack_require__.r(core_localization_number_namespaceObject);
 __webpack_require__.d(core_localization_number_namespaceObject, {
@@ -8190,24 +8190,24 @@ var JSONInsertRtfCommand;
     JSONInsertRtfCommand[JSONInsertRtfCommand["Id"] = 2] = "Id";
 })(JSONInsertRtfCommand || (JSONInsertRtfCommand = {}));
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/unit-converter.js
-var unit_converter = __webpack_require__(9500);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/formatters/manager.js
-var manager = __webpack_require__(997);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/list.js
-var utils_list = __webpack_require__(2892);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/map/number.js
-var number = __webpack_require__(6290);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/search.js
-var search = __webpack_require__(124);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/common.js
-var common = __webpack_require__(961);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/enum.js
-var utils_enum = __webpack_require__(4057);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/math.js
-var math = __webpack_require__(594);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/color.js
-var utils_color = __webpack_require__(9553);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/unit-converter.js
+var unit_converter = __webpack_require__(8995);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/formatters/manager.js
+var manager = __webpack_require__(9686);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/list.js
+var utils_list = __webpack_require__(6535);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/map/number.js
+var number = __webpack_require__(7261);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/search.js
+var search = __webpack_require__(9451);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/common.js
+var common = __webpack_require__(826);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/enum.js
+var utils_enum = __webpack_require__(8510);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/math.js
+var math = __webpack_require__(7177);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/color.js
+var utils_color = __webpack_require__(468);
 ;// ./src/common/model/color/color.ts
 
 
@@ -8272,8 +8272,8 @@ class ColorHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/errors.js
-var errors = __webpack_require__(1405);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/errors.js
+var errors = __webpack_require__(7654);
 ;// ./src/common/model/json/enums/json-character-enums.ts
 var JSONFontInfoProperty;
 (function (JSONFontInfoProperty) {
@@ -8357,8 +8357,8 @@ var JSONLoadFontInfoCommand;
     JSONLoadFontInfoCommand[JSONLoadFontInfoCommand["FontInfoIndex"] = 1] = "FontInfoIndex";
 })(JSONLoadFontInfoCommand || (JSONLoadFontInfoCommand = {}));
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/map/string.js
-var string = __webpack_require__(8882);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/map/string.js
+var string = __webpack_require__(6753);
 ;// ./src/common/rich-utils/debug/logger/base-logger/log-source.ts
 var LogSource;
 (function (LogSource) {
@@ -9371,8 +9371,8 @@ class ShadingInfo {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/comparers.js
-var comparers = __webpack_require__(3262);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/comparers.js
+var comparers = __webpack_require__(8147);
 ;// ./src/common/model/history/base/history-item.ts
 
 class HistoryItem {
@@ -12673,8 +12673,8 @@ class TableCellPropertyDescriptor {
     ]; }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/flag.js
-var class_flag = __webpack_require__(3393);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/flag.js
+var class_flag = __webpack_require__(3306);
 ;// ./src/common/model/borders/table-borders.ts
 
 class TableBorders extends TableBordersBase {
@@ -14369,12 +14369,12 @@ class OverrideListLevel extends ListLevel {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/string.js
-var utils_string = __webpack_require__(4989);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/algorithms.js
-var algorithms = __webpack_require__(2095);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/fixed.js
-var fixed = __webpack_require__(2871);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/string.js
+var utils_string = __webpack_require__(8282);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+var algorithms = __webpack_require__(4524);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/fixed.js
+var fixed = __webpack_require__(2174);
 ;// ./src/common/model/special-characters.ts
 class SpecialCharacters {
     constructor() {
@@ -14849,12 +14849,12 @@ class MaskedParagraphPropertiesBundleFull extends PropertiesBundle {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/dom.js
-var dom = __webpack_require__(750);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/fonts.js
-var utils_fonts = __webpack_require__(7100);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/boundary.js
-var boundary = __webpack_require__(6299);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/dom.js
+var dom = __webpack_require__(7203);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/fonts.js
+var utils_fonts = __webpack_require__(8549);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/boundary.js
+var boundary = __webpack_require__(6576);
 ;// ./src/common/model/fonts/font-face-descriptors.ts
 
 
@@ -16370,10 +16370,10 @@ class TableRowPropertiesCache extends HashBasedCache {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/size.js
-var geometry_size = __webpack_require__(3844);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/base64.js
-var utils_base64 = __webpack_require__(807);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/size.js
+var geometry_size = __webpack_require__(4741);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/base64.js
+var utils_base64 = __webpack_require__(2844);
 ;// ./src/common/model/caches/images.ts
 
 
@@ -17499,8 +17499,8 @@ class OfficeTheme {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/constants.js
-var constants = __webpack_require__(3105);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/constants.js
+var constants = __webpack_require__(5944);
 ;// ./src/common/model/color/palette.ts
 
 
@@ -18920,8 +18920,8 @@ class NumberConverterCreator {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/rectangle.js
-var rectangle = __webpack_require__(4412);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+var rectangle = __webpack_require__(9575);
 ;// ./src/common/layout/table/layout-table-cell-info.ts
 
 
@@ -20403,8 +20403,8 @@ class SHA256 {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/min-max.js
-var min_max = __webpack_require__(3196);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/min-max.js
+var min_max = __webpack_require__(9517);
 ;// ./src/common/model/protection/sha512.ts
 
 
@@ -22451,8 +22451,8 @@ class JSONListLevelPropertiesConverter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/const.js
-var intervals_const = __webpack_require__(7446);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/const.js
+var intervals_const = __webpack_require__(1511);
 ;// ./src/common/model/position/linked-interval.ts
 
 
@@ -22647,8 +22647,8 @@ class FieldDeletedSubDocumentChange {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/point.js
-var geometry_point = __webpack_require__(5327);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/point.js
+var geometry_point = __webpack_require__(4264);
 ;// ./src/common/utils/utils.ts
 
 
@@ -23994,10 +23994,10 @@ class JSONTableImporter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/margins.js
-var margins = __webpack_require__(5226);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/polygon.js
-var geometry_polygon = __webpack_require__(63);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/margins.js
+var margins = __webpack_require__(2205);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/polygon.js
+var geometry_polygon = __webpack_require__(7328);
 ;// ./src/common/layout/main-structures/layout-boxes/layout-box.ts
 
 
@@ -29108,8 +29108,8 @@ class ExtensionHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/mime-type.js
-var mime_type = __webpack_require__(3233);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/mime-type.js
+var mime_type = __webpack_require__(2244);
 ;// ./src/common/document-format.ts
 
 var DocumentFormat;
@@ -29402,8 +29402,8 @@ class ModelComparer {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/formatters/date-time-field.js
-var date_time_field = __webpack_require__(8077);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
+var date_time_field = __webpack_require__(3758);
 ;// ./src/common/selection/input-position-base.ts
 
 
@@ -33704,8 +33704,8 @@ class FieldCodeParserTime extends FieldCodeParserDate {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/encode.js
-var encode = __webpack_require__(9030);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/encode.js
+var encode = __webpack_require__(7077);
 ;// ./src/common/measurer/measure-info.ts
 
 
@@ -38954,8 +38954,8 @@ class TablesManipulator extends BaseManipulator {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/initializer.js
-var initializer = __webpack_require__(5807);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/initializer.js
+var initializer = __webpack_require__(4150);
 ;// ./src/common/model/changes/change-base.ts
 class ContentInsertedSubDocumentChange {
     constructor(subDocumentId, position, length) {
@@ -40500,8 +40500,8 @@ class ParagraphPropertiesApplier {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/batch-updatable.js
-var batch_updatable = __webpack_require__(815);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/batch-updatable.js
+var batch_updatable = __webpack_require__(185);
 ;// ./src/common/model/options/control.ts
 
 class ControlOptions {
@@ -47362,8 +47362,8 @@ class PieceTableNumberingListCountersManager {
 class piece_table_numbering_list_counters_manager_NumberingListCountersCalculator {
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/chunked-text.js
-var chunked_text = __webpack_require__(2751);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/chunked-text.js
+var chunked_text = __webpack_require__(404);
 ;// ./src/common/formats/rtf/export/rtf-builder.ts
 
 
@@ -52482,8 +52482,8 @@ class FormatImagesImporter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/stack.js
-var stack = __webpack_require__(3635);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/stack.js
+var stack = __webpack_require__(434);
 ;// ./src/common/formats/rtf/import/encoding/code-pages.ts
 var CodePages;
 (function (CodePages) {
@@ -67309,8 +67309,8 @@ class HtmlSpanTagImporter extends HtmlTagImporterBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/attr.js
-var attr = __webpack_require__(3887);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/attr.js
+var attr = __webpack_require__(7816);
 ;// ./src/common/formats/html/import/containers/tables.ts
 
 
@@ -87071,10 +87071,10 @@ class AssignShortcutCommand extends CommandBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/file.js
-var utils_file = __webpack_require__(1930);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/key.js
-var key = __webpack_require__(6537);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/file.js
+var utils_file = __webpack_require__(5785);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/key.js
+var key = __webpack_require__(9068);
 ;// ./src/client/document-processor/docvar-args.ts
 class EventArgs {
 }
@@ -87502,8 +87502,8 @@ class LayoutAnchoredPictureBox extends LayoutAnchoredObjectBox {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
-var map_collector = __webpack_require__(7974);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
+var map_collector = __webpack_require__(9641);
 ;// ./src/common/formats/pdf/character-properties-exporter.ts
 
 
@@ -88106,8 +88106,8 @@ class WriterHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/browser.js
-var browser = __webpack_require__(8424);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/browser.js
+var browser = __webpack_require__(4417);
 ;// ./src/client/formats/docx/zip/xml-writer.ts
 
 
@@ -101765,8 +101765,8 @@ class SpellCheckerLayoutChangesListener {
     ;
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/pdf/helper-frame.js
-var helper_frame = __webpack_require__(8541);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
+var helper_frame = __webpack_require__(7094);
 ;// ./src/common/auto-correct/auto-correct-providers.ts
 
 
@@ -102177,12 +102177,12 @@ const RendererClassNames = {
     CURSOR_NO_BLINK_CLASS_NAME: "dxreSelNoblink",
 };
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/evt.js
-var utils_evt = __webpack_require__(8451);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
-var event_handlers_holder = __webpack_require__(8612);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/popup.js
-var popup = __webpack_require__(188);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/evt.js
+var utils_evt = __webpack_require__(542);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
+var event_handlers_holder = __webpack_require__(3921);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/popup.js
+var popup = __webpack_require__(9965);
 ;// ./src/common/mouse-handler/base/manipulator-handler-base.ts
 
 
@@ -103002,8 +103002,8 @@ class ChangeActiveSubDocumentToTextBoxCommand extends ChangeActiveSubDocumentToH
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/metrics.js
-var metrics = __webpack_require__(4496);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/metrics.js
+var metrics = __webpack_require__(1315);
 ;// ./src/common/layout-engine/hit-test-manager/hit-test-result.ts
 
 
@@ -107969,6 +107969,8 @@ class EventManager {
         this.control.modelManager.modelManipulator.notifyModelChanged(new TextBufferChangedSubDocumentChange(subDocument.id, state));
     }
     insertFunc() {
+        if (this.accumulatedText.length === 0)
+            return;
         const insertCommand = this.control.commandManager.getCommand(RichEditClientCommand.InsertText);
         const textWasInserted = insertCommand.execute(this.control.commandManager.isPublicApiCall, this.accumulatedText);
         this.accumulatedText = "";
@@ -108023,6 +108025,36 @@ class RichMouseEvent {
     }
     isLeftButtonPressed(evt) {
         return !browser.Browser.MSTouchUI ? utils_evt/* EvtUtils */.Z.isLeftButtonPressed(evt) : evt.button != 2;
+    }
+}
+
+;// ./src/common/canvas/double-tap-detector.ts
+class DoubleTapDetector {
+    constructor(maxDistance, maxInterval) {
+        this.maxDistance = maxDistance;
+        this.maxInterval = maxInterval;
+        this.lastTime = null;
+        this.lastX = -1;
+        this.lastY = -1;
+    }
+    isDoubleTap(x, y) {
+        const now = Date.now();
+        const result = this.lastTime !== null &&
+            (now - this.lastTime) < this.maxInterval &&
+            Math.abs(x - this.lastX) <= this.maxDistance &&
+            Math.abs(y - this.lastY) <= this.maxDistance;
+        if (result) {
+            this.reset();
+        }
+        else {
+            this.lastTime = now;
+            this.lastX = x;
+            this.lastY = y;
+        }
+        return result;
+    }
+    reset() {
+        this.lastTime = null;
     }
 }
 
@@ -108310,11 +108342,14 @@ class MixedSize {
 
 
 
+
 const SCROLL_INTERVAL_MS = 50;
 const CSSCLASS_FOCUSED = "dxreInFocus";
 const AUTOSCROLL_AREA_SIZE = 10;
 const AUTOSCROLL_STEP = 10;
 const MSTOUCH_MOVE_SENSITIVITY = 5;
+const DOUBLE_TAP_MAX_DISTANCE = 20;
+const DOUBLE_TAP_MAX_INTERVAL = 600;
 class CanvasManager extends batch_updatable/* BatchUpdatableObject */.Sy {
     get sizes() { return this.viewManager.sizes; }
     get scroll() { return this.viewManager.scroll; }
@@ -108323,6 +108358,7 @@ class CanvasManager extends batch_updatable/* BatchUpdatableObject */.Sy {
         super();
         this.lastMousePosition = { x: -1, y: -1 };
         this.canvasPosition = { x: -1, y: -1 };
+        this.doubleTapDetector = new DoubleTapDetector(DOUBLE_TAP_MAX_DISTANCE, DOUBLE_TAP_MAX_INTERVAL);
         this.pointer = CursorPointer.Auto;
         this.blockNotPointerEvents = false;
         this.lastPointerPosition = { x: -1, y: -1 };
@@ -108433,12 +108469,12 @@ class CanvasManager extends batch_updatable/* BatchUpdatableObject */.Sy {
     onCanvasTouchStartInternal(evt) {
         this.saveMousePosition(evt);
         let richMouseEvent = new RichMouseEvent(evt, this.getLayoutPoint(evt, true), CanvasManager.getMouseEventSource(utils_evt/* EvtUtils */.Z.getEventSource(evt)), this.scroll.lastScrollTop, this.scroll.lastScrollLeft);
-        if (this.doubleTapStartDate && ((new Date()) - this.doubleTapStartDate) < 600) {
-            this.doubleTapStartDate = null;
+        const evtX = utils_evt/* EvtUtils */.Z.getEventX(evt);
+        const evtY = utils_evt/* EvtUtils */.Z.getEventY(evt);
+        if (this.doubleTapDetector.isDoubleTap(evtX, evtY)) {
             this.onCanvasDoubleTap(richMouseEvent);
         }
         else {
-            this.doubleTapStartDate = new Date();
             this.eventManager.onTouchStart(richMouseEvent);
         }
     }
@@ -109678,8 +109714,8 @@ class PrintLayoutRenderer extends DocumentRenderer {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
-var intervals = __webpack_require__(2428);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+var intervals = __webpack_require__(9219);
 ;// ./src/common/canvas/renderes/common/simple-view-renderer.ts
 
 
@@ -110908,8 +110944,8 @@ class GlobalEventDispatcher extends batch_updatable/* BatchUpdatableObject */.Sy
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/data-transfer.js
-var data_transfer = __webpack_require__(2382);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/data-transfer.js
+var data_transfer = __webpack_require__(7339);
 ;// ./src/common/clipboard-content-inserter.ts
 
 
@@ -114164,8 +114200,8 @@ class RulerRightMarginDragHandle extends RulerBaseMarginControl {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/touch.js
-var touch = __webpack_require__(1065);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/touch.js
+var touch = __webpack_require__(900);
 ;// ./src/common/ui/ruler/controls/ruler.ts
 
 
@@ -124647,7 +124683,18 @@ class BookmarksDialogParameters extends DialogParametersBase {
     }
 }
 
+;// ./src/common/commands/border-command-options.ts
+
+class BorderCommandOptions extends CommandSimpleOptions {
+    constructor(control, parameter, forceApply) {
+        super(control, parameter);
+        this.forceApply = false;
+        this.forceApply = forceApply;
+    }
+}
+
 ;// ./src/common/commands/tables/toggle-table-cells-border-command.ts
+
 
 
 
@@ -124689,12 +124736,18 @@ class ToggleTableCellsBorderCommandBase extends CommandBase {
             [RichEditClientCommand.ToggleTableCellsTopBorder]: true,
         };
     }
-    getState(_options = this.convertToCommandOptions(null)) {
+    getState(options = this.convertToCommandOptions(null)) {
         const tableInfo = this.selection.tableInfo;
         let enabled = this.isEnabled() && this.selection.tableInfo.extendedData.areCellsSelectedInSeries;
         let state = new SimpleCommandState(enabled);
-        if (state.enabled)
-            state.value = this.isChecked(tableInfo);
+        if (state.enabled) {
+            if (options instanceof BorderCommandOptions && options.forceApply) {
+                state.value = !ToggleTableCellsBorderCommandBase.isBorderVisible(options.param);
+            }
+            else {
+                state.value = this.isChecked(tableInfo);
+            }
+        }
         return state;
     }
     isEnabled() {
@@ -125318,6 +125371,7 @@ var TableBorderGridCellInfo;
 
 
 
+
 class DialogBorderShadingCommandBase extends ShowDialogCommandBase {
     getState() {
         const visible = this.selection.tableInfo.extendedData.numRows > 0;
@@ -125375,27 +125429,33 @@ class DialogBorderShadingCommandBase extends ShowDialogCommandBase {
             changed = true;
         }
         if (newParams.top && !newParams.top.equals(initParams.top)) {
-            this.topBorderCommand.execute(this.control.commandManager.isPublicApiCall, newParams.top.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.top.getBorderInfo(), true);
+            this.topBorderCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         if (newParams.bottom && !newParams.bottom.equals(initParams.bottom)) {
-            this.bottomBorderCommand.execute(this.control.commandManager.isPublicApiCall, newParams.bottom.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.bottom.getBorderInfo(), true);
+            this.bottomBorderCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         if (newParams.right && !newParams.right.equals(initParams.right)) {
-            this.rightBorderCommand.execute(this.control.commandManager.isPublicApiCall, newParams.right.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.right.getBorderInfo(), true);
+            this.rightBorderCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         if (newParams.left && !newParams.left.equals(initParams.left)) {
-            this.leftBorderCommand.execute(this.control.commandManager.isPublicApiCall, newParams.left.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.left.getBorderInfo(), true);
+            this.leftBorderCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         if (newParams.insideHorizontal && !newParams.insideHorizontal.equals(initParams.insideHorizontal)) {
-            this.insideHorizontalBordersCommand.execute(this.control.commandManager.isPublicApiCall, newParams.insideHorizontal.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.insideHorizontal.getBorderInfo(), true);
+            this.insideHorizontalBordersCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         if (newParams.insideVertical && !newParams.insideVertical.equals(initParams.insideVertical)) {
-            this.insideVerticalBordersCommand.execute(this.control.commandManager.isPublicApiCall, newParams.insideVertical.getBorderInfo());
+            const opts = new BorderCommandOptions(this.control, newParams.insideVertical.getBorderInfo(), true);
+            this.insideVerticalBordersCommand.execute(this.control.commandManager.isPublicApiCall, opts);
             changed = true;
         }
         history.endTransaction();
@@ -129617,8 +129677,8 @@ class GoToLastDataRecordCommand extends GoToRecordCommandBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/url.js
-var url = __webpack_require__(1927);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/url.js
+var url = __webpack_require__(6738);
 ;// ./src/common/commands/fields/hyperlink-command-base.ts
 
 
@@ -139478,8 +139538,8 @@ class LoadingPanelManagerBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/class/delayed-manager.js
-var delayed_manager = __webpack_require__(5091);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/delayed-manager.js
+var delayed_manager = __webpack_require__(3286);
 ;// ./src/common/loading-panel/panel.ts
 
 class ShowLoadingPanelDelayedManager extends delayed_manager/* DelayedActionManager */.S {
@@ -142340,11 +142400,11 @@ class DialogManager {
     }
 }
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/first_day_of_week_data.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142540,11 +142600,11 @@ class DialogManager {
     zgh: 1
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/parent_locales.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142726,11 +142786,11 @@ class DialogManager {
     "zh-Hant-MO": "zh-Hant-HK"
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
 /**
  * DevExtreme (esm/__internal/core/localization/parentLocale.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142744,11 +142804,11 @@ const PARENT_LOCALE_SEPARATOR = "-";
     return locale.substr(0, locale.lastIndexOf("-"))
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_type.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_type.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_type.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142847,22 +142907,22 @@ const isEvent = function(object) {
     type: type
 });
 
-;// ./node_modules/devextreme/esm/core/utils/type.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/type.js
 /**
  * DevExtreme (esm/core/utils/type.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_extend.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_extend.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_extend.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142917,22 +142977,22 @@ const extend = function(target) {
     return target
 };
 
-;// ./node_modules/devextreme/esm/core/utils/extend.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/extend.js
 /**
  * DevExtreme (esm/core/utils/extend.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_string.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_string.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_string.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143004,34 +143064,34 @@ const isEmpty = function() {
     }
 }();
 
-;// ./node_modules/devextreme/esm/core/utils/string.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/string.js
 /**
  * DevExtreme (esm/core/utils/string.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/core/version.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/version.js
 /**
  * DevExtreme (esm/core/version.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
-const version = "26.1.2";
-const fullVersion = "26.1.2.26146-2017";
+const version = "26.1.3";
+const fullVersion = "26.1.3";
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_console.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_console.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_console.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143068,11 +143128,11 @@ const debug = function() {
     debug: debug
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_error.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_error.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_error.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143140,11 +143200,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var m_error = ((/* unused pure expression or super */ null && (error)));
 
-;// ./node_modules/devextreme/esm/core/utils/error.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/error.js
 /**
  * DevExtreme (esm/core/utils/error.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143152,11 +143212,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var utils_error = (error);
 
-;// ./node_modules/devextreme/esm/__internal/core/m_errors.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_errors.js
 /**
  * DevExtreme (esm/__internal/core/m_errors.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143219,11 +143279,11 @@ function error(baseErrors, errors) {
     W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n"
 }));
 
-;// ./node_modules/devextreme/esm/core/errors.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/errors.js
 /**
  * DevExtreme (esm/core/errors.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143231,11 +143291,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var core_errors = (m_errors);
 
-;// ./node_modules/devextreme/esm/__internal/core/m_class.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_class.js
 /**
  * DevExtreme (esm/__internal/core/m_class.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143365,11 +143425,11 @@ classImpl.inherit = function(members) {
 classImpl.abstract = m_class_abstract;
 /* harmony default export */ var m_class = (classImpl);
 
-;// ./node_modules/devextreme/esm/core/class.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/class.js
 /**
  * DevExtreme (esm/core/class.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143377,11 +143437,11 @@ classImpl.abstract = m_class_abstract;
 
 /* harmony default export */ var core_class = (m_class);
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_iterator.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143427,11 +143487,11 @@ const reverseEach = (array, callback) => {
 };
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_dependency_injector.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_dependency_injector.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_dependency_injector.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143477,11 +143537,11 @@ function injector(object) {
 }
 
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/core.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/core.js
 /**
  * DevExtreme (esm/__internal/core/localization/core.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143519,11 +143579,11 @@ const DEFAULT_LOCALE = "en";
     }
 }));
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
 /**
  * DevExtreme (esm/__internal/core/localization/default_date_names.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143548,11 +143608,11 @@ const cutCaptions = (captions, format) => {
     getPeriodNames: _format => PERIODS
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/m_config.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_config.js
 /**
  * DevExtreme (esm/__internal/core/m_config.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143632,11 +143692,11 @@ if ("undefined" !== typeof DevExpress && DevExpress.config) {
 }
 /* harmony default export */ var m_config = (configMethod);
 
-;// ./node_modules/devextreme/esm/common/config.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/config.js
 /**
  * DevExtreme (esm/common/config.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143644,11 +143704,11 @@ if ("undefined" !== typeof DevExpress && DevExpress.config) {
 
 /* harmony default export */ var common_config = (m_config);
 
-;// ./node_modules/devextreme/esm/__internal/core/m_guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_guid.js
 /**
  * DevExtreme (esm/__internal/core/m_guid.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143687,11 +143747,11 @@ const Guid = core_class.inherit({
 });
 
 
-;// ./node_modules/devextreme/esm/common/guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/guid.js
 /**
  * DevExtreme (esm/common/guid.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143699,13 +143759,13 @@ const Guid = core_class.inherit({
 
 /* harmony default export */ var guid = (Guid);
 
-;// ./node_modules/devextreme/esm/__internal/core/templates/m_template_engine_registry.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/templates/m_template_engine_registry.js
 /* unused harmony import specifier */ var m_template_engine_registry_errors;
 /* unused harmony import specifier */ var m_template_engine_registry_isString;
 /**
  * DevExtreme (esm/__internal/core/templates/m_template_engine_registry.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143731,34 +143791,34 @@ function getCurrentTemplateEngine() {
     return currentTemplateEngine
 }
 
-;// ./node_modules/devextreme/esm/core/templates/template_engine_registry.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/templates/template_engine_registry.js
 /**
  * DevExtreme (esm/core/templates/template_engine_registry.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/m_set_template_engine.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_set_template_engine.js
 /**
  * DevExtreme (esm/__internal/core/m_set_template_engine.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/common/set_template_engine.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/set_template_engine.js
 /* unused harmony import specifier */ var set_template_engine_setTemplateEngine;
 /**
  * DevExtreme (esm/common/set_template_engine.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143766,11 +143826,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var set_template_engine = ((/* unused pure expression or super */ null && (set_template_engine_setTemplateEngine)));
 
-;// ./node_modules/devextreme/esm/common.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common.js
 /**
  * DevExtreme (esm/common.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143780,11 +143840,11 @@ function getCurrentTemplateEngine() {
 
 
 
-;// ./node_modules/devextreme/esm/core/config.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/config.js
 /**
  * DevExtreme (esm/core/config.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143792,11 +143852,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var core_config = (common_config);
 
-;// ./node_modules/devextreme/esm/common/core/localization/core.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/core.js
 /**
  * DevExtreme (esm/common/core/localization/core.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143804,11 +143864,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var localization_core = (core);
 
-;// ./node_modules/devextreme/esm/__internal/core/m_global_format_config.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_global_format_config.js
 /**
  * DevExtreme (esm/__internal/core/m_global_format_config.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143881,11 +143941,11 @@ const resolvePresetOverride = presetName => {
     resolvePresetOverride: resolvePresetOverride
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/intl/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/intl/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/date.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144207,11 +144267,11 @@ const monthNameStrategies = {
     }
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/currency.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/currency.js
 /**
  * DevExtreme (esm/__internal/core/localization/currency.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144235,11 +144295,11 @@ const monthNameStrategies = {
     getOpenXmlCurrencyFormat: () => "$#,##0{0}_);\\($#,##0{0}\\)"
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/accounting_formats.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144822,11 +144882,11 @@ const monthNameStrategies = {
     zu: "\xa4#,##0.00;(\xa4#,##0.00)"
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
 /**
  * DevExtreme (esm/__internal/core/localization/open_xml_currency_format.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144865,11 +144925,11 @@ const monthNameStrategies = {
     return 2 === result.length ? `${result[0]}_);${result[1]}` : result[0]
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/intl/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/intl/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/number.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144989,12 +145049,12 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
     }
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_math.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_math.js
 /* unused harmony import specifier */ var m_math_isExponential;
 /**
  * DevExtreme (esm/__internal/core/utils/m_math.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145169,11 +145229,11 @@ function roundFloatPart(value) {
 }
 
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/utils.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/utils.js
 /**
  * DevExtreme (esm/__internal/core/localization/utils.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145197,11 +145257,11 @@ function toFixed(value, precision) {
     return adjustedValue.toFixed(valuePrecision)
 }
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/number.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145438,11 +145498,11 @@ function getFormat(formatter) {
     return negativeFormat === `-${positiveFormat}` ? positiveFormat : `${positiveFormat};${negativeFormat}`
 }
 
-;// ./node_modules/devextreme/esm/core/guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/guid.js
 /**
  * DevExtreme (esm/core/guid.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145450,22 +145510,22 @@ function getFormat(formatter) {
 
 /* harmony default export */ var core_guid = (guid);
 
-;// ./node_modules/devextreme/esm/core/utils/console.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/console.js
 /**
  * DevExtreme (esm/core/utils/console.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/core/utils/dependency_injector.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/dependency_injector.js
 /**
  * DevExtreme (esm/core/utils/dependency_injector.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145473,11 +145533,11 @@ function getFormat(formatter) {
 
 /* harmony default export */ var dependency_injector = (injector);
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_variable_wrapper.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_variable_wrapper.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_variable_wrapper.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145503,11 +145563,11 @@ const variableWrapper = dependency_injector({
 });
 
 
-;// ./node_modules/devextreme/esm/core/utils/variable_wrapper.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/variable_wrapper.js
 /**
  * DevExtreme (esm/core/utils/variable_wrapper.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145515,15 +145575,15 @@ const variableWrapper = dependency_injector({
 
 /* harmony default export */ var variable_wrapper = (variableWrapper);
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_object.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_object.js
 /* unused harmony import specifier */ var m_object_isNumeric;
 /* unused harmony import specifier */ var m_object_isObject;
 /* unused harmony import specifier */ var m_object_isPlainObject;
 /* unused harmony import specifier */ var m_object_variableWrapper;
 /**
  * DevExtreme (esm/__internal/core/utils/m_object.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145632,18 +145692,18 @@ const deepExtendArraySafe = function(target, changes, extendComplexObject, assig
 };
 
 
-;// ./node_modules/devextreme/esm/core/utils/object.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/object.js
 /**
  * DevExtreme (esm/core/utils/object.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_data.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_data.js
 /* unused harmony import specifier */ var m_data_errors;
 /* unused harmony import specifier */ var m_data_each;
 /* unused harmony import specifier */ var m_data_deepExtendArraySafe;
@@ -145653,8 +145713,8 @@ const deepExtendArraySafe = function(target, changes, extendComplexObject, assig
 /* unused harmony import specifier */ var m_data_isPlainObject;
 /**
  * DevExtreme (esm/__internal/core/utils/m_data.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145848,22 +145908,22 @@ const toComparable = function(value, caseSensitive) {
     return value
 };
 
-;// ./node_modules/devextreme/esm/core/utils/data.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/data.js
 /**
  * DevExtreme (esm/core/utils/data.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_callbacks.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_callbacks.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_callbacks.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145955,11 +146015,11 @@ const Callbacks = function(options) {
 
 /* harmony default export */ var m_callbacks = ((/* unused pure expression or super */ null && (Callbacks)));
 
-;// ./node_modules/devextreme/esm/core/utils/callbacks.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/callbacks.js
 /**
  * DevExtreme (esm/core/utils/callbacks.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145967,11 +146027,11 @@ const Callbacks = function(options) {
 
 /* harmony default export */ var callbacks = (Callbacks);
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_deferred.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_deferred.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_deferred.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146133,22 +146193,22 @@ function when() {
     return whenFunc.apply(this, arguments)
 }
 
-;// ./node_modules/devextreme/esm/core/utils/deferred.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/deferred.js
 /**
  * DevExtreme (esm/core/utils/deferred.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/devextreme/esm/__internal/core/utils/m_common.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_common.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_common.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146439,11 +146499,11 @@ const equalByValue = function(value1, value2) {
     equalByValue: equalByValue
 });
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/number.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146754,11 +146814,11 @@ if (hasIntl) {
 }
 /* harmony default export */ var localization_number = (numberLocalization);
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.format.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146948,11 +147008,11 @@ const date_format_getFormat = formatter => {
     return
 };
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.formatter.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147077,11 +147137,11 @@ const date_formatter_getFormatter = (format, dateParts) => date => {
     return result
 };
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.parser.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147356,11 +147416,11 @@ const getParser = (format, dateParts) => {
     }
 };
 
-;// ./node_modules/devextreme/esm/__internal/core/localization/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/date.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147539,11 +147599,11 @@ if (date_hasIntl) {
 }
 /* harmony default export */ var localization_date = (dateLocalization);
 
-;// ./node_modules/devextreme/esm/common/core/localization/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/date.js
 /**
  * DevExtreme (esm/common/core/localization/date.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147551,11 +147611,11 @@ if (date_hasIntl) {
 
 /* harmony default export */ var core_localization_date = (localization_date);
 
-;// ./node_modules/devextreme/esm/common/core/localization/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/number.js
 /**
  * DevExtreme (esm/common/core/localization/number.js)
- * Version: 26.1.3-build-26146-2017
- * Build date: Tue May 26 2026
+ * Version: 26.1.3
+ * Build date: Wed Jun 10 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/

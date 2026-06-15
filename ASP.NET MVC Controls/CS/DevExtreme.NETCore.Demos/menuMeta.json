@@ -4,6 +4,7 @@
     "Groups": [
       {
         "Name": "Data Grid",
+        "Badge": "Updated",
         "Equivalents": "dxDataGrid, dx-data-grid",
         "Groups": [
           {
@@ -18,6 +19,22 @@
                 "Badge": "AI",
                 "TopLevel": true,
                 "Equivalents": "Smart Column, AI generated column, AI field, AI Autofill column, Smart Field",
+                "Modules": "openai"
+              }
+            ]
+          },
+          {
+            "Name": "AI Assistant",
+            "Equivalents": "",
+            "Demos": [
+              {
+                "Title": "AI Assistant",
+                "Name": "AIAssistant",
+                "Widget": "DataGrid",
+                "Badge": "AI",
+                "DemoType": "Web",
+                "TopLevel": true,
+                "Equivalents": "Smart DataGrid Assistant, Natural Language DataGrid Assistant, Natural Language Data Queries, AI-Powered DataGrid Assistant, AI Copilot for DataGrid, Conversational DataGrid, AI DataGrid Helper, AI-Assisted Data Manipulation",
                 "Modules": "openai"
               }
             ]
@@ -49,6 +66,7 @@
       {
         "Name": "Chat",
         "Equivalents": "dxChat, dx-chat, chat",
+        "Badge": "Updated",
         "Groups": [
           {
             "Name": "AI and Chatbot Integration",
@@ -72,6 +90,21 @@
               {
                 "Title": "Message Streaming",
                 "Name": "MessageStreaming",
+                "Widget": "Chat",
+                "Badge": "AI",
+                "TopLevel": true,
+                "Modules": "html-react-parser,openai,unified",
+                "DemoType": "Web"
+              }
+            ]
+          },
+          {
+            "Name": "Prompt Suggestions",
+            "Equivalents": "Prompt Suggestions, Question Suggestions, Suggested Prompts, Message Suggestions, Quick Prompts",
+            "Demos": [
+              {
+                "Title": "Prompt Suggestions",
+                "Name": "PromptSuggestions",
                 "Widget": "Chat",
                 "Badge": "AI",
                 "TopLevel": true,
@@ -138,6 +171,7 @@
     "Groups": [
       {
         "Name": "Data Grid",
+        "Badge": "Updated",
         "Equivalents": "dxDataGrid, dx-data-grid",
         "Groups": [
           {
@@ -743,9 +777,10 @@
                 "Title": "AI Assistant",
                 "Name": "AIAssistant",
                 "Widget": "DataGrid",
-                "Badge": "Roadmap",
+                "Badge": "AI",
                 "DemoType": "Web",
-                "RoadmapSurveyUrl": "https://www.devexpress.com/support/surveys/devextreme-roadmap-2026-ai-assistant.xml"
+                "Equivalents": "Smart DataGrid Assistant, Natural Language DataGrid Assistant, Natural Language Data Queries, AI-Powered DataGrid Assistant, AI Copilot for DataGrid, Conversational DataGrid, AI DataGrid Helper, AI-Assisted Data Manipulation",
+                "Modules": "openai"
               }
             ]
           },
@@ -4401,7 +4436,7 @@
                 "Title": "Prompt Suggestions",
                 "Name": "PromptSuggestions",
                 "Widget": "Chat",
-                "Badge": "New",
+                "Badge": "AI",
                 "Modules": "html-react-parser,openai,unified",
                 "DemoType": "Web"
               }

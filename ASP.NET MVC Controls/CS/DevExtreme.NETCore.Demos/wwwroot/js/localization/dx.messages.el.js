@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.el.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Υποβολή",
             "dxNumberBox-invalidValueMessage": "Η τιμή πρέπει να είναι αριθμητική",
             "dxNumberBox-noDataText": "Δεν υπάρχουν δεδομένα",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Βοηθός AI",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Αίτημα σε εξέλιξη",
+            "dxDataGrid-aiAssistantProcessingMessage": "Επεξεργασία...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Αποτυχία επεξεργασίας αιτήματος",
+            "dxDataGrid-aiAssistantAbortMessage": "Το αίτημα διακόπηκε.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Επιτυχία",
+            "dxDataGrid-aiAssistantErrorMessage": "Σφάλμα",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Η εκτέλεση διακόπηκε",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Η εκτέλεση είναι ήδη σε εξέλιξη. Παρακαλώ περιμένετε.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Το αίτημα είναι ήδη σε εξέλιξη. Παρακαλώ περιμένετε.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Παρουσιάστηκε απρόσμενο σφάλμα. Δοκιμάστε ξανά.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Μη έγκυρη απόκριση από την υπηρεσία AI. Δοκιμάστε ξανά.",
+            "dxDataGrid-aiAssistantClearButtonText": "Εκκαθάριση",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Αναδημιουργία",
+            "dxDataGrid-aiAssistantAbortConfirmText": "Το κλείσιμο του chat του Βοηθού AI θα διακόψει τα αιτήματα σε εξέλιξη. Θέλετε να κλείσετε το chat;",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Το chat είναι άδειο",
+            "dxDataGrid-aiChatEmptyViewPrompt": "Ο Βοηθός AI είναι έτοιμος να απαντήσει στις ερωτήσεις σας.",
             "dxDataGrid-aiPromptEditorTitle": "Επεξεργαστής προτροπών AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Δώστε εντολή στο AI για δημιουργία τιμών στήλης...",
             "dxDataGrid-aiPromptEditorApplyButton": "Εφαρμογή",

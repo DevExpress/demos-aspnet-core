@@ -55,7 +55,7 @@
     var user = { id: "@Model.CurrentUser.Id" };
     var assistant = { id: "assistant", name: "AI Assistant" };
 
-    var deployment = "gpt-4o-mini";
+    var deployment = "demo-mini";
     var apiVersion = "2024-02-01";
     var endpoint = "https://public-api.devexpress.com/demo-openai";
     var apiKey = "DEMO";
@@ -132,7 +132,7 @@
         const params = {
             messages,
             model: deployment,
-            max_tokens: 1000,
+            max_completion_tokens: 1000,
             temperature: 0.7,
             stream: true,
         };

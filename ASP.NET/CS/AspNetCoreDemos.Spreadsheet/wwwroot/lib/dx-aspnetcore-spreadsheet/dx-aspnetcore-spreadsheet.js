@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.js)
-* Version: 26.1.3-build-26155-2028
+* Version: 26.1.3
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -62431,7 +62431,7 @@ Object.defineProperty(ASPxClientSpreadsheet, 'Functions', {
 
 /**
 * DevExpress ASPxSpreadsheet (dx-aspnetcore-ribbon.js)
-* Version: 26.1.3-build-26148-0103
+* Version: 26.1.3
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -62440,7 +62440,7 @@ var DevExpress;
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 424:
+/***/ 417:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -62677,7 +62677,7 @@ exports.Browser = Browser;
 
 /***/ }),
 
-/***/ 393:
+/***/ 306:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -62729,13 +62729,13 @@ exports.Flag = Flag;
 
 /***/ }),
 
-/***/ 196:
+/***/ 517:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ExtendedMinMax = exports.ExtendedMax = exports.ExtendedMin = exports.MinMaxNumber = exports.MinMax = void 0;
-var tslib_1 = __webpack_require__(860);
+var tslib_1 = __webpack_require__(841);
 var MinMax = (function () {
     function MinMax(minElement, maxElement) {
         this.minElement = minElement;
@@ -62790,7 +62790,7 @@ exports.ExtendedMinMax = ExtendedMinMax;
 
 /***/ }),
 
-/***/ 327:
+/***/ 264:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -62870,18 +62870,18 @@ exports.Point = Point;
 
 /***/ }),
 
-/***/ 412:
+/***/ 575:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 __webpack_unused_export__ = exports.Ne = exports.M_ = void 0;
-var flag_1 = __webpack_require__(393);
-var algorithms_1 = __webpack_require__(95);
-var fixed_1 = __webpack_require__(871);
-var point_1 = __webpack_require__(327);
-var size_1 = __webpack_require__(844);
+var flag_1 = __webpack_require__(306);
+var algorithms_1 = __webpack_require__(524);
+var fixed_1 = __webpack_require__(174);
+var point_1 = __webpack_require__(264);
+var size_1 = __webpack_require__(741);
 var Rectangle = (function () {
     function Rectangle(x, y, width, height) {
         this.x = x;
@@ -63191,7 +63191,7 @@ __webpack_unused_export__ = RectangleDeviation;
 
 /***/ }),
 
-/***/ 844:
+/***/ 741:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -63261,16 +63261,16 @@ exports.Size = Size;
 
 /***/ }),
 
-/***/ 95:
+/***/ 524:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IntervalAlgorithms = void 0;
-var list_1 = __webpack_require__(892);
-var search_1 = __webpack_require__(124);
-var fixed_1 = __webpack_require__(871);
-var collector_1 = __webpack_require__(725);
+var list_1 = __webpack_require__(535);
+var search_1 = __webpack_require__(451);
+var fixed_1 = __webpack_require__(174);
+var collector_1 = __webpack_require__(474);
 var IntervalAlgorithms = (function () {
     function IntervalAlgorithms() {
     }
@@ -63430,7 +63430,7 @@ exports.IntervalAlgorithms = IntervalAlgorithms;
 
 /***/ }),
 
-/***/ 446:
+/***/ 511:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -63480,14 +63480,14 @@ exports.ConstInterval = ConstInterval;
 
 /***/ }),
 
-/***/ 871:
+/***/ 174:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FixedInterval = void 0;
-var tslib_1 = __webpack_require__(860);
-var mutable_1 = __webpack_require__(807);
+var tslib_1 = __webpack_require__(841);
+var mutable_1 = __webpack_require__(990);
 var FixedInterval = (function (_super) {
     tslib_1.__extends(FixedInterval, _super);
     function FixedInterval(start, length) {
@@ -63551,14 +63551,14 @@ exports.FixedInterval = FixedInterval;
 
 /***/ }),
 
-/***/ 807:
+/***/ 990:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MutableInterval = void 0;
-var tslib_1 = __webpack_require__(860);
-var const_1 = __webpack_require__(446);
+var tslib_1 = __webpack_require__(841);
+var const_1 = __webpack_require__(511);
 var MutableInterval = (function (_super) {
     tslib_1.__extends(MutableInterval, _super);
     function MutableInterval() {
@@ -63576,13 +63576,13 @@ exports.MutableInterval = MutableInterval;
 
 /***/ }),
 
-/***/ 725:
+/***/ 474:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsCollector = void 0;
-var intervals_1 = __webpack_require__(428);
+var intervals_1 = __webpack_require__(219);
 var SparseIntervalsCollector = (function () {
     function SparseIntervalsCollector(template) {
         this.intervals = [];
@@ -63606,14 +63606,14 @@ exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
 /***/ }),
 
-/***/ 428:
+/***/ 219:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervals = void 0;
-var iterator_1 = __webpack_require__(454);
-var objects_iterator_1 = __webpack_require__(149);
+var iterator_1 = __webpack_require__(167);
+var objects_iterator_1 = __webpack_require__(952);
 var SparseIntervals = (function () {
     function SparseIntervals(list) {
         if (list === void 0) { list = []; }
@@ -63656,7 +63656,7 @@ exports.SparseIntervals = SparseIntervals;
 
 /***/ }),
 
-/***/ 454:
+/***/ 167:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -63720,14 +63720,14 @@ exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
 /***/ }),
 
-/***/ 149:
+/***/ 952:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseObjectsIterator = void 0;
-var tslib_1 = __webpack_require__(860);
-var iterator_1 = __webpack_require__(454);
+var tslib_1 = __webpack_require__(841);
+var iterator_1 = __webpack_require__(167);
 var SparseObjectsIterator = (function (_super) {
     tslib_1.__extends(SparseObjectsIterator, _super);
     function SparseObjectsIterator(sparseIntervals, objects) {
@@ -63745,14 +63745,14 @@ exports.SparseObjectsIterator = SparseObjectsIterator;
 
 /***/ }),
 
-/***/ 188:
+/***/ 844:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Base64Utils = void 0;
-var file_1 = __webpack_require__(930);
-var mime_type_1 = __webpack_require__(233);
+var file_1 = __webpack_require__(785);
+var mime_type_1 = __webpack_require__(244);
 var Base64Utils = (function () {
     function Base64Utils() {
     }
@@ -63817,13 +63817,13 @@ exports.Base64Utils = Base64Utils;
 
 /***/ }),
 
-/***/ 961:
+/***/ 826:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.numberToStringHex = exports.numberToStringBin = exports.isOdd = exports.isEven = exports.isNonNullString = exports.isString = exports.isNumber = exports.boolToString = exports.boolToInt = exports.isDefined = void 0;
-var string_1 = __webpack_require__(989);
+var string_1 = __webpack_require__(282);
 function isDefined(value) {
     return value !== undefined && value !== null;
 }
@@ -63870,7 +63870,7 @@ exports.numberToStringHex = numberToStringHex;
 
 /***/ }),
 
-/***/ 262:
+/***/ 147:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -63909,17 +63909,17 @@ exports.Equals = Equals;
 
 /***/ }),
 
-/***/ 750:
+/***/ 203:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.E = void 0;
-var browser_1 = __webpack_require__(424);
-var common_1 = __webpack_require__(961);
-var math_1 = __webpack_require__(594);
-var string_1 = __webpack_require__(989);
+var browser_1 = __webpack_require__(417);
+var common_1 = __webpack_require__(826);
+var math_1 = __webpack_require__(177);
+var string_1 = __webpack_require__(282);
 var DomUtils = (function () {
     function DomUtils() {
     }
@@ -64387,15 +64387,15 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
 
 /***/ }),
 
-/***/ 930:
+/***/ 785:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FileUtils = void 0;
-var browser_1 = __webpack_require__(424);
-var base64_1 = __webpack_require__(188);
-var common_1 = __webpack_require__(961);
+var browser_1 = __webpack_require__(417);
+var base64_1 = __webpack_require__(844);
+var common_1 = __webpack_require__(826);
 var FileUtils = (function () {
     function FileUtils() {
     }
@@ -64457,14 +64457,14 @@ exports.FileUtils = FileUtils;
 
 /***/ }),
 
-/***/ 892:
+/***/ 535:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ListUtils = void 0;
-var min_max_1 = __webpack_require__(196);
-var comparers_1 = __webpack_require__(262);
+var min_max_1 = __webpack_require__(517);
+var comparers_1 = __webpack_require__(147);
 var ListUtils = (function () {
     function ListUtils() {
     }
@@ -64912,13 +64912,13 @@ exports.ListUtils = ListUtils;
 
 /***/ }),
 
-/***/ 594:
+/***/ 177:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MathUtils = void 0;
-var list_1 = __webpack_require__(892);
+var list_1 = __webpack_require__(535);
 var MathUtils = (function () {
     function MathUtils() {
     }
@@ -64973,7 +64973,7 @@ exports.MathUtils = MathUtils;
 
 /***/ }),
 
-/***/ 233:
+/***/ 244:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -65112,7 +65112,7 @@ exports.MimeTypeUtils = MimeTypeUtils;
 
 /***/ }),
 
-/***/ 124:
+/***/ 451:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -65186,7 +65186,7 @@ exports.SearchUtils = SearchUtils;
 
 /***/ }),
 
-/***/ 989:
+/***/ 282:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -65311,7 +65311,7 @@ exports.StringUtils = StringUtils;
 
 /***/ }),
 
-/***/ 860:
+/***/ 841:
 /***/ (function(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
@@ -65996,10 +65996,10 @@ class ToolbarColorBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/geometry/rectangle.js
-var rectangle = __webpack_require__(412);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/common.js
-var common = __webpack_require__(961);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+var rectangle = __webpack_require__(575);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/common.js
+var common = __webpack_require__(826);
 ;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
 
 
@@ -66427,10 +66427,10 @@ class ToolbarSeparatorItem extends ToolbarItemBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/dom.js
-var dom = __webpack_require__(750);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/mime-type.js
-var mime_type = __webpack_require__(233);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/dom.js
+var dom = __webpack_require__(203);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/mime-type.js
+var mime_type = __webpack_require__(244);
 ;// ./src/common/document-format.ts
 
 var DocumentFormat;
@@ -66460,8 +66460,8 @@ const documentFormatIntoMimeType = {
     [DocumentFormat.Html]: mime_type.DxMimeType.Html,
 };
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/string.js
-var string = __webpack_require__(989);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/string.js
+var string = __webpack_require__(282);
 ;// ./src/common/formats/file-name-helper.ts
 
 
@@ -66564,16 +66564,16 @@ class FileNameHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/algorithms.js
-var algorithms = __webpack_require__(95);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/intervals/fixed.js
-var fixed = __webpack_require__(871);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/base64.js
-var base64 = __webpack_require__(188);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/file.js
-var file = __webpack_require__(930);
-// EXTERNAL MODULE: ./node_modules/@devexpress/utils/lib/utils/list.js
-var list = __webpack_require__(892);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+var algorithms = __webpack_require__(524);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/fixed.js
+var fixed = __webpack_require__(174);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/base64.js
+var base64 = __webpack_require__(844);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/file.js
+var file = __webpack_require__(785);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/list.js
+var list = __webpack_require__(535);
 ;// ./src/client/model-api/interval.ts
 
 class IntervalApi {

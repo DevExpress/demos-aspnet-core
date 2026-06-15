@@ -306,5 +306,9 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         public ActionResult AIColumns() {
             return View(SampleData.Vehicles);
         }
+
+        public ActionResult AIAssistant() {
+            return View(SampleData.DataGridSales);
+        }
     }
 }

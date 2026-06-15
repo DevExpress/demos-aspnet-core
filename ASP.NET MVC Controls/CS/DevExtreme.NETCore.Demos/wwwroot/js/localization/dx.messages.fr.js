@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fr.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "Envoyer",
             "dxNumberBox-invalidValueMessage": "La valeur doit être un nombre",
             "dxNumberBox-noDataText": "Pas de données",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "Assistant IA",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "Requête en cours",
+            "dxDataGrid-aiAssistantProcessingMessage": "Traitement en cours...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "Échec du traitement de la requête",
+            "dxDataGrid-aiAssistantAbortMessage": "Requête arrêtée.",
+            "dxDataGrid-aiAssistantSuccessMessage": "Succès",
+            "dxDataGrid-aiAssistantErrorMessage": "Erreur",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "Exécution interrompue",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Une exécution est déjà en cours. Veuillez patienter.",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "Une requête est déjà en cours. Veuillez patienter.",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "Une erreur inattendue s'est produite. Veuillez réessayer.",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "Réponse invalide du service IA. Veuillez réessayer.",
+            "dxDataGrid-aiAssistantClearButtonText": "Effacer",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "Régénérer",
+            "dxDataGrid-aiAssistantAbortConfirmText": "La fermeture du chat de l'assistant IA interrompt les requêtes en cours. Souhaitez-vous fermer le chat ?",
+            "dxDataGrid-aiAChatEmptyViewMessage": "Le chat est vide",
+            "dxDataGrid-aiChatEmptyViewPrompt": "L'assistant IA est prêt à répondre à vos questions.",
             "dxDataGrid-aiPromptEditorTitle": "Éditeur de prompts IA",
             "dxDataGrid-aiPromptEditorPlaceholder": "Demander à l’IA de générer les valeurs de la colonne",
             "dxDataGrid-aiPromptEditorApplyButton": "Appliquer",
@@ -796,7 +796,7 @@
             "dxDiagram-shapeArrowLeftRight": "Flèche gauche droite",
             "dxDiagram-shapeProcess": "Processus",
             "dxDiagram-shapeDecision": "Décision",
-            "dxDiagram-shapeTerminator": "Terminator",
+            "dxDiagram-shapeTerminator": "Terminateur",
             "dxDiagram-shapePredefinedProcess": "Processus prédéfini",
             "dxDiagram-shapeDocument": "Document",
             "dxDiagram-shapeMultipleDocuments": "Documents multiples",

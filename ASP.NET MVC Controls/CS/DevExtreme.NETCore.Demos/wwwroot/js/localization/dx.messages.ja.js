@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ja.js)
-* Version: 26.1.3-build-26154-1935
-* Build date: Wed Jun 03 2026
+* Version: 26.1.3
+* Build date: Wed Jun 10 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -114,23 +114,23 @@
             "dxForm-submitButtonText": "送信",
             "dxNumberBox-invalidValueMessage": "数値を指定してください。",
             "dxNumberBox-noDataText": "データがありません",
-            "dxDataGrid-aiAssistantTitle": "AI Assistant",
-            "dxDataGrid-aiAssistantProcessingMessageHeader": "Request in progress",
-            "dxDataGrid-aiAssistantProcessingMessage": "Processing...",
-            "dxDataGrid-aiAssistantErrorMessageHeader": "Failed to process request",
-            "dxDataGrid-aiAssistantAbortMessage": "Request stopped.",
-            "dxDataGrid-aiAssistantSuccessMessage": "Success",
-            "dxDataGrid-aiAssistantErrorMessage": "Error",
-            "dxDataGrid-aiAssistantExecutionAbortMessage": "Execution Interrupted",
-            "dxDataGrid-aiAssistantExecutionInProgressMessage": "Execution already in progress. Please wait.",
-            "dxDataGrid-aiAssistantRequestInProgressMessage": "Request already in progress. Please wait.",
-            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "An unexpected error occurred. Please try again.",
-            "dxDataGrid-aiAssistantInvalidResponseMessage": "Invalid response from the AI service. Please try again.",
-            "dxDataGrid-aiAssistantClearButtonText": "Clear",
-            "dxDataGrid-aiAssistantRegenerateButtonText": "Regenerate",
-            "dxDataGrid-aiAssistantAbortConfirmText": "Closing the AI Assistant chat aborts requests in progress. Would you like to close the chat?",
-            "dxDataGrid-aiAChatEmptyViewMessage": "Chat is Empty",
-            "dxDataGrid-aiChatEmptyViewPrompt": "AI Assistant is ready to answer your questions.",
+            "dxDataGrid-aiAssistantTitle": "AI アシスタント",
+            "dxDataGrid-aiAssistantProcessingMessageHeader": "リクエスト処理中",
+            "dxDataGrid-aiAssistantProcessingMessage": "処理中...",
+            "dxDataGrid-aiAssistantErrorMessageHeader": "リクエストの処理に失敗しました",
+            "dxDataGrid-aiAssistantAbortMessage": "リクエストを停止しました。",
+            "dxDataGrid-aiAssistantSuccessMessage": "成功",
+            "dxDataGrid-aiAssistantErrorMessage": "エラー",
+            "dxDataGrid-aiAssistantExecutionAbortMessage": "実行が中断されました",
+            "dxDataGrid-aiAssistantExecutionInProgressMessage": "実行はすでに進行中です。しばらくお待ちください。",
+            "dxDataGrid-aiAssistantRequestInProgressMessage": "リクエストはすでに進行中です。しばらくお待ちください。",
+            "dxDataGrid-aiAssistantUnexpectedErrorMessage": "予期しないエラーが発生しました。もう一度お試しください。",
+            "dxDataGrid-aiAssistantInvalidResponseMessage": "AI サービスから無効な応答がありました。もう一度お試しください。",
+            "dxDataGrid-aiAssistantClearButtonText": "クリア",
+            "dxDataGrid-aiAssistantRegenerateButtonText": "再生成",
+            "dxDataGrid-aiAssistantAbortConfirmText": "AI アシスタントのチャットを閉じると、進行中のリクエストが中止されます。チャットを閉じますか？",
+            "dxDataGrid-aiAChatEmptyViewMessage": "チャットは空です",
+            "dxDataGrid-aiChatEmptyViewPrompt": "AI アシスタントはご質問にお答えする準備ができています。",
             "dxDataGrid-aiPromptEditorTitle": "AI プロンプト エディター",
             "dxDataGrid-aiPromptEditorPlaceholder": "AI に列の値の生成を依頼する",
             "dxDataGrid-aiPromptEditorApplyButton": "適用",
@@ -176,8 +176,8 @@
             "dxDataGrid-filterRowOperationBetweenEndText": "終了値",
             "dxDataGrid-ariaSearchBox": "検索ボックス",
             "dxDataGrid-applyFilterText": "フィルターを適用",
-            "dxDataGrid-trueText": "true",
-            "dxDataGrid-falseText": "false",
+            "dxDataGrid-trueText": "真",
+            "dxDataGrid-falseText": "偽",
             "dxDataGrid-sortingAscendingText": "昇順に並べ替え",
             "dxDataGrid-sortingDescendingText": "降順に並べ替え",
             "dxDataGrid-sortingClearText": "並べ替えをクリア",
