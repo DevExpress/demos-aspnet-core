@@ -18,13 +18,16 @@ The DevExpress ASP.NET Core Rich Text Editor is a client control that you can us
 
 The DevExpress ASP.NET Core Spreadsheet allows you to incorporate spreadsheet functionality into your ASP.NET Core application with absolute ease. The control can load, convert and save workbooks to the XLS-XLSx binary file format and can export and import XLSX, CSV and TXT files
 
-### ASP.NET Core Reports Demos
+### DevExpress Reports
 
-[DevExpress Reports](https://www.devexpress.com/products/net/dashboard/) is a reporting platform for .NET that allows you and your end users to build, view, print, and export richly formatted documents. Refer to the following repository for additional information: [DevExpress Reports Demos](https://github.com/DevExpress/demos-reports).
+[DevExpress Reports](https://www.devexpress.com/products/net/dashboard/) – our award-winning .NET reporting platform - allows you and your end users to build, view, print, and export fully formatted documents with ease. Refer to the following repository for additional information: [DevExpress Reports Demos](https://github.com/DevExpress/demos-reports).
 
 ## Prerequisites
 
-Refer to the following DevExpress ASP.NET Core help topic for information on system requirements (v{26.1}): [Prerequisites](https://docs.devexpress.com/AspNetCore/401025/prerequisites-and-installation).
+Refer to the following DevExpress ASP.NET Core help topic for information on system requirements (v26.1): [Prerequisites](https://docs.devexpress.com/AspNetCore/401025/prerequisites-and-installation).
+
+> Note: AI services used for this demo have been rate limited. As such, you may experience performance-related delays when exploring the capabilities of DevExpress AI-powered Extensions.
+> When connected to your own AI model/service without rate limits, DevExpress AI-powered Extensions will perform seamlessly, without artificial delays.
 
 ## Run Demos Locally
 
