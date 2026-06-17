@@ -8,7 +8,7 @@ Visit our website to learn more about product features, capabilities, and pricin
 
 ### DevExtreme-Based UI Control Demos
 
-DevExtreme-based ASP.NET Core Controls include 85+ high-performance ASP.NET Core MVC & Razor Pages components. The suite offers the performance and flexibility of client-side JavaScript with the productivity and simplicity of ASP.NET Razor markup and server-side ASP.NET Core Web APIs.
+DevExtreme-based ASP.NET Core Controls include 85+ high-performance ASP.NET Core MVC & Razor Pages components. The suite combines the performance and flexibility of client-side JavaScript with the productivity and simplicity of ASP.NET Razor markup and server-side ASP.NET Core Web APIs.
 
 ### ASP.NET Core Rich Text Editor Demos
 
