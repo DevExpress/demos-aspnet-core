@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.js)
-* Version: 26.1.3
+* Version: 26.1.4
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -8,7 +8,7 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 4417:
+/***/ 9910:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -220,8 +220,6 @@ var Browser = (function () {
         }
         documentElementClassName += 'dxBrowserVersion-' + Browser.MajorVersion;
         if (typeof document !== 'undefined' && document && document.documentElement) {
-            if (document.documentElement.className !== '')
-                documentElementClassName = ' ' + documentElementClassName;
             Browser.Info = documentElementClassName;
             Browser.applyClassNamesOnDemand(document.documentElement, documentElementClassName);
         }
@@ -230,6 +228,8 @@ var Browser = (function () {
         return new Promise(function (resolve) {
             resolveBrowserClassNames = resolve;
         }).then(function () {
+            if (documentElement.className !== '')
+                documentElementClassName = ' ' + documentElementClassName;
             documentElement.className += documentElementClassName;
         });
     };
@@ -245,7 +245,7 @@ exports.Browser = Browser;
 
 /***/ }),
 
-/***/ 185:
+/***/ 7062:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -316,7 +316,7 @@ exports.tL = EmptyBatchUpdatableObject;
 
 /***/ }),
 
-/***/ 404:
+/***/ 845:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -466,7 +466,7 @@ exports.W = ChunkedText;
 
 /***/ }),
 
-/***/ 3286:
+/***/ 6437:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -517,14 +517,14 @@ exports.S = DelayedActionManager;
 
 /***/ }),
 
-/***/ 3921:
+/***/ 1270:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.G = void 0;
-var touch_1 = __webpack_require__(900);
+var touch_1 = __webpack_require__(583);
 var DomEventHandler = (function () {
     function DomEventHandler(element, eventName, handler, options) {
         if (options === void 0) { options = true; }
@@ -568,7 +568,7 @@ exports.G = DomEventHandlersHolder;
 
 /***/ }),
 
-/***/ 3306:
+/***/ 2531:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -620,7 +620,7 @@ exports.Flag = Flag;
 
 /***/ }),
 
-/***/ 4150:
+/***/ 649:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -655,7 +655,7 @@ __webpack_unused_export__ = Initialize;
 
 /***/ }),
 
-/***/ 9517:
+/***/ 2118:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
@@ -716,7 +716,7 @@ exports.ExtendedMinMax = ExtendedMinMax;
 
 /***/ }),
 
-/***/ 434:
+/***/ 2877:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -760,7 +760,7 @@ exports.B = Stack;
 
 /***/ }),
 
-/***/ 8995:
+/***/ 258:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -906,7 +906,7 @@ exports.Z = UnitConverter;
 
 /***/ }),
 
-/***/ 5944:
+/***/ 8023:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -933,7 +933,7 @@ exports.Int32Constants = Int32Constants;
 
 /***/ }),
 
-/***/ 7654:
+/***/ 1595:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -956,7 +956,7 @@ exports.I = Errors;
 
 /***/ }),
 
-/***/ 3758:
+/***/ 2995:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
@@ -1209,7 +1209,7 @@ var YearFormattingItem = (function (_super) {
 
 /***/ }),
 
-/***/ 6577:
+/***/ 274:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -1253,15 +1253,15 @@ exports.DateUtils = DateUtils;
 
 /***/ }),
 
-/***/ 4373:
+/***/ 3602:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.DateFormatter = void 0;
-var string_1 = __webpack_require__(6753);
-var string_2 = __webpack_require__(8282);
-var date_utils_1 = __webpack_require__(6577);
+var string_1 = __webpack_require__(3600);
+var string_2 = __webpack_require__(2975);
+var date_utils_1 = __webpack_require__(274);
 var DateFormatter = (function () {
     function DateFormatter(options) {
         this.date = new Date(2000, 0, 1);
@@ -1781,7 +1781,7 @@ exports.DateFormatter = DateFormatter;
 
 /***/ }),
 
-/***/ 9686:
+/***/ 6339:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
@@ -1789,9 +1789,9 @@ var __webpack_unused_export__;
 __webpack_unused_export__ = ({ value: true });
 exports.d = void 0;
 var tslib_1 = __webpack_require__(2841);
-var date_1 = __webpack_require__(4373);
-var number_1 = __webpack_require__(9936);
-var string_1 = __webpack_require__(452);
+var date_1 = __webpack_require__(3602);
+var number_1 = __webpack_require__(471);
+var string_1 = __webpack_require__(1399);
 var SimpleFormattersManager = (function () {
     function SimpleFormattersManager(options) {
         this.options = options;
@@ -1821,7 +1821,7 @@ exports.d = SimpleFormattersManager;
 
 /***/ }),
 
-/***/ 9936:
+/***/ 471:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2667,14 +2667,14 @@ exports.NumberFormatter = NumberFormatter;
 
 /***/ }),
 
-/***/ 452:
+/***/ 1399:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.StringFormatter = void 0;
-var date_1 = __webpack_require__(4373);
-var date_utils_1 = __webpack_require__(6577);
+var date_1 = __webpack_require__(3602);
+var date_utils_1 = __webpack_require__(274);
 var StringFormatter = (function () {
     function StringFormatter(dateFormatter, numberFormatter) {
         this.activeDateFormat = null;
@@ -2811,7 +2811,7 @@ exports.StringFormatter = StringFormatter;
 
 /***/ }),
 
-/***/ 2205:
+/***/ 5644:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
@@ -2819,7 +2819,7 @@ var __webpack_unused_export__;
 __webpack_unused_export__ = ({ value: true });
 exports.e = void 0;
 var tslib_1 = __webpack_require__(2841);
-var offsets_1 = __webpack_require__(6298);
+var offsets_1 = __webpack_require__(6151);
 var Margins = (function (_super) {
     tslib_1.__extends(Margins, _super);
     function Margins() {
@@ -2838,7 +2838,7 @@ exports.e = Margins;
 
 /***/ }),
 
-/***/ 1315:
+/***/ 8366:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2862,7 +2862,7 @@ exports.Metrics = Metrics;
 
 /***/ }),
 
-/***/ 6298:
+/***/ 6151:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -2976,7 +2976,7 @@ exports.Offsets = Offsets;
 
 /***/ }),
 
-/***/ 4264:
+/***/ 5033:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3056,7 +3056,7 @@ exports.Point = Point;
 
 /***/ }),
 
-/***/ 7328:
+/***/ 7641:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
@@ -3064,10 +3064,10 @@ var __webpack_unused_export__;
 __webpack_unused_export__ = ({ value: true });
 exports.wA = exports.tS = void 0;
 var tslib_1 = __webpack_require__(2841);
-var point_1 = __webpack_require__(4264);
-var vector_1 = __webpack_require__(3127);
-var segment_1 = __webpack_require__(5571);
-var polygonal_chain_1 = __webpack_require__(3885);
+var point_1 = __webpack_require__(5033);
+var vector_1 = __webpack_require__(3556);
+var segment_1 = __webpack_require__(394);
+var polygonal_chain_1 = __webpack_require__(6652);
 var Polygon = (function (_super) {
     tslib_1.__extends(Polygon, _super);
     function Polygon() {
@@ -3126,17 +3126,17 @@ var CollisionResult;
 
 /***/ }),
 
-/***/ 3885:
+/***/ 6652:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.PolygonalChain = void 0;
-var list_1 = __webpack_require__(6535);
-var point_1 = __webpack_require__(4264);
-var rectangle_1 = __webpack_require__(9575);
-var segment_1 = __webpack_require__(5571);
-var vector_1 = __webpack_require__(3127);
+var list_1 = __webpack_require__(2106);
+var point_1 = __webpack_require__(5033);
+var rectangle_1 = __webpack_require__(8966);
+var segment_1 = __webpack_require__(394);
+var vector_1 = __webpack_require__(3556);
 var PolygonalChain = (function () {
     function PolygonalChain(points) {
         this.points = [];
@@ -3186,17 +3186,17 @@ exports.PolygonalChain = PolygonalChain;
 
 /***/ }),
 
-/***/ 9575:
+/***/ 8966:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.RectangleDeviation = exports.HitTestDeviation = exports.Rectangle = void 0;
-var flag_1 = __webpack_require__(3306);
-var algorithms_1 = __webpack_require__(4524);
-var fixed_1 = __webpack_require__(2174);
-var point_1 = __webpack_require__(4264);
-var size_1 = __webpack_require__(4741);
+var flag_1 = __webpack_require__(2531);
+var algorithms_1 = __webpack_require__(8157);
+var fixed_1 = __webpack_require__(1877);
+var point_1 = __webpack_require__(5033);
+var size_1 = __webpack_require__(3498);
 var Rectangle = (function () {
     function Rectangle(x, y, width, height) {
         this.x = x;
@@ -3506,16 +3506,16 @@ exports.RectangleDeviation = RectangleDeviation;
 
 /***/ }),
 
-/***/ 5571:
+/***/ 394:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Segment = void 0;
-var math_1 = __webpack_require__(7177);
-var metrics_1 = __webpack_require__(1315);
-var point_1 = __webpack_require__(4264);
-var rectangle_1 = __webpack_require__(9575);
+var math_1 = __webpack_require__(4396);
+var metrics_1 = __webpack_require__(8366);
+var point_1 = __webpack_require__(5033);
+var rectangle_1 = __webpack_require__(8966);
 var Segment = (function () {
     function Segment(startPoint, endPoint) {
         this.startPoint = startPoint;
@@ -3602,7 +3602,7 @@ exports.Segment = Segment;
 
 /***/ }),
 
-/***/ 4741:
+/***/ 3498:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3672,7 +3672,7 @@ exports.Size = Size;
 
 /***/ }),
 
-/***/ 3127:
+/***/ 3556:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -3739,16 +3739,16 @@ exports.Vector = Vector;
 
 /***/ }),
 
-/***/ 4524:
+/***/ 8157:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IntervalAlgorithms = void 0;
-var list_1 = __webpack_require__(6535);
-var search_1 = __webpack_require__(9451);
-var fixed_1 = __webpack_require__(2174);
-var collector_1 = __webpack_require__(4474);
+var list_1 = __webpack_require__(2106);
+var search_1 = __webpack_require__(6010);
+var fixed_1 = __webpack_require__(1877);
+var collector_1 = __webpack_require__(8759);
 var IntervalAlgorithms = (function () {
     function IntervalAlgorithms() {
     }
@@ -3908,7 +3908,7 @@ exports.IntervalAlgorithms = IntervalAlgorithms;
 
 /***/ }),
 
-/***/ 6576:
+/***/ 2521:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
@@ -3916,7 +3916,7 @@ var __webpack_unused_export__;
 __webpack_unused_export__ = ({ value: true });
 exports.m = void 0;
 var tslib_1 = __webpack_require__(2841);
-var mutable_1 = __webpack_require__(6990);
+var mutable_1 = __webpack_require__(389);
 var BoundaryInterval = (function (_super) {
     tslib_1.__extends(BoundaryInterval, _super);
     function BoundaryInterval(start, end) {
@@ -3981,7 +3981,7 @@ exports.m = BoundaryInterval;
 
 /***/ }),
 
-/***/ 1511:
+/***/ 3808:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4031,14 +4031,14 @@ exports.ConstInterval = ConstInterval;
 
 /***/ }),
 
-/***/ 2174:
+/***/ 1877:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FixedInterval = void 0;
 var tslib_1 = __webpack_require__(2841);
-var mutable_1 = __webpack_require__(6990);
+var mutable_1 = __webpack_require__(389);
 var FixedInterval = (function (_super) {
     tslib_1.__extends(FixedInterval, _super);
     function FixedInterval(start, length) {
@@ -4102,14 +4102,14 @@ exports.FixedInterval = FixedInterval;
 
 /***/ }),
 
-/***/ 6990:
+/***/ 389:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MutableInterval = void 0;
 var tslib_1 = __webpack_require__(2841);
-var const_1 = __webpack_require__(1511);
+var const_1 = __webpack_require__(3808);
 var MutableInterval = (function (_super) {
     tslib_1.__extends(MutableInterval, _super);
     function MutableInterval() {
@@ -4127,13 +4127,13 @@ exports.MutableInterval = MutableInterval;
 
 /***/ }),
 
-/***/ 4474:
+/***/ 8759:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsCollector = void 0;
-var intervals_1 = __webpack_require__(9219);
+var intervals_1 = __webpack_require__(834);
 var SparseIntervalsCollector = (function () {
     function SparseIntervalsCollector(template) {
         this.intervals = [];
@@ -4157,14 +4157,14 @@ exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
 /***/ }),
 
-/***/ 9219:
+/***/ 834:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervals = void 0;
-var iterator_1 = __webpack_require__(167);
-var objects_iterator_1 = __webpack_require__(8952);
+var iterator_1 = __webpack_require__(3700);
+var objects_iterator_1 = __webpack_require__(7951);
 var SparseIntervals = (function () {
     function SparseIntervals(list) {
         if (list === void 0) { list = []; }
@@ -4207,7 +4207,7 @@ exports.SparseIntervals = SparseIntervals;
 
 /***/ }),
 
-/***/ 167:
+/***/ 3700:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4271,14 +4271,14 @@ exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
 /***/ }),
 
-/***/ 9641:
+/***/ 1584:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.i = void 0;
-var map_iterator_1 = __webpack_require__(5714);
+var map_iterator_1 = __webpack_require__(4081);
 var SparseIntervalsMapCollector = (function () {
     function SparseIntervalsMapCollector(cmp, template) {
         this.intervals = [];
@@ -4306,13 +4306,13 @@ exports.i = SparseIntervalsMapCollector;
 
 /***/ }),
 
-/***/ 5714:
+/***/ 4081:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsMapIterator = void 0;
-var intervals_1 = __webpack_require__(9219);
+var intervals_1 = __webpack_require__(834);
 var SparseIntervalsMapIterator = (function () {
     function SparseIntervalsMapIterator(intervals, valMap) {
         this.sparseIntervals = new intervals_1.SparseIntervals(intervals);
@@ -4352,14 +4352,14 @@ exports.SparseIntervalsMapIterator = SparseIntervalsMapIterator;
 
 /***/ }),
 
-/***/ 8952:
+/***/ 7951:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseObjectsIterator = void 0;
 var tslib_1 = __webpack_require__(2841);
-var iterator_1 = __webpack_require__(167);
+var iterator_1 = __webpack_require__(3700);
 var SparseObjectsIterator = (function (_super) {
     tslib_1.__extends(SparseObjectsIterator, _super);
     function SparseObjectsIterator(sparseIntervals, objects) {
@@ -4377,16 +4377,16 @@ exports.SparseObjectsIterator = SparseObjectsIterator;
 
 /***/ }),
 
-/***/ 7094:
+/***/ 5707:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.o = void 0;
-var browser_1 = __webpack_require__(4417);
-var dom_1 = __webpack_require__(7203);
-var plugin_helper_1 = __webpack_require__(7846);
+var browser_1 = __webpack_require__(9910);
+var dom_1 = __webpack_require__(9840);
+var plugin_helper_1 = __webpack_require__(2209);
 var PdfHelperFrame = (function () {
     function PdfHelperFrame(container, frameClassName) {
         this.helperFrame = null;
@@ -4471,13 +4471,13 @@ exports.o = PdfHelperFrame;
 
 /***/ }),
 
-/***/ 7846:
+/***/ 2209:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.PdfPluginHelper = void 0;
-var browser_1 = __webpack_require__(4417);
+var browser_1 = __webpack_require__(9910);
 var PdfPluginHelper = (function () {
     function PdfPluginHelper() {
     }
@@ -4533,14 +4533,14 @@ exports.PdfPluginHelper = PdfPluginHelper;
 
 /***/ }),
 
-/***/ 7816:
+/***/ 4949:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.h = void 0;
-var browser_1 = __webpack_require__(4417);
+var browser_1 = __webpack_require__(9910);
 var AttrUtils = (function () {
     function AttrUtils() {
     }
@@ -4621,14 +4621,14 @@ exports.h = AttrUtils;
 
 /***/ }),
 
-/***/ 2844:
+/***/ 8341:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Base64Utils = void 0;
-var file_1 = __webpack_require__(5785);
-var mime_type_1 = __webpack_require__(2244);
+var file_1 = __webpack_require__(2464);
+var mime_type_1 = __webpack_require__(6111);
 var Base64Utils = (function () {
     function Base64Utils() {
     }
@@ -4693,14 +4693,14 @@ exports.Base64Utils = Base64Utils;
 
 /***/ }),
 
-/***/ 468:
+/***/ 6487:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.T = void 0;
-var string_1 = __webpack_require__(8282);
+var string_1 = __webpack_require__(2975);
 var ColorUtils = (function () {
     function ColorUtils() {
     }
@@ -4853,13 +4853,13 @@ exports.T = ColorUtils;
 
 /***/ }),
 
-/***/ 826:
+/***/ 1443:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.numberToStringHex = exports.numberToStringBin = exports.isOdd = exports.isEven = exports.isNonNullString = exports.isString = exports.isNumber = exports.boolToString = exports.boolToInt = exports.isDefined = void 0;
-var string_1 = __webpack_require__(8282);
+var string_1 = __webpack_require__(2975);
 function isDefined(value) {
     return value !== undefined && value !== null;
 }
@@ -4906,7 +4906,7 @@ exports.numberToStringHex = numberToStringHex;
 
 /***/ }),
 
-/***/ 8147:
+/***/ 4472:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -4945,14 +4945,14 @@ exports.Equals = Equals;
 
 /***/ }),
 
-/***/ 7339:
+/***/ 7504:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.p = void 0;
-var browser_1 = __webpack_require__(4417);
+var browser_1 = __webpack_require__(9910);
 var DataTransferUtils = (function () {
     function DataTransferUtils() {
     }
@@ -4991,16 +4991,16 @@ exports.p = DataTransferUtils;
 
 /***/ }),
 
-/***/ 7203:
+/***/ 9840:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.DomUtils = void 0;
-var browser_1 = __webpack_require__(4417);
-var common_1 = __webpack_require__(826);
-var math_1 = __webpack_require__(7177);
-var string_1 = __webpack_require__(8282);
+var browser_1 = __webpack_require__(9910);
+var common_1 = __webpack_require__(1443);
+var math_1 = __webpack_require__(4396);
+var string_1 = __webpack_require__(2975);
 var DomUtils = (function () {
     function DomUtils() {
     }
@@ -5468,7 +5468,7 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
 
 /***/ }),
 
-/***/ 7077:
+/***/ 1436:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -5517,7 +5517,7 @@ exports.EncodeUtils = EncodeUtils;
 
 /***/ }),
 
-/***/ 8510:
+/***/ 4623:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -5555,17 +5555,17 @@ exports.h = EnumUtils;
 
 /***/ }),
 
-/***/ 542:
+/***/ 9061:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.Z = void 0;
-var browser_1 = __webpack_require__(4417);
-var common_1 = __webpack_require__(826);
-var dom_1 = __webpack_require__(7203);
-var touch_1 = __webpack_require__(900);
+var browser_1 = __webpack_require__(9910);
+var common_1 = __webpack_require__(1443);
+var dom_1 = __webpack_require__(9840);
+var touch_1 = __webpack_require__(583);
 var EvtUtils = (function () {
     function EvtUtils() {
     }
@@ -5664,15 +5664,15 @@ exports.Z = EvtUtils;
 
 /***/ }),
 
-/***/ 5785:
+/***/ 2464:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FileUtils = void 0;
-var browser_1 = __webpack_require__(4417);
-var base64_1 = __webpack_require__(2844);
-var common_1 = __webpack_require__(826);
+var browser_1 = __webpack_require__(9910);
+var base64_1 = __webpack_require__(8341);
+var common_1 = __webpack_require__(1443);
 var FileUtils = (function () {
     function FileUtils() {
     }
@@ -5734,7 +5734,7 @@ exports.FileUtils = FileUtils;
 
 /***/ }),
 
-/***/ 8549:
+/***/ 3706:
 /***/ (function(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
@@ -5772,16 +5772,16 @@ __webpack_unused_export__ = checkFont;
 
 /***/ }),
 
-/***/ 9068:
+/***/ 4131:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.DD = exports.xH = exports.lW = void 0;
-var browser_1 = __webpack_require__(4417);
-var encode_1 = __webpack_require__(7077);
-var string_1 = __webpack_require__(8282);
+var browser_1 = __webpack_require__(9910);
+var encode_1 = __webpack_require__(1436);
+var string_1 = __webpack_require__(2975);
 var KeyUtils = (function () {
     function KeyUtils() {
     }
@@ -6054,14 +6054,14 @@ var KeyCode;
 
 /***/ }),
 
-/***/ 6535:
+/***/ 2106:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ListUtils = void 0;
-var min_max_1 = __webpack_require__(9517);
-var comparers_1 = __webpack_require__(8147);
+var min_max_1 = __webpack_require__(2118);
+var comparers_1 = __webpack_require__(4472);
 var ListUtils = (function () {
     function ListUtils() {
     }
@@ -6509,15 +6509,15 @@ exports.ListUtils = ListUtils;
 
 /***/ }),
 
-/***/ 7261:
+/***/ 7060:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.l = void 0;
-var constants_1 = __webpack_require__(5944);
-var min_max_1 = __webpack_require__(9517);
+var constants_1 = __webpack_require__(8023);
+var min_max_1 = __webpack_require__(2118);
 var NumberMapUtils = (function () {
     function NumberMapUtils() {
     }
@@ -6742,14 +6742,14 @@ exports.l = NumberMapUtils;
 
 /***/ }),
 
-/***/ 6753:
+/***/ 3600:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.StringMapUtils = void 0;
-var min_max_1 = __webpack_require__(9517);
-var constants_1 = __webpack_require__(5944);
+var min_max_1 = __webpack_require__(2118);
+var constants_1 = __webpack_require__(8023);
 var StringMapUtils = (function () {
     function StringMapUtils() {
     }
@@ -6973,13 +6973,13 @@ exports.StringMapUtils = StringMapUtils;
 
 /***/ }),
 
-/***/ 7177:
+/***/ 4396:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MathUtils = void 0;
-var list_1 = __webpack_require__(6535);
+var list_1 = __webpack_require__(2106);
 var MathUtils = (function () {
     function MathUtils() {
     }
@@ -7034,7 +7034,7 @@ exports.MathUtils = MathUtils;
 
 /***/ }),
 
-/***/ 2244:
+/***/ 6111:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7173,14 +7173,14 @@ exports.MimeTypeUtils = MimeTypeUtils;
 
 /***/ }),
 
-/***/ 9965:
+/***/ 3686:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.E = void 0;
-var browser_1 = __webpack_require__(4417);
+var browser_1 = __webpack_require__(9910);
 var PopupUtils = (function () {
     function PopupUtils() {
     }
@@ -7197,7 +7197,7 @@ exports.E = PopupUtils;
 
 /***/ }),
 
-/***/ 9451:
+/***/ 6010:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7271,7 +7271,7 @@ exports.SearchUtils = SearchUtils;
 
 /***/ }),
 
-/***/ 8282:
+/***/ 2975:
 /***/ (function(__unused_webpack_module, exports) {
 
 
@@ -7396,14 +7396,14 @@ exports.StringUtils = StringUtils;
 
 /***/ }),
 
-/***/ 900:
+/***/ 583:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.TouchUtils = void 0;
-var browser_1 = __webpack_require__(4417);
-var common_1 = __webpack_require__(826);
+var browser_1 = __webpack_require__(9910);
+var common_1 = __webpack_require__(1443);
 var TouchUtils = (function () {
     function TouchUtils() {
     }
@@ -7441,16 +7441,16 @@ exports.TouchUtils = TouchUtils;
 
 /***/ }),
 
-/***/ 6738:
+/***/ 5361:
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.s = void 0;
-var browser_1 = __webpack_require__(4417);
-var common_1 = __webpack_require__(826);
-var string_1 = __webpack_require__(8282);
+var browser_1 = __webpack_require__(9910);
+var common_1 = __webpack_require__(1443);
+var string_1 = __webpack_require__(2975);
 var javascriptPrefix = 'javascript:';
 var Url = (function () {
     function Url() {
@@ -7861,11 +7861,26 @@ function __classPrivateFieldSet(receiver, state, value, kind, f) {
 /******/ 	
 /******/ 	/* webpack/runtime/define property getters */
 /******/ 	!function() {
-/******/ 		// define getter functions for harmony exports
+/******/ 		// define getter/value functions for harmony exports
 /******/ 		__webpack_require__.d = function(exports, definition) {
-/******/ 			for(var key in definition) {
-/******/ 				if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
-/******/ 					Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 			if(Array.isArray(definition)) {
+/******/ 				var i = 0;
+/******/ 				while(i < definition.length) {
+/******/ 					var key = definition[i++];
+/******/ 					var binding = definition[i++];
+/******/ 					if(!__webpack_require__.o(exports, key)) {
+/******/ 						if(binding === 0) {
+/******/ 							Object.defineProperty(exports, key, { enumerable: true, value: definition[i++] });
+/******/ 						} else {
+/******/ 							Object.defineProperty(exports, key, { enumerable: true, get: binding });
+/******/ 						}
+/******/ 					} else if(binding === 0) { i++; }
+/******/ 				}
+/******/ 			} else {
+/******/ 				for(var key in definition) {
+/******/ 					if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 						Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 					}
 /******/ 				}
 /******/ 			}
 /******/ 		};
@@ -7887,12 +7902,20 @@ function __classPrivateFieldSet(receiver, state, value, kind, f) {
 /******/ 		};
 /******/ 	}();
 /******/ 	
+/******/ 	/* webpack/runtime/set anonymous default export name */
+/******/ 	!function() {
+/******/ 		// set .name for anonymous default exports per ES spec
+/******/ 		__webpack_require__.dn = function(x) {
+/******/ 			(Object.getOwnPropertyDescriptor(x, "name") || {}).writable || Object.defineProperty(x, "name", { value: "default", configurable: true });
+/******/ 		};
+/******/ 	}();
+/******/ 	
 /************************************************************************/
 var __webpack_exports__ = {};
 
 // UNUSED EXPORTS: ActiveSubDocumentChangedEvent, AuthenticationOptions, AutoCorrectEvent, AutoCorrectEventArgs, BeforeSendEvent, BeforeSendEventArgs, Bookmark, BookmarkBase, BookmarkCollectionBase, BorderLineStyle, CalculateDocumentVariableAsyncEvent, CalculateDocumentVariableEvent, CalculateDocumentVariableEventArgs, CharacterProperties, CharacterPropertiesChangedEvent, CharacterPropertiesScript, Characters, CommandStateChangedEvent, CommandStateChangedEventArgs, ContentChangedEventArgs, ContentInsertedEvent, ContentRemovedEvent, ContentRemovedEventArgs, ContextMenuCommandId, ContextMenuItem, ContextMenuShowingEvent, ContextMenuShowingEventArgs, CustomCommandExecutedEvent, CustomCommandExecutedEventArgs, DocumentChangedEvent, DocumentFormat, DocumentFormattedEvent, DocumentFormattedEventArgs, DocumentLinkType, DocumentLoadedEvent, DocumentProcessor, DocumentProcessorBase, Event, EventArgs, Events, Field, FieldName, FileTabCommandId, FileTabItemId, FloatingImage, FloatingObjectHorizontalAlignment, FloatingObjectHorizontalAnchorElement, FloatingObjectHorizontalPositionType, FloatingObjectVerticalAlignment, FloatingObjectVerticalAnchorElement, FloatingObjectVerticalPositionType, FloatingObjectsFormatTabCommandId, FloatingObjectsFormatTabItemId, Font, GotFocusEvent, HeaderAndFooterTabCommandId, HeaderAndFooterTabItemId, HeaderFooterType, HomeTabCommandId, HomeTabItemId, HorizontalAbsolutePosition, HorizontalAlignedPosition, HorizontalRelativePosition, HorizontalRulerVisibleChangedEvent, HorizontalRulerVisibleChangedEventArgs, Hyperlink, HyperlinkClickEvent, HyperlinkClickEventArgs, HyperlinkInfo, Image, ImageIterator, Images, InlineImage, InsertTabCommandId, InsertTabItemId, Interval, KeyCode, KeyDownEvent, KeyUpEvent, KeyboardEventArgs, List, ListLevelFormat, ListLevelNumberAlignment, ListLevelSettings, ListType, LoadingPanel, LostFocusEvent, MailMergeOptions, MailMergeTabCommandId, MailMergeTabItemId, Margins, MergeMode, Paddings, PageLayoutTabCommandId, PageLayoutTabItemId, PaperSize, Paragraph, ParagraphAlignment, ParagraphFirstLineIndent, ParagraphLineSpacingType, ParagraphProperties, ParagraphPropertiesChangedEvent, ParagraphPropertiesChangedEventArgs, PdfExportedEvent, PdfExportedEventArgs, PdfExportingEvent, PdfExportingEventArgs, PointerDownEvent, PointerEventArgs, PointerUpEvent, PrintMode, RangePermission, RangePermissionOptions, ReferencesTabCommandId, ReferencesTabItemId, Ribbon, RibbonButtonItem, RibbonColorBoxItem, RibbonContextTab, RibbonItemBase, RibbonItemType, RibbonMenuItem, RibbonNumberBoxItem, RibbonSelectBoxItem, RibbonSubMenuItem, RibbonTab, RibbonTabType, RichEdit, RichEditDocumentBase, RichEditEvent, RichEditUnit, SavedEvent, SavedEventArgs, SavingEvent, SavingEventArgs, Section, SectionBreakType, SelectionChangedEvent, ShortcutOptions, Size, SpellCheckerOptions, SubDocument, SubDocumentBase, SubDocumentCollectionBase, SubDocumentType, Table, TableBorder, TableBorders, TableBordersBase, TableCell, TableCellBorders, TableContentHorizontalAlignment, TableContentVerticalAlignment, TableDesignTabCommandId, TableDesignTabItemId, TableLayoutTabCommandId, TableLayoutTabItemId, TableRow, TableRowHeightType, TableStyleOptions, TableWidthType, UpdateFieldsOptions, Utils, VerticalAbsolutePosition, VerticalAlignedPosition, VerticalRelativePosition, ViewTabCommandId, ViewTabItemId, ViewType, ViewTypeChangedEvent, ViewTypeChangedEventArgs, WrapSide, WrapType, create, createOptions
 
-// NAMESPACE OBJECT: ./src/client/public/events.ts
+// NAMESPACE OBJECT (decoupled): ./src/client/public/events.ts
 var events_namespaceObject = {};
 __webpack_require__.r(events_namespaceObject);
 __webpack_require__.d(events_namespaceObject, {
@@ -7950,21 +7973,21 @@ __webpack_require__.d(events_namespaceObject, {
   ViewTypeChangedEventArgs: function() { return ViewTypeChangedEventArgs; }
 });
 
-// NAMESPACE OBJECT: ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/date.js
-var core_localization_date_namespaceObject = {};
-__webpack_require__.r(core_localization_date_namespaceObject);
-__webpack_require__.d(core_localization_date_namespaceObject, {
+// NAMESPACE OBJECT (decoupled): ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/core/localization/date.js
+var date_namespaceObject = {};
+__webpack_require__.r(date_namespaceObject);
+__webpack_require__.d(date_namespaceObject, {
   "default": function() { return core_localization_date; }
 });
 
-// NAMESPACE OBJECT: ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/number.js
-var core_localization_number_namespaceObject = {};
-__webpack_require__.r(core_localization_number_namespaceObject);
-__webpack_require__.d(core_localization_number_namespaceObject, {
+// NAMESPACE OBJECT (decoupled): ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/core/localization/number.js
+var number_namespaceObject = {};
+__webpack_require__.r(number_namespaceObject);
+__webpack_require__.d(number_namespaceObject, {
   "default": function() { return core_localization_number; }
 });
 
-// NAMESPACE OBJECT: ./src/client/public/rich-edit.ts
+// NAMESPACE OBJECT (decoupled): ./src/client/public/rich-edit.ts
 var rich_edit_namespaceObject = {};
 __webpack_require__.r(rich_edit_namespaceObject);
 __webpack_require__.d(rich_edit_namespaceObject, {
@@ -8067,10 +8090,10 @@ __webpack_require__.d(rich_edit_namespaceObject, {
   WrapType: function() { return WrapTypeApi; }
 });
 
-// NAMESPACE OBJECT: ./src/client/public/options.ts
-var public_options_namespaceObject = {};
-__webpack_require__.r(public_options_namespaceObject);
-__webpack_require__.d(public_options_namespaceObject, {
+// NAMESPACE OBJECT (decoupled): ./src/client/public/options.ts
+var options_namespaceObject = {};
+__webpack_require__.r(options_namespaceObject);
+__webpack_require__.d(options_namespaceObject, {
   FileTabItemId: function() { return FileTabItemId; },
   FloatingObjectsFormatTabItemId: function() { return FloatingObjectsFormatTabItemId; },
   HeaderAndFooterTabItemId: function() { return HeaderAndFooterTabItemId; },
@@ -8190,24 +8213,24 @@ var JSONInsertRtfCommand;
     JSONInsertRtfCommand[JSONInsertRtfCommand["Id"] = 2] = "Id";
 })(JSONInsertRtfCommand || (JSONInsertRtfCommand = {}));
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/unit-converter.js
-var unit_converter = __webpack_require__(8995);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/formatters/manager.js
-var manager = __webpack_require__(9686);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/list.js
-var utils_list = __webpack_require__(6535);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/map/number.js
-var number = __webpack_require__(7261);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/search.js
-var search = __webpack_require__(9451);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/common.js
-var common = __webpack_require__(826);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/enum.js
-var utils_enum = __webpack_require__(8510);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/math.js
-var math = __webpack_require__(7177);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/color.js
-var utils_color = __webpack_require__(468);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/unit-converter.js
+var unit_converter = __webpack_require__(258);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/formatters/manager.js
+var manager = __webpack_require__(6339);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/list.js
+var utils_list = __webpack_require__(2106);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/map/number.js
+var number = __webpack_require__(7060);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/search.js
+var search = __webpack_require__(6010);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/common.js
+var common = __webpack_require__(1443);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/enum.js
+var utils_enum = __webpack_require__(4623);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/math.js
+var math = __webpack_require__(4396);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/color.js
+var utils_color = __webpack_require__(6487);
 ;// ./src/common/model/color/color.ts
 
 
@@ -8272,8 +8295,8 @@ class ColorHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/errors.js
-var errors = __webpack_require__(7654);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/errors.js
+var errors = __webpack_require__(1595);
 ;// ./src/common/model/json/enums/json-character-enums.ts
 var JSONFontInfoProperty;
 (function (JSONFontInfoProperty) {
@@ -8357,8 +8380,8 @@ var JSONLoadFontInfoCommand;
     JSONLoadFontInfoCommand[JSONLoadFontInfoCommand["FontInfoIndex"] = 1] = "FontInfoIndex";
 })(JSONLoadFontInfoCommand || (JSONLoadFontInfoCommand = {}));
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/map/string.js
-var string = __webpack_require__(6753);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/map/string.js
+var string = __webpack_require__(3600);
 ;// ./src/common/rich-utils/debug/logger/base-logger/log-source.ts
 var LogSource;
 (function (LogSource) {
@@ -9371,8 +9394,8 @@ class ShadingInfo {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/comparers.js
-var comparers = __webpack_require__(8147);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/comparers.js
+var comparers = __webpack_require__(4472);
 ;// ./src/common/model/history/base/history-item.ts
 
 class HistoryItem {
@@ -12673,8 +12696,8 @@ class TableCellPropertyDescriptor {
     ]; }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/flag.js
-var class_flag = __webpack_require__(3306);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/flag.js
+var class_flag = __webpack_require__(2531);
 ;// ./src/common/model/borders/table-borders.ts
 
 class TableBorders extends TableBordersBase {
@@ -14369,12 +14392,12 @@ class OverrideListLevel extends ListLevel {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/string.js
-var utils_string = __webpack_require__(8282);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/algorithms.js
-var algorithms = __webpack_require__(4524);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/fixed.js
-var fixed = __webpack_require__(2174);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/string.js
+var utils_string = __webpack_require__(2975);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+var algorithms = __webpack_require__(8157);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/fixed.js
+var fixed = __webpack_require__(1877);
 ;// ./src/common/model/special-characters.ts
 class SpecialCharacters {
     constructor() {
@@ -14849,12 +14872,12 @@ class MaskedParagraphPropertiesBundleFull extends PropertiesBundle {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/dom.js
-var dom = __webpack_require__(7203);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/fonts.js
-var utils_fonts = __webpack_require__(8549);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/boundary.js
-var boundary = __webpack_require__(6576);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/dom.js
+var dom = __webpack_require__(9840);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/fonts.js
+var utils_fonts = __webpack_require__(3706);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/boundary.js
+var boundary = __webpack_require__(2521);
 ;// ./src/common/model/fonts/font-face-descriptors.ts
 
 
@@ -16370,10 +16393,10 @@ class TableRowPropertiesCache extends HashBasedCache {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/size.js
-var geometry_size = __webpack_require__(4741);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/base64.js
-var utils_base64 = __webpack_require__(2844);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/size.js
+var geometry_size = __webpack_require__(3498);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/base64.js
+var utils_base64 = __webpack_require__(8341);
 ;// ./src/common/model/caches/images.ts
 
 
@@ -17499,8 +17522,8 @@ class OfficeTheme {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/constants.js
-var constants = __webpack_require__(5944);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/constants.js
+var constants = __webpack_require__(8023);
 ;// ./src/common/model/color/palette.ts
 
 
@@ -18920,8 +18943,8 @@ class NumberConverterCreator {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/rectangle.js
-var rectangle = __webpack_require__(9575);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+var rectangle = __webpack_require__(8966);
 ;// ./src/common/layout/table/layout-table-cell-info.ts
 
 
@@ -20403,8 +20426,8 @@ class SHA256 {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/min-max.js
-var min_max = __webpack_require__(9517);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/min-max.js
+var min_max = __webpack_require__(2118);
 ;// ./src/common/model/protection/sha512.ts
 
 
@@ -22451,8 +22474,8 @@ class JSONListLevelPropertiesConverter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/const.js
-var intervals_const = __webpack_require__(1511);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/const.js
+var intervals_const = __webpack_require__(3808);
 ;// ./src/common/model/position/linked-interval.ts
 
 
@@ -22647,8 +22670,8 @@ class FieldDeletedSubDocumentChange {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/point.js
-var geometry_point = __webpack_require__(4264);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/point.js
+var geometry_point = __webpack_require__(5033);
 ;// ./src/common/utils/utils.ts
 
 
@@ -23994,10 +24017,10 @@ class JSONTableImporter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/margins.js
-var margins = __webpack_require__(2205);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/polygon.js
-var geometry_polygon = __webpack_require__(7328);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/margins.js
+var margins = __webpack_require__(5644);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/polygon.js
+var geometry_polygon = __webpack_require__(7641);
 ;// ./src/common/layout/main-structures/layout-boxes/layout-box.ts
 
 
@@ -29108,8 +29131,8 @@ class ExtensionHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/mime-type.js
-var mime_type = __webpack_require__(2244);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/mime-type.js
+var mime_type = __webpack_require__(6111);
 ;// ./src/common/document-format.ts
 
 var DocumentFormat;
@@ -29402,8 +29425,8 @@ class ModelComparer {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
-var date_time_field = __webpack_require__(3758);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
+var date_time_field = __webpack_require__(2995);
 ;// ./src/common/selection/input-position-base.ts
 
 
@@ -33704,8 +33727,8 @@ class FieldCodeParserTime extends FieldCodeParserDate {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/encode.js
-var encode = __webpack_require__(7077);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/encode.js
+var encode = __webpack_require__(1436);
 ;// ./src/common/measurer/measure-info.ts
 
 
@@ -38954,8 +38977,8 @@ class TablesManipulator extends BaseManipulator {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/initializer.js
-var initializer = __webpack_require__(4150);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/initializer.js
+var initializer = __webpack_require__(649);
 ;// ./src/common/model/changes/change-base.ts
 class ContentInsertedSubDocumentChange {
     constructor(subDocumentId, position, length) {
@@ -40500,8 +40523,8 @@ class ParagraphPropertiesApplier {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/batch-updatable.js
-var batch_updatable = __webpack_require__(185);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/batch-updatable.js
+var batch_updatable = __webpack_require__(7062);
 ;// ./src/common/model/options/control.ts
 
 class ControlOptions {
@@ -47362,8 +47385,8 @@ class PieceTableNumberingListCountersManager {
 class piece_table_numbering_list_counters_manager_NumberingListCountersCalculator {
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/chunked-text.js
-var chunked_text = __webpack_require__(404);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/chunked-text.js
+var chunked_text = __webpack_require__(845);
 ;// ./src/common/formats/rtf/export/rtf-builder.ts
 
 
@@ -52482,8 +52505,8 @@ class FormatImagesImporter {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/stack.js
-var stack = __webpack_require__(434);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/stack.js
+var stack = __webpack_require__(2877);
 ;// ./src/common/formats/rtf/import/encoding/code-pages.ts
 var CodePages;
 (function (CodePages) {
@@ -67309,8 +67332,8 @@ class HtmlSpanTagImporter extends HtmlTagImporterBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/attr.js
-var attr = __webpack_require__(7816);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/attr.js
+var attr = __webpack_require__(4949);
 ;// ./src/common/formats/html/import/containers/tables.ts
 
 
@@ -87071,10 +87094,10 @@ class AssignShortcutCommand extends CommandBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/file.js
-var utils_file = __webpack_require__(5785);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/key.js
-var key = __webpack_require__(9068);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/file.js
+var utils_file = __webpack_require__(2464);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/key.js
+var key = __webpack_require__(4131);
 ;// ./src/client/document-processor/docvar-args.ts
 class EventArgs {
 }
@@ -87502,8 +87525,8 @@ class LayoutAnchoredPictureBox extends LayoutAnchoredObjectBox {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
-var map_collector = __webpack_require__(9641);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
+var map_collector = __webpack_require__(1584);
 ;// ./src/common/formats/pdf/character-properties-exporter.ts
 
 
@@ -88106,8 +88129,8 @@ class WriterHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/browser.js
-var browser = __webpack_require__(4417);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/browser.js
+var browser = __webpack_require__(9910);
 ;// ./src/client/formats/docx/zip/xml-writer.ts
 
 
@@ -92807,6 +92830,7 @@ var LayoutRowStateFlags;
     LayoutRowStateFlags[LayoutRowStateFlags["DocumentEnd"] = 16] = "DocumentEnd";
     LayoutRowStateFlags[LayoutRowStateFlags["CellTableEnd"] = 64] = "CellTableEnd";
     LayoutRowStateFlags[LayoutRowStateFlags["PageBreakBefore"] = 128] = "PageBreakBefore";
+    LayoutRowStateFlags[LayoutRowStateFlags["ContainsText"] = 256] = "ContainsText";
 })(LayoutRowStateFlags || (LayoutRowStateFlags = {}));
 class LayoutRow extends rectangle.Rectangle {
     get hasEffectToPageHeight() { return this.boxes.length != 1 || !this.boxes[0].isSectionBreakBox; }
@@ -94067,18 +94091,26 @@ class RowFormatterResult {
             this.rowFormatter.manager.activeFormatter.layoutPosition.getLogPosition(DocumentLayoutDetailsLevel.Column);
         const firstBox = this.row.boxes[0];
         const lastVisibleBox = this.getLastVisibleBox();
-        if (lastVisibleBox)
-            this.row.width = Math.max(this.row.width, lastVisibleBox.right - firstBox.x);
+        if (lastVisibleBox) {
+            const actualContentWidth = Math.max(0, lastVisibleBox.right - firstBox.x);
+            this.row.width = this.rowFormatter.rowSizesManager.isInfinityWidth ?
+                actualContentWidth : Math.max(this.row.width, actualContentWidth);
+        }
         const currState = this.rowFormatter.rowSizesManager.heightCalculator.currState;
         this.row.increaseRowHeightFromSpacingBeforeAndAfter(currState.maxAscent, currState.maxDescent);
     }
     getLastVisibleBox() {
+        let lastVisibleWhitespaceBox = null;
         for (let i = this.row.boxes.length - 1; i >= 0; i--) {
             const box = this.row.boxes[i];
-            if (box.isVisible() && !box.isWhitespace())
+            if (!box.isVisible())
+                continue;
+            if (!box.isWhitespace())
                 return box;
+            if (!lastVisibleWhitespaceBox)
+                lastVisibleWhitespaceBox = box;
         }
-        return null;
+        return lastVisibleWhitespaceBox;
     }
     addBracketBox(boxType, color, x, layoutBox) {
         const box = new BookmarkBox(boxType);
@@ -95094,19 +95126,21 @@ class LineSpacingCalculator {
                 return new SingleSpacingCalculator();
         }
     }
-    calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight) {
-        const maxTextHeight = maxAscent + maxDescent;
-        if (maxTextHeight == 0)
+    calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight, containsText) {
+        if (maxAscent == 0 && maxDescent == 0)
             return rowHeight;
-        const rowTextSpacing = this.calculateSpacing(maxTextHeight);
-        if (!maxPictureHeight || maxAscent > maxPictureHeight)
+        const descent = this.calculateDescent(maxAscent, maxDescent, maxPictureHeight, containsText);
+        const textHeight = maxAscent + descent;
+        const rowTextSpacing = this.calculateSpacing(textHeight);
+        if (!maxPictureHeight || textHeight > maxPictureHeight)
             return rowTextSpacing;
-        else {
-            if (maxDescent == 0)
-                return rowHeight;
-            else
-                return this.calculateSpacingInlineObjectCase(maxTextHeight, rowTextSpacing, maxPictureHeight, maxDescent);
-        }
+        else
+            return this.calculateSpacingInlineObjectCase(textHeight, rowTextSpacing, maxPictureHeight, descent);
+    }
+    calculateDescent(maxAscent, maxDescent, maxPictureHeight, containsText) {
+        if (!containsText && maxPictureHeight !== 0)
+            return (maxPictureHeight >= maxAscent + maxDescent) ? 0 : maxDescent;
+        return maxDescent;
     }
 }
 class MultipleSpacingCalculator extends LineSpacingCalculator {
@@ -95158,7 +95192,7 @@ class ExactlySpacingCalculator extends LineSpacingCalculator {
     calculateSpacingInlineObjectCase(_maxTextHeight, _rowTextSpacing, _maxPictureHeight, _maxDescent) {
         throw new Error(errors/* Errors */.I.NotImplemented);
     }
-    calculate(_rowHeight, _maxAscent, _maxDescent, _maxPictureHeight) {
+    calculate(_rowHeight, _maxAscent, _maxDescent, _maxPictureHeight, _containsText) {
         return this.lineSpacing;
     }
 }
@@ -95169,8 +95203,8 @@ class AtLeastSpacingCalculator extends SingleSpacingCalculator {
             throw new Error(argumentException("lineSpacing", lineSpacing));
         this.lineSpacing = lineSpacing;
     }
-    calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight) {
-        var result = super.calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight);
+    calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight, containsText) {
+        var result = super.calculate(rowHeight, maxAscent, maxDescent, maxPictureHeight, containsText);
         return Math.max(result, this.lineSpacing);
     }
 }
@@ -95179,23 +95213,27 @@ function argumentException(argument, value) {
 }
 
 ;// ./src/common/layout-formatter/row/size-engine/row-height-state.ts
+
 class RowHeightState {
-    constructor(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight) {
+    constructor(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight, containsText) {
         this.maxBoxHeight = maxBoxHeight;
         this.maxAscent = maxAscent;
         this.maxDescent = maxDescent;
         this.maxPictureBoxHeight = maxPictureBoxHeight;
+        this.containsText = containsText;
     }
     initFromRow(row) {
         this.height = row.height;
         this.baseLine = row.baseLine;
         this.spacingBefore = row.getSpacingBefore();
+        this.containsText = row.flags.get(LayoutRowStateFlags.ContainsText);
     }
     applyToRow(row) {
         row.rollbackSpacingBefore();
         row.applySpacingBefore(this.spacingBefore);
         row.height = this.height;
         row.baseLine = this.baseLine;
+        row.flags.set(LayoutRowStateFlags.ContainsText, this.containsText);
     }
     getFullRowHeight() {
         return this.height + this.spacingBefore;
@@ -95204,11 +95242,13 @@ class RowHeightState {
         return this.maxBoxHeight == obj.maxBoxHeight &&
             this.maxAscent == obj.maxAscent &&
             this.maxDescent == obj.maxDescent &&
-            this.maxPictureBoxHeight == obj.maxPictureBoxHeight;
+            this.maxPictureBoxHeight == obj.maxPictureBoxHeight &&
+            this.containsText == obj.containsText;
     }
 }
 
 ;// ./src/common/layout-formatter/row/size-engine/row-height-calculator.ts
+
 
 
 
@@ -95223,7 +95263,7 @@ class RowHeightCalculator {
         this.rowFormatter = rowFormatter;
         this.rowSpacingBeforeApplier = rowSpacingBeforeApplier;
         this.lineSpacingCalculator = LineSpacingCalculator.create(this.rowFormatter.paragraphProps.lineSpacing, this.rowFormatter.paragraphProps.lineSpacingType);
-        this.currState = new RowHeightState(0, 0, 0, 0);
+        this.currState = new RowHeightState(0, 0, 0, 0, false);
         this.currState.height = 0;
         this.currState.baseLine = 0;
         this.currState.spacingBefore = 0;
@@ -95236,11 +95276,11 @@ class RowHeightCalculator {
             case LayoutBoxType.FieldCodeStart:
             case LayoutBoxType.FieldCodeEnd:
             case LayoutBoxType.Dash: {
-                info = new RowHeightState(Math.max(box.height, this.currState.maxBoxHeight), Math.max(box.getAscent(), this.currState.maxAscent), Math.max(box.getDescent(), this.currState.maxDescent), this.currState.maxPictureBoxHeight);
+                info = new RowHeightState(Math.max(box.height, this.currState.maxBoxHeight), Math.max(box.getAscent(), this.currState.maxAscent), Math.max(box.getDescent(), this.currState.maxDescent), this.currState.maxPictureBoxHeight, this.currState.containsText || true);
                 break;
             }
             case LayoutBoxType.Picture: {
-                info = new RowHeightState(Math.max(box.height, this.currState.maxBoxHeight), this.currState.maxAscent, this.currState.maxDescent, Math.max(box.height, this.currState.maxPictureBoxHeight));
+                info = new RowHeightState(Math.max(box.height, this.currState.maxBoxHeight), this.currState.maxAscent, this.currState.maxDescent, Math.max(box.height, this.currState.maxPictureBoxHeight), this.currState.containsText || false);
                 break;
             }
             default:
@@ -95251,7 +95291,7 @@ class RowHeightCalculator {
     calcNewState(newInfo) {
         if (this.currState.equalHeights(newInfo) || newInfo.maxBoxHeight == 0)
             return this.currState;
-        this.calcRowParams(newInfo.maxBoxHeight, newInfo.maxAscent, newInfo.maxDescent, newInfo.maxPictureBoxHeight);
+        this.calcRowParams(newInfo.maxBoxHeight, newInfo.maxAscent, newInfo.maxDescent, newInfo.maxPictureBoxHeight, newInfo.containsText);
         newInfo.initFromRow(this.row);
         return newInfo;
     }
@@ -95282,7 +95322,7 @@ class RowHeightCalculator {
         }
     }
     applyT584234Height(b) {
-        const info = new RowHeightState(Math.max(b.height, this.currState.maxBoxHeight), Math.max(b.getAscent(), this.currState.maxAscent), Math.max(b.getDescent(), this.currState.maxDescent), this.currState.maxPictureBoxHeight);
+        const info = new RowHeightState(Math.max(b.height, this.currState.maxBoxHeight), Math.max(b.getAscent(), this.currState.maxAscent), Math.max(b.getDescent(), this.currState.maxDescent), this.currState.maxPictureBoxHeight, this.currState.containsText);
         this.applyState(this.calcNewState(info));
     }
     static { this.affectedBoxesT584234 = {
@@ -95302,23 +95342,31 @@ class RowHeightCalculator {
         const lastBox = utils_list.ListUtils.last(row.boxes);
         if (!lastBox && utils_list.ListUtils.unsafeAnyOf(this.rowFormatter.result.newAnchoredObjects, (obj) => obj.levelType == AnchoredObjectLevelType.InText))
             return true;
-        this.calcRowParams(lastBox.height, lastBox.getAscent(), lastBox.getDescent(), this.currState.maxPictureBoxHeight);
+        this.calcRowParams(lastBox.height, lastBox.getAscent(), lastBox.getDescent(), this.currState.maxPictureBoxHeight, this.currState.containsText);
         this.currState.initFromRow(this.row);
         return false;
     }
-    calcRowParams(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight) {
+    calcRowParams(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight, containsText) {
         const row = this.row;
         row.rollbackSpacingBefore();
-        row.height = this.lineSpacingCalculator.calculate(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight);
+        row.flags.set(LayoutRowStateFlags.ContainsText, containsText);
+        row.height = this.lineSpacingCalculator.calculate(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight, containsText);
+        const descent = this.lineSpacingCalculator.calculateDescent(maxAscent, maxDescent, maxPictureBoxHeight, containsText);
         switch (this.rowFormatter.paragraphProps.lineSpacingType) {
             case ParagraphLineSpacingType.AtLeast:
             case ParagraphLineSpacingType.Exactly:
-                row.baseLine = Math.max(0, row.height - maxDescent);
+                row.baseLine = Math.max(0, row.height - descent);
                 row.lineHeight = row.height;
                 break;
             default:
-                row.baseLine = Math.max(maxAscent, maxPictureBoxHeight);
-                row.lineHeight = Math.max(maxAscent + maxDescent, maxPictureBoxHeight);
+                const textHeight = maxAscent + descent;
+                if (textHeight < maxPictureBoxHeight)
+                    row.baseLine = maxPictureBoxHeight;
+                else if (!containsText && maxPictureBoxHeight > 0)
+                    row.baseLine = textHeight;
+                else
+                    row.baseLine = maxAscent;
+                row.lineHeight = Math.max(textHeight, maxPictureBoxHeight);
         }
         this.rowSpacingBeforeApplier.apply(this.row, this.rowFormatter.result.paragraphIndex);
     }
@@ -96005,9 +96053,12 @@ class RowFormatter {
         const prevRow = this.manager.activeFormatter.lastRowInfo.row;
         const isFirstRowInParagraph = !prevRow || prevRow.flags.get(LayoutRowStateFlags.ParagraphEnd) ||
             this.manager.activeFormatter.lastRowInfo.paragraphIndex != this.currWrapInfo.paragraphIndex;
-        const rowParagraphLeftIndent = isFirstRowInParagraph ?
+        let rowParagraphLeftIndent = isFirstRowInParagraph ?
             unit_converter/* UnitConverter */.Z.twipsToPixelsF(this.paragraphProps.getLeftIndentForFirstRow()) :
             unit_converter/* UnitConverter */.Z.twipsToPixelsF(this.paragraphProps.getLeftIndentForOtherRow());
+        if (this.manager.innerClientProperties.viewsSettings.isSimpleView) {
+            rowParagraphLeftIndent = Math.max(0, rowParagraphLeftIndent);
+        }
         const rowContentHorizontalBounds = fixed.FixedInterval.fromPositions(paragraphHorizontalBounds.start + rowParagraphLeftIndent, paragraphHorizontalBounds.end - unit_converter/* UnitConverter */.Z.twipsToPixelsF(this.paragraphProps.rightIndent));
         this.rowSizesManager = new RowSizesManager(this, rowContentHorizontalBounds, minY, rowSpacingBeforeApplier, this.manager.activeFormatter.layoutRowBoundsCalculator.getRectangleBounds(this.manager), isFirstRowInParagraph);
         this.tabInfo = new RowTabInfo(this, paragraphHorizontalBounds.start);
@@ -96634,7 +96685,7 @@ class BorderHelper {
     constructor(tableInfo, model) {
         this.colorProvider = model.colorProvider;
         this.tableInfo = tableInfo;
-        this.tblbrdProvider = new TableBorderInfoProvider(model, tableInfo.table, unit_converter/* UnitConverter */.Z.twipsToPixels);
+        this.tblbrdProvider = new TableBorderInfoProvider(model, tableInfo.table, unit_converter/* UnitConverter */.Z.twipsToPixelsF);
     }
     getVerticalBorders() {
         const verticalBorders = [];
@@ -96722,7 +96773,7 @@ class BorderHelper {
         return new LayoutCursorVerticalTableBorder(Math.floor(modelXPos - size / 2), 0, 0, new BorderInfo().getLayoutBorder(this.colorProvider));
     }
     mergeVerticalBorders(cellA, mergerCellA, cellB, mergerCellB, isOutsideCellBorders, tableBorderInfo, getX) {
-        const brd = BorderHelper.mergeThreeBorders(this.colorProvider, cellA, mergerCellA, cellB, mergerCellB, isOutsideCellBorders, tableBorderInfo, this.tblStyle, unit_converter/* UnitConverter */.Z.twipsToPixels);
+        const brd = BorderHelper.mergeThreeBorders(this.colorProvider, cellA, mergerCellA, cellB, mergerCellB, isOutsideCellBorders, tableBorderInfo, this.tblStyle, unit_converter/* UnitConverter */.Z.twipsToPixelsF);
         const tableVerticalBorder = new LayoutTableBorder(0, 0, 0, brd ? brd.getLayoutBorder(this.colorProvider) : null);
         if (tableVerticalBorder.borderInfo)
             tableVerticalBorder.xPos = getX(tableVerticalBorder.borderInfo.width);
@@ -96780,7 +96831,7 @@ class BorderHelper {
             const currCellEndGridColumn = Math.ceil(this.grid.columns.positions[currCellGridStartIndex + cell.columnSpan] - rowCellSpacing * (cellIndex == cells.length - 1 ? 2 : 1));
             const currCellBorder = getCurrCellBorderMerger ?
                 TableBorderInfoProvider.borderConvertToPixels((new getCurrCellBorderMerger(cell.parentRow.tablePropertiesException, !isTableBorderRowIndexValid))
-                    .getProperty(cell.properties, this.tblStyle, cell.conditionalFormatting, null), unit_converter/* UnitConverter */.Z.twipsToPixels) :
+                    .getProperty(cell.properties, this.tblStyle, cell.conditionalFormatting, null), unit_converter/* UnitConverter */.Z.twipsToPixelsF) :
                 null;
             const horizBorder = new LayoutTableHorizontalBorder();
             horizBorder.xPosition = currCellXPosition;
@@ -96811,7 +96862,7 @@ class BorderHelper {
             const horizBorder = new LayoutTableHorizontalBorder();
             horizBorder.xPosition = Math.floor(this.grid.columns.positions[cellGridIndex]);
             horizBorder.length = Math.ceil(this.grid.columns.width[cellGridIndex]);
-            const brd = BorderHelper.mergeThreeBorders(this.colorProvider, currCell, getCurrCellBorderMerger, prevCell, getTopCellBorderMerger, false, tableBorderInfo, this.tblStyle, unit_converter/* UnitConverter */.Z.twipsToPixels);
+            const brd = BorderHelper.mergeThreeBorders(this.colorProvider, currCell, getCurrCellBorderMerger, prevCell, getTopCellBorderMerger, false, tableBorderInfo, this.tblStyle, unit_converter/* UnitConverter */.Z.twipsToPixelsF);
             horizBorder.borderInfo = brd ? brd.getLayoutBorder(this.colorProvider) : null;
             horizBordersInfo.updateWidth(horizBorder.borderInfo ? horizBorder.borderInfo.width : 0);
             horizBordersInfo.borders.push(horizBorder);
@@ -101765,8 +101816,8 @@ class SpellCheckerLayoutChangesListener {
     ;
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
-var helper_frame = __webpack_require__(7094);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
+var helper_frame = __webpack_require__(5707);
 ;// ./src/common/auto-correct/auto-correct-providers.ts
 
 
@@ -102177,12 +102228,12 @@ const RendererClassNames = {
     CURSOR_NO_BLINK_CLASS_NAME: "dxreSelNoblink",
 };
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/evt.js
-var utils_evt = __webpack_require__(542);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
-var event_handlers_holder = __webpack_require__(3921);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/popup.js
-var popup = __webpack_require__(9965);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/evt.js
+var utils_evt = __webpack_require__(9061);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
+var event_handlers_holder = __webpack_require__(1270);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/popup.js
+var popup = __webpack_require__(3686);
 ;// ./src/common/mouse-handler/base/manipulator-handler-base.ts
 
 
@@ -103002,8 +103053,8 @@ class ChangeActiveSubDocumentToTextBoxCommand extends ChangeActiveSubDocumentToH
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/geometry/metrics.js
-var metrics = __webpack_require__(1315);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/metrics.js
+var metrics = __webpack_require__(8366);
 ;// ./src/common/layout-engine/hit-test-manager/hit-test-result.ts
 
 
@@ -104462,7 +104513,7 @@ class DocumentRenderer {
         }
         if ((0,common.isDefined)(altText) && !utils_string.StringUtils.isNullOrEmpty(altText))
             img.alt = altText;
-        img.style.cssText = `height: ${math.MathUtils.round(size.height, 3)}px; width: ${math.MathUtils.round(size.width, 3)}px; vertical-align: baseline`;
+        img.style.cssText = `height: ${math.MathUtils.round(size.height, 3)}px; width: ${math.MathUtils.round(size.width, 3)}px`;
         img.setAttribute('class', RendererClassNames.PICTURE);
         return img;
     }
@@ -105704,7 +105755,11 @@ class FloatingObjectDragDropChangePositionCommand extends CommandBase {
     moveOutsideTable(oldRun, oldRunPos, endPageIndex, pagePosition) {
         this.removeOldRun(oldRun, oldRunPos);
         this.control.layoutFormatterManager.forceFormatPage(endPageIndex);
-        const layoutPoint = new LayoutPoint(Math.min(endPageIndex, this.control.layout.pages.length), pagePosition.x, pagePosition.y);
+        if (endPageIndex >= this.control.layout.pages.length) {
+            this.addRun(oldRun, oldRunPos, oldRun.anchorInfo);
+            return;
+        }
+        const layoutPoint = new LayoutPoint(endPageIndex, pagePosition.x, pagePosition.y);
         const htr = this.control.hitTestManager.calculate(layoutPoint, DocumentLayoutDetailsLevel.Row, this.activeSubDocument);
         const paragraphStartHTR = this.findParagraphStartOnThisPage(htr);
         const newLogPos = this.getNewLogPosition(this.activeSubDocument, paragraphStartHTR);
@@ -106775,12 +106830,9 @@ class MouseHandlerDefaultState extends MouseHandlerStateBase {
     }
     isLeftAreaOffset(htr, evt) {
         if (htr) {
-            const columnX = htr.pageArea.x + htr.column.x;
-            const rowX = columnX + htr.row.x;
-            const leftAreaX = Math.min(columnX - MouseHandler.LEFT_AREA_COMMANDS_OFFSET, rowX);
             if (htr.exactlyDetailLevel >= DocumentLayoutDetailsLevel.Page &&
                 htr.deviations[DocumentLayoutDetailsLevel.Column] & rectangle.HitTestDeviation.Left &&
-                evt.layoutPoint.x <= leftAreaX)
+                evt.layoutPoint.x <= this.getLeftAreaOffset(htr))
                 return true;
             if (htr.detailsLevel >= DocumentLayoutDetailsLevel.Box &&
                 htr.exactlyDetailLevel >= DocumentLayoutDetailsLevel.Row &&
@@ -106793,6 +106845,11 @@ class MouseHandlerDefaultState extends MouseHandlerStateBase {
             }
         }
         return false;
+    }
+    getLeftAreaOffset(htr) {
+        const columnX = htr.pageArea.x + htr.column.x;
+        const rowX = columnX + htr.row.x;
+        return Math.min(columnX - MouseHandler.LEFT_AREA_COMMANDS_OFFSET, rowX);
     }
     shouldProcessResizeBoxVisualizer(evt) {
         return this.handler.boxVisualizerManager.resizeBoxVisualizer.shouldCapture(evt) &&
@@ -109714,8 +109771,8 @@ class PrintLayoutRenderer extends DocumentRenderer {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
-var intervals = __webpack_require__(9219);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+var intervals = __webpack_require__(834);
 ;// ./src/common/canvas/renderes/common/simple-view-renderer.ts
 
 
@@ -110944,8 +111001,8 @@ class GlobalEventDispatcher extends batch_updatable/* BatchUpdatableObject */.Sy
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/data-transfer.js
-var data_transfer = __webpack_require__(7339);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/data-transfer.js
+var data_transfer = __webpack_require__(7504);
 ;// ./src/common/clipboard-content-inserter.ts
 
 
@@ -113198,9 +113255,9 @@ class RulerVerticalLineControl {
     }
     setPosition(value, snapTo) {
         if (snapTo == SnapTo.RightSide)
-            value = this.rulerControlLeft + this.rulerControlWidth - RULLER_NUMBER_CORRECTION - value;
+            value = this.rulerControlLeft + this.rulerControlWidth - (/* inlined export .RULLER_NUMBER_CORRECTION */5) - value;
         else if (snapTo == SnapTo.LeftSide)
-            value = this.rulerControlLeft + RULLER_NUMBER_CORRECTION + value - this.borderWidth;
+            value = this.rulerControlLeft + (/* inlined export .RULLER_NUMBER_CORRECTION */5) + value - this.borderWidth;
         this.rootElement.style.left = this.viewElementLeft + value + "px";
     }
 }
@@ -113235,9 +113292,9 @@ class RulerValue {
 
 const MinColumnWidth = unit_converter/* UnitConverter */.Z.centimeterToPixel(1.5);
 const MinColumnSpace = unit_converter/* UnitConverter */.Z.centimeterToPixel(0.25);
-const COLUMN_HANDLE_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "columnHandle";
-const COLUMN_LEFT_PART_HANDLE_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "columnHandleLeftPart";
-const COLUMN_RIGHT_PART_HANDLE_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "columnHandleRightPart";
+const COLUMN_HANDLE_CLASS_NAME = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "columnHandle";
+const COLUMN_LEFT_PART_HANDLE_CLASS_NAME = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "columnHandleLeftPart";
+const COLUMN_RIGHT_PART_HANDLE_CLASS_NAME = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "columnHandleRightPart";
 class ColumnSectionProperties {
     constructor(width, space) {
         this.width = width;
@@ -113476,7 +113533,7 @@ class RulerColumnState {
     setValue(viewState, forceUpdate = false) {
         if (forceUpdate || !this.viewState || !this.viewState.equals(viewState)) {
             this.viewState = viewState.clone();
-            this.rootElement.style.left = RULLER_NUMBER_CORRECTION + viewState.rightPos + "px";
+            this.rootElement.style.left = (/* inlined export .RULLER_NUMBER_CORRECTION */5) + viewState.rightPos + "px";
             this.rootElement.style.width = viewState.space + "px";
         }
     }
@@ -113562,11 +113619,15 @@ class RulerDivisionsControl extends RulerBase {
             this.rootElement.offsetParent;
         this.render();
     }
+    recalculateLayout() {
+        this._height = SizeUtils.getOffsetHeight(this.rootElement);
+        this.render();
+    }
     render() {
         const unitCount = Math.ceil(this.maxPageWidth / this.divisionInfo.unitSize);
         this.rootElement.style.width = this.divisionInfo.unitSize * (unitCount * 2 + 1) + "px";
         createDivisionElements(this.rootElement, unitCount, this.divisionInfo, this.height);
-        this.initialLeft = -(unitCount * this.divisionInfo.unitSize - RULLER_NUMBER_CORRECTION);
+        this.initialLeft = -(unitCount * this.divisionInfo.unitSize - (/* inlined export .RULLER_NUMBER_CORRECTION */5));
     }
     update() {
         this.updateModelState();
@@ -113847,6 +113908,14 @@ class RulerFirstLineIndentDragHandle extends RulerBaseIndentControl {
             this.rootElement.innerHTML = template;
         this.rootElement.title = this.modelData.titles.firstLineIndent;
         this.controls.ruler.rootElement.appendChild(this.rootElement);
+        this.applyLayout();
+    }
+    recalculateLayout() {
+        this.applyLayout();
+        if (this.modelData.showLeftIndent)
+            this.rootElement.style.left = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
+    }
+    applyLayout() {
         this.adjustByTop();
         this.leftCorrection = Math.round(SizeUtils.getOffsetWidth(this.rootElement) / 2);
         this._heightOfProtrudingPart = SizeUtils.getOffsetHeight(this.rootElement) - this.controls.divisions.height / 2;
@@ -113865,7 +113934,7 @@ class RulerFirstLineIndentDragHandle extends RulerBaseIndentControl {
         if (newViewState != this.viewState) {
             this.viewState = newViewState;
             if (this.modelData.showLeftIndent)
-                this.rootElement.style.left = this.viewState + RULLER_NUMBER_CORRECTION - this.leftCorrection + "px";
+                this.rootElement.style.left = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
             else
                 this.setVisible(false);
         }
@@ -113881,7 +113950,7 @@ class RulerFirstLineIndentDragHandle extends RulerBaseIndentControl {
     calculateNewModelState(distance) {
         const parLeftPos = this.controls.paragraphLeftPosition;
         this.currModelState.modelValue =
-            this.controls.chooseClosestAnchorPosition(parLeftPos + this.prevModelState.modelValue + distance, [parLeftPos + this.prevModelState.modelValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - RulerMinDistanceBetweenIndents))) - parLeftPos;
+            this.controls.chooseClosestAnchorPosition(parLeftPos + this.prevModelState.modelValue + distance, [parLeftPos + this.prevModelState.modelValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - (/* inlined export .RulerMinDistanceBetweenIndents */10)))) - parLeftPos;
     }
 }
 
@@ -113895,7 +113964,7 @@ class RulerFirstLineIndentDragHandle extends RulerBaseIndentControl {
 
 
 
-const LEFT_INDENT_DRAG_HANDLE_BODY = RICH_EDIT_CLASS_NAME_PREFIX + "leftIndentDragHandleBody";
+const LEFT_INDENT_DRAG_HANDLE_BODY = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "leftIndentDragHandleBody";
 class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
     get heightOfProtrudingPart() { return this.modelData.showLeftIndent ? this._heightOfProtrudingPart : 0; }
     getRootClassName() { return this.modelData.styles.leftIndent.className; }
@@ -113913,22 +113982,24 @@ class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
         this.rootElement.appendChild(this.topElement);
         this.rootElement.appendChild(this.bodyElement);
         this.controls.ruler.rootElement.appendChild(this.rootElement);
-        this.adjustByTop();
+        this.bodyElement.title = this.modelData.titles.leftIndent;
+        this.topElement.title = this.modelData.titles.hangingIndent;
+        this.applyLayout();
+    }
+    recalculateLayout() {
+        this.applyLayout();
+        if (this.modelData.showLeftIndent)
+            this.rootElement.style.left = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
+    }
+    applyLayout() {
         const mainElementWidth = this.topElement.offsetWidth;
         this.bodyElement.style.width = mainElementWidth + "px";
         const style = this.rootElement.style;
         style.height = SizeUtils.getOffsetHeight(this.topElement) + SizeUtils.getOffsetHeight(this.bodyElement) + "px";
         style.width = mainElementWidth + "px";
         style.marginTop = this.controls.divisions.height / 2 + "px";
-        this.bodyElement.title = this.modelData.titles.leftIndent;
-        this.topElement.title = this.modelData.titles.hangingIndent;
         this.leftCorrection = Math.round(SizeUtils.getOffsetWidth(this.rootElement) / 2);
         this._heightOfProtrudingPart = SizeUtils.getOffsetHeight(this.rootElement) - this.controls.divisions.height / 2;
-    }
-    adjustByTop() {
-        const mainElementHeight = SizeUtils.getOffsetHeight(this.rootElement);
-        const divisionsControlHeight = this.controls.divisions.height;
-        this.rootElement.style.marginTop = (mainElementHeight - divisionsControlHeight) / 2 + "px";
     }
     getModelState() {
         const state = this.modelData.commandManager.getCommand(RichEditClientCommand.RulerParagraphLeftIndents).getState();
@@ -113939,7 +114010,7 @@ class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
         if (newViewState != this.viewState) {
             this.viewState = newViewState;
             if (this.modelData.showLeftIndent)
-                this.rootElement.style.left = this.viewState + RULLER_NUMBER_CORRECTION - this.leftCorrection + "px";
+                this.rootElement.style.left = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
             else
                 this.setVisible(false);
         }
@@ -113972,7 +114043,7 @@ class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
             const minPrevValue = Math.min(this.prevModelState.modelValue, this.controls.firstLineIndent.prevModelState.modelValue);
             const maxPrevValue = Math.max(this.prevModelState.modelValue, this.controls.firstLineIndent.prevModelState.modelValue);
             const diff = maxPrevValue - minPrevValue;
-            const newModelValue = this.controls.chooseClosestAnchorPosition(parLeftPos + minPrevValue + distance, [parLeftPos + minPrevValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - diff - RulerMinDistanceBetweenIndents))) -
+            const newModelValue = this.controls.chooseClosestAnchorPosition(parLeftPos + minPrevValue + distance, [parLeftPos + minPrevValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - diff - (/* inlined export .RulerMinDistanceBetweenIndents */10)))) -
                 parLeftPos;
             if (this.prevModelState.modelValue < this.controls.firstLineIndent.prevModelState.modelValue) {
                 this.currModelState.modelValue = newModelValue;
@@ -113984,7 +114055,7 @@ class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
             }
         }
         else {
-            this.currModelState.modelValue = this.controls.chooseClosestAnchorPosition(parLeftPos + this.prevModelState.modelValue + distance, [parLeftPos + this.prevModelState.modelValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - RulerMinDistanceBetweenIndents))) - parLeftPos;
+            this.currModelState.modelValue = this.controls.chooseClosestAnchorPosition(parLeftPos + this.prevModelState.modelValue + distance, [parLeftPos + this.prevModelState.modelValue], new min_max.MinMaxNumber(0, Math.max(0, this.controls.rightIndent.viewStateRelativeLeft - (/* inlined export .RulerMinDistanceBetweenIndents */10)))) - parLeftPos;
         }
     }
 }
@@ -114011,6 +114082,14 @@ class RulerRightIndentDragHandle extends RulerBaseIndentControl {
             this.rootElement.innerHTML = template;
         this.rootElement.title = this.modelData.titles.rightIndent;
         this.controls.ruler.rootElement.appendChild(this.rootElement);
+        this.applyLayout();
+    }
+    recalculateLayout() {
+        this.applyLayout();
+        if (this.modelData.showRightIndent)
+            this.rootElement.style.right = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
+    }
+    applyLayout() {
         this.adjustByTop();
         this.leftCorrection = Math.round(this.rootElement.offsetWidth / 2);
     }
@@ -114028,7 +114107,7 @@ class RulerRightIndentDragHandle extends RulerBaseIndentControl {
         if (newViewState != this.viewState) {
             this.viewState = newViewState;
             if (this.modelData.showRightIndent)
-                this.rootElement.style.right = this.viewState + RULLER_NUMBER_CORRECTION - this.leftCorrection + "px";
+                this.rootElement.style.right = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) - this.leftCorrection + "px";
             else
                 this.setVisible(false);
         }
@@ -114050,7 +114129,7 @@ class RulerRightIndentDragHandle extends RulerBaseIndentControl {
         const parRightPos = this.controls.paragraphRightPosition;
         const maxOfLeftIndent = Math.max(this.controls.leftIndent.viewState, this.controls.firstLineIndent.viewState);
         this.currModelState.modelValue = parRightPos -
-            this.controls.chooseClosestAnchorPosition(parRightPos - this.prevModelState.modelValue + distance, [parRightPos - this.prevModelState.modelValue], new min_max.MinMaxNumber(Math.max(0, maxOfLeftIndent + RulerMinDistanceBetweenIndents), this.controls.ruler.pageWidth));
+            this.controls.chooseClosestAnchorPosition(parRightPos - this.prevModelState.modelValue + distance, [parRightPos - this.prevModelState.modelValue], new min_max.MinMaxNumber(Math.max(0, maxOfLeftIndent + (/* inlined export .RulerMinDistanceBetweenIndents */10)), this.controls.ruler.pageWidth));
     }
 }
 
@@ -114125,7 +114204,7 @@ class RulerLeftMarginDragHandle extends RulerBaseMarginControl {
     get commandType() { return RichEditClientCommand.RulerSectionMarginLeft; }
     constructor(modelData, controls, maxPageWidth) {
         super(modelData, controls);
-        this.initialLeft = -(Math.ceil(maxPageWidth) - RULLER_NUMBER_CORRECTION);
+        this.initialLeft = -(Math.ceil(maxPageWidth) - (/* inlined export .RULLER_NUMBER_CORRECTION */5));
         this.marginPanelElement = DocumentRenderer.renderContainer(DIVISION_MARGIN_LEFT_CLASS_NAME);
         this.handlePanelElement = DocumentRenderer.renderContainer(DIVISION_MARGIN_LEFT_CURSOR_CLASS_NAME);
         this.marginPanelElement.style.width = maxPageWidth + "px";
@@ -114179,7 +114258,7 @@ class RulerRightMarginDragHandle extends RulerBaseMarginControl {
         this.controls.ruler.rootElement.appendChild(this.handlePanelElement);
     }
     setViewStateToElement(element) {
-        element.style.width = this.viewState + RULLER_NUMBER_CORRECTION + "px";
+        element.style.width = this.viewState + (/* inlined export .RULLER_NUMBER_CORRECTION */5) + "px";
     }
     getViewState() {
         const colSeps = this.controls.tables.currModelState.columnSeparators;
@@ -114196,12 +114275,12 @@ class RulerRightMarginDragHandle extends RulerBaseMarginControl {
     }
     calculateNewModelState(distance) {
         this.currModelState.modelValue = this.controls.ruler.pageWidth -
-            this.controls.chooseClosestAnchorPosition(this.controls.ruler.pageWidth - this.prevModelState.modelValue + distance, [this.controls.ruler.pageWidth - this.prevModelState.modelValue], new min_max.MinMaxNumber(Math.max(0, this.controls.leftMargin.viewState + left_RulerMinDistanceBetweenMargins), this.controls.ruler.pageWidth));
+            this.controls.chooseClosestAnchorPosition(this.controls.ruler.pageWidth - this.prevModelState.modelValue + distance, [this.controls.ruler.pageWidth - this.prevModelState.modelValue], new min_max.MinMaxNumber(Math.max(0, this.controls.leftMargin.viewState + (/* inlined export .RulerMinDistanceBetweenMargins */50)), this.controls.ruler.pageWidth));
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/touch.js
-var touch = __webpack_require__(900);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/touch.js
+var touch = __webpack_require__(583);
 ;// ./src/common/ui/ruler/controls/ruler.ts
 
 
@@ -114240,15 +114319,15 @@ class RulerControl extends RulerBase {
     updateView() {
         if (this.prevPageWidth != this.currPageWidth) {
             this.prevPageWidth = this.currPageWidth;
-            this.rootElement.style.width = this.pageWidth + RULLER_NUMBER_CORRECTION * 2 + "px";
+            this.rootElement.style.width = this.pageWidth + (/* inlined export .RULLER_NUMBER_CORRECTION */5) * 2 + "px";
             this.adjust();
         }
     }
     adjust() {
         const viewWidth = this.controls.canvas.clientWidth;
         const paddingLeft = dom.DomUtils.pxToInt(dom.DomUtils.getCurrentStyle(this.controls.canvas).paddingLeft);
-        const minValue = paddingLeft - RULLER_NUMBER_CORRECTION;
-        this.initialMarginLeftElement = Math.max((viewWidth - this.pageWidth - RULLER_NUMBER_CORRECTION * 2) / 2, minValue);
+        const minValue = paddingLeft - (/* inlined export .RULLER_NUMBER_CORRECTION */5);
+        this.initialMarginLeftElement = Math.max((viewWidth - this.pageWidth - (/* inlined export .RULLER_NUMBER_CORRECTION */5) * 2) / 2, minValue);
         this.rootElement.style.left = this.calculateLeftOffset();
         this.setPaddings();
         this.canHandleScroll = this.controls.canvas.scrollWidth > this.controls.canvas.offsetWidth;
@@ -114385,6 +114464,10 @@ class RulerTabsControl extends RulerMultiControl {
         this.newTab = null;
         this.deleteTab = false;
     }
+    recalculateSubControlLayouts() {
+        for (const control of this.subControls)
+            control.recalculateLayout();
+    }
     getModelState() {
         this.modelData.showTabs = this.modelData.commandManager.getCommand(RichEditClientCommand.InsertTabRuler).getState().enabled;
         if (this.modelData.showTabs) {
@@ -114435,7 +114518,7 @@ class RulerTabsControl extends RulerMultiControl {
         this.activeSubControl.lineControlSetPosition();
     }
     tryInsertNewTab(evt) {
-        const pos = utils_evt/* EvtUtils */.Z.getEventX(evt) - dom.DomUtils.getAbsolutePositionX(this.controls.ruler.rootElement) - RULLER_NUMBER_CORRECTION
+        const pos = utils_evt/* EvtUtils */.Z.getEventX(evt) - dom.DomUtils.getAbsolutePositionX(this.controls.ruler.rootElement) - (/* inlined export .RULLER_NUMBER_CORRECTION */5)
             - this.controls.paragraphLeftPosition;
         if (this.isTabMarkZone(evt) && pos >= this.minPosition() && pos <= this.maxPosition()) {
             this.tabAction = TabAction.Insert;
@@ -114532,7 +114615,14 @@ class RulerTabControl {
         this.rootElement = DocumentRenderer.renderContainer(modelData.styles.tab.className + " " + RulerTabUtils.getSpriteClassName(this.viewState.align, modelData.styles));
         this.applyTemplate();
         controls.ruler.rootElement.appendChild(this.rootElement);
-        this.rootElement.style.marginTop = (controls.divisions.height - this.rootElement.offsetHeight) + "px";
+        this.applyLayout();
+    }
+    recalculateLayout() {
+        this.applyLayout();
+        this.rootElement.style.left = this.viewState.position - this.leftCorrection + (/* inlined export .RULLER_NUMBER_CORRECTION */5) + "px";
+    }
+    applyLayout() {
+        this.rootElement.style.marginTop = (this.controls.divisions.height - this.rootElement.offsetHeight) + "px";
         this.setCorrection();
     }
     dispose() {
@@ -114560,7 +114650,7 @@ class RulerTabControl {
         if (!this.viewState || !viewState.equals(this.viewState)) {
             this.viewState = viewState.clone();
             this.changeAlign();
-            this.rootElement.style.left = viewState.position - this.leftCorrection + RULLER_NUMBER_CORRECTION + "px";
+            this.rootElement.style.left = viewState.position - this.leftCorrection + (/* inlined export .RULLER_NUMBER_CORRECTION */5) + "px";
         }
     }
     setCorrection() {
@@ -114600,7 +114690,7 @@ class RulerTabControl {
 
 
 
-const TAB_ALIGN_BOX_PART_HANDLE_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "rulertabAlignBox";
+const TAB_ALIGN_BOX_PART_HANDLE_CLASS_NAME = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "rulertabAlignBox";
 class RulerTabTypeControl extends RulerBase {
     getRootClassName() { return TAB_ALIGN_BOX_PART_HANDLE_CLASS_NAME; }
     ;
@@ -115265,7 +115355,7 @@ class RulerTableColumnSeparatorsCommand extends CommandBase {
 
 
 const TABLE_COLUMN_SEPARATOR_MARGIN = 15;
-const TABLE_COLUMN_SEPARATOR_HANDLE_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "rulerTableColumnSeparatorHandle";
+const TABLE_COLUMN_SEPARATOR_HANDLE_CLASS_NAME = (/* inlined export .RICH_EDIT_CLASS_NAME_PREFIX */"dxre-") + "rulerTableColumnSeparatorHandle";
 class RulerTableModelState {
     constructor(columnSeparators, tableIndex, enabled) {
         this.columnSeparators = columnSeparators;
@@ -115290,6 +115380,10 @@ class RulerTableColumnViewState {
     }
 }
 class RulerTablesControl extends RulerMultiControl {
+    recalculateSubControlLayouts() {
+        for (const control of this.subControls)
+            control.recalculateLayout();
+    }
     getModelState() {
         const state = this.modelData.commandManager.getCommand(RichEditClientCommand.RulerTableColumnSeparators).getState();
         return state.enabled ?
@@ -115357,6 +115451,14 @@ class RulerTableColumnState {
             this.separatorElement.innerHTML = template;
         this.rootElement.appendChild(this.separatorElement);
         controls.ruler.rootElement.appendChild(this.rootElement);
+        this.applyLayout();
+    }
+    recalculateLayout() {
+        this.applyLayout();
+        if (this.viewState)
+            this.separatorElement.style.left = this.viewState.rightMarginOfPrevColumn - this.corectionValue + "px";
+    }
+    applyLayout() {
         this.corectionValue = Math.floor(this.separatorElement.offsetWidth / 2);
     }
     dispose() {
@@ -115376,7 +115478,7 @@ class RulerTableColumnState {
         if (!this.viewState || !viewState.equals(this.viewState)) {
             this.viewState = viewState.clone();
             this.rootElement.style.width = viewState.leftMargin + viewState.rightMarginOfPrevColumn + "px";
-            this.rootElement.style.left = viewState.position - viewState.rightMarginOfPrevColumn + RULLER_NUMBER_CORRECTION + "px";
+            this.rootElement.style.left = viewState.position - viewState.rightMarginOfPrevColumn + (/* inlined export .RULLER_NUMBER_CORRECTION */5) + "px";
             this.separatorElement.style.left = viewState.rightMarginOfPrevColumn - this.corectionValue + "px";
         }
     }
@@ -115610,7 +115712,33 @@ class RulerMouseHandler {
     }
 }
 
+;// ./src/common/ui/ruler/layout-recalculation-guard.ts
+const DEFAULT_SVG_SIZE = 300;
+function installLayoutRecalculationGuard(options) {
+    const { divisions, leftIndent, divisionsHeight, leftIndentWidth, onHealthy } = options;
+    const isSuspicious = divisionsHeight === 0 || leftIndentWidth >= DEFAULT_SVG_SIZE;
+    if (!isSuspicious)
+        return null;
+    const targets = [divisions.rootElement, leftIndent.rootElement];
+    const initialSizes = targets.map(el => ({ width: el.offsetWidth, height: el.offsetHeight }));
+    const observer = new ResizeObserver(() => {
+        const hasRealChange = targets.some((el, i) => {
+            const w = el.offsetWidth;
+            const h = el.offsetHeight;
+            const changed = w !== initialSizes[i].width || h !== initialSizes[i].height;
+            return changed && (w > 0 || h > 0);
+        });
+        if (!hasRealChange)
+            return;
+        observer.disconnect();
+        onHealthy();
+    });
+    targets.forEach(el => observer.observe(el));
+    return observer;
+}
+
 ;// ./src/common/ui/ruler/manager.ts
+
 
 
 
@@ -115654,6 +115782,7 @@ class RulerControls {
     constructor(canvas, modelData) {
         this.mouseEventsManager = new RulerMouseEventsManager();
         this.viewElementScrollManager = new RulerViewElementScrollManager();
+        this.layoutRecalculationObserver = null;
         this.canvas = canvas;
         this.modelData = modelData;
         this.divisionInfo = DivisionInfo.create(modelData.unitType, this.modelData.innerClientProperties.viewsSettings);
@@ -115677,6 +115806,29 @@ class RulerControls {
         this.mouseHandler = new RulerMouseHandler(modelData, this);
         this.mouseEventsManager.addListener(this.mouseHandler);
         this.viewElementScrollManager.addListener(this.ruler, this.canvas);
+        this.setupLayoutRecalculationGuard();
+    }
+    setupLayoutRecalculationGuard() {
+        this.layoutRecalculationObserver = installLayoutRecalculationGuard({
+            divisions: this.divisions,
+            leftIndent: this.leftIndent,
+            divisionsHeight: this.divisions.height,
+            leftIndentWidth: this.leftIndent.leftCorrection * 2,
+            onHealthy: () => {
+                this.layoutRecalculationObserver = null;
+                this.recalculateLayout();
+            },
+        });
+    }
+    recalculateLayout() {
+        this.divisions.recalculateLayout();
+        this.leftIndent.recalculateLayout();
+        this.firstLineIndent.recalculateLayout();
+        this.rightIndent.recalculateLayout();
+        this.tabs.recalculateSubControlLayouts();
+        this.tables.recalculateSubControlLayouts();
+        this.ruler.init();
+        this.tabTypeBox.adjust();
     }
     calculateMoveStepSize() {
         this.moveStepSize = this.modelData.unitType == RichEditUnit.Inch ? this.divisionInfo.stepSize / 2 : this.divisionInfo.stepSize;
@@ -115685,6 +115837,10 @@ class RulerControls {
         this.divisionInfo.updateZoomLevel();
     }
     dispose() {
+        if (this.layoutRecalculationObserver) {
+            this.layoutRecalculationObserver.disconnect();
+            this.layoutRecalculationObserver = null;
+        }
         this.lineControl.dispose();
         this.wrapper.dispose();
         this.ruler.dispose();
@@ -116253,13 +116409,15 @@ class ScreenReaderManager {
         this._control = control;
         this._liveRegion = liveRegion;
         this._announcements = resources.announcements;
-        this._charNames = {
-            [RichUtils.specialCharacters.TabMark]: this._announcements.tab,
-            [RichUtils.specialCharacters.ParagraphMark]: this._announcements.carriageReturn,
-            [RichUtils.specialCharacters.LineBreak]: this._announcements.lineBreak,
-            [RichUtils.specialCharacters.PageBreak]: this._announcements.pageBreak,
-            [RichUtils.specialCharacters.SectionMark]: this._announcements.pageBreak,
+        this._lineAndParagraphCharacterNames = {
+            [RichUtils.specialCharacters.PageBreak]: ` ${this._announcements.pageBreak} `,
+            [RichUtils.specialCharacters.SectionMark]: ` ${this._announcements.pageBreak} `,
+            [RichUtils.specialCharacters.TabMark]: ` ${this._announcements.tab} `,
         };
+        this._charAndWordCharacterNames = Object.assign({}, this._lineAndParagraphCharacterNames, {
+            [RichUtils.specialCharacters.ParagraphMark]: ` ${this._announcements.carriageReturn} `,
+            [RichUtils.specialCharacters.LineBreak]: ` ${this._announcements.lineBreak} `,
+        });
     }
     _announce(...announcment) {
         this._clearAnnouncement();
@@ -116344,21 +116502,24 @@ class ScreenReaderManager {
             announcments.push(this._announcements.selectAll, "\n");
         const subDocument = this._control.selection.activeSubDocument;
         const selectedIntervals = IntervalUtils.subtractIntervals(intervals, this._selectionIntervals);
-        if (selectedIntervals.length > 0)
-            announcments.push(formatString(this._announcements.textSelected, this._getTextByIntervals(subDocument, selectedIntervals)));
+        if (selectedIntervals.length > 0) {
+            const text = this._getTextByIntervals(subDocument, selectedIntervals);
+            if (text.length > 0)
+                announcments.push(formatString(this._announcements.textSelected, text));
+        }
         const unselectedIntervals = IntervalUtils.subtractIntervals(this._selectionIntervals, intervals);
-        if (unselectedIntervals.length > 0)
-            announcments.push(formatString(this._announcements.textUnselected, this._getTextByIntervals(subDocument, unselectedIntervals)));
+        if (unselectedIntervals.length > 0) {
+            const text = this._getTextByIntervals(subDocument, unselectedIntervals);
+            if (text.length > 0)
+                announcments.push(formatString(this._announcements.textUnselected, text));
+        }
         return announcments;
     }
     _getTextByIntervals(subDocument, intervals) {
         const length = intervals.reduce((total, interval) => total + interval.length, 0);
         if (length > ScreenReaderManager._maxAnnouncedTextLength)
             return `${length} characters`;
-        return intervals.map(i => subDocument.getVisibleText(i, {
-            includeNumberedListMarks: true,
-            transform: this._tryResolveDocumentElements.bind(this)
-        })).join('');
+        return intervals.map(i => this._getVisibleText(subDocument, i, true).trim()).join('');
     }
     _updateHyperlinkState(lp) {
         this._prevNavInHyperlink = lp.box?.hyperlinkTip != null;
@@ -116400,7 +116561,7 @@ class ScreenReaderManager {
         const rowStart = lp.getLogPosition(DocumentLayoutDetailsLevel.Row);
         const rowEnd = rowStart + lp.row.getLastBoxEndPositionInRow();
         const intervalStart = rowStart;
-        const text = this._getVisibleText(subDocument, fixed.FixedInterval.fromPositions(intervalStart, rowEnd));
+        const text = this._getVisibleTextOrBlank(subDocument, fixed.FixedInterval.fromPositions(intervalStart, rowEnd));
         const listMarker = lp.row.numberingListBox
             ? this._resolveListMarker(subDocument.getParagraphByPosition(pos))
             : null;
@@ -116411,15 +116572,31 @@ class ScreenReaderManager {
         const subDocument = selection.activeSubDocument;
         const wordEnd = LayoutWordBounds.getLayoutWordEndBound(this._control.layout, subDocument, selection, pos, false);
         let text = subDocument.getVisibleText(fixed.FixedInterval.fromPositions(pos, wordEnd), {
-            transform: this._tryResolveDocumentElements.bind(this)
+            transform: this._tryResolveDocumentElements.bind(this),
         });
         return this._buildContextualAnnouncement(text, new SubDocumentPosition(subDocument, pos), lp);
+    }
+    _tryResolveDocumentElements(info) {
+        return info.run.getType() === RunType.InlinePictureRun
+            ? this._getInlinePictureText(info.run)
+            : this._tryResolveSpecialCharacters(info);
+    }
+    _getInlinePictureText(run) {
+        const nonVisualProps = run.info.nonVisualDrawingProperties;
+        return formatString(this._announcements.picture, nonVisualProps.description ?? nonVisualProps.name ?? '');
+    }
+    _tryResolveSpecialCharacters(info) {
+        const char = info.getCurrentChar();
+        const specialCharName = this._getSpecialCharName(char);
+        if (specialCharName !== null)
+            return specialCharName;
+        return null;
     }
     _getCurrentParagraphAnnouncement(selection, _lp) {
         const pos = selection.intervals[0].start;
         const subDocument = selection.activeSubDocument;
         const paragraph = subDocument.getParagraphByPosition(pos);
-        const text = this._getVisibleText(subDocument, fixed.FixedInterval.fromPositions(paragraph.startLogPosition.value, paragraph.getEndPosition()), true);
+        const text = this._getVisibleTextOrBlank(subDocument, fixed.FixedInterval.fromPositions(paragraph.startLogPosition.value, paragraph.getEndPosition()), true);
         return text;
     }
     _getHyperlinkField(fieldIndexes, _subDocument) {
@@ -116434,9 +116611,12 @@ class ScreenReaderManager {
     _getVisibleText(subDocument, interval, includeNumberedListMarks = false) {
         const result = subDocument.getVisibleText(interval, {
             includeNumberedListMarks,
+            charMap: this._lineAndParagraphCharacterNames,
             transform: (info, fieldIndexes) => {
                 const prefix = this._onHyperlinkFieldStart(fieldIndexes, subDocument, info.getAbsolutePosition());
-                const text = this._tryResolveDocumentElements(info);
+                const text = info.run.getType() === RunType.InlinePictureRun
+                    ? this._getInlinePictureText(info.run)
+                    : null;
                 if (prefix == null && text == null)
                     return null;
                 return {
@@ -116445,24 +116625,11 @@ class ScreenReaderManager {
                 };
             }
         });
-        return result === RichUtils.specialCharacters.ParagraphMark
-            ? this._announcements.blank
-            : result;
+        return result;
     }
-    _tryResolveDocumentElements(info) {
-        return info.run.getType() === RunType.InlinePictureRun
-            ? this._getInlinePictureText(info.run)
-            : this._tryResolveSpecialCharacters(info);
-    }
-    _tryResolveSpecialCharacters(info) {
-        const char = info.getCurrentChar();
-        if (char === RichUtils.specialCharacters.PageBreak || char === RichUtils.specialCharacters.SectionMark)
-            return ` ${this._announcements.pageBreak} `;
-        return null;
-    }
-    _getInlinePictureText(run) {
-        const nonVisualProps = run.info.nonVisualDrawingProperties;
-        return formatString(this._announcements.picture, nonVisualProps.description ?? nonVisualProps.name ?? '');
+    _getVisibleTextOrBlank(subDocument, interval, includeNumberedListMarks = false) {
+        const result = this._getVisibleText(subDocument, interval, includeNumberedListMarks);
+        return /^\s*$/.test(result) ? this._announcements.blank : result;
     }
     _getPageChangePrefix(pageIndex) {
         if (this._pageIndex === null) {
@@ -116476,9 +116643,12 @@ class ScreenReaderManager {
         return '';
     }
     _getCharName(char) {
-        if (char in this._charNames)
-            return this._charNames[char];
-        return ScreenReaderManager._spaceSeparatorRegex.test(char) ? this._announcements.space : char;
+        return this._getSpecialCharName(char) ?? char;
+    }
+    _getSpecialCharName(char) {
+        if (char in this._charAndWordCharacterNames)
+            return this._charAndWordCharacterNames[char];
+        return ScreenReaderManager._spaceSeparatorRegex.test(char) ? this._announcements.space : null;
     }
     _resolveListMarker(paragraph) {
         const levelIndex = paragraph.getListLevelIndex();
@@ -129677,8 +129847,8 @@ class GoToLastDataRecordCommand extends GoToRecordCommandBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/utils/url.js
-var url = __webpack_require__(6738);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/url.js
+var url = __webpack_require__(5361);
 ;// ./src/common/commands/fields/hyperlink-command-base.ts
 
 
@@ -136748,8 +136918,7 @@ class HTMLResult {
 
 class ClipboardCommand extends CommandBase {
     static { this.additionalWaitingTimeForMac = 10; }
-    static { this.timeout = browser.Browser.Firefox ? 10 :
-        (browser.Browser.MacOSPlatform && (browser.Browser.WebKitFamily || browser.Browser.Opera) ? 10 : 0); }
+    static { this.timeout = 0; }
     constructor(control, queryCommandId) {
         super(control);
         this.queryCommandId = queryCommandId;
@@ -136953,9 +137122,6 @@ class CutSelectionCommand extends ClipboardCommand {
 class PasteSelectionCommand extends ClipboardCommand {
     constructor(control) {
         super(control, "paste");
-    }
-    getTimeout() {
-        return browser.Browser.MacOSPlatform ? 300 : super.getTimeout();
     }
     pasteEventRaised() {
         if (browser.Browser.MacOSPlatform && this.control.commandManager.clipboardTimerId !== null) {
@@ -137346,6 +137512,8 @@ class DragMoveContentCommand extends CommandBase {
     tryMoveIntervalInsideTable(intervalsInfo, positionTo) {
         if (!intervalsInfo.tableInfo.extendedData.numRows)
             return false;
+        if (utils_list.ListUtils.unsafeAnyOf(intervalsInfo.intervals, (interval) => interval.start <= positionTo && interval.end >= positionTo))
+            return true;
         const subDocument = intervalsInfo.subDocument;
         const linkedIntervals = utils_list.ListUtils.map(intervalsInfo.intervals, (curr) => new LinkedInterval(intervalsInfo.subDocument.positionManager, curr));
         this.history.addTransaction(() => {
@@ -139538,8 +139706,8 @@ class LoadingPanelManagerBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.1/node_modules/@devexpress/utils/lib/class/delayed-manager.js
-var delayed_manager = __webpack_require__(3286);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/class/delayed-manager.js
+var delayed_manager = __webpack_require__(6437);
 ;// ./src/common/loading-panel/panel.ts
 
 class ShowLoadingPanelDelayedManager extends delayed_manager/* DelayedActionManager */.S {
@@ -142400,11 +142568,11 @@ class DialogManager {
     }
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/first_day_of_week_data.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142600,11 +142768,11 @@ class DialogManager {
     zgh: 1
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/parent_locales.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142786,11 +142954,11 @@ class DialogManager {
     "zh-Hant-MO": "zh-Hant-HK"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
 /**
  * DevExtreme (esm/__internal/core/localization/parentLocale.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142803,12 +142971,13 @@ const PARENT_LOCALE_SEPARATOR = "-";
     }
     return locale.substr(0, locale.lastIndexOf("-"))
 });
+__webpack_require__.dn(parentLocale);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_type.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_type.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_type.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142887,7 +143056,7 @@ const isEvent = function(object) {
     return !!(object && object.preventDefault)
 };
 
-/* harmony default export */ var m_type = ({
+/* harmony default export */ var m_type = ((/* unused pure expression or super */ null && ({
     isBoolean: isBoolean,
     isDate: isDate,
     isDeferred: isDeferred,
@@ -142905,24 +143074,13 @@ const isEvent = function(object) {
     isString: isString,
     isWindow: isWindow,
     type: type
-});
+})));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/type.js
-/**
- * DevExtreme (esm/core/utils/type.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_extend.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_extend.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_extend.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142977,22 +143135,11 @@ const extend = function(target) {
     return target
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/extend.js
-/**
- * DevExtreme (esm/core/utils/extend.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_string.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_string.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_string.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143064,34 +143211,22 @@ const isEmpty = function() {
     }
 }();
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/string.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/string.js
 /**
  * DevExtreme (esm/core/utils/string.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/version.js
-/**
- * DevExtreme (esm/core/version.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-const version = "26.1.3";
-const fullVersion = "26.1.3";
-
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_console.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_console.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_console.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143128,11 +143263,11 @@ const debug = function() {
     debug: debug
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_error.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_error.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_error.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143141,7 +143276,7 @@ const debug = function() {
 
 
 
-const ERROR_URL = `https://js.devexpress.com/error/${version.split(".").slice(0,2).join("_")}/`;
+const ERROR_URL = `https://js.devexpress.com/error/${(/* inlined export .version */"26.1.4").split(".").slice(0,2).join("_")}/`;
 
 function error(baseErrors, errors) {
     const exports = {
@@ -143200,11 +143335,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var m_error = ((/* unused pure expression or super */ null && (error)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/error.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/error.js
 /**
  * DevExtreme (esm/core/utils/error.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143212,11 +143347,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var utils_error = (error);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_errors.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_errors.js
 /**
  * DevExtreme (esm/__internal/core/m_errors.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143254,6 +143389,7 @@ function error(baseErrors, errors) {
     E0120: "Adapter for a DevExpressValidator component cannot be configured",
     E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
     E0122: "AIIntegration: The sendRequest method is missing.",
+    E0123: "Disallowed property name in expression: '{0}'",
     W0000: "'{0}' is deprecated in {1}. {2}",
     W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
     W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
@@ -143279,11 +143415,11 @@ function error(baseErrors, errors) {
     W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n"
 }));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/errors.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/errors.js
 /**
  * DevExtreme (esm/core/errors.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143291,11 +143427,11 @@ function error(baseErrors, errors) {
 
 /* harmony default export */ var core_errors = (m_errors);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_class.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_class.js
 /**
  * DevExtreme (esm/__internal/core/m_class.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143425,11 +143561,11 @@ classImpl.inherit = function(members) {
 classImpl.abstract = m_class_abstract;
 /* harmony default export */ var m_class = (classImpl);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/class.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/class.js
 /**
  * DevExtreme (esm/core/class.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143437,11 +143573,11 @@ classImpl.abstract = m_class_abstract;
 
 /* harmony default export */ var core_class = (m_class);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_iterator.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143487,11 +143623,11 @@ const reverseEach = (array, callback) => {
 };
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_dependency_injector.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_dependency_injector.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_dependency_injector.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143537,11 +143673,11 @@ function injector(object) {
 }
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/core.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/core.js
 /**
  * DevExtreme (esm/__internal/core/localization/core.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143579,11 +143715,11 @@ const DEFAULT_LOCALE = "en";
     }
 }));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
 /**
  * DevExtreme (esm/__internal/core/localization/default_date_names.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143608,11 +143744,11 @@ const cutCaptions = (captions, format) => {
     getPeriodNames: _format => PERIODS
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_config.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_config.js
 /**
  * DevExtreme (esm/__internal/core/m_config.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143692,11 +143828,11 @@ if ("undefined" !== typeof DevExpress && DevExpress.config) {
 }
 /* harmony default export */ var m_config = (configMethod);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/config.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/config.js
 /**
  * DevExtreme (esm/common/config.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143704,11 +143840,11 @@ if ("undefined" !== typeof DevExpress && DevExpress.config) {
 
 /* harmony default export */ var common_config = (m_config);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_guid.js
 /**
  * DevExtreme (esm/__internal/core/m_guid.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143747,32 +143883,33 @@ const Guid = core_class.inherit({
 });
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/guid.js
+/* unused harmony import specifier */ var guid_Guid;
 /**
  * DevExtreme (esm/common/guid.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var guid = (Guid);
+/* harmony default export */ var guid = ((/* unused pure expression or super */ null && (guid_Guid)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/templates/m_template_engine_registry.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/templates/m_template_engine_registry.js
 /* unused harmony import specifier */ var m_template_engine_registry_errors;
 /* unused harmony import specifier */ var m_template_engine_registry_isString;
 /**
  * DevExtreme (esm/__internal/core/templates/m_template_engine_registry.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-const templateEngines = {};
+const templateEngines = (/* unused pure expression or super */ null && ({}));
 let currentTemplateEngine;
 function registerTemplateEngine(name, templateEngine) {
     templateEngines[name] = templateEngine
@@ -143791,34 +143928,34 @@ function getCurrentTemplateEngine() {
     return currentTemplateEngine
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/templates/template_engine_registry.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/templates/template_engine_registry.js
 /**
  * DevExtreme (esm/core/templates/template_engine_registry.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_set_template_engine.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_set_template_engine.js
 /**
  * DevExtreme (esm/__internal/core/m_set_template_engine.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/set_template_engine.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/set_template_engine.js
 /* unused harmony import specifier */ var set_template_engine_setTemplateEngine;
 /**
  * DevExtreme (esm/common/set_template_engine.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143826,11 +143963,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var set_template_engine = ((/* unused pure expression or super */ null && (set_template_engine_setTemplateEngine)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common.js
 /**
  * DevExtreme (esm/common.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143840,11 +143977,11 @@ function getCurrentTemplateEngine() {
 
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/config.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/config.js
 /**
  * DevExtreme (esm/core/config.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143852,11 +143989,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var core_config = (common_config);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/core.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/core/localization/core.js
 /**
  * DevExtreme (esm/common/core/localization/core.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143864,11 +144001,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var localization_core = (core);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/m_global_format_config.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/m_global_format_config.js
 /**
  * DevExtreme (esm/__internal/core/m_global_format_config.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143936,16 +144073,16 @@ const resolvePresetOverride = presetName => {
     }
     return
 };
-/* harmony default export */ var m_global_format_config = ({
+/* harmony default export */ var m_global_format_config = ((/* unused pure expression or super */ null && ({
     getGlobalFormatByDataType: getGlobalFormatByDataType,
     resolvePresetOverride: resolvePresetOverride
-});
+})));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/intl/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/intl/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/date.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144267,11 +144404,11 @@ const monthNameStrategies = {
     }
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/currency.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/currency.js
 /**
  * DevExtreme (esm/__internal/core/localization/currency.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144295,11 +144432,11 @@ const monthNameStrategies = {
     getOpenXmlCurrencyFormat: () => "$#,##0{0}_);\\($#,##0{0}\\)"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/accounting_formats.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144459,7 +144596,6 @@ const monthNameStrategies = {
     "en-MS": "\xa4#,##0.00;(\xa4#,##0.00)",
     "en-MT": "\xa4#,##0.00;(\xa4#,##0.00)",
     "en-MU": "\xa4#,##0.00;(\xa4#,##0.00)",
-    "en-MV": "\xa4\xa0#,##0.00",
     "en-MW": "\xa4#,##0.00;(\xa4#,##0.00)",
     "en-MY": "\xa4#,##0.00;(\xa4#,##0.00)",
     "en-NA": "\xa4#,##0.00;(\xa4#,##0.00)",
@@ -144630,7 +144766,6 @@ const monthNameStrategies = {
     haw: "\xa4#,##0.00;(\xa4#,##0.00)",
     he: "#,##0.00\xa0\xa4",
     hi: "\xa4#,##,##0.00",
-    "hi-Latn": "\xa4#,##,##0.00",
     hr: "#,##0.00\xa0\xa4",
     "hr-BA": "#,##0.00\xa0\xa4",
     hsb: "#,##0.00\xa0\xa4",
@@ -144666,9 +144801,8 @@ const monthNameStrategies = {
     ko: "\xa4#,##0.00;(\xa4#,##0.00)",
     "ko-KP": "\xa4#,##0.00;(\xa4#,##0.00)",
     kok: "\xa4#,##0.00;(\xa4#,##0.00)",
-    ks: "\xa4#,##0.00",
-    "ks-Arab": "\xa4#,##0.00",
-    "ks-Deva": "\xa4\xa0#,##0.00",
+    ks: "\xa4\xa0#,##,##0.00",
+    "ks-Arab": "\xa4\xa0#,##,##0.00",
     ksb: "#,##0.00\xa4",
     ksf: "#,##0.00\xa0\xa4",
     ksh: "#,##0.00\xa0\xa4",
@@ -144882,11 +145016,11 @@ const monthNameStrategies = {
     zu: "\xa4#,##0.00;(\xa4#,##0.00)"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
 /**
  * DevExtreme (esm/__internal/core/localization/open_xml_currency_format.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144924,12 +145058,13 @@ const monthNameStrategies = {
     }
     return 2 === result.length ? `${result[0]}_);${result[1]}` : result[0]
 });
+__webpack_require__.dn(open_xml_currency_format);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/intl/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/intl/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/number.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145049,12 +145184,12 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
     }
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_math.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_math.js
 /* unused harmony import specifier */ var m_math_isExponential;
 /**
  * DevExtreme (esm/__internal/core/utils/m_math.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145229,11 +145364,11 @@ function roundFloatPart(value) {
 }
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/utils.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/utils.js
 /**
  * DevExtreme (esm/__internal/core/localization/utils.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145257,11 +145392,11 @@ function toFixed(value, precision) {
     return adjustedValue.toFixed(valuePrecision)
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/number.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145498,34 +145633,35 @@ function getFormat(formatter) {
     return negativeFormat === `-${positiveFormat}` ? positiveFormat : `${positiveFormat};${negativeFormat}`
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/guid.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/guid.js
+/* unused harmony import specifier */ var core_guid_Guid;
 /**
  * DevExtreme (esm/core/guid.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var core_guid = (guid);
+/* harmony default export */ var core_guid = ((/* unused pure expression or super */ null && (core_guid_Guid)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/console.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/console.js
 /**
  * DevExtreme (esm/core/utils/console.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/dependency_injector.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/dependency_injector.js
 /**
  * DevExtreme (esm/core/utils/dependency_injector.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145533,11 +145669,11 @@ function getFormat(formatter) {
 
 /* harmony default export */ var dependency_injector = (injector);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_variable_wrapper.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_variable_wrapper.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_variable_wrapper.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145563,11 +145699,11 @@ const variableWrapper = dependency_injector({
 });
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/variable_wrapper.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/variable_wrapper.js
 /**
  * DevExtreme (esm/core/utils/variable_wrapper.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145575,15 +145711,15 @@ const variableWrapper = dependency_injector({
 
 /* harmony default export */ var variable_wrapper = (variableWrapper);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_object.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_object.js
 /* unused harmony import specifier */ var m_object_isNumeric;
 /* unused harmony import specifier */ var m_object_isObject;
 /* unused harmony import specifier */ var m_object_isPlainObject;
 /* unused harmony import specifier */ var m_object_variableWrapper;
 /**
  * DevExtreme (esm/__internal/core/utils/m_object.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145692,18 +145828,19 @@ const deepExtendArraySafe = function(target, changes, extendComplexObject, assig
 };
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/object.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/object.js
 /**
  * DevExtreme (esm/core/utils/object.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_data.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_data.js
+/* unused harmony import specifier */ var Class;
 /* unused harmony import specifier */ var m_data_errors;
 /* unused harmony import specifier */ var m_data_each;
 /* unused harmony import specifier */ var m_data_deepExtendArraySafe;
@@ -145713,8 +145850,8 @@ const deepExtendArraySafe = function(target, changes, extendComplexObject, assig
 /* unused harmony import specifier */ var m_data_isPlainObject;
 /**
  * DevExtreme (esm/__internal/core/utils/m_data.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145735,6 +145872,9 @@ const {
 const bracketsToDots = function(expr) {
     return expr.replace(/\[/g, ".").replace(/\]/g, "")
 };
+const UNSAFE_PATH_FRAGMENTS = new Set(["__proto__", "constructor"]);
+const isUnsafePathFragment = name => UNSAFE_PATH_FRAGMENTS.has(name);
+const isUnsafePrototypeAccess = (obj, name) => "prototype" === name && "function" === typeof obj;
 const getPathParts = function(name) {
     return bracketsToDots(name).split(".")
 };
@@ -145776,12 +145916,23 @@ const compileGetter = function(expr) {
     }
     if ("string" === typeof expr) {
         const path = getPathParts(expr);
+        const unsafeFragment = path.find(isUnsafePathFragment);
+        if (void 0 !== unsafeFragment) {
+            m_data_errors.log("E0123", unsafeFragment);
+            return function() {
+                return
+            }
+        }
         return function(obj, options) {
             options = prepareOptions(options);
             const functionAsIs = options.functionsAsIs;
             const hasDefaultValue = "defaultValue" in options;
             let current = unwrap(obj, options);
             for (let i = 0; i < path.length; i++) {
+                if (isUnsafePrototypeAccess(current, path[i])) {
+                    m_data_errors.log("E0123", path[i]);
+                    return
+                }
                 if (!current) {
                     if (null == current && hasDefaultValue) {
                         return options.defaultValue
@@ -145856,10 +146007,26 @@ const ensurePropValueDefined = function(obj, propName, value, options) {
 const compileSetter = function(expr) {
     expr = getPathParts(expr || "this");
     const lastLevelIndex = expr.length - 1;
+    const unsafeFragment = expr.find(isUnsafePathFragment);
+    if (void 0 !== unsafeFragment) {
+        m_data_errors.log("E0123", unsafeFragment);
+        return function() {
+            return
+        }
+    }
     return function(obj, value, options) {
         options = prepareOptions(options);
         let currentValue = unwrap(obj, options);
+        let hasUnsafePrototypeAccess = false;
         expr.forEach(function(propertyName, levelIndex) {
+            if (hasUnsafePrototypeAccess) {
+                return
+            }
+            if (isUnsafePrototypeAccess(currentValue, propertyName)) {
+                m_data_errors.log("E0123", propertyName);
+                hasUnsafePrototypeAccess = true;
+                return
+            }
             let propertyValue = readPropValue(currentValue, propertyName, options);
             const isPropertyFunc = !options.functionsAsIs && m_data_isFunction(propertyValue) && !isWrapped(propertyValue);
             if (levelIndex === lastLevelIndex) {
@@ -145888,7 +146055,7 @@ const toComparable = function(value, caseSensitive) {
         return value.getTime()
     }
     const collatorSensitivity = null === options || void 0 === options || null === (_options$collatorOpti = options.collatorOptions) || void 0 === _options$collatorOpti ? void 0 : _options$collatorOpti.sensitivity;
-    if (value && value instanceof core_class && value.valueOf) {
+    if (value && value instanceof Class && value.valueOf) {
         value = value.valueOf()
     } else if ("string" === typeof value && ("base" === collatorSensitivity || "case" === collatorSensitivity)) {
         const REMOVE_DIACRITICAL_MARKS_REGEXP = /[\u0300-\u036f]/g;
@@ -145908,22 +146075,22 @@ const toComparable = function(value, caseSensitive) {
     return value
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/data.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/data.js
 /**
  * DevExtreme (esm/core/utils/data.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_callbacks.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_callbacks.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_callbacks.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146015,11 +146182,11 @@ const Callbacks = function(options) {
 
 /* harmony default export */ var m_callbacks = ((/* unused pure expression or super */ null && (Callbacks)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/callbacks.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/callbacks.js
 /**
  * DevExtreme (esm/core/utils/callbacks.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146027,11 +146194,13 @@ const Callbacks = function(options) {
 
 /* harmony default export */ var callbacks = (Callbacks);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_deferred.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_deferred.js
+/* unused harmony import specifier */ var m_deferred_isDeferred;
+/* unused harmony import specifier */ var m_deferred_isPromise;
 /**
  * DevExtreme (esm/__internal/core/utils/m_deferred.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146134,10 +146303,10 @@ deferredConfig.forEach(function(config) {
     }
 });
 function fromPromise(promise, context) {
-    if (isDeferred(promise)) {
+    if (m_deferred_isDeferred(promise)) {
         return promise
     }
-    if (isPromise(promise)) {
+    if (m_deferred_isPromise(promise)) {
         const d = new DeferredObj;
         promise.then(function() {
             d.resolveWith.apply(d, [context].concat([
@@ -146171,7 +146340,7 @@ let whenFunc = function() {
         }
     };
     for (let i = 0; i < values.length; i++) {
-        if (isDeferred(values[i])) {
+        if (m_deferred_isDeferred(values[i])) {
             values[i].promise().done(updateState(i)).fail(deferred.reject)
         } else {
             resolvedCount++
@@ -146193,22 +146362,33 @@ function when() {
     return whenFunc.apply(this, arguments)
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/core/utils/deferred.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/core/utils/deferred.js
 /**
  * DevExtreme (esm/core/utils/deferred.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/utils/m_common.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/utils/m_common.js
+/* unused harmony import specifier */ var m_common_config;
+/* unused harmony import specifier */ var m_common_Guid;
+/* unused harmony import specifier */ var m_common_toComparable;
+/* unused harmony import specifier */ var m_common_Deferred;
+/* unused harmony import specifier */ var m_common_when;
+/* unused harmony import specifier */ var m_common_each;
+/* unused harmony import specifier */ var m_common_isDefined;
+/* unused harmony import specifier */ var m_common_isFunction;
+/* unused harmony import specifier */ var m_common_type;
+/* unused harmony import specifier */ var m_common_isString;
+/* unused harmony import specifier */ var m_common_isObject;
 /**
  * DevExtreme (esm/__internal/core/utils/m_common.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146221,10 +146401,10 @@ function when() {
 
 const uiLayerInitialized = new Deferred;
 const ensureDefined = function(value, defaultValue) {
-    return isDefined(value) ? value : defaultValue
+    return m_common_isDefined(value) ? value : defaultValue
 };
 const executeAsync = function(action, context) {
-    const deferred = new Deferred;
+    const deferred = new m_common_Deferred;
     const normalizedContext = context || this;
     const task = {
         promise: deferred.promise(),
@@ -146235,7 +146415,7 @@ const executeAsync = function(action, context) {
     };
     const timerId = (arguments[2] || setTimeout)(function() {
         const result = action.call(normalizedContext);
-        if (result && result.done && isFunction(result.done)) {
+        if (result && result.done && m_common_isFunction(result.done)) {
             result.done(function() {
                 deferred.resolveWith(normalizedContext)
             })
@@ -146245,15 +146425,15 @@ const executeAsync = function(action, context) {
     }, "number" === typeof context ? context : 0);
     return task
 };
-const delayedFuncs = [];
-const delayedNames = [];
-const delayedDeferreds = [];
+const delayedFuncs = (/* unused pure expression or super */ null && ([]));
+const delayedNames = (/* unused pure expression or super */ null && ([]));
+const delayedDeferreds = (/* unused pure expression or super */ null && ([]));
 let executingName;
 const deferExecute = function(name, func, deferred) {
     if (executingName && executingName !== name) {
         delayedFuncs.push(func);
         delayedNames.push(name);
-        deferred = deferred || new Deferred;
+        deferred = deferred || new m_common_Deferred;
         delayedDeferreds.push(deferred);
         return deferred
     }
@@ -146263,7 +146443,7 @@ const deferExecute = function(name, func, deferred) {
     let result = func();
     if (!result) {
         if (delayedDeferreds.length > currentDelayedCount) {
-            result = when.apply(this, delayedDeferreds.slice(currentDelayedCount))
+            result = m_common_when.apply(this, delayedDeferreds.slice(currentDelayedCount))
         } else if (deferred) {
             deferred.resolve()
         }
@@ -146275,7 +146455,7 @@ const deferExecute = function(name, func, deferred) {
     if (!executingName && delayedFuncs.length) {
         ("render" === delayedNames.shift() ? deferRender : deferUpdate)(delayedFuncs.shift(), delayedDeferreds.shift())
     }
-    return result || when()
+    return result || m_common_when()
 };
 const deferRender = function(func, deferred) {
     return deferExecute("render", func, deferred)
@@ -146302,10 +146482,10 @@ const deferUpdater = function(func) {
 const findBestMatches = (targetFilter, items, mapFn) => {
     const bestMatches = [];
     let maxMatchCount = 0;
-    each(items, (index, itemSrc) => {
+    m_common_each(items, (index, itemSrc) => {
         let matchCount = 0;
         const item = mapFn ? mapFn(itemSrc) : itemSrc;
-        each(targetFilter, (paramName, targetValue) => {
+        m_common_each(targetFilter, (paramName, targetValue) => {
             const value = item[paramName];
             if (void 0 === value) {
                 return
@@ -146331,7 +146511,7 @@ const findBestMatches = (targetFilter, items, mapFn) => {
 const match = function(value, targetValue) {
     if (Array.isArray(value) && Array.isArray(targetValue)) {
         let mismatch = false;
-        each(value, (index, valueItem) => {
+        m_common_each(value, (index, valueItem) => {
             if (valueItem !== targetValue[index]) {
                 mismatch = true;
                 return false
@@ -146348,7 +146528,7 @@ const match = function(value, targetValue) {
     return false
 };
 const splitPair = function(raw) {
-    switch (type(raw)) {
+    switch (m_common_type(raw)) {
         case "string":
             return raw.split(/\s+/, 2);
         case "object":
@@ -146362,9 +146542,9 @@ const splitPair = function(raw) {
     }
 };
 const normalizeKey = function(id) {
-    let key = isString(id) ? id : id.toString();
+    let key = m_common_isString(id) ? id : id.toString();
     const arr = key.match(/[^a-zA-Z0-9_]/g);
-    arr && each(arr, (_, sign) => {
+    arr && m_common_each(arr, (_, sign) => {
         key = key.replace(sign, `__${sign.charCodeAt()}__`)
     });
     return key
@@ -146393,10 +146573,10 @@ const pairToObject = function(raw, preventRound) {
     }
 };
 const getKeyHash = function(key) {
-    if (key instanceof core_guid) {
+    if (key instanceof m_common_Guid) {
         return key.toString()
     }
-    if (isObject(key) || Array.isArray(key)) {
+    if (m_common_isObject(key) || Array.isArray(key)) {
         try {
             const keyHash = JSON.stringify(key);
             return "{}" === keyHash ? key : keyHash
@@ -146410,15 +146590,15 @@ const escapeRegExp = function(string) {
     return string.replace(/[[\]{}\-()*+?.\\^$|\s]/g, "\\$&")
 };
 const applyServerDecimalSeparator = function(value) {
-    const separator = core_config().serverDecimalSeparator;
-    if (isDefined(value)) {
+    const separator = m_common_config().serverDecimalSeparator;
+    if (m_common_isDefined(value)) {
         value = value.toString().replace(".", separator)
     }
     return value
 };
 const m_common_noop = function() {};
 const asyncNoop = function() {
-    return (new Deferred).resolve().promise()
+    return (new m_common_Deferred).resolve().promise()
 };
 const grep = function(elements, checkFunction, invert) {
     const result = [];
@@ -146449,23 +146629,23 @@ const compareObjects = (object1, object2, depth, options) => {
     const keys2Set = new Set(keys2);
     return !keys1.some(key => !keys2Set.has(key) || !compareByValue(object1[key], object2[key], depth + 1, options))
 };
-const DEFAULT_EQUAL_BY_VALUE_OPTS = {
+const DEFAULT_EQUAL_BY_VALUE_OPTS = (/* unused pure expression or super */ null && ({
     maxDepth: 3,
     strict: true
-};
+}));
 const compareByValue = (value1, value2, depth, options) => {
     const {
         strict: strict,
         maxDepth: maxDepth
     } = options;
-    const comparable1 = toComparable(value1, true);
-    const comparable2 = toComparable(value2, true);
+    const comparable1 = m_common_toComparable(value1, true);
+    const comparable2 = m_common_toComparable(value2, true);
     const comparisonResult = strict ? comparable1 === comparable2 : comparable1 == comparable2;
     switch (true) {
         case comparisonResult:
         case depth >= maxDepth:
             return true;
-        case isObject(comparable1) && isObject(comparable2):
+        case m_common_isObject(comparable1) && m_common_isObject(comparable2):
             return compareObjects(comparable1, comparable2, depth, options);
         case Array.isArray(comparable1) && Array.isArray(comparable2):
             return compareArrays(comparable1, comparable2, depth, options);
@@ -146478,7 +146658,7 @@ const equalByValue = function(value1, value2) {
     const compareOptions = Object.assign({}, DEFAULT_EQUAL_BY_VALUE_OPTS, options);
     return compareByValue(value1, value2, 0, compareOptions)
 };
-/* harmony default export */ var m_common = ({
+/* harmony default export */ var m_common = ((/* unused pure expression or super */ null && ({
     ensureDefined: ensureDefined,
     executeAsync: executeAsync,
     deferRender: deferRender,
@@ -146497,13 +146677,13 @@ const equalByValue = function(value1, value2) {
     asyncNoop: asyncNoop,
     grep: grep,
     equalByValue: equalByValue
-});
+})));
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/number.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146814,11 +146994,11 @@ if (hasIntl) {
 }
 /* harmony default export */ var localization_number = (numberLocalization);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.format.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147008,11 +147188,11 @@ const date_format_getFormat = formatter => {
     return
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.formatter.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147137,11 +147317,11 @@ const date_formatter_getFormatter = (format, dateParts) => date => {
     return result
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.parser.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147416,11 +147596,11 @@ const getParser = (format, dateParts) => {
     }
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/__internal/core/localization/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/__internal/core/localization/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/date.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147599,11 +147779,11 @@ if (date_hasIntl) {
 }
 /* harmony default export */ var localization_date = (dateLocalization);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/date.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/core/localization/date.js
 /**
  * DevExtreme (esm/common/core/localization/date.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147611,11 +147791,11 @@ if (date_hasIntl) {
 
 /* harmony default export */ var core_localization_date = (localization_date);
 
-;// ./node_modules/.pnpm/devextreme@26.1.3/node_modules/devextreme/esm/common/core/localization/number.js
+;// ./node_modules/.pnpm/devextreme@26.1.4_webpack@5.108.3/node_modules/devextreme/esm/common/core/localization/number.js
 /**
  * DevExtreme (esm/common/core/localization/number.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147627,8 +147807,8 @@ if (date_hasIntl) {
 
 
 class ClientFormattersOptions {
-    get locDate() { return core_localization_date ?? core_localization_date_namespaceObject; }
-    get locNumber() { return core_localization_number ?? core_localization_number_namespaceObject; }
+    get locDate() { return core_localization_date ?? date_namespaceObject; }
+    get locNumber() { return core_localization_number ?? number_namespaceObject; }
     get twoDigitYearMax() { return 2029; }
     get ts() { return this.locDate.getTimeSeparator(); }
     get ds() { return '/'; }
@@ -148758,7 +148938,7 @@ class ClientRichEdit {
         this.contextMenuSettings = settings.contextMenuSettings;
         this.fullScreenHelper = new FullScreenHelper(element);
         if (true)
-            external_DevExpress_config_default()(JSON.parse(atob('eyJsaWNlbnNlS2V5IjoiTENQdjE+eWUzLGp0LWNfVmZwK2Q0Y3BGOyhqbWQyPjl5PjdEOGNqWG9JeSUxN2JSZz5SPG4zYis3JUhkTDpRZVFaUUZKN2I6SiU8WHlWaSFvMlJjejllUjlJb2RZIW8peSw8ZXooN2E2JSVMMSgrVmRJPHktU29TIWVZKUo3UlMzKCtkejpRVnQhUVMhZUwtYUdMcm9waWROSWlSUjpvPDEsbmFlKExtZ0dMNEtwZWQ6Pkh0LTNlUW1rJSk7cEtGITY8ISk2JUZRJWUrPHBRZCk+Sy1AMnAhJD5qei1TUTgtMmlYOz4lWDwycEBAIVE0QDJfQEYhUWQ6SXAhQEk8NClhS0BAIVE0QDJfQEYhUWQ6SXAhQEk8NClhS3o8SV95QEliUnZJPC0pOU5YPD5RNDo+UTh2SWJSKTlqejshakw7OWp5Rkk3eUZJN3lGSSV5NjlRWHYyJSE6cGItJEliUik5akA2MnAhKTIlWHYyJSE6MmktdkklISk+akw8MjdAOjlLOXZhakBGMjdAQElfQDY5UWQkYVE0Oj5RNDpHX0BAOVFkdjY8IUY2PGRGSTd5Rkk3eUZJN0xsIn0=')));
+            external_DevExpress_config_default()(JSON.parse(atob('eyJsaWNlbnNlS2V5IjoiTENQdjE5eSw6ZU4sTD5RLHZjTFYlVmphRyU8dEUlPGNAOkpGb1NvUyE3WVNlOkpYTCgrYzEsNyszVnlkU3BfPEolakBmZUhWcHBZUzFweWVTNkxFSiw3LVYlPlNuR29lUTJRPExTXyw0cE5FTDNMUzksPDRAIWUlbz5MOUAzUjlAZUwhaTl5JTE6ZTk0YyszNHBIY29HSlZpYyshYlNwbXoyXytZVk5heVZ5YT46S0ZlVl9hU0lMUW1rZSs6MnBmLT5qQEdJZSskOVE5PGFRRjY2aTw8Pmp6PHBnRnY2X0BFcFE0dj4lWDwycEBAIVE0NjJiLXYyJWQpSTwtQGFRZEBwZ0BAIVE0QDJfQEYhUWQ6SXAhQEk8NClhS3o8SV95QEliUnZJPC0pOU5YPD5RNDo+UTh2SWJSKTlqejshakw7OWp5Rkk3eUZJN3lGSTlsbCJ9')));
         this.prepareElement(element, settings);
         this.initDefaultFontsAndStyles();
         this.initBars(settings.ribbon, settings.fonts);
@@ -150586,11 +150766,22 @@ class DocumentProcessorBase {
             this.layoutFormatterManager.invalidator.onChangedAllLayout();
         }
     }
+    ensureDocumentIsFullyFormatted() {
+        if (this.layoutFormatterManager.isDocumentOpened) {
+            while (!this.layoutFormatterManager.layout.isFullyFormatted)
+                this.layoutFormatterManager.forceFormatPage(this.layoutFormatterManager.layout.validPageCount + 1);
+        }
+    }
     getExportModelOptions(initOptions = {}) {
+        let grids;
         return {
             modelManager: (0,common.isDefined)(initOptions.modelManager) ? initOptions.modelManager : this.modelManager,
             pictureRenderer: this.documentRenderer,
             uiUnitConverter: this.uiUnitConverter,
+            getGrids: () => {
+                this.ensureDocumentIsFullyFormatted();
+                return grids ??= this.layoutFormatterManager.layout.grids;
+            },
             sessionGuid: this.sessionGuid,
             clientGuid: this.clientGuid,
             documentFormat: (0,common.isDefined)(initOptions.documentFormat) ? initOptions.documentFormat : DocumentFormat.OpenXml,
@@ -151854,7 +152045,7 @@ function create(htmlElement, options) {
 
 
 const all_DevExpress = window.DevExpress = window.DevExpress || {};
-all_DevExpress.RichEdit = { ...rich_edit_namespaceObject, ...events_namespaceObject, ...public_options_namespaceObject };
+all_DevExpress.RichEdit = { ...rich_edit_namespaceObject, ...events_namespaceObject, ...options_namespaceObject };
 
 
 

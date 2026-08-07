@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.ai-integration.debug.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -9,6 +9,264 @@
 "use strict";
 (() => {
     var __webpack_modules__ = {
+        24267(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = exports.Color = void 0;
+            var _color = __webpack_require__( /*! ./utils/color.helpers */ 98034);
+            const standardColorNames = {
+                aliceblue: "f0f8ff",
+                antiquewhite: "faebd7",
+                aqua: "00ffff",
+                aquamarine: "7fffd4",
+                azure: "f0ffff",
+                beige: "f5f5dc",
+                bisque: "ffe4c4",
+                black: "000000",
+                blanchedalmond: "ffebcd",
+                blue: "0000ff",
+                blueviolet: "8a2be2",
+                brown: "a52a2a",
+                burlywood: "deb887",
+                cadetblue: "5f9ea0",
+                chartreuse: "7fff00",
+                chocolate: "d2691e",
+                coral: "ff7f50",
+                cornflowerblue: "6495ed",
+                cornsilk: "fff8dc",
+                crimson: "dc143c",
+                cyan: "00ffff",
+                darkblue: "00008b",
+                darkcyan: "008b8b",
+                darkgoldenrod: "b8860b",
+                darkgray: "a9a9a9",
+                darkgreen: "006400",
+                darkgrey: "a9a9a9",
+                darkkhaki: "bdb76b",
+                darkmagenta: "8b008b",
+                darkolivegreen: "556b2f",
+                darkorange: "ff8c00",
+                darkorchid: "9932cc",
+                darkred: "8b0000",
+                darksalmon: "e9967a",
+                darkseagreen: "8fbc8f",
+                darkslateblue: "483d8b",
+                darkslategray: "2f4f4f",
+                darkslategrey: "2f4f4f",
+                darkturquoise: "00ced1",
+                darkviolet: "9400d3",
+                deeppink: "ff1493",
+                deepskyblue: "00bfff",
+                dimgray: "696969",
+                dimgrey: "696969",
+                dodgerblue: "1e90ff",
+                feldspar: "d19275",
+                firebrick: "b22222",
+                floralwhite: "fffaf0",
+                forestgreen: "228b22",
+                fuchsia: "ff00ff",
+                gainsboro: "dcdcdc",
+                ghostwhite: "f8f8ff",
+                gold: "ffd700",
+                goldenrod: "daa520",
+                gray: "808080",
+                green: "008000",
+                greenyellow: "adff2f",
+                grey: "808080",
+                honeydew: "f0fff0",
+                hotpink: "ff69b4",
+                indianred: "cd5c5c",
+                indigo: "4b0082",
+                ivory: "fffff0",
+                khaki: "f0e68c",
+                lavender: "e6e6fa",
+                lavenderblush: "fff0f5",
+                lawngreen: "7cfc00",
+                lemonchiffon: "fffacd",
+                lightblue: "add8e6",
+                lightcoral: "f08080",
+                lightcyan: "e0ffff",
+                lightgoldenrodyellow: "fafad2",
+                lightgray: "d3d3d3",
+                lightgreen: "90ee90",
+                lightgrey: "d3d3d3",
+                lightpink: "ffb6c1",
+                lightsalmon: "ffa07a",
+                lightseagreen: "20b2aa",
+                lightskyblue: "87cefa",
+                lightslateblue: "8470ff",
+                lightslategray: "778899",
+                lightslategrey: "778899",
+                lightsteelblue: "b0c4de",
+                lightyellow: "ffffe0",
+                lime: "00ff00",
+                limegreen: "32cd32",
+                linen: "faf0e6",
+                magenta: "ff00ff",
+                maroon: "800000",
+                mediumaquamarine: "66cdaa",
+                mediumblue: "0000cd",
+                mediumorchid: "ba55d3",
+                mediumpurple: "9370d8",
+                mediumseagreen: "3cb371",
+                mediumslateblue: "7b68ee",
+                mediumspringgreen: "00fa9a",
+                mediumturquoise: "48d1cc",
+                mediumvioletred: "c71585",
+                midnightblue: "191970",
+                mintcream: "f5fffa",
+                mistyrose: "ffe4e1",
+                moccasin: "ffe4b5",
+                navajowhite: "ffdead",
+                navy: "000080",
+                oldlace: "fdf5e6",
+                olive: "808000",
+                olivedrab: "6b8e23",
+                orange: "ffa500",
+                orangered: "ff4500",
+                orchid: "da70d6",
+                palegoldenrod: "eee8aa",
+                palegreen: "98fb98",
+                paleturquoise: "afeeee",
+                palevioletred: "d87093",
+                papayawhip: "ffefd5",
+                peachpuff: "ffdab9",
+                peru: "cd853f",
+                pink: "ffc0cb",
+                plum: "dda0dd",
+                powderblue: "b0e0e6",
+                purple: "800080",
+                rebeccapurple: "663399",
+                red: "ff0000",
+                rosybrown: "bc8f8f",
+                royalblue: "4169e1",
+                saddlebrown: "8b4513",
+                salmon: "fa8072",
+                sandybrown: "f4a460",
+                seagreen: "2e8b57",
+                seashell: "fff5ee",
+                sienna: "a0522d",
+                silver: "c0c0c0",
+                skyblue: "87ceeb",
+                slateblue: "6a5acd",
+                slategray: "708090",
+                slategrey: "708090",
+                snow: "fffafa",
+                springgreen: "00ff7f",
+                steelblue: "4682b4",
+                tan: "d2b48c",
+                teal: "008080",
+                thistle: "d8bfd8",
+                tomato: "ff6347",
+                turquoise: "40e0d0",
+                violet: "ee82ee",
+                violetred: "d02090",
+                wheat: "f5deb3",
+                white: "ffffff",
+                whitesmoke: "f5f5f5",
+                yellow: "ffff00",
+                yellowgreen: "9acd32"
+            };
+            class Color {
+                constructor(value) {
+                    this.colorIsInvalid = false;
+                    this.baseColor = value;
+                    let color = null;
+                    if (value) {
+                        let colorStr = String(value).toLowerCase().replace(/ /g, "");
+                        colorStr = standardColorNames[colorStr] ? `#${standardColorNames[colorStr]}` : colorStr;
+                        color = (0, _color.parseColor)(colorStr)
+                    }
+                    if (!color) {
+                        this.colorIsInvalid = true
+                    }
+                    const parts = color ?? [];
+                    this.r = (0, _color.normalize)(parts[0]);
+                    this.g = (0, _color.normalize)(parts[1]);
+                    this.b = (0, _color.normalize)(parts[2]);
+                    this.a = (0, _color.normalize)(parts[3], 1, 1);
+                    const hsvData = parts[4];
+                    if (hsvData) {
+                        this.hsv = {
+                            h: hsvData[0],
+                            s: hsvData[1],
+                            v: hsvData[2]
+                        }
+                    } else {
+                        this.hsv = (0, _color.toHsvFromRgb)(this.r, this.g, this.b)
+                    }
+                    const hslData = parts[5];
+                    if (hslData) {
+                        this.hsl = {
+                            h: hslData[0],
+                            s: hslData[1],
+                            l: hslData[2]
+                        }
+                    } else {
+                        this.hsl = (0, _color.toHslFromRgb)(this.r, this.g, this.b)
+                    }
+                }
+                highlight(step) {
+                    const stepValue = step ?? 10;
+                    return this.alter(stepValue).toHex()
+                }
+                darken(step) {
+                    const stepValue = step ?? 10;
+                    return this.alter(-stepValue).toHex()
+                }
+                alter(step) {
+                    const result = new Color;
+                    result.r = (0, _color.normalize)(this.r + step);
+                    result.g = (0, _color.normalize)(this.g + step);
+                    result.b = (0, _color.normalize)(this.b + step);
+                    return result
+                }
+                blend(blendColor, opacity) {
+                    const other = blendColor instanceof Color ? blendColor : new Color(blendColor);
+                    const result = new Color;
+                    result.r = (0, _color.normalize)(Math.round(this.r * (1 - opacity) + other.r * opacity));
+                    result.g = (0, _color.normalize)(Math.round(this.g * (1 - opacity) + other.g * opacity));
+                    result.b = (0, _color.normalize)(Math.round(this.b * (1 - opacity) + other.b * opacity));
+                    return result
+                }
+                toHex() {
+                    return (0, _color.toHexFromRgb)(this.r, this.g, this.b)
+                }
+                getPureColor() {
+                    const rgb = (0, _color.hsvToRgb)(this.hsv.h, 100, 100);
+                    return new Color(`rgb(${rgb.join(",")})`)
+                }
+                static isValidHex(hex) {
+                    return /(^#[0-9A-F]{6}$)|(^#[0-9A-F]{3}$)/i.test(hex)
+                }
+                static isValidRGB(r, g, b) {
+                    if (!(0, _color.isIntegerBetweenMinAndMax)(r) || !(0, _color.isIntegerBetweenMinAndMax)(g) || !(0, _color.isIntegerBetweenMinAndMax)(b)) {
+                        return false
+                    }
+                    return true
+                }
+                static isValidAlpha(a) {
+                    if ("number" !== typeof a || isNaN(a) || a < 0 || a > 1) {
+                        return false
+                    }
+                    return true
+                }
+                static fromHSL(hsl) {
+                    const color = new Color;
+                    const rgb = (0, _color.hslToRgb)(hsl.h, hsl.s, hsl.l);
+                    color.r = rgb[0];
+                    color.g = rgb[1];
+                    color.b = rgb[2];
+                    color.hsl = Object.assign({}, hsl);
+                    color.hsv = (0, _color.toHsvFromRgb)(color.r, color.g, color.b);
+                    color.colorIsInvalid = false;
+                    return color
+                }
+            }
+            exports.Color = Color;
+            exports.default = Color
+        },
         55390(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -811,6 +1069,7 @@
                 E0120: "Adapter for a DevExpressValidator component cannot be configured",
                 E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
                 E0122: "AIIntegration: The sendRequest method is missing.",
+                E0123: "Disallowed property name in expression: '{0}'",
                 W0000: "'{0}' is deprecated in {1}. {2}",
                 W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
                 W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
@@ -1203,164 +1462,229 @@
                 type: type
             }
         },
-        54699(__unused_webpack_module, exports) {
+        98034(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
-            exports.default = void 0;
-            const standardColorNames = {
-                aliceblue: "f0f8ff",
-                antiquewhite: "faebd7",
-                aqua: "00ffff",
-                aquamarine: "7fffd4",
-                azure: "f0ffff",
-                beige: "f5f5dc",
-                bisque: "ffe4c4",
-                black: "000000",
-                blanchedalmond: "ffebcd",
-                blue: "0000ff",
-                blueviolet: "8a2be2",
-                brown: "a52a2a",
-                burlywood: "deb887",
-                cadetblue: "5f9ea0",
-                chartreuse: "7fff00",
-                chocolate: "d2691e",
-                coral: "ff7f50",
-                cornflowerblue: "6495ed",
-                cornsilk: "fff8dc",
-                crimson: "dc143c",
-                cyan: "00ffff",
-                darkblue: "00008b",
-                darkcyan: "008b8b",
-                darkgoldenrod: "b8860b",
-                darkgray: "a9a9a9",
-                darkgreen: "006400",
-                darkgrey: "a9a9a9",
-                darkkhaki: "bdb76b",
-                darkmagenta: "8b008b",
-                darkolivegreen: "556b2f",
-                darkorange: "ff8c00",
-                darkorchid: "9932cc",
-                darkred: "8b0000",
-                darksalmon: "e9967a",
-                darkseagreen: "8fbc8f",
-                darkslateblue: "483d8b",
-                darkslategray: "2f4f4f",
-                darkslategrey: "2f4f4f",
-                darkturquoise: "00ced1",
-                darkviolet: "9400d3",
-                deeppink: "ff1493",
-                deepskyblue: "00bfff",
-                dimgray: "696969",
-                dimgrey: "696969",
-                dodgerblue: "1e90ff",
-                feldspar: "d19275",
-                firebrick: "b22222",
-                floralwhite: "fffaf0",
-                forestgreen: "228b22",
-                fuchsia: "ff00ff",
-                gainsboro: "dcdcdc",
-                ghostwhite: "f8f8ff",
-                gold: "ffd700",
-                goldenrod: "daa520",
-                gray: "808080",
-                green: "008000",
-                greenyellow: "adff2f",
-                grey: "808080",
-                honeydew: "f0fff0",
-                hotpink: "ff69b4",
-                indianred: "cd5c5c",
-                indigo: "4b0082",
-                ivory: "fffff0",
-                khaki: "f0e68c",
-                lavender: "e6e6fa",
-                lavenderblush: "fff0f5",
-                lawngreen: "7cfc00",
-                lemonchiffon: "fffacd",
-                lightblue: "add8e6",
-                lightcoral: "f08080",
-                lightcyan: "e0ffff",
-                lightgoldenrodyellow: "fafad2",
-                lightgray: "d3d3d3",
-                lightgreen: "90ee90",
-                lightgrey: "d3d3d3",
-                lightpink: "ffb6c1",
-                lightsalmon: "ffa07a",
-                lightseagreen: "20b2aa",
-                lightskyblue: "87cefa",
-                lightslateblue: "8470ff",
-                lightslategray: "778899",
-                lightslategrey: "778899",
-                lightsteelblue: "b0c4de",
-                lightyellow: "ffffe0",
-                lime: "00ff00",
-                limegreen: "32cd32",
-                linen: "faf0e6",
-                magenta: "ff00ff",
-                maroon: "800000",
-                mediumaquamarine: "66cdaa",
-                mediumblue: "0000cd",
-                mediumorchid: "ba55d3",
-                mediumpurple: "9370d8",
-                mediumseagreen: "3cb371",
-                mediumslateblue: "7b68ee",
-                mediumspringgreen: "00fa9a",
-                mediumturquoise: "48d1cc",
-                mediumvioletred: "c71585",
-                midnightblue: "191970",
-                mintcream: "f5fffa",
-                mistyrose: "ffe4e1",
-                moccasin: "ffe4b5",
-                navajowhite: "ffdead",
-                navy: "000080",
-                oldlace: "fdf5e6",
-                olive: "808000",
-                olivedrab: "6b8e23",
-                orange: "ffa500",
-                orangered: "ff4500",
-                orchid: "da70d6",
-                palegoldenrod: "eee8aa",
-                palegreen: "98fb98",
-                paleturquoise: "afeeee",
-                palevioletred: "d87093",
-                papayawhip: "ffefd5",
-                peachpuff: "ffdab9",
-                peru: "cd853f",
-                pink: "ffc0cb",
-                plum: "dda0dd",
-                powderblue: "b0e0e6",
-                purple: "800080",
-                rebeccapurple: "663399",
-                red: "ff0000",
-                rosybrown: "bc8f8f",
-                royalblue: "4169e1",
-                saddlebrown: "8b4513",
-                salmon: "fa8072",
-                sandybrown: "f4a460",
-                seagreen: "2e8b57",
-                seashell: "fff5ee",
-                sienna: "a0522d",
-                silver: "c0c0c0",
-                skyblue: "87ceeb",
-                slateblue: "6a5acd",
-                slategray: "708090",
-                slategrey: "708090",
-                snow: "fffafa",
-                springgreen: "00ff7f",
-                steelblue: "4682b4",
-                tan: "d2b48c",
-                teal: "008080",
-                thistle: "d8bfd8",
-                tomato: "ff6347",
-                turquoise: "40e0d0",
-                violet: "ee82ee",
-                violetred: "d02090",
-                wheat: "f5deb3",
-                white: "ffffff",
-                whitesmoke: "f5f5f5",
-                yellow: "ffff00",
-                yellowgreen: "9acd32"
+            exports.convertTo01Bounds = convertTo01Bounds;
+            exports.hslToRgb = hslToRgb;
+            exports.hsvToRgb = hsvToRgb;
+            exports.hueToRgb = hueToRgb;
+            exports.isIntegerBetweenMinAndMax = function(value) {
+                let min = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+                let max = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 255;
+                if ("number" !== typeof value || value % 1 !== 0 || value < min || value > max || isNaN(value)) {
+                    return false
+                }
+                return true
             };
+            exports.makeColorTint = makeColorTint;
+            exports.modifyColorTint = modifyColorTint;
+            exports.normalize = function(colorComponent) {
+                let def = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+                let max = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 255;
+                if (void 0 === colorComponent || Number.isNaN(colorComponent) || colorComponent < 0) {
+                    return def
+                }
+                return colorComponent > max ? max : colorComponent
+            };
+            exports.parseColor = function(color) {
+                if ("transparent" === color) {
+                    return [0, 0, 0, 0]
+                }
+                for (const colorType of standardColorTypes) {
+                    const match = colorType.re.exec(color);
+                    if (match) {
+                        return colorType.process(match)
+                    }
+                }
+                return null
+            };
+            exports.toHexFromRgb = function(r, g, b) {
+                return `#${(16777216|r<<16|g<<8|b).toString(16).slice(1)}`
+            };
+            exports.toHslFromRgb = function(r, g, b) {
+                const r01 = convertTo01Bounds(r, 255);
+                const g01 = convertTo01Bounds(g, 255);
+                const b01 = convertTo01Bounds(b, 255);
+                const max = Math.max(r01, g01, b01);
+                const min = Math.min(r01, g01, b01);
+                const maxMinSum = max + min;
+                let h = 0;
+                let s = 0;
+                const l = maxMinSum / 2;
+                if (max === min) {
+                    h = 0;
+                    s = 0
+                } else {
+                    const delta = max - min;
+                    if (l > .5) {
+                        s = delta / (2 - maxMinSum)
+                    } else {
+                        s = delta / maxMinSum
+                    }
+                    h = function(r, g, b, delta) {
+                        const max = Math.max(r, g, b);
+                        switch (max) {
+                            case r:
+                                return (g - b) / delta + (g < b ? 6 : 0);
+                            case g:
+                                return (b - r) / delta + 2;
+                            case b:
+                                return (r - g) / delta + 4;
+                            default:
+                                return 0
+                        }
+                    }(r01, g01, b01, delta);
+                    h /= 6
+                }
+                return {
+                    h: Math.round(360 * h),
+                    s: Math.round(100 * s),
+                    l: Math.round(100 * l)
+                }
+            };
+            exports.toHsvFromRgb = function(r, g, b) {
+                const max = Math.max(r, g, b);
+                const min = Math.min(r, g, b);
+                const delta = max - min;
+                let H = 0;
+                let S = 0;
+                let V = max;
+                S = 0 === max ? 0 : 1 - min / max;
+                if (max === min) {
+                    H = 0
+                } else {
+                    switch (max) {
+                        case r:
+                            H = (g - b) / delta * 60;
+                            if (g < b) {
+                                H += 360
+                            }
+                            break;
+                        case g:
+                            H = (b - r) / delta * 60 + 120;
+                            break;
+                        case b:
+                            H = (r - g) / delta * 60 + 240
+                    }
+                }
+                S *= 100;
+                V *= 100 / 255;
+                return {
+                    h: Math.round(H),
+                    s: Math.round(S),
+                    v: Math.round(V)
+                }
+            };
+
+            function makeColorTint(colorPart, h) {
+                let colorTint = h;
+                if ("r" === colorPart) {
+                    colorTint = h + 1 / 3
+                }
+                if ("b" === colorPart) {
+                    colorTint = h - 1 / 3
+                }
+                return colorTint
+            }
+
+            function modifyColorTint(colorTint) {
+                let tint = colorTint;
+                if (tint < 0) {
+                    tint += 1
+                }
+                if (tint > 1) {
+                    tint -= 1
+                }
+                return tint
+            }
+
+            function hueToRgb(p, q, colorTint) {
+                const tint = modifyColorTint(colorTint);
+                if (tint < 1 / 6) {
+                    return p + 6 * (q - p) * tint
+                }
+                if (tint < .5) {
+                    return q
+                }
+                if (tint < 2 / 3) {
+                    return p + (q - p) * (2 / 3 - tint) * 6
+                }
+                return p
+            }
+
+            function convertTo01Bounds(n, max) {
+                const bounded = Math.min(max, Math.max(0, n));
+                if (Math.abs(bounded - max) < 1e-6) {
+                    return 1
+                }
+                return bounded % max / max
+            }
+
+            function hsvToRgb(h, s, v) {
+                const index = Math.floor(h % 360 / 60);
+                const vMin = (100 - s) * v / 100;
+                const a = h % 60 / 60 * (v - vMin);
+                const vInc = vMin + a;
+                const vDec = v - a;
+                let r = 0;
+                let g = 0;
+                let b = 0;
+                switch (index) {
+                    case 0:
+                        r = v;
+                        g = vInc;
+                        b = vMin;
+                        break;
+                    case 1:
+                        r = vDec;
+                        g = v;
+                        b = vMin;
+                        break;
+                    case 2:
+                        r = vMin;
+                        g = v;
+                        b = vInc;
+                        break;
+                    case 3:
+                        r = vMin;
+                        g = vDec;
+                        b = v;
+                        break;
+                    case 4:
+                        r = vInc;
+                        g = vMin;
+                        b = v;
+                        break;
+                    case 5:
+                        r = v;
+                        g = vMin;
+                        b = vDec
+                }
+                return [Math.round(2.55 * r), Math.round(2.55 * g), Math.round(2.55 * b)]
+            }
+
+            function hslToRgb(h, s, l) {
+                let r = 0;
+                let g = 0;
+                let b = 0;
+                const h01 = convertTo01Bounds(h, 360);
+                const s01 = convertTo01Bounds(s, 100);
+                const l01 = convertTo01Bounds(l, 100);
+                if (0 === s01) {
+                    r = l01;
+                    g = l01;
+                    b = l01
+                } else {
+                    const q = l01 < .5 ? l01 * (1 + s01) : l01 + s01 - l01 * s01;
+                    const p = 2 * l01 - q;
+                    r = hueToRgb(p, q, makeColorTint("r", h01));
+                    g = hueToRgb(p, q, makeColorTint("g", h01));
+                    b = hueToRgb(p, q, makeColorTint("b", h01))
+                }
+                return [Math.round(255 * r), Math.round(255 * g), Math.round(255 * b)]
+            }
             const standardColorTypes = [{
                 re: /^rgb\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
                 process: colorString => [parseInt(colorString[1], 10), parseInt(colorString[2], 10), parseInt(colorString[3], 10)]
@@ -1397,304 +1721,7 @@
                     const rgb = hslToRgb(h, s, l);
                     return [rgb[0], rgb[1], rgb[2], 1, null, [h, s, l]]
                 }
-            }];
-            const _round = Math.round;
-
-            function Color(value) {
-                this.baseColor = value;
-                let color;
-                if (value) {
-                    color = String(value).toLowerCase().replace(/ /g, "");
-                    color = standardColorNames[color] ? `#${standardColorNames[color]}` : color;
-                    color = function(color) {
-                        if ("transparent" === color) {
-                            return [0, 0, 0, 0]
-                        }
-                        let i = 0;
-                        const ii = standardColorTypes.length;
-                        let str;
-                        for (; i < ii; ++i) {
-                            str = standardColorTypes[i].re.exec(color);
-                            if (str) {
-                                return standardColorTypes[i].process(str)
-                            }
-                        }
-                        return null
-                    }(color)
-                }
-                if (!color) {
-                    this.colorIsInvalid = true
-                }
-                color = color || {};
-                this.r = normalize(color[0]);
-                this.g = normalize(color[1]);
-                this.b = normalize(color[2]);
-                this.a = normalize(color[3], 1, 1);
-                if (color[4]) {
-                    this.hsv = {
-                        h: color[4][0],
-                        s: color[4][1],
-                        v: color[4][2]
-                    }
-                } else {
-                    this.hsv = function(r, g, b) {
-                        const max = Math.max(r, g, b);
-                        const min = Math.min(r, g, b);
-                        const delta = max - min;
-                        let H;
-                        let S;
-                        let V = max;
-                        S = 0 === max ? 0 : 1 - min / max;
-                        if (max === min) {
-                            H = 0
-                        } else {
-                            switch (max) {
-                                case r:
-                                    H = (g - b) / delta * 60;
-                                    if (g < b) {
-                                        H += 360
-                                    }
-                                    break;
-                                case g:
-                                    H = (b - r) / delta * 60 + 120;
-                                    break;
-                                case b:
-                                    H = (r - g) / delta * 60 + 240
-                            }
-                        }
-                        S *= 100;
-                        V *= 100 / 255;
-                        return {
-                            h: Math.round(H),
-                            s: Math.round(S),
-                            v: Math.round(V)
-                        }
-                    }(this.r, this.g, this.b)
-                }
-                if (color[5]) {
-                    this.hsl = {
-                        h: color[5][0],
-                        s: color[5][1],
-                        l: color[5][2]
-                    }
-                } else {
-                    this.hsl = function(r, g, b) {
-                        r = convertTo01Bounds(r, 255);
-                        g = convertTo01Bounds(g, 255);
-                        b = convertTo01Bounds(b, 255);
-                        const max = Math.max(r, g, b);
-                        const min = Math.min(r, g, b);
-                        const maxMinSum = max + min;
-                        let h;
-                        let s;
-                        const l = maxMinSum / 2;
-                        if (max === min) {
-                            h = s = 0
-                        } else {
-                            const delta = max - min;
-                            if (l > .5) {
-                                s = delta / (2 - maxMinSum)
-                            } else {
-                                s = delta / maxMinSum
-                            }
-                            h = function(r, g, b, delta) {
-                                const max = Math.max(r, g, b);
-                                switch (max) {
-                                    case r:
-                                        return (g - b) / delta + (g < b ? 6 : 0);
-                                    case g:
-                                        return (b - r) / delta + 2;
-                                    case b:
-                                        return (r - g) / delta + 4;
-                                    default:
-                                        return
-                                }
-                            }(r, g, b, delta);
-                            h /= 6
-                        }
-                        return {
-                            h: _round(360 * h),
-                            s: _round(100 * s),
-                            l: _round(100 * l)
-                        }
-                    }(this.r, this.g, this.b)
-                }
-            }
-
-            function normalize(colorComponent, def, max) {
-                def = def || 0;
-                max = max || 255;
-                return colorComponent < 0 || isNaN(colorComponent) ? def : colorComponent > max ? max : colorComponent
-            }
-
-            function hsvToRgb(h, s, v) {
-                const index = Math.floor(h % 360 / 60);
-                const vMin = (100 - s) * v / 100;
-                const a = h % 60 / 60 * (v - vMin);
-                const vInc = vMin + a;
-                const vDec = v - a;
-                let r;
-                let g;
-                let b;
-                switch (index) {
-                    case 0:
-                        r = v;
-                        g = vInc;
-                        b = vMin;
-                        break;
-                    case 1:
-                        r = vDec;
-                        g = v;
-                        b = vMin;
-                        break;
-                    case 2:
-                        r = vMin;
-                        g = v;
-                        b = vInc;
-                        break;
-                    case 3:
-                        r = vMin;
-                        g = vDec;
-                        b = v;
-                        break;
-                    case 4:
-                        r = vInc;
-                        g = vMin;
-                        b = v;
-                        break;
-                    case 5:
-                        r = v;
-                        g = vMin;
-                        b = vDec
-                }
-                return [Math.round(2.55 * r), Math.round(2.55 * g), Math.round(2.55 * b)]
-            }
-
-            function makeColorTint(colorPart, h) {
-                let colorTint = h;
-                if ("r" === colorPart) {
-                    colorTint = h + 1 / 3
-                }
-                if ("b" === colorPart) {
-                    colorTint = h - 1 / 3
-                }
-                return colorTint
-            }
-
-            function hueToRgb(p, q, colorTint) {
-                colorTint = function(colorTint) {
-                    if (colorTint < 0) {
-                        colorTint += 1
-                    }
-                    if (colorTint > 1) {
-                        colorTint -= 1
-                    }
-                    return colorTint
-                }(colorTint);
-                if (colorTint < 1 / 6) {
-                    return p + 6 * (q - p) * colorTint
-                }
-                if (colorTint < .5) {
-                    return q
-                }
-                if (colorTint < 2 / 3) {
-                    return p + (q - p) * (2 / 3 - colorTint) * 6
-                }
-                return p
-            }
-
-            function hslToRgb(h, s, l) {
-                let r;
-                let g;
-                let b;
-                h = convertTo01Bounds(h, 360);
-                s = convertTo01Bounds(s, 100);
-                l = convertTo01Bounds(l, 100);
-                if (0 === s) {
-                    r = g = b = l
-                } else {
-                    const q = l < .5 ? l * (1 + s) : l + s - l * s;
-                    const p = 2 * l - q;
-                    r = hueToRgb(p, q, makeColorTint("r", h));
-                    g = hueToRgb(p, q, makeColorTint("g", h));
-                    b = hueToRgb(p, q, makeColorTint("b", h))
-                }
-                return [_round(255 * r), _round(255 * g), _round(255 * b)]
-            }
-
-            function convertTo01Bounds(n, max) {
-                n = Math.min(max, Math.max(0, parseFloat(n)));
-                if (Math.abs(n - max) < 1e-6) {
-                    return 1
-                }
-                return n % max / parseFloat(max)
-            }
-
-            function isIntegerBetweenMinAndMax(number, min, max) {
-                min = min || 0;
-                max = max || 255;
-                if ("number" !== typeof number || number % 1 !== 0 || number < min || number > max || isNaN(number)) {
-                    return false
-                }
-                return true
-            }
-            Color.prototype = {
-                constructor: Color,
-                highlight(step) {
-                    step = step || 10;
-                    return this.alter(step).toHex()
-                },
-                darken(step) {
-                    step = step || 10;
-                    return this.alter(-step).toHex()
-                },
-                alter(step) {
-                    const result = new Color;
-                    result.r = normalize(this.r + step);
-                    result.g = normalize(this.g + step);
-                    result.b = normalize(this.b + step);
-                    return result
-                },
-                blend(blendColor, opacity) {
-                    const other = blendColor instanceof Color ? blendColor : new Color(blendColor);
-                    const result = new Color;
-                    result.r = normalize(_round(this.r * (1 - opacity) + other.r * opacity));
-                    result.g = normalize(_round(this.g * (1 - opacity) + other.g * opacity));
-                    result.b = normalize(_round(this.b * (1 - opacity) + other.b * opacity));
-                    return result
-                },
-                toHex() {
-                    return r = this.r, g = this.g, b = this.b, `#${(16777216|r<<16|g<<8|b).toString(16).slice(1)}`;
-                    var r, g, b
-                },
-                getPureColor() {
-                    const rgb = hsvToRgb(this.hsv.h, 100, 100);
-                    return new Color(`rgb(${rgb.join(",")})`)
-                },
-                isValidHex: hex => /(^#[0-9A-F]{6}$)|(^#[0-9A-F]{3}$)/i.test(hex),
-                isValidRGB(r, g, b) {
-                    if (!isIntegerBetweenMinAndMax(r) || !isIntegerBetweenMinAndMax(g) || !isIntegerBetweenMinAndMax(b)) {
-                        return false
-                    }
-                    return true
-                },
-                isValidAlpha(a) {
-                    if (isNaN(a) || a < 0 || a > 1 || "number" !== typeof a) {
-                        return false
-                    }
-                    return true
-                },
-                colorIsInvalid: false,
-                fromHSL(hsl) {
-                    const color = new Color;
-                    const rgb = hslToRgb(hsl.h, hsl.s, hsl.l);
-                    color.r = rgb[0];
-                    color.g = rgb[1];
-                    color.b = rgb[2];
-                    return color
-                }
-            };
-            exports.default = Color
+            }]
         },
         63223(module, __unused_webpack_exports, __webpack_require__) {
             var _aiIntegration = __webpack_require__( /*! ../common/ai-integration */ 94977);
@@ -1703,11 +1730,11 @@
         },
         43101(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_color = (e = __webpack_require__( /*! ./__internal/m_color */ 54699), e && e.__esModule ? e : {
+            var _color = (e = __webpack_require__( /*! ./__internal/color */ 24267), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_color.default;
+            exports.default = _color.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -1886,8 +1913,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.3";
-            exports.fullVersion = "26.1.3"
+            exports.version = "26.1.4";
+            exports.fullVersion = "26.1.4"
         },
         35185(module, exports, __webpack_require__) {
             exports.default = void 0;

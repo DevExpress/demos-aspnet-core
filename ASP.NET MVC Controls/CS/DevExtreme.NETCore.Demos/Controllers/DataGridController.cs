@@ -310,5 +310,9 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         public ActionResult AIAssistant() {
             return View(SampleData.DataGridSales);
         }
+
+        public ActionResult SemanticSearch() {
+            return View();
+        }
     }
 }

@@ -1,6 +1,9 @@
 ﻿using System;
+using System.ClientModel;
 using System.IO;
 using System.Text.Json;
+
+using Azure.AI.OpenAI;
 
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
@@ -10,14 +13,18 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Options;
 
 using AspNetCoreDemos.DemoShell;
 
+using DevExtreme.NETCore.Demos.Configuration;
+using DevExtreme.NETCore.Demos.DataProviders;
 using DevExtreme.NETCore.Demos.Hubs;
 using DevExtreme.NETCore.Demos.Models.FileManagement;
 using DevExtreme.NETCore.Demos.Models.Northwind;
 using DevExtreme.NETCore.Demos.Models.SignalR;
 using DevExtreme.NETCore.Demos.Models.SignalRTickData;
+using DevExtreme.NETCore.Demos.Services;
 
 namespace DevExtreme.NETCore.Demos {
     public class Program {
@@ -42,6 +49,20 @@ namespace DevExtreme.NETCore.Demos {
                 .AddSession(s => {
                     ConfigureCookie(s.Cookie, "DevExtreme.NETCore.Demos", builder.Environment);
                 });
+
+            builder.Services
+                .AddOptions<AzureOpenAIOptions>()
+                .Bind(builder.Configuration.GetSection(AzureOpenAIOptions.SectionName))
+                .ValidateOnStart();
+
+            builder.Services.AddSingleton(sp => {
+                var opts = sp.GetRequiredService<IOptions<AzureOpenAIOptions>>().Value;
+                return new AzureOpenAIClient(new Uri(opts.Endpoint), new ApiKeyCredential(opts.ApiKey));
+            });
+
+            builder.Services.AddSingleton<SmartFilterProvider>();
+
+            builder.Services.AddHostedService<EmbeddingsInitializerService>();
 
             builder.Services.AddSingleton<IHttpContextAccessor, HttpContextAccessor>();
 

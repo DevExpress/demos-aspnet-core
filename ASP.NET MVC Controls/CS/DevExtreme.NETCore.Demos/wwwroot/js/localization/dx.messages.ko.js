@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ko.js)
-* Version: 26.1.3
-* Build date: Wed Jun 10 2026
+* Version: 26.1.4
+* Build date: Fri Jul 24 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -267,6 +267,7 @@
             "dxPagination-ariaLabel": "페이지 탐색",
             "dxPagination-ariaPageSize": "페이지 크기",
             "dxPagination-ariaPageNumber": "페이지 번호",
+            "dxPivotGrid-ariaLabel": "Pivot grid",
             "dxPivotGrid-grandTotal": "총합계",
             "dxPivotGrid-total": "{0} 합계",
             "dxPivotGrid-fieldChooserTitle": "필드 선택기",

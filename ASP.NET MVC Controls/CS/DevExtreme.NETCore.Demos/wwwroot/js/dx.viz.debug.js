@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.viz.debug.js)
- * Version: 26.1.3
- * Build date: Wed Jun 10 2026
+ * Version: 26.1.4
+ * Build date: Fri Jul 24 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -2280,6 +2280,264 @@
             var version = "8.2.3";
             if (false) {}
         },
+        24267(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = exports.Color = void 0;
+            var _color = __webpack_require__( /*! ./utils/color.helpers */ 98034);
+            const standardColorNames = {
+                aliceblue: "f0f8ff",
+                antiquewhite: "faebd7",
+                aqua: "00ffff",
+                aquamarine: "7fffd4",
+                azure: "f0ffff",
+                beige: "f5f5dc",
+                bisque: "ffe4c4",
+                black: "000000",
+                blanchedalmond: "ffebcd",
+                blue: "0000ff",
+                blueviolet: "8a2be2",
+                brown: "a52a2a",
+                burlywood: "deb887",
+                cadetblue: "5f9ea0",
+                chartreuse: "7fff00",
+                chocolate: "d2691e",
+                coral: "ff7f50",
+                cornflowerblue: "6495ed",
+                cornsilk: "fff8dc",
+                crimson: "dc143c",
+                cyan: "00ffff",
+                darkblue: "00008b",
+                darkcyan: "008b8b",
+                darkgoldenrod: "b8860b",
+                darkgray: "a9a9a9",
+                darkgreen: "006400",
+                darkgrey: "a9a9a9",
+                darkkhaki: "bdb76b",
+                darkmagenta: "8b008b",
+                darkolivegreen: "556b2f",
+                darkorange: "ff8c00",
+                darkorchid: "9932cc",
+                darkred: "8b0000",
+                darksalmon: "e9967a",
+                darkseagreen: "8fbc8f",
+                darkslateblue: "483d8b",
+                darkslategray: "2f4f4f",
+                darkslategrey: "2f4f4f",
+                darkturquoise: "00ced1",
+                darkviolet: "9400d3",
+                deeppink: "ff1493",
+                deepskyblue: "00bfff",
+                dimgray: "696969",
+                dimgrey: "696969",
+                dodgerblue: "1e90ff",
+                feldspar: "d19275",
+                firebrick: "b22222",
+                floralwhite: "fffaf0",
+                forestgreen: "228b22",
+                fuchsia: "ff00ff",
+                gainsboro: "dcdcdc",
+                ghostwhite: "f8f8ff",
+                gold: "ffd700",
+                goldenrod: "daa520",
+                gray: "808080",
+                green: "008000",
+                greenyellow: "adff2f",
+                grey: "808080",
+                honeydew: "f0fff0",
+                hotpink: "ff69b4",
+                indianred: "cd5c5c",
+                indigo: "4b0082",
+                ivory: "fffff0",
+                khaki: "f0e68c",
+                lavender: "e6e6fa",
+                lavenderblush: "fff0f5",
+                lawngreen: "7cfc00",
+                lemonchiffon: "fffacd",
+                lightblue: "add8e6",
+                lightcoral: "f08080",
+                lightcyan: "e0ffff",
+                lightgoldenrodyellow: "fafad2",
+                lightgray: "d3d3d3",
+                lightgreen: "90ee90",
+                lightgrey: "d3d3d3",
+                lightpink: "ffb6c1",
+                lightsalmon: "ffa07a",
+                lightseagreen: "20b2aa",
+                lightskyblue: "87cefa",
+                lightslateblue: "8470ff",
+                lightslategray: "778899",
+                lightslategrey: "778899",
+                lightsteelblue: "b0c4de",
+                lightyellow: "ffffe0",
+                lime: "00ff00",
+                limegreen: "32cd32",
+                linen: "faf0e6",
+                magenta: "ff00ff",
+                maroon: "800000",
+                mediumaquamarine: "66cdaa",
+                mediumblue: "0000cd",
+                mediumorchid: "ba55d3",
+                mediumpurple: "9370d8",
+                mediumseagreen: "3cb371",
+                mediumslateblue: "7b68ee",
+                mediumspringgreen: "00fa9a",
+                mediumturquoise: "48d1cc",
+                mediumvioletred: "c71585",
+                midnightblue: "191970",
+                mintcream: "f5fffa",
+                mistyrose: "ffe4e1",
+                moccasin: "ffe4b5",
+                navajowhite: "ffdead",
+                navy: "000080",
+                oldlace: "fdf5e6",
+                olive: "808000",
+                olivedrab: "6b8e23",
+                orange: "ffa500",
+                orangered: "ff4500",
+                orchid: "da70d6",
+                palegoldenrod: "eee8aa",
+                palegreen: "98fb98",
+                paleturquoise: "afeeee",
+                palevioletred: "d87093",
+                papayawhip: "ffefd5",
+                peachpuff: "ffdab9",
+                peru: "cd853f",
+                pink: "ffc0cb",
+                plum: "dda0dd",
+                powderblue: "b0e0e6",
+                purple: "800080",
+                rebeccapurple: "663399",
+                red: "ff0000",
+                rosybrown: "bc8f8f",
+                royalblue: "4169e1",
+                saddlebrown: "8b4513",
+                salmon: "fa8072",
+                sandybrown: "f4a460",
+                seagreen: "2e8b57",
+                seashell: "fff5ee",
+                sienna: "a0522d",
+                silver: "c0c0c0",
+                skyblue: "87ceeb",
+                slateblue: "6a5acd",
+                slategray: "708090",
+                slategrey: "708090",
+                snow: "fffafa",
+                springgreen: "00ff7f",
+                steelblue: "4682b4",
+                tan: "d2b48c",
+                teal: "008080",
+                thistle: "d8bfd8",
+                tomato: "ff6347",
+                turquoise: "40e0d0",
+                violet: "ee82ee",
+                violetred: "d02090",
+                wheat: "f5deb3",
+                white: "ffffff",
+                whitesmoke: "f5f5f5",
+                yellow: "ffff00",
+                yellowgreen: "9acd32"
+            };
+            class Color {
+                constructor(value) {
+                    this.colorIsInvalid = false;
+                    this.baseColor = value;
+                    let color = null;
+                    if (value) {
+                        let colorStr = String(value).toLowerCase().replace(/ /g, "");
+                        colorStr = standardColorNames[colorStr] ? `#${standardColorNames[colorStr]}` : colorStr;
+                        color = (0, _color.parseColor)(colorStr)
+                    }
+                    if (!color) {
+                        this.colorIsInvalid = true
+                    }
+                    const parts = color ?? [];
+                    this.r = (0, _color.normalize)(parts[0]);
+                    this.g = (0, _color.normalize)(parts[1]);
+                    this.b = (0, _color.normalize)(parts[2]);
+                    this.a = (0, _color.normalize)(parts[3], 1, 1);
+                    const hsvData = parts[4];
+                    if (hsvData) {
+                        this.hsv = {
+                            h: hsvData[0],
+                            s: hsvData[1],
+                            v: hsvData[2]
+                        }
+                    } else {
+                        this.hsv = (0, _color.toHsvFromRgb)(this.r, this.g, this.b)
+                    }
+                    const hslData = parts[5];
+                    if (hslData) {
+                        this.hsl = {
+                            h: hslData[0],
+                            s: hslData[1],
+                            l: hslData[2]
+                        }
+                    } else {
+                        this.hsl = (0, _color.toHslFromRgb)(this.r, this.g, this.b)
+                    }
+                }
+                highlight(step) {
+                    const stepValue = step ?? 10;
+                    return this.alter(stepValue).toHex()
+                }
+                darken(step) {
+                    const stepValue = step ?? 10;
+                    return this.alter(-stepValue).toHex()
+                }
+                alter(step) {
+                    const result = new Color;
+                    result.r = (0, _color.normalize)(this.r + step);
+                    result.g = (0, _color.normalize)(this.g + step);
+                    result.b = (0, _color.normalize)(this.b + step);
+                    return result
+                }
+                blend(blendColor, opacity) {
+                    const other = blendColor instanceof Color ? blendColor : new Color(blendColor);
+                    const result = new Color;
+                    result.r = (0, _color.normalize)(Math.round(this.r * (1 - opacity) + other.r * opacity));
+                    result.g = (0, _color.normalize)(Math.round(this.g * (1 - opacity) + other.g * opacity));
+                    result.b = (0, _color.normalize)(Math.round(this.b * (1 - opacity) + other.b * opacity));
+                    return result
+                }
+                toHex() {
+                    return (0, _color.toHexFromRgb)(this.r, this.g, this.b)
+                }
+                getPureColor() {
+                    const rgb = (0, _color.hsvToRgb)(this.hsv.h, 100, 100);
+                    return new Color(`rgb(${rgb.join(",")})`)
+                }
+                static isValidHex(hex) {
+                    return /(^#[0-9A-F]{6}$)|(^#[0-9A-F]{3}$)/i.test(hex)
+                }
+                static isValidRGB(r, g, b) {
+                    if (!(0, _color.isIntegerBetweenMinAndMax)(r) || !(0, _color.isIntegerBetweenMinAndMax)(g) || !(0, _color.isIntegerBetweenMinAndMax)(b)) {
+                        return false
+                    }
+                    return true
+                }
+                static isValidAlpha(a) {
+                    if ("number" !== typeof a || isNaN(a) || a < 0 || a > 1) {
+                        return false
+                    }
+                    return true
+                }
+                static fromHSL(hsl) {
+                    const color = new Color;
+                    const rgb = (0, _color.hslToRgb)(hsl.h, hsl.s, hsl.l);
+                    color.r = rgb[0];
+                    color.g = rgb[1];
+                    color.b = rgb[2];
+                    color.hsl = Object.assign({}, hsl);
+                    color.hsv = (0, _color.toHsvFromRgb)(color.r, color.g, color.b);
+                    color.colorIsInvalid = false;
+                    return color
+                }
+            }
+            exports.Color = Color;
+            exports.default = Color
+        },
         11610(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -4372,6 +4630,7 @@
             });
             exports.isProductOnlyLicense = isProductOnlyLicense;
             exports.parseDevExpressProductKey = function(productsLicenseSource) {
+                let acceptAspNetEntitlement = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : false;
                 if (!isProductOnlyLicense(productsLicenseSource)) {
                     return _types.GENERAL_ERROR
                 }
@@ -4417,7 +4676,7 @@
                     }
                     const maxVersionAllowed = (0, _license_info.findLatestDevExtremeVersion)({
                         products: products
-                    });
+                    }, acceptAspNetEntitlement);
                     if (!maxVersionAllowed) {
                         return _types.PRODUCT_KIND_ERROR
                     }
@@ -4450,11 +4709,13 @@
             });
             exports.findLatestDevExtremeVersion = function(info) {
                 var _sorted$find;
+                let acceptAspNetEntitlement = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : false;
                 if (!isLicenseValid(info)) {
                     return
                 }
+                const productKinds = acceptAspNetEntitlement ? [_types.ProductKind.DevExtremeHtmlJs, _types.ProductKind.DevExtremeAspNet] : [_types.ProductKind.DevExtremeHtmlJs];
                 const sorted = [...info.products].sort((a, b) => b.version - a.version);
-                return null === (_sorted$find = sorted.find(p => (0, _product_info.isProduct)(p, _types.ProductKind.DevExtremeHtmlJs))) || void 0 === _sorted$find ? void 0 : _sorted$find.version
+                return null === (_sorted$find = sorted.find(p => (0, _product_info.isProduct)(p, ...productKinds))) || void 0 === _sorted$find ? void 0 : _sorted$find.version
             };
             exports.getMaxExpiration = function(info) {
                 const expirationDates = info.products.map(p => p.expiration).filter(e => e > 0 && e !== 1 / 0);
@@ -4624,11 +4885,12 @@
             let validationPerformed = false;
 
             function parseLicenseKey(encodedKey) {
+                let acceptAspNetEntitlement = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : false;
                 if (void 0 === encodedKey) {
                     return _types.GENERAL_ERROR
                 }
                 if ((0, _lcp_key_validator.isProductOnlyLicense)(encodedKey)) {
-                    return (0, _lcp_key_validator.parseDevExpressProductKey)(encodedKey)
+                    return (0, _lcp_key_validator.parseDevExpressProductKey)(encodedKey, acceptAspNetEntitlement)
                 }
                 return _types.GENERAL_ERROR
             }
@@ -4637,11 +4899,11 @@
                 return licenseKey.trim().startsWith(prefix)
             }
 
-            function getLicenseCheckParams(_ref) {
+            function getLicenseCheckParams(_ref2) {
                 let {
                     licenseKey: licenseKey,
                     version: version
-                } = _ref;
+                } = _ref2;
                 let preview = false;
                 try {
                     preview = (patch = version.patch, isNaN(patch) || patch < _const.RTM_MIN_PATCH_VERSION);
@@ -4670,7 +4932,13 @@
                             warningType: "old-devextreme-key"
                         }
                     }
-                    const license = parseLicenseKey(licenseKey);
+                    const acceptAspNetEntitlement = (0, _version2.getAssertedVersions)().some(_ref => {
+                        let {
+                            packageName: packageName
+                        } = _ref;
+                        return packageName.toLowerCase().startsWith("devextreme.aspnet.")
+                    });
+                    const license = parseLicenseKey(licenseKey, acceptAspNetEntitlement);
                     if (license.kind === _types.TokenKind.corrupted) {
                         if ("product-kind" === license.error) {
                             return {
@@ -5475,7 +5743,6 @@
                 "en-MS": "\xa4#,##0.00;(\xa4#,##0.00)",
                 "en-MT": "\xa4#,##0.00;(\xa4#,##0.00)",
                 "en-MU": "\xa4#,##0.00;(\xa4#,##0.00)",
-                "en-MV": "\xa4\xa0#,##0.00",
                 "en-MW": "\xa4#,##0.00;(\xa4#,##0.00)",
                 "en-MY": "\xa4#,##0.00;(\xa4#,##0.00)",
                 "en-NA": "\xa4#,##0.00;(\xa4#,##0.00)",
@@ -5646,7 +5913,6 @@
                 haw: "\xa4#,##0.00;(\xa4#,##0.00)",
                 he: "#,##0.00\xa0\xa4",
                 hi: "\xa4#,##,##0.00",
-                "hi-Latn": "\xa4#,##,##0.00",
                 hr: "#,##0.00\xa0\xa4",
                 "hr-BA": "#,##0.00\xa0\xa4",
                 hsb: "#,##0.00\xa0\xa4",
@@ -5682,9 +5948,8 @@
                 ko: "\xa4#,##0.00;(\xa4#,##0.00)",
                 "ko-KP": "\xa4#,##0.00;(\xa4#,##0.00)",
                 kok: "\xa4#,##0.00;(\xa4#,##0.00)",
-                ks: "\xa4#,##0.00",
-                "ks-Arab": "\xa4#,##0.00",
-                "ks-Deva": "\xa4\xa0#,##0.00",
+                ks: "\xa4\xa0#,##,##0.00",
+                "ks-Arab": "\xa4\xa0#,##,##0.00",
                 ksb: "#,##0.00\xa4",
                 ksf: "#,##0.00\xa0\xa4",
                 ksh: "#,##0.00\xa0\xa4",
@@ -14603,6 +14868,7 @@
                     "dxPagination-ariaLabel": "Page navigation",
                     "dxPagination-ariaPageSize": "Page size",
                     "dxPagination-ariaPageNumber": "Page number",
+                    "dxPivotGrid-ariaLabel": "Pivot grid",
                     "dxPivotGrid-grandTotal": "Grand Total",
                     "dxPivotGrid-total": "{0} Total",
                     "dxPivotGrid-fieldChooserTitle": "Field Chooser",
@@ -18858,6 +19124,7 @@
                 E0120: "Adapter for a DevExpressValidator component cannot be configured",
                 E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
                 E0122: "AIIntegration: The sendRequest method is missing.",
+                E0123: "Disallowed property name in expression: '{0}'",
                 W0000: "'{0}' is deprecated in {1}. {2}",
                 W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
                 W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
@@ -22966,6 +23233,9 @@
             const {
                 assign: assign
             } = _variable_wrapper.default;
+            const UNSAFE_PATH_FRAGMENTS = new Set(["__proto__", "constructor"]);
+            const isUnsafePathFragment = name => UNSAFE_PATH_FRAGMENTS.has(name);
+            const isUnsafePrototypeAccess = (obj, name) => "prototype" === name && "function" === typeof obj;
             const getPathParts = function(name) {
                 return (expr = name, expr.replace(/\[/g, ".").replace(/\]/g, "")).split(".");
                 var expr
@@ -23002,12 +23272,23 @@
                 }
                 if ("string" === typeof expr) {
                     const path = getPathParts(expr);
+                    const unsafeFragment = path.find(isUnsafePathFragment);
+                    if (void 0 !== unsafeFragment) {
+                        _errors.default.log("E0123", unsafeFragment);
+                        return function() {
+                            return
+                        }
+                    }
                     return function(obj, options) {
                         options = prepareOptions(options);
                         const functionAsIs = options.functionsAsIs;
                         const hasDefaultValue = "defaultValue" in options;
                         let current = unwrap(obj, options);
                         for (let i = 0; i < path.length; i++) {
+                            if (isUnsafePrototypeAccess(current, path[i])) {
+                                _errors.default.log("E0123", path[i]);
+                                return
+                            }
                             if (!current) {
                                 if (null == current && hasDefaultValue) {
                                     return options.defaultValue
@@ -23081,10 +23362,26 @@
             exports.compileSetter = function(expr) {
                 expr = getPathParts(expr || "this");
                 const lastLevelIndex = expr.length - 1;
+                const unsafeFragment = expr.find(isUnsafePathFragment);
+                if (void 0 !== unsafeFragment) {
+                    _errors.default.log("E0123", unsafeFragment);
+                    return function() {
+                        return
+                    }
+                }
                 return function(obj, value, options) {
                     options = prepareOptions(options);
                     let currentValue = unwrap(obj, options);
+                    let hasUnsafePrototypeAccess = false;
                     expr.forEach(function(propertyName, levelIndex) {
+                        if (hasUnsafePrototypeAccess) {
+                            return
+                        }
+                        if (isUnsafePrototypeAccess(currentValue, propertyName)) {
+                            _errors.default.log("E0123", propertyName);
+                            hasUnsafePrototypeAccess = true;
+                            return
+                        }
                         let propertyValue = function(obj, propName, options) {
                             options = options || {};
                             if ("this" === propName) {
@@ -24203,7 +24500,7 @@
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
-            exports.resetActiveElement = exports.replaceWith = exports.normalizeTemplateElement = exports.isElementInDom = exports.insertBefore = exports.extractTemplateMarkup = exports.default = exports.createTextElementHiddenCopy = exports.contains = exports.closestCommonParent = exports.clipboardText = exports.clearSelection = void 0;
+            exports.resetActiveElement = exports.replaceWith = exports.normalizeTemplateElement = exports.isElementInDom = exports.insertBefore = exports.getParentNode = exports.extractTemplateMarkup = exports.default = exports.createTextElementHiddenCopy = exports.contains = exports.closestCommonParent = exports.clipboardText = exports.clearSelection = void 0;
             var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
             var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
@@ -24216,6 +24513,20 @@
                 }
             }
             const window = (0, _window.getWindow)();
+            const getRootNodeHost = element => {
+                if (!element.getRootNode) {
+                    return
+                }
+                const {
+                    host: host
+                } = element.getRootNode();
+                if ((0, _type.isString)(host)) {
+                    return
+                }
+                return host
+            };
+            const getParentNode = node => node.parentNode ?? getRootNodeHost(node) ?? null;
+            exports.getParentNode = getParentNode;
             const resetActiveElement = () => {
                 const activeElement = _dom_adapter.default.getActiveElement();
                 if (activeElement && activeElement !== _dom_adapter.default.getBody()) {
@@ -24302,18 +24613,7 @@
                 if ((0, _type.isWindow)(container)) {
                     return contains(container.document, element)
                 }
-                return container.contains(element) || contains(container, (element => {
-                    if (!element.getRootNode) {
-                        return
-                    }
-                    const {
-                        host: host
-                    } = element.getRootNode();
-                    if ((0, _type.isString)(host)) {
-                        return
-                    }
-                    return host
-                })(element))
+                return container.contains(element) || contains(container, getRootNodeHost(element))
             };
             exports.contains = contains;
             const createTextElementHiddenCopy = (element, text, options) => {
@@ -24372,6 +24672,7 @@
                 normalizeTemplateElement: normalizeTemplateElement,
                 clipboardText: clipboardText,
                 contains: contains,
+                getParentNode: getParentNode,
                 createTextElementHiddenCopy: createTextElementHiddenCopy,
                 insertBefore: insertBefore,
                 replaceWith: replaceWith,
@@ -26630,9 +26931,9 @@
                 }
                 _getDefaultOptions() {
                     return {
-                        onInitialized: null,
-                        onOptionChanged: null,
-                        onDisposing: null,
+                        onInitialized: void 0,
+                        onOptionChanged: void 0,
+                        onDisposing: void 0,
                         defaultOptionsRules: null
                     }
                 }
@@ -27460,7 +27761,7 @@
                         visible: true,
                         hint: void 0,
                         activeStateEnabled: false,
-                        onContentReady: null,
+                        onContentReady: void 0,
                         hoverStateEnabled: false,
                         focusStateEnabled: false,
                         tabIndex: 0,
@@ -27708,7 +28009,7 @@
                         onKeyboardHandled: onKeyboardHandled
                     } = this.option();
                     keyboardListeners.forEach(listener => null === listener || void 0 === listener ? void 0 : listener._keyboardHandler(options));
-                    onKeyboardHandled && onKeyboardHandled(options);
+                    null === onKeyboardHandled || void 0 === onKeyboardHandled || onKeyboardHandled(options);
                     return true
                 }
                 _refreshFocusState() {
@@ -32167,10 +32468,10 @@
             var _class = _interopRequireDefault(__webpack_require__( /*! ../../../core/class */ 55620));
             var _dom_adapter = _interopRequireDefault(__webpack_require__( /*! ../../../core/dom_adapter */ 64960));
             var _element_data = __webpack_require__( /*! ../../../core/element_data */ 74663);
-            var _renderer = _interopRequireDefault(__webpack_require__( /*! ../../../core/renderer */ 64553));
             var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
             var _iterator = __webpack_require__( /*! ../../../core/utils/iterator */ 21274);
             var _ready_callbacks = _interopRequireDefault(__webpack_require__( /*! ../../../core/utils/ready_callbacks */ 3122));
+            var _m_dom = __webpack_require__( /*! ../../core/utils/m_dom */ 76400);
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
@@ -32245,7 +32546,6 @@
                 _closestEmitter(e) {
                     const that = this;
                     const result = [];
-                    let $element = (0, _renderer.default)(e.target);
 
                     function handleEmitter(_, emitter) {
                         if (!!emitter && emitter.validatePointers(e) && emitter.validate(e)) {
@@ -32254,10 +32554,11 @@
                             result.push(emitter)
                         }
                     }
-                    while ($element.length) {
-                        const emitters = (0, _element_data.data)($element.get(0), "dxEmitter") || [];
+                    let node = e.target;
+                    while (node) {
+                        const emitters = (0, _element_data.data)(node, "dxEmitter") || [];
                         (0, _iterator.each)(emitters, handleEmitter);
-                        $element = $element.parent()
+                        node = (0, _m_dom.getParentNode)(node)
                     }
                     return result
                 },
@@ -33189,7 +33490,8 @@
                     this._stage = 0
                 },
                 start(e) {
-                    if (e._needSkipEvent || (0, _index.needSkipEvent)(e)) {
+                    const isMacContextMenuClick = (0, _index.isMouseEvent)(e) && Boolean(e.ctrlKey) && _m_devices.default.real().mac;
+                    if (e._needSkipEvent || (0, _index.needSkipEvent)(e) || isMacContextMenuClick) {
                         this._cancel(e);
                         return
                     }
@@ -35241,6 +35543,7 @@
                 17: "control",
                 18: "alt"
             };
+            const MOUSE_BUTTON_MAP_left = 1;
             const EVENT_SOURCES_REGEX = {
                 dx: /^dx/i,
                 mouse: /(mouse|wheel)/i,
@@ -35270,7 +35573,7 @@
             exports.isPointerEvent = isPointerEvent;
             const isMouseEvent = e => (e => "mouse" === eventSource(e))(e) || (isPointerEvent(e) || isDxEvent(e)) && "mouse" === e.pointerType;
             exports.isMouseEvent = isMouseEvent;
-            const isDxMouseWheelEvent = e => e && "dxmousewheel" === e.type;
+            const isDxMouseWheelEvent = e => "dxmousewheel" === (null === e || void 0 === e ? void 0 : e.type);
             exports.isDxMouseWheelEvent = isDxMouseWheelEvent;
             const isTouchEvent = e => isNativeTouchEvent(e) || (isPointerEvent(e) || isDxEvent(e)) && "touch" === e.pointerType;
             exports.isTouchEvent = isTouchEvent;
@@ -35339,11 +35642,13 @@
                     return isInputFocused
                 }
                 if (isMouseEvent(e)) {
-                    return touchInEditable || e.which > 1
+                    const isNotLeftMouseButton = e.which > MOUSE_BUTTON_MAP_left;
+                    return touchInEditable || isNotLeftMouseButton
                 }
                 if (isTouchEvent(e)) {
                     return touchInEditable && (0, _m_selectors.focused)($target)
                 }
+                return false
             };
             exports.setEventFixMethod = func => {
                 fixMethod = func
@@ -41812,499 +42117,6 @@
                 })
             }
         },
-        54699(__unused_webpack_module, exports) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            const standardColorNames = {
-                aliceblue: "f0f8ff",
-                antiquewhite: "faebd7",
-                aqua: "00ffff",
-                aquamarine: "7fffd4",
-                azure: "f0ffff",
-                beige: "f5f5dc",
-                bisque: "ffe4c4",
-                black: "000000",
-                blanchedalmond: "ffebcd",
-                blue: "0000ff",
-                blueviolet: "8a2be2",
-                brown: "a52a2a",
-                burlywood: "deb887",
-                cadetblue: "5f9ea0",
-                chartreuse: "7fff00",
-                chocolate: "d2691e",
-                coral: "ff7f50",
-                cornflowerblue: "6495ed",
-                cornsilk: "fff8dc",
-                crimson: "dc143c",
-                cyan: "00ffff",
-                darkblue: "00008b",
-                darkcyan: "008b8b",
-                darkgoldenrod: "b8860b",
-                darkgray: "a9a9a9",
-                darkgreen: "006400",
-                darkgrey: "a9a9a9",
-                darkkhaki: "bdb76b",
-                darkmagenta: "8b008b",
-                darkolivegreen: "556b2f",
-                darkorange: "ff8c00",
-                darkorchid: "9932cc",
-                darkred: "8b0000",
-                darksalmon: "e9967a",
-                darkseagreen: "8fbc8f",
-                darkslateblue: "483d8b",
-                darkslategray: "2f4f4f",
-                darkslategrey: "2f4f4f",
-                darkturquoise: "00ced1",
-                darkviolet: "9400d3",
-                deeppink: "ff1493",
-                deepskyblue: "00bfff",
-                dimgray: "696969",
-                dimgrey: "696969",
-                dodgerblue: "1e90ff",
-                feldspar: "d19275",
-                firebrick: "b22222",
-                floralwhite: "fffaf0",
-                forestgreen: "228b22",
-                fuchsia: "ff00ff",
-                gainsboro: "dcdcdc",
-                ghostwhite: "f8f8ff",
-                gold: "ffd700",
-                goldenrod: "daa520",
-                gray: "808080",
-                green: "008000",
-                greenyellow: "adff2f",
-                grey: "808080",
-                honeydew: "f0fff0",
-                hotpink: "ff69b4",
-                indianred: "cd5c5c",
-                indigo: "4b0082",
-                ivory: "fffff0",
-                khaki: "f0e68c",
-                lavender: "e6e6fa",
-                lavenderblush: "fff0f5",
-                lawngreen: "7cfc00",
-                lemonchiffon: "fffacd",
-                lightblue: "add8e6",
-                lightcoral: "f08080",
-                lightcyan: "e0ffff",
-                lightgoldenrodyellow: "fafad2",
-                lightgray: "d3d3d3",
-                lightgreen: "90ee90",
-                lightgrey: "d3d3d3",
-                lightpink: "ffb6c1",
-                lightsalmon: "ffa07a",
-                lightseagreen: "20b2aa",
-                lightskyblue: "87cefa",
-                lightslateblue: "8470ff",
-                lightslategray: "778899",
-                lightslategrey: "778899",
-                lightsteelblue: "b0c4de",
-                lightyellow: "ffffe0",
-                lime: "00ff00",
-                limegreen: "32cd32",
-                linen: "faf0e6",
-                magenta: "ff00ff",
-                maroon: "800000",
-                mediumaquamarine: "66cdaa",
-                mediumblue: "0000cd",
-                mediumorchid: "ba55d3",
-                mediumpurple: "9370d8",
-                mediumseagreen: "3cb371",
-                mediumslateblue: "7b68ee",
-                mediumspringgreen: "00fa9a",
-                mediumturquoise: "48d1cc",
-                mediumvioletred: "c71585",
-                midnightblue: "191970",
-                mintcream: "f5fffa",
-                mistyrose: "ffe4e1",
-                moccasin: "ffe4b5",
-                navajowhite: "ffdead",
-                navy: "000080",
-                oldlace: "fdf5e6",
-                olive: "808000",
-                olivedrab: "6b8e23",
-                orange: "ffa500",
-                orangered: "ff4500",
-                orchid: "da70d6",
-                palegoldenrod: "eee8aa",
-                palegreen: "98fb98",
-                paleturquoise: "afeeee",
-                palevioletred: "d87093",
-                papayawhip: "ffefd5",
-                peachpuff: "ffdab9",
-                peru: "cd853f",
-                pink: "ffc0cb",
-                plum: "dda0dd",
-                powderblue: "b0e0e6",
-                purple: "800080",
-                rebeccapurple: "663399",
-                red: "ff0000",
-                rosybrown: "bc8f8f",
-                royalblue: "4169e1",
-                saddlebrown: "8b4513",
-                salmon: "fa8072",
-                sandybrown: "f4a460",
-                seagreen: "2e8b57",
-                seashell: "fff5ee",
-                sienna: "a0522d",
-                silver: "c0c0c0",
-                skyblue: "87ceeb",
-                slateblue: "6a5acd",
-                slategray: "708090",
-                slategrey: "708090",
-                snow: "fffafa",
-                springgreen: "00ff7f",
-                steelblue: "4682b4",
-                tan: "d2b48c",
-                teal: "008080",
-                thistle: "d8bfd8",
-                tomato: "ff6347",
-                turquoise: "40e0d0",
-                violet: "ee82ee",
-                violetred: "d02090",
-                wheat: "f5deb3",
-                white: "ffffff",
-                whitesmoke: "f5f5f5",
-                yellow: "ffff00",
-                yellowgreen: "9acd32"
-            };
-            const standardColorTypes = [{
-                re: /^rgb\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
-                process: colorString => [parseInt(colorString[1], 10), parseInt(colorString[2], 10), parseInt(colorString[3], 10)]
-            }, {
-                re: /^rgba\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3}),\s*(\d*\.*\d+)\)$/,
-                process: colorString => [parseInt(colorString[1], 10), parseInt(colorString[2], 10), parseInt(colorString[3], 10), parseFloat(colorString[4])]
-            }, {
-                re: /^#([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})$/,
-                process: colorString => [parseInt(colorString[1], 16), parseInt(colorString[2], 16), parseInt(colorString[3], 16)]
-            }, {
-                re: /^#([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})$/,
-                process: colorString => [parseInt(colorString[1], 16), parseInt(colorString[2], 16), parseInt(colorString[3], 16), Number((parseInt(colorString[4], 16) / 255).toFixed(2))]
-            }, {
-                re: /^#([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})$/,
-                process: colorString => [parseInt(colorString[1] + colorString[1], 16), parseInt(colorString[2] + colorString[2], 16), parseInt(colorString[3] + colorString[3], 16), Number((parseInt(colorString[4] + colorString[4], 16) / 255).toFixed(2))]
-            }, {
-                re: /^#([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})$/,
-                process: colorString => [parseInt(colorString[1] + colorString[1], 16), parseInt(colorString[2] + colorString[2], 16), parseInt(colorString[3] + colorString[3], 16)]
-            }, {
-                re: /^hsv\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
-                process(colorString) {
-                    const h = parseInt(colorString[1], 10);
-                    const s = parseInt(colorString[2], 10);
-                    const v = parseInt(colorString[3], 10);
-                    const rgb = hsvToRgb(h, s, v);
-                    return [rgb[0], rgb[1], rgb[2], 1, [h, s, v]]
-                }
-            }, {
-                re: /^hsl\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
-                process(colorString) {
-                    const h = parseInt(colorString[1], 10);
-                    const s = parseInt(colorString[2], 10);
-                    const l = parseInt(colorString[3], 10);
-                    const rgb = hslToRgb(h, s, l);
-                    return [rgb[0], rgb[1], rgb[2], 1, null, [h, s, l]]
-                }
-            }];
-            const _round = Math.round;
-
-            function Color(value) {
-                this.baseColor = value;
-                let color;
-                if (value) {
-                    color = String(value).toLowerCase().replace(/ /g, "");
-                    color = standardColorNames[color] ? `#${standardColorNames[color]}` : color;
-                    color = function(color) {
-                        if ("transparent" === color) {
-                            return [0, 0, 0, 0]
-                        }
-                        let i = 0;
-                        const ii = standardColorTypes.length;
-                        let str;
-                        for (; i < ii; ++i) {
-                            str = standardColorTypes[i].re.exec(color);
-                            if (str) {
-                                return standardColorTypes[i].process(str)
-                            }
-                        }
-                        return null
-                    }(color)
-                }
-                if (!color) {
-                    this.colorIsInvalid = true
-                }
-                color = color || {};
-                this.r = normalize(color[0]);
-                this.g = normalize(color[1]);
-                this.b = normalize(color[2]);
-                this.a = normalize(color[3], 1, 1);
-                if (color[4]) {
-                    this.hsv = {
-                        h: color[4][0],
-                        s: color[4][1],
-                        v: color[4][2]
-                    }
-                } else {
-                    this.hsv = function(r, g, b) {
-                        const max = Math.max(r, g, b);
-                        const min = Math.min(r, g, b);
-                        const delta = max - min;
-                        let H;
-                        let S;
-                        let V = max;
-                        S = 0 === max ? 0 : 1 - min / max;
-                        if (max === min) {
-                            H = 0
-                        } else {
-                            switch (max) {
-                                case r:
-                                    H = (g - b) / delta * 60;
-                                    if (g < b) {
-                                        H += 360
-                                    }
-                                    break;
-                                case g:
-                                    H = (b - r) / delta * 60 + 120;
-                                    break;
-                                case b:
-                                    H = (r - g) / delta * 60 + 240
-                            }
-                        }
-                        S *= 100;
-                        V *= 100 / 255;
-                        return {
-                            h: Math.round(H),
-                            s: Math.round(S),
-                            v: Math.round(V)
-                        }
-                    }(this.r, this.g, this.b)
-                }
-                if (color[5]) {
-                    this.hsl = {
-                        h: color[5][0],
-                        s: color[5][1],
-                        l: color[5][2]
-                    }
-                } else {
-                    this.hsl = function(r, g, b) {
-                        r = convertTo01Bounds(r, 255);
-                        g = convertTo01Bounds(g, 255);
-                        b = convertTo01Bounds(b, 255);
-                        const max = Math.max(r, g, b);
-                        const min = Math.min(r, g, b);
-                        const maxMinSum = max + min;
-                        let h;
-                        let s;
-                        const l = maxMinSum / 2;
-                        if (max === min) {
-                            h = s = 0
-                        } else {
-                            const delta = max - min;
-                            if (l > .5) {
-                                s = delta / (2 - maxMinSum)
-                            } else {
-                                s = delta / maxMinSum
-                            }
-                            h = function(r, g, b, delta) {
-                                const max = Math.max(r, g, b);
-                                switch (max) {
-                                    case r:
-                                        return (g - b) / delta + (g < b ? 6 : 0);
-                                    case g:
-                                        return (b - r) / delta + 2;
-                                    case b:
-                                        return (r - g) / delta + 4;
-                                    default:
-                                        return
-                                }
-                            }(r, g, b, delta);
-                            h /= 6
-                        }
-                        return {
-                            h: _round(360 * h),
-                            s: _round(100 * s),
-                            l: _round(100 * l)
-                        }
-                    }(this.r, this.g, this.b)
-                }
-            }
-
-            function normalize(colorComponent, def, max) {
-                def = def || 0;
-                max = max || 255;
-                return colorComponent < 0 || isNaN(colorComponent) ? def : colorComponent > max ? max : colorComponent
-            }
-
-            function hsvToRgb(h, s, v) {
-                const index = Math.floor(h % 360 / 60);
-                const vMin = (100 - s) * v / 100;
-                const a = h % 60 / 60 * (v - vMin);
-                const vInc = vMin + a;
-                const vDec = v - a;
-                let r;
-                let g;
-                let b;
-                switch (index) {
-                    case 0:
-                        r = v;
-                        g = vInc;
-                        b = vMin;
-                        break;
-                    case 1:
-                        r = vDec;
-                        g = v;
-                        b = vMin;
-                        break;
-                    case 2:
-                        r = vMin;
-                        g = v;
-                        b = vInc;
-                        break;
-                    case 3:
-                        r = vMin;
-                        g = vDec;
-                        b = v;
-                        break;
-                    case 4:
-                        r = vInc;
-                        g = vMin;
-                        b = v;
-                        break;
-                    case 5:
-                        r = v;
-                        g = vMin;
-                        b = vDec
-                }
-                return [Math.round(2.55 * r), Math.round(2.55 * g), Math.round(2.55 * b)]
-            }
-
-            function makeColorTint(colorPart, h) {
-                let colorTint = h;
-                if ("r" === colorPart) {
-                    colorTint = h + 1 / 3
-                }
-                if ("b" === colorPart) {
-                    colorTint = h - 1 / 3
-                }
-                return colorTint
-            }
-
-            function hueToRgb(p, q, colorTint) {
-                colorTint = function(colorTint) {
-                    if (colorTint < 0) {
-                        colorTint += 1
-                    }
-                    if (colorTint > 1) {
-                        colorTint -= 1
-                    }
-                    return colorTint
-                }(colorTint);
-                if (colorTint < 1 / 6) {
-                    return p + 6 * (q - p) * colorTint
-                }
-                if (colorTint < .5) {
-                    return q
-                }
-                if (colorTint < 2 / 3) {
-                    return p + (q - p) * (2 / 3 - colorTint) * 6
-                }
-                return p
-            }
-
-            function hslToRgb(h, s, l) {
-                let r;
-                let g;
-                let b;
-                h = convertTo01Bounds(h, 360);
-                s = convertTo01Bounds(s, 100);
-                l = convertTo01Bounds(l, 100);
-                if (0 === s) {
-                    r = g = b = l
-                } else {
-                    const q = l < .5 ? l * (1 + s) : l + s - l * s;
-                    const p = 2 * l - q;
-                    r = hueToRgb(p, q, makeColorTint("r", h));
-                    g = hueToRgb(p, q, makeColorTint("g", h));
-                    b = hueToRgb(p, q, makeColorTint("b", h))
-                }
-                return [_round(255 * r), _round(255 * g), _round(255 * b)]
-            }
-
-            function convertTo01Bounds(n, max) {
-                n = Math.min(max, Math.max(0, parseFloat(n)));
-                if (Math.abs(n - max) < 1e-6) {
-                    return 1
-                }
-                return n % max / parseFloat(max)
-            }
-
-            function isIntegerBetweenMinAndMax(number, min, max) {
-                min = min || 0;
-                max = max || 255;
-                if ("number" !== typeof number || number % 1 !== 0 || number < min || number > max || isNaN(number)) {
-                    return false
-                }
-                return true
-            }
-            Color.prototype = {
-                constructor: Color,
-                highlight(step) {
-                    step = step || 10;
-                    return this.alter(step).toHex()
-                },
-                darken(step) {
-                    step = step || 10;
-                    return this.alter(-step).toHex()
-                },
-                alter(step) {
-                    const result = new Color;
-                    result.r = normalize(this.r + step);
-                    result.g = normalize(this.g + step);
-                    result.b = normalize(this.b + step);
-                    return result
-                },
-                blend(blendColor, opacity) {
-                    const other = blendColor instanceof Color ? blendColor : new Color(blendColor);
-                    const result = new Color;
-                    result.r = normalize(_round(this.r * (1 - opacity) + other.r * opacity));
-                    result.g = normalize(_round(this.g * (1 - opacity) + other.g * opacity));
-                    result.b = normalize(_round(this.b * (1 - opacity) + other.b * opacity));
-                    return result
-                },
-                toHex() {
-                    return r = this.r, g = this.g, b = this.b, `#${(16777216|r<<16|g<<8|b).toString(16).slice(1)}`;
-                    var r, g, b
-                },
-                getPureColor() {
-                    const rgb = hsvToRgb(this.hsv.h, 100, 100);
-                    return new Color(`rgb(${rgb.join(",")})`)
-                },
-                isValidHex: hex => /(^#[0-9A-F]{6}$)|(^#[0-9A-F]{3}$)/i.test(hex),
-                isValidRGB(r, g, b) {
-                    if (!isIntegerBetweenMinAndMax(r) || !isIntegerBetweenMinAndMax(g) || !isIntegerBetweenMinAndMax(b)) {
-                        return false
-                    }
-                    return true
-                },
-                isValidAlpha(a) {
-                    if (isNaN(a) || a < 0 || a > 1 || "number" !== typeof a) {
-                        return false
-                    }
-                    return true
-                },
-                colorIsInvalid: false,
-                fromHSL(hsl) {
-                    const color = new Color;
-                    const rgb = hslToRgb(hsl.h, hsl.s, hsl.l);
-                    color.r = rgb[0];
-                    color.g = rgb[1];
-                    color.b = rgb[2];
-                    return color
-                }
-            };
-            exports.default = Color
-        },
         89983(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -42465,9 +42277,9 @@
                             const nextScrollPosition = that._$scrollableAtPointer[that._scrollValue]() + that._scrollSpeed;
                             that._$scrollableAtPointer[that._scrollValue](nextScrollPosition)
                         }
-                        const dragMoveArgs = that._component._dragMoveArgs;
-                        if (dragMoveArgs) {
-                            that._component._dragMoveHandler(dragMoveArgs)
+                        const dragMoveEvent = that._component._dragMoveEvent;
+                        if (dragMoveEvent) {
+                            that._component.dragMoveHandler(dragMoveEvent)
                         }
                     }
                 }
@@ -42513,14 +42325,14 @@
                 _fireRemoveEvent(sourceEvent) {}
                 _getDefaultOptions() {
                     return Object.assign({}, super._getDefaultOptions(), {
-                        onDragStart: null,
-                        onDragMove: null,
-                        onDragEnd: null,
-                        onDragEnter: null,
-                        onDragLeave: null,
-                        onDragCancel: null,
+                        onDragStart: void 0,
+                        onDragMove: void 0,
+                        onDragEnd: void 0,
+                        onDragEnter: void 0,
+                        onDragLeave: void 0,
+                        onDragCancel: void 0,
+                        onDrop: void 0,
                         onCancelByEsc: false,
-                        onDrop: null,
                         immediate: true,
                         dragDirection: "both",
                         boundOffset: 0,
@@ -42661,7 +42473,7 @@
                         itemsSelector = itemsSelector.slice(1)
                     }
                     _events_engine.default.on($element, DRAGSTART_EVENT_NAME, itemsSelector, data, this._dragStartHandler.bind(this));
-                    _events_engine.default.on($element, DRAG_EVENT_NAME, data, this._dragMoveHandler.bind(this));
+                    _events_engine.default.on($element, DRAG_EVENT_NAME, data, this.dragMoveHandler.bind(this));
                     _events_engine.default.on($element, DRAGEND_EVENT_NAME, data, this._dragEndHandler.bind(this));
                     _events_engine.default.on($element, DRAG_ENTER_EVENT_NAME, data, this._dragEnterHandler.bind(this));
                     _events_engine.default.on($element, DRAGEND_LEAVE_EVENT_NAME, data, this._dragLeaveHandler.bind(this));
@@ -42777,7 +42589,6 @@
                 }
                 _dragStartHandler(e) {
                     const $element = this._getDraggableElement(e);
-                    this.dragInProgress = true;
                     if (!this._isValidElement(e, $element)) {
                         e.cancel = true;
                         return
@@ -42791,6 +42602,7 @@
                         e.cancel = true;
                         return
                     }
+                    this.dragInProgress = true;
                     this.option("itemData", dragStartArgs.itemData);
                     this._setSourceDraggable();
                     this._$sourceElement = $element;
@@ -42895,22 +42707,31 @@
                 _hasClonedDraggable() {
                     return this.option("clone") || this.option("dragTemplate")
                 }
-                _dragMoveHandler(e) {
-                    this._dragMoveArgs = e;
+                dragMoveHandler(e) {
+                    this._allowNativeScrollingWhenNotDragging(e);
+                    this._dragMoveEvent = e;
                     if (!this._$dragElement) {
                         e.cancel = true;
                         return
                     }
-                    const offset = this._getDraggableElementOffset(e.offset.x, e.offset.y);
-                    this._move(offset);
+                    this._moveDragElement(e);
                     this._updateScrollable(e);
                     const eventArgs = this._getEventArgs(e);
                     this._getAction("onDragMove")(eventArgs);
                     if (true === eventArgs.cancel) {
                         return
                     }
-                    const targetDraggable = this._getTargetDraggable();
-                    targetDraggable.dragMove(e, scrollBy)
+                    this._getTargetDraggable().dragMove(e, scrollBy)
+                }
+                _allowNativeScrollingWhenNotDragging(e) {
+                    if (!this.dragInProgress) {
+                        e._cancelPreventDefault = true
+                    }
+                }
+                _moveDragElement(e) {
+                    var _e$offset, _e$offset2;
+                    const offset = this._getDraggableElementOffset((null === (_e$offset = e.offset) || void 0 === _e$offset ? void 0 : _e$offset.x) ?? 0, (null === (_e$offset2 = e.offset) || void 0 === _e$offset2 ? void 0 : _e$offset2.y) ?? 0);
+                    this._move(offset)
                 }
                 _updateScrollable(e) {
                     const that = this;
@@ -43194,6 +43015,9 @@
                     const args = this._getEventArgs(sourceEvent);
                     this._getAction("onDragLeave")(args)
                 }
+                getDragInProgress() {
+                    return !!this.dragInProgress
+                }
             }(0, _component_registrator.default)(DRAGGABLE, Draggable);
             exports.default = Draggable
         },
@@ -43234,209 +43058,6 @@
                 timezones: new Cache,
                 DST: new Cache
             }
-        },
-        18648(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            var _errors = _interopRequireDefault(__webpack_require__( /*! ../../core/errors */ 87129));
-            var _date = __webpack_require__( /*! ../core/utils/date */ 55594);
-            var _index = __webpack_require__( /*! ../scheduler/utils/index */ 80356);
-            var _date2 = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/date */ 41380));
-            var _global_cache = __webpack_require__( /*! ./global_cache */ 23710);
-            var _timezone_list = _interopRequireDefault(__webpack_require__( /*! ./timezones/timezone_list */ 95053));
-
-            function _interopRequireDefault(e) {
-                return e && e.__esModule ? e : {
-                    default: e
-                }
-            }
-            const timeZoneListSet = new Set(_timezone_list.default.value);
-            const toMs = _date2.default.dateToMilliseconds;
-            const offsetFormatRegexp = /^GMT(?:[+-]\d{2}:\d{2})?$/;
-            const getTimezoneOffsetChangeInMinutes = (startDate, endDate, updatedStartDate, updatedEndDate) => getDaylightOffset(updatedStartDate, updatedEndDate) - getDaylightOffset(startDate, endDate);
-            const getDaylightOffset = (startDate, endDate) => new Date(startDate).getTimezoneOffset() - new Date(endDate).getTimezoneOffset();
-            const getDaylightOffsetInMs = (startDate, endDate) => getDaylightOffset(startDate, endDate) * toMs("minute");
-            const calculateTimezoneByValue = function(timeZone) {
-                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
-                if (!timeZone) {
-                    return
-                }
-                const isValidTimezone = timeZoneListSet.has(timeZone);
-                if (!isValidTimezone) {
-                    _errors.default.log("W0009", timeZone);
-                    return
-                }
-                const dateObj = new Date(date);
-                if (!_date.dateUtilsTs.isValidDate(dateObj)) {
-                    return
-                }
-                if (isEqualLocalTimeZone(timeZone)) {
-                    return -dateObj.getTimezoneOffset() / 60
-                }
-                return function(timeZone) {
-                    let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
-                    const offset = getStringOffset(timeZone, date);
-                    if (void 0 === offset) {
-                        return
-                    }
-                    if ("GMT" === offset) {
-                        return 0
-                    }
-                    const isMinus = "-" === offset.substring(3, 4);
-                    const hours = offset.substring(4, 6);
-                    const minutes = offset.substring(7, 9);
-                    const result = parseInt(hours, 10) + parseInt(minutes, 10) / 60;
-                    return isMinus ? -result : result
-                }(timeZone, dateObj)
-            };
-            const getStringOffset = function(timeZone) {
-                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
-                let result = "";
-                try {
-                    var _dateTimeFormat$forma;
-                    const dateTimeFormat = _global_cache.globalCache.timezones.memo(`intl${timeZone}`, () => new Intl.DateTimeFormat("en-US", {
-                        timeZone: timeZone,
-                        timeZoneName: "longOffset"
-                    }));
-                    result = (null === (_dateTimeFormat$forma = dateTimeFormat.formatToParts(date).find(_ref => {
-                        let {
-                            type: type
-                        } = _ref;
-                        return "timeZoneName" === type
-                    })) || void 0 === _dateTimeFormat$forma ? void 0 : _dateTimeFormat$forma.value) ?? ""
-                } catch (e) {
-                    _errors.default.log("W0009", timeZone);
-                    return
-                }
-                const isSupportedFormat = offsetFormatRegexp.test(result);
-                if (!isSupportedFormat) {
-                    _errors.default.log("W0009", timeZone);
-                    return
-                }
-                return result
-            };
-            const getTimezoneTitle = function(timeZone) {
-                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
-                if (!_date.dateUtilsTs.isValidDate(date)) {
-                    return ""
-                }
-                const tzNamePart = timeZone.replace(/\//g, " - ").replace(/_/g, " ");
-                const offset = getStringOffset(timeZone, date);
-                if (void 0 === offset) {
-                    return
-                }
-                const offsetNamePart = (offset => {
-                    if ("GMT" === offset) {
-                        return `${offset} +00:00`
-                    }
-                    return offset.replace("GMT", "GMT ")
-                })(offset);
-                return `(${offsetNamePart}) ${tzNamePart}`
-            };
-            const _getDaylightOffsetByTimezone = (startDate, endDate, timeZone) => {
-                const startDayOffset = calculateTimezoneByValue(timeZone, startDate);
-                const endDayOffset = calculateTimezoneByValue(timeZone, endDate);
-                if (void 0 === startDayOffset || void 0 === endDayOffset) {
-                    return 0
-                }
-                return startDayOffset - endDayOffset
-            };
-            const isTimezoneChangeInDate = date => {
-                const startDayDate = new Date(new Date(date).setHours(0, 0, 0, 0));
-                const endDayDate = new Date(new Date(date).setHours(23, 59, 59, 0));
-                return startDayDate.getTimezoneOffset() - endDayDate.getTimezoneOffset() !== 0
-            };
-            const getClientTimezoneOffset = function() {
-                let date = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
-                return 6e4 * date.getTimezoneOffset()
-            };
-            const getMachineTimezoneName = () => _global_cache.globalCache.timezones.memo("localTimezone", () => _date2.default.getMachineTimezoneName());
-            const isEqualLocalTimeZone = timeZoneName => {
-                const localTimeZoneName = getMachineTimezoneName();
-                if (localTimeZoneName && localTimeZoneName === timeZoneName) {
-                    return true
-                }
-                return false
-            };
-            const utils = {
-                getDaylightOffset: getDaylightOffset,
-                getDaylightOffsetInMs: getDaylightOffsetInMs,
-                getTimezoneOffsetChangeInMinutes: getTimezoneOffsetChangeInMinutes,
-                getTimezoneOffsetChangeInMs: (startDate, endDate, updatedStartDate, updatedEndDate) => getTimezoneOffsetChangeInMinutes(startDate, endDate, updatedStartDate, updatedEndDate) * toMs("minute"),
-                calculateTimezoneByValue: calculateTimezoneByValue,
-                getCorrectedDateByDaylightOffsets: (convertedOriginalStartDate, convertedDate, date, timeZone, startDateTimezone) => {
-                    const daylightOffsetByCommonTimezone = _getDaylightOffsetByTimezone(convertedOriginalStartDate, convertedDate, timeZone);
-                    const daylightOffsetByAppointmentTimezone = _getDaylightOffsetByTimezone(convertedOriginalStartDate, convertedDate, startDateTimezone);
-                    const diff = daylightOffsetByCommonTimezone - daylightOffsetByAppointmentTimezone;
-                    return new Date(date.getTime() - diff * toMs("hour"))
-                },
-                isSameAppointmentDates: (startDate, endDate) => {
-                    endDate = new Date(endDate.getTime() - 1);
-                    return _date2.default.sameDate(startDate, endDate)
-                },
-                correctRecurrenceExceptionByTimezone: (exception, exceptionByStartDate) => {
-                    const timezoneOffset = (exception.getTimezoneOffset() - exceptionByStartDate.getTimezoneOffset()) / 60;
-                    return new Date(exception.getTime() + timezoneOffset * toMs("hour"))
-                },
-                getClientTimezoneOffset: getClientTimezoneOffset,
-                getDiffBetweenClientTimezoneOffsets: function() {
-                    let firstDate = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
-                    let secondDate = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
-                    return getClientTimezoneOffset(firstDate) - getClientTimezoneOffset(secondDate)
-                },
-                createUTCDateWithLocalOffset: date => {
-                    if (!date) {
-                        return date
-                    }
-                    return new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate(), date.getHours(), date.getMinutes(), date.getSeconds()))
-                },
-                createDateFromUTCWithLocalOffset: date => new Date(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate(), date.getUTCHours(), date.getUTCMinutes(), date.getUTCSeconds()),
-                isTimezoneChangeInDate: isTimezoneChangeInDate,
-                getDateWithoutTimezoneChange: date => {
-                    const clonedDate = new Date(date);
-                    if (isTimezoneChangeInDate(clonedDate)) {
-                        const result = new Date(clonedDate);
-                        return new Date(result.setDate(result.getDate() + 1))
-                    }
-                    return clonedDate
-                },
-                getMachineTimezoneName: getMachineTimezoneName,
-                isEqualLocalTimeZone: isEqualLocalTimeZone,
-                addOffsetsWithoutDST: function(date) {
-                    for (var _len = arguments.length, offsets = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
-                        offsets[_key - 1] = arguments[_key]
-                    }
-                    const newDate = _date.dateUtilsTs.addOffsets(date, ...offsets);
-                    const daylightShift = getDaylightOffsetInMs(date, newDate);
-                    if (!daylightShift) {
-                        return newDate
-                    }
-                    const correctLocalDate = _date.dateUtilsTs.addOffsets(newDate, -daylightShift);
-                    const daylightSecondShift = getDaylightOffsetInMs(newDate, correctLocalDate);
-                    return !daylightSecondShift ? correctLocalDate : newDate
-                },
-                getTimeZones: function() {
-                    let date = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
-                    let timeZones = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : _timezone_list.default.value;
-                    return timeZones.map(timezoneId => ({
-                        id: timezoneId,
-                        title: getTimezoneTitle(timezoneId, date),
-                        offset: calculateTimezoneByValue(timezoneId, date)
-                    }))
-                },
-                getTimeZonesCache: () => _global_cache.globalCache.timezones.get("timeZonesCache") ?? [],
-                cacheTimeZones: async () => _global_cache.globalCache.timezones.memo("timeZonesCachePromise", () => _index.macroTaskArray.map(_timezone_list.default.value, timezoneId => ({
-                    id: timezoneId,
-                    title: getTimezoneTitle(timezoneId, new Date)
-                }), 10).then(data => _global_cache.globalCache.timezones.memo("timeZonesCache", () => data))),
-                isLocalTimeMidnightDST: date => {
-                    const startDayDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-                    return 1 === startDayDate.getHours()
-                }
-            };
-            exports.default = utils
         },
         95053(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
@@ -43539,6 +43160,212 @@
                 }, step, macroTaskTimeoutMs);
                 return result
             }
+        },
+        48676(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            var _errors = _interopRequireDefault(__webpack_require__( /*! ../../core/errors */ 87129));
+            var _date = __webpack_require__( /*! ../core/utils/date */ 55594);
+            var _index = __webpack_require__( /*! ../scheduler/utils/index */ 80356);
+            var _date2 = _interopRequireDefault(__webpack_require__( /*! ../../core/utils/date */ 41380));
+            var _global_cache = __webpack_require__( /*! ./global_cache */ 23710);
+            var _timezone_list = _interopRequireDefault(__webpack_require__( /*! ./timezones/timezone_list */ 95053));
+
+            function _interopRequireDefault(e) {
+                return e && e.__esModule ? e : {
+                    default: e
+                }
+            }
+            const timeZoneListSet = new Set(_timezone_list.default.value);
+            const toMs = _date2.default.dateToMilliseconds;
+            const offsetFormatRegexp = /^GMT(?:[+-]\d{2}:\d{2})?$/;
+            const getDaylightOffset = (startDate, endDate) => new Date(startDate).getTimezoneOffset() - new Date(endDate).getTimezoneOffset();
+            const getDaylightOffsetInMs = (startDate, endDate) => getDaylightOffset(startDate, endDate) * toMs("minute");
+            const getTimezoneOffsetChangeInMinutes = (startDate, endDate, updatedStartDate, updatedEndDate) => getDaylightOffset(updatedStartDate, updatedEndDate) - getDaylightOffset(startDate, endDate);
+            const getStringOffset = function(timeZone) {
+                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
+                let result = "";
+                try {
+                    var _dateTimeFormat$forma;
+                    const dateTimeFormat = _global_cache.globalCache.timezones.memo(`intl${timeZone}`, () => new Intl.DateTimeFormat("en-US", {
+                        timeZone: timeZone,
+                        timeZoneName: "longOffset"
+                    }));
+                    result = (null === (_dateTimeFormat$forma = dateTimeFormat.formatToParts(date).find(_ref => {
+                        let {
+                            type: type
+                        } = _ref;
+                        return "timeZoneName" === type
+                    })) || void 0 === _dateTimeFormat$forma ? void 0 : _dateTimeFormat$forma.value) ?? ""
+                } catch (e) {
+                    _errors.default.log("W0009", timeZone);
+                    return
+                }
+                const isSupportedFormat = offsetFormatRegexp.test(result);
+                if (!isSupportedFormat) {
+                    _errors.default.log("W0009", timeZone);
+                    return
+                }
+                return result
+            };
+            const getMachineTimezoneName = () => _global_cache.globalCache.timezones.memo("localTimezone", () => _date2.default.getMachineTimezoneName());
+            const isEqualLocalTimeZone = timeZoneName => {
+                const localTimeZoneName = getMachineTimezoneName();
+                if (localTimeZoneName && localTimeZoneName === timeZoneName) {
+                    return true
+                }
+                return false
+            };
+            const calculateTimezoneByValue = function(timeZone) {
+                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
+                if (!timeZone) {
+                    return
+                }
+                const isValidTimezone = timeZoneListSet.has(timeZone);
+                if (!isValidTimezone) {
+                    _errors.default.log("W0009", timeZone);
+                    return
+                }
+                const dateObj = new Date(date);
+                if (!_date.dateUtilsTs.isValidDate(dateObj)) {
+                    return
+                }
+                if (isEqualLocalTimeZone(timeZone)) {
+                    return -dateObj.getTimezoneOffset() / 60
+                }
+                return function(timeZone) {
+                    let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
+                    const offset = getStringOffset(timeZone, date);
+                    if (void 0 === offset) {
+                        return
+                    }
+                    if ("GMT" === offset) {
+                        return 0
+                    }
+                    const isMinus = "-" === offset.substring(3, 4);
+                    const hours = offset.substring(4, 6);
+                    const minutes = offset.substring(7, 9);
+                    const result = parseInt(hours, 10) + parseInt(minutes, 10) / 60;
+                    return isMinus ? -result : result
+                }(timeZone, dateObj)
+            };
+            const getTimezoneTitle = function(timeZone) {
+                let date = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
+                if (!_date.dateUtilsTs.isValidDate(date)) {
+                    return ""
+                }
+                const tzNamePart = timeZone.replace(/\//g, " - ").replace(/_/g, " ");
+                const offset = getStringOffset(timeZone, date);
+                if (void 0 === offset) {
+                    return
+                }
+                const offsetNamePart = (offset => {
+                    if ("GMT" === offset) {
+                        return `${offset} +00:00`
+                    }
+                    return offset.replace("GMT", "GMT ")
+                })(offset);
+                return `(${offsetNamePart}) ${tzNamePart}`
+            };
+            const _getDaylightOffsetByTimezone = (startDate, endDate, timeZone) => {
+                const startDayOffset = calculateTimezoneByValue(timeZone, startDate);
+                const endDayOffset = calculateTimezoneByValue(timeZone, endDate);
+                if (void 0 === startDayOffset || void 0 === endDayOffset) {
+                    return 0
+                }
+                return startDayOffset - endDayOffset
+            };
+            const isTimezoneChangeInDate = date => {
+                const startDayDate = new Date(new Date(date).setHours(0, 0, 0, 0));
+                const endDayDate = new Date(new Date(date).setHours(23, 59, 59, 0));
+                return startDayDate.getTimezoneOffset() - endDayDate.getTimezoneOffset() !== 0
+            };
+            const getClientTimezoneOffset = function() {
+                let date = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
+                return 6e4 * date.getTimezoneOffset()
+            };
+            const utils = {
+                getDaylightOffset: getDaylightOffset,
+                getDaylightOffsetInMs: getDaylightOffsetInMs,
+                getTimezoneOffsetChangeInMinutes: getTimezoneOffsetChangeInMinutes,
+                getTimezoneOffsetChangeInMs: (startDate, endDate, updatedStartDate, updatedEndDate) => {
+                    const minutes = getTimezoneOffsetChangeInMinutes(startDate, endDate, updatedStartDate, updatedEndDate);
+                    return minutes * toMs("minute")
+                },
+                calculateTimezoneByValue: calculateTimezoneByValue,
+                getCorrectedDateByDaylightOffsets: (convertedOriginalStartDate, convertedDate, date, timeZone, startDateTimezone) => {
+                    const daylightOffsetByCommonTimezone = _getDaylightOffsetByTimezone(convertedOriginalStartDate, convertedDate, timeZone);
+                    const daylightOffsetByAppointmentTimezone = _getDaylightOffsetByTimezone(convertedOriginalStartDate, convertedDate, startDateTimezone);
+                    const diff = daylightOffsetByCommonTimezone - daylightOffsetByAppointmentTimezone;
+                    return new Date(date.getTime() - diff * toMs("hour"))
+                },
+                isSameAppointmentDates: (startDate, endDate) => {
+                    const adjustedEndDate = new Date(endDate.getTime() - 1);
+                    return _date2.default.sameDate(startDate, adjustedEndDate)
+                },
+                correctRecurrenceExceptionByTimezone: (exception, exceptionByStartDate) => {
+                    const timezoneOffset = (exception.getTimezoneOffset() - exceptionByStartDate.getTimezoneOffset()) / 60;
+                    return new Date(exception.getTime() + timezoneOffset * toMs("hour"))
+                },
+                getClientTimezoneOffset: getClientTimezoneOffset,
+                getDiffBetweenClientTimezoneOffsets: function() {
+                    let firstDate = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
+                    let secondDate = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Date;
+                    return getClientTimezoneOffset(firstDate) - getClientTimezoneOffset(secondDate)
+                },
+                createUTCDateWithLocalOffset: date => {
+                    if (!date) {
+                        return date
+                    }
+                    return new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate(), date.getHours(), date.getMinutes(), date.getSeconds()))
+                },
+                createDateFromUTCWithLocalOffset: date => new Date(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate(), date.getUTCHours(), date.getUTCMinutes(), date.getUTCSeconds()),
+                isTimezoneChangeInDate: isTimezoneChangeInDate,
+                getDateWithoutTimezoneChange: date => {
+                    const clonedDate = new Date(date);
+                    if (isTimezoneChangeInDate(clonedDate)) {
+                        const result = new Date(clonedDate);
+                        return new Date(result.setDate(result.getDate() + 1))
+                    }
+                    return clonedDate
+                },
+                getMachineTimezoneName: getMachineTimezoneName,
+                isEqualLocalTimeZone: isEqualLocalTimeZone,
+                addOffsetsWithoutDST: function(date) {
+                    for (var _len = arguments.length, offsets = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+                        offsets[_key - 1] = arguments[_key]
+                    }
+                    const newDate = _date.dateUtilsTs.addOffsets(date, ...offsets);
+                    const daylightShift = getDaylightOffsetInMs(date, newDate);
+                    if (!daylightShift) {
+                        return newDate
+                    }
+                    const correctLocalDate = _date.dateUtilsTs.addOffsets(newDate, -daylightShift);
+                    const daylightSecondShift = getDaylightOffsetInMs(newDate, correctLocalDate);
+                    return !daylightSecondShift ? correctLocalDate : newDate
+                },
+                getTimeZones: function() {
+                    let date = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Date;
+                    let timeZones = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : _timezone_list.default.value;
+                    return timeZones.map(timezoneId => ({
+                        id: timezoneId,
+                        title: getTimezoneTitle(timezoneId, date),
+                        offset: calculateTimezoneByValue(timezoneId, date)
+                    }))
+                },
+                getTimeZonesCache: () => _global_cache.globalCache.timezones.get("timeZonesCache") ?? [],
+                cacheTimeZones: async () => _global_cache.globalCache.timezones.memo("timeZonesCachePromise", () => _index.macroTaskArray.map(_timezone_list.default.value, timezoneId => ({
+                    id: timezoneId,
+                    title: getTimezoneTitle(timezoneId, new Date)
+                }), 10).then(data => _global_cache.globalCache.timezones.memo("timeZonesCache", () => data))),
+                isLocalTimeMidnightDST: date => {
+                    const startDayDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+                    return 1 === startDayDate.getHours()
+                }
+            };
+            exports.default = utils
         },
         5285(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
@@ -43764,7 +43591,7 @@
                     return Object.assign({}, super._getDefaultOptions(), {
                         value: null,
                         name: "",
-                        onValueChanged: null,
+                        onValueChanged: void 0,
                         readOnly: false,
                         isValid: true,
                         validationError: null,
@@ -47272,8 +47099,8 @@
                         pulledDownText: _message.default.format("dxScrollView-pulledDownText"),
                         refreshingText: _message.default.format("dxScrollView-refreshingText"),
                         reachBottomText: _message.default.format("dxScrollView-reachBottomText"),
-                        onPullDown: null,
-                        onReachBottom: null,
+                        onPullDown: void 0,
+                        onReachBottom: void 0,
                         refreshStrategy: "pullDown"
                     })
                 }
@@ -50834,6 +50661,267 @@
                 isPendingThemeLoaded: isPendingThemeLoaded
             }
         },
+        98034(__unused_webpack_module, exports) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.convertTo01Bounds = convertTo01Bounds;
+            exports.hslToRgb = hslToRgb;
+            exports.hsvToRgb = hsvToRgb;
+            exports.hueToRgb = hueToRgb;
+            exports.isIntegerBetweenMinAndMax = function(value) {
+                let min = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+                let max = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 255;
+                if ("number" !== typeof value || value % 1 !== 0 || value < min || value > max || isNaN(value)) {
+                    return false
+                }
+                return true
+            };
+            exports.makeColorTint = makeColorTint;
+            exports.modifyColorTint = modifyColorTint;
+            exports.normalize = function(colorComponent) {
+                let def = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+                let max = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 255;
+                if (void 0 === colorComponent || Number.isNaN(colorComponent) || colorComponent < 0) {
+                    return def
+                }
+                return colorComponent > max ? max : colorComponent
+            };
+            exports.parseColor = function(color) {
+                if ("transparent" === color) {
+                    return [0, 0, 0, 0]
+                }
+                for (const colorType of standardColorTypes) {
+                    const match = colorType.re.exec(color);
+                    if (match) {
+                        return colorType.process(match)
+                    }
+                }
+                return null
+            };
+            exports.toHexFromRgb = function(r, g, b) {
+                return `#${(16777216|r<<16|g<<8|b).toString(16).slice(1)}`
+            };
+            exports.toHslFromRgb = function(r, g, b) {
+                const r01 = convertTo01Bounds(r, 255);
+                const g01 = convertTo01Bounds(g, 255);
+                const b01 = convertTo01Bounds(b, 255);
+                const max = Math.max(r01, g01, b01);
+                const min = Math.min(r01, g01, b01);
+                const maxMinSum = max + min;
+                let h = 0;
+                let s = 0;
+                const l = maxMinSum / 2;
+                if (max === min) {
+                    h = 0;
+                    s = 0
+                } else {
+                    const delta = max - min;
+                    if (l > .5) {
+                        s = delta / (2 - maxMinSum)
+                    } else {
+                        s = delta / maxMinSum
+                    }
+                    h = function(r, g, b, delta) {
+                        const max = Math.max(r, g, b);
+                        switch (max) {
+                            case r:
+                                return (g - b) / delta + (g < b ? 6 : 0);
+                            case g:
+                                return (b - r) / delta + 2;
+                            case b:
+                                return (r - g) / delta + 4;
+                            default:
+                                return 0
+                        }
+                    }(r01, g01, b01, delta);
+                    h /= 6
+                }
+                return {
+                    h: Math.round(360 * h),
+                    s: Math.round(100 * s),
+                    l: Math.round(100 * l)
+                }
+            };
+            exports.toHsvFromRgb = function(r, g, b) {
+                const max = Math.max(r, g, b);
+                const min = Math.min(r, g, b);
+                const delta = max - min;
+                let H = 0;
+                let S = 0;
+                let V = max;
+                S = 0 === max ? 0 : 1 - min / max;
+                if (max === min) {
+                    H = 0
+                } else {
+                    switch (max) {
+                        case r:
+                            H = (g - b) / delta * 60;
+                            if (g < b) {
+                                H += 360
+                            }
+                            break;
+                        case g:
+                            H = (b - r) / delta * 60 + 120;
+                            break;
+                        case b:
+                            H = (r - g) / delta * 60 + 240
+                    }
+                }
+                S *= 100;
+                V *= 100 / 255;
+                return {
+                    h: Math.round(H),
+                    s: Math.round(S),
+                    v: Math.round(V)
+                }
+            };
+
+            function makeColorTint(colorPart, h) {
+                let colorTint = h;
+                if ("r" === colorPart) {
+                    colorTint = h + 1 / 3
+                }
+                if ("b" === colorPart) {
+                    colorTint = h - 1 / 3
+                }
+                return colorTint
+            }
+
+            function modifyColorTint(colorTint) {
+                let tint = colorTint;
+                if (tint < 0) {
+                    tint += 1
+                }
+                if (tint > 1) {
+                    tint -= 1
+                }
+                return tint
+            }
+
+            function hueToRgb(p, q, colorTint) {
+                const tint = modifyColorTint(colorTint);
+                if (tint < 1 / 6) {
+                    return p + 6 * (q - p) * tint
+                }
+                if (tint < .5) {
+                    return q
+                }
+                if (tint < 2 / 3) {
+                    return p + (q - p) * (2 / 3 - tint) * 6
+                }
+                return p
+            }
+
+            function convertTo01Bounds(n, max) {
+                const bounded = Math.min(max, Math.max(0, n));
+                if (Math.abs(bounded - max) < 1e-6) {
+                    return 1
+                }
+                return bounded % max / max
+            }
+
+            function hsvToRgb(h, s, v) {
+                const index = Math.floor(h % 360 / 60);
+                const vMin = (100 - s) * v / 100;
+                const a = h % 60 / 60 * (v - vMin);
+                const vInc = vMin + a;
+                const vDec = v - a;
+                let r = 0;
+                let g = 0;
+                let b = 0;
+                switch (index) {
+                    case 0:
+                        r = v;
+                        g = vInc;
+                        b = vMin;
+                        break;
+                    case 1:
+                        r = vDec;
+                        g = v;
+                        b = vMin;
+                        break;
+                    case 2:
+                        r = vMin;
+                        g = v;
+                        b = vInc;
+                        break;
+                    case 3:
+                        r = vMin;
+                        g = vDec;
+                        b = v;
+                        break;
+                    case 4:
+                        r = vInc;
+                        g = vMin;
+                        b = v;
+                        break;
+                    case 5:
+                        r = v;
+                        g = vMin;
+                        b = vDec
+                }
+                return [Math.round(2.55 * r), Math.round(2.55 * g), Math.round(2.55 * b)]
+            }
+
+            function hslToRgb(h, s, l) {
+                let r = 0;
+                let g = 0;
+                let b = 0;
+                const h01 = convertTo01Bounds(h, 360);
+                const s01 = convertTo01Bounds(s, 100);
+                const l01 = convertTo01Bounds(l, 100);
+                if (0 === s01) {
+                    r = l01;
+                    g = l01;
+                    b = l01
+                } else {
+                    const q = l01 < .5 ? l01 * (1 + s01) : l01 + s01 - l01 * s01;
+                    const p = 2 * l01 - q;
+                    r = hueToRgb(p, q, makeColorTint("r", h01));
+                    g = hueToRgb(p, q, makeColorTint("g", h01));
+                    b = hueToRgb(p, q, makeColorTint("b", h01))
+                }
+                return [Math.round(255 * r), Math.round(255 * g), Math.round(255 * b)]
+            }
+            const standardColorTypes = [{
+                re: /^rgb\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
+                process: colorString => [parseInt(colorString[1], 10), parseInt(colorString[2], 10), parseInt(colorString[3], 10)]
+            }, {
+                re: /^rgba\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3}),\s*(\d*\.*\d+)\)$/,
+                process: colorString => [parseInt(colorString[1], 10), parseInt(colorString[2], 10), parseInt(colorString[3], 10), parseFloat(colorString[4])]
+            }, {
+                re: /^#([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})$/,
+                process: colorString => [parseInt(colorString[1], 16), parseInt(colorString[2], 16), parseInt(colorString[3], 16)]
+            }, {
+                re: /^#([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})$/,
+                process: colorString => [parseInt(colorString[1], 16), parseInt(colorString[2], 16), parseInt(colorString[3], 16), Number((parseInt(colorString[4], 16) / 255).toFixed(2))]
+            }, {
+                re: /^#([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})$/,
+                process: colorString => [parseInt(colorString[1] + colorString[1], 16), parseInt(colorString[2] + colorString[2], 16), parseInt(colorString[3] + colorString[3], 16), Number((parseInt(colorString[4] + colorString[4], 16) / 255).toFixed(2))]
+            }, {
+                re: /^#([a-f0-9]{1})([a-f0-9]{1})([a-f0-9]{1})$/,
+                process: colorString => [parseInt(colorString[1] + colorString[1], 16), parseInt(colorString[2] + colorString[2], 16), parseInt(colorString[3] + colorString[3], 16)]
+            }, {
+                re: /^hsv\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
+                process(colorString) {
+                    const h = parseInt(colorString[1], 10);
+                    const s = parseInt(colorString[2], 10);
+                    const v = parseInt(colorString[3], 10);
+                    const rgb = hsvToRgb(h, s, v);
+                    return [rgb[0], rgb[1], rgb[2], 1, [h, s, v]]
+                }
+            }, {
+                re: /^hsl\((\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\)$/,
+                process(colorString) {
+                    const h = parseInt(colorString[1], 10);
+                    const s = parseInt(colorString[2], 10);
+                    const l = parseInt(colorString[3], 10);
+                    const rgb = hslToRgb(h, s, l);
+                    return [rgb[0], rgb[1], rgb[2], 1, null, [h, s, l]]
+                }
+            }]
+        },
         24491(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -51838,7 +51926,7 @@
                     };
                     that._setTickOffset();
                     that._isHorizontal = options.isHorizontal;
-                    that.pane = options.pane;
+                    that.pane = options.pane ?? that.pane;
                     that.name = options.name;
                     that.priority = options.priority;
                     that._hasLabelFormat = "" !== labelOpt.format && (0, _type.isDefined)(labelOpt.format);
@@ -81663,12 +81751,12 @@
 
                     function addColor(pos) {
                         const k = sourceCount * pos;
-                        const kl = _floor(k);
-                        const kr = _ceil(k);
+                        const kl = Math.floor(k);
+                        const kr = Math.ceil(k);
                         gradient.push(colors[kl].blend(colors[kr], k - kl).toHex())
                     }
                     for (i = 0; i <= sourceCount; ++i) {
-                        colors.push(new _color.default(source[i]))
+                        colors.push(new _color.Color(source[i]))
                     }
                     if (colorCount > 0) {
                         for (i = 0; i <= colorCount; ++i) {
@@ -81691,8 +81779,8 @@
                     type: "gradientSet",
                     themeDefault: themeDefaultPalette
                 });
-                const color1 = new _color.default(palette[0]);
-                const color2 = new _color.default(palette[1]);
+                const color1 = new _color.Color(palette[0]);
+                const color2 = new _color.Color(palette[1]);
                 return {
                     getColor: ratio => ratio >= 0 && ratio <= 1 ? color1.blend(color2, ratio).toHex() : null
                 }
@@ -81701,12 +81789,12 @@
             exports.registerPalette = function(name, palette) {
                 const item = {};
                 let paletteName;
-                if (_isArray(palette)) {
+                if (Array.isArray(palette)) {
                     item.simpleSet = palette.slice(0)
                 } else if (palette) {
-                    item.simpleSet = _isArray(palette.simpleSet) ? palette.simpleSet.slice(0) : void 0;
-                    item.indicatingSet = _isArray(palette.indicatingSet) ? palette.indicatingSet.slice(0) : void 0;
-                    item.gradientSet = _isArray(palette.gradientSet) ? palette.gradientSet.slice(0) : void 0;
+                    item.simpleSet = Array.isArray(palette.simpleSet) ? palette.simpleSet.slice(0) : void 0;
+                    item.indicatingSet = Array.isArray(palette.indicatingSet) ? palette.indicatingSet.slice(0) : void 0;
+                    item.gradientSet = Array.isArray(palette.gradientSet) ? palette.gradientSet.slice(0) : void 0;
                     item.accentColor = palette.accentColor
                 }
                 if (!item.accentColor) {
@@ -81717,16 +81805,10 @@
                     (0, _extend.extend)(palettes[paletteName] = palettes[paletteName] || {}, item)
                 }
             };
-            var _color = (e = __webpack_require__( /*! ../../color */ 43101), e && e.__esModule ? e : {
-                default: e
-            });
-            var e;
             var _extend = __webpack_require__( /*! ../../core/utils/extend */ 52576);
             var _type = __webpack_require__( /*! ../../core/utils/type */ 11528);
+            var _color = __webpack_require__( /*! ../color */ 24267);
             var _utils = __webpack_require__( /*! ../viz/core/utils */ 98013);
-            const _floor = Math.floor;
-            const _ceil = Math.ceil;
-            const _isArray = Array.isArray;
             const DEFAULT_PALETTE = "material";
             const palettes = {
                 [DEFAULT_PALETTE]: {
@@ -81836,7 +81918,7 @@
                 palette = palette || (void 0 === currentPaletteName ? parameters.themeDefault : currentPalette());
                 let result;
                 const type = parameters.type;
-                if (_isArray(palette)) {
+                if (Array.isArray(palette)) {
                     return palette.slice(0)
                 } else {
                     if ((0, _type.isString)(palette)) {
@@ -81907,11 +81989,11 @@
                 return {
                     getColor(index, count) {
                         const paletteCount = palette.length;
-                        const cycles = _floor((count - 1) / paletteCount + 1);
+                        const cycles = Math.floor((count - 1) / paletteCount + 1);
                         const color = palette[index % paletteCount];
                         if (cycles > 1) {
                             return function(color, cycleIndex, cycleCount) {
-                                const hsl = new _color.default(color).hsl;
+                                const hsl = new _color.Color(color).hsl;
                                 let l = hsl.l / 100;
                                 const diapason = cycleCount - 1 / cycleCount;
                                 let minL = l - .5 * diapason;
@@ -81930,8 +82012,8 @@
                                     l += cycleDiff / cycleMiddle * (maxL - l)
                                 }
                                 hsl.l = 100 * l;
-                                return _color.default.prototype.fromHSL(hsl).toHex()
-                            }(color, _floor(index / paletteCount), cycles)
+                                return _color.Color.fromHSL(hsl).toHex()
+                            }(color, Math.floor(index / paletteCount), cycles)
                         }
                         return color
                     },
@@ -82009,8 +82091,8 @@
                                     continue
                                 } else {
                                     const c2 = getColorAndDistance(paletteWithEmptyColors, i, paletteLength);
-                                    const color2 = new _color.default(c2[0]);
-                                    color1 = new _color.default(color1);
+                                    const color2 = new _color.Color(c2[0]);
+                                    color1 = new _color.Color(color1);
                                     for (let j = 0; j < c2[1]; j++, i++) {
                                         paletteWithEmptyColors[i] = color1.blend(color2, (j + 1) / (c2[1] + 1)).toHex()
                                     }
@@ -82080,11 +82162,11 @@
             }
 
             function getNewColor(currentColor, step) {
-                let newColor = new _color.default(currentColor).alter(step);
+                let newColor = new _color.Color(currentColor).alter(step);
                 const lightness = (color = newColor, .3 * color.r + .59 * color.g + .11 * color.b);
                 var color;
                 if (lightness > 200 || lightness < 55) {
-                    newColor = new _color.default(currentColor).alter(-step / 2)
+                    newColor = new _color.Color(currentColor).alter(-step / 2)
                 }
                 return newColor.toHex()
             }
@@ -101797,11 +101879,11 @@
         },
         43101(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_color = (e = __webpack_require__( /*! ./__internal/m_color */ 54699), e && e.__esModule ? e : {
+            var _color = (e = __webpack_require__( /*! ./__internal/color */ 24267), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_color.default;
+            exports.default = _color.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -102113,11 +102195,11 @@
         },
         95256(__unused_webpack_module, exports, __webpack_require__) {
             exports.getTimeZones = void 0;
-            var _m_utils_time_zone = (e = __webpack_require__( /*! ../../../__internal/scheduler/m_utils_time_zone */ 18648), e && e.__esModule ? e : {
+            var _utils_time_zone = (e = __webpack_require__( /*! ../../../__internal/scheduler/utils_time_zone */ 48676), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.getTimeZones = _m_utils_time_zone.default.getTimeZones
+            exports.getTimeZones = _utils_time_zone.default.getTimeZones
         },
         52391(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "Event", {
@@ -105021,8 +105103,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.3";
-            exports.fullVersion = "26.1.3"
+            exports.version = "26.1.4";
+            exports.fullVersion = "26.1.4"
         },
         48367(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "c", {

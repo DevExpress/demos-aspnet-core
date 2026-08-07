@@ -1,5 +1,5 @@
 /*!
- * DevExtreme-Quill Editor v.1.7.9
+ * DevExtreme-Quill Editor v.1.7.10
  * https://js.devexpress.com/
  * Copyright (c) 2020, Developer Express Inc.
  * Copyright (c) 2017, Slab
@@ -19,38 +19,36 @@
 return /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 6981
+/***/ 2962
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ OverriddenAttributor)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7735);
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2144);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6392);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
-  _inherits(OverriddenAttributor, _Attributor);
-  var _super = _createSuper(OverriddenAttributor);
   function OverriddenAttributor(attrName, keyName) {
     var _options$allowedTags;
     var _this;
@@ -58,11 +56,12 @@ var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
       allowedTags: []
     };
     _classCallCheck(this, OverriddenAttributor);
-    _this = _super.call(this, attrName, keyName, options);
+    _this = _callSuper(this, OverriddenAttributor, [attrName, keyName, options]);
     _this.allowedTags = (_options$allowedTags = options.allowedTags) !== null && _options$allowedTags !== void 0 ? _options$allowedTags : [];
     return _this;
   }
-  _createClass(OverriddenAttributor, [{
+  _inherits(OverriddenAttributor, _Attributor);
+  return _createClass(OverriddenAttributor, [{
     key: "add",
     value: function add(node, value) {
       return _decorators__WEBPACK_IMPORTED_MODULE_1__/* .decorateMethodWithKeyName */ .rd.call(this, _superPropGet(OverriddenAttributor, "add", this, 1), node, value);
@@ -88,13 +87,12 @@ var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
       return (0,_decorators__WEBPACK_IMPORTED_MODULE_1__/* .decorateKeys */ .oW)(_superPropGet(OverriddenAttributor, "keys", this), node, _utils__WEBPACK_IMPORTED_MODULE_2__/* .KeyNameType */ .f0.attribute);
     }
   }]);
-  return OverriddenAttributor;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.Attributor);
 
 
 /***/ },
 
-/***/ 7735
+/***/ 6392
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -103,7 +101,7 @@ var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
 /* harmony export */   rM: () => (/* binding */ decorateCanAdd),
 /* harmony export */   rd: () => (/* binding */ decorateMethodWithKeyName)
 /* harmony export */ });
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2144);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(6525);
 
 function decorateMethodWithKeyName(method) {
   var originalKeyName = this.keyName;
@@ -127,38 +125,36 @@ function decorateKeys(originKeys, node, keyType) {
 
 /***/ },
 
-/***/ 8151
+/***/ 1596
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ OverriddenStyleAttributor)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7735);
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2144);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6392);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
-  _inherits(OverriddenStyleAttributor, _StyleAttributor);
-  var _super = _createSuper(OverriddenStyleAttributor);
   function OverriddenStyleAttributor(attrName, keyName) {
     var _options$allowedTags;
     var _this;
@@ -166,11 +162,12 @@ var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
       allowedTags: []
     };
     _classCallCheck(this, OverriddenStyleAttributor);
-    _this = _super.call(this, attrName, keyName, options);
+    _this = _callSuper(this, OverriddenStyleAttributor, [attrName, keyName, options]);
     _this.allowedTags = (_options$allowedTags = options.allowedTags) !== null && _options$allowedTags !== void 0 ? _options$allowedTags : [];
     return _this;
   }
-  _createClass(OverriddenStyleAttributor, [{
+  _inherits(OverriddenStyleAttributor, _StyleAttributor);
+  return _createClass(OverriddenStyleAttributor, [{
     key: "add",
     value: function add(node, value) {
       return _decorators__WEBPACK_IMPORTED_MODULE_1__/* .decorateMethodWithKeyName */ .rd.call(this, _superPropGet(OverriddenStyleAttributor, "add", this, 1), node, value);
@@ -196,13 +193,12 @@ var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
       return (0,_decorators__WEBPACK_IMPORTED_MODULE_1__/* .decorateKeys */ .oW)(_superPropGet(OverriddenStyleAttributor, "keys", this), node, _utils__WEBPACK_IMPORTED_MODULE_2__/* .KeyNameType */ .f0.style);
     }
   }]);
-  return OverriddenStyleAttributor;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor);
 
 
 /***/ },
 
-/***/ 2144
+/***/ 6525
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -211,8 +207,8 @@ var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
 /* harmony export */   CP: () => (/* binding */ removeCustomPrefixFromKeyName),
 /* harmony export */   f0: () => (/* binding */ KeyNameType)
 /* harmony export */ });
-/* harmony import */ var _formats_table_attributors_table_config__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(5446);
-/* harmony import */ var _formats_table_attributors_cell_config__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7546);
+/* harmony import */ var _formats_table_attributors_table_config__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3265);
+/* harmony import */ var _formats_table_attributors_cell_config__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(519);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
@@ -251,7 +247,7 @@ function removeCustomPrefixFromKeyName(keyNameWithPrefix) {
 
 /***/ },
 
-/***/ 279
+/***/ 9733
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -264,19 +260,19 @@ __webpack_require__.d(__webpack_exports__, {
   Ay: () => (/* binding */ Block)
 });
 
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
-// EXTERNAL MODULE: ./node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(8051);
+// EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
+var parchment = __webpack_require__(7516);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(4285);
+var blots_break = __webpack_require__(9072);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(4633);
+var inline = __webpack_require__(18);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(2167);
+var blots_text = __webpack_require__(6424);
 // EXTERNAL MODULE: ./attributors/utils.js
-var utils = __webpack_require__(2144);
+var utils = __webpack_require__(6525);
 ;// ./parchment/override.js
 
 
@@ -325,16 +321,16 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -344,16 +340,15 @@ function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? O
 overrideParchment();
 var NEWLINE_LENGTH = 1;
 var Block = /*#__PURE__*/function (_BlockBlot) {
-  _inherits(Block, _BlockBlot);
-  var _super = _createSuper(Block);
   function Block(scroll, domNode) {
     var _this;
     _classCallCheck(this, Block);
-    _this = _super.call(this, scroll, domNode);
+    _this = _callSuper(this, Block, [scroll, domNode]);
     _this.cache = {};
     return _this;
   }
-  _createClass(Block, [{
+  _inherits(Block, _BlockBlot);
+  return _createClass(Block, [{
     key: "delta",
     value: function delta() {
       if (this.cache.delta == null) {
@@ -469,20 +464,18 @@ var Block = /*#__PURE__*/function (_BlockBlot) {
       return next;
     }
   }]);
-  return Block;
 }(parchment.BlockBlot);
 Block.blotName = 'block';
 Block.tagName = 'P';
 Block.defaultChild = blots_break/* default */.A;
 Block.allowedChildren = [blots_break/* default */.A, inline/* default */.A, parchment.EmbedBlot, blots_text/* default */.A];
 var BlockEmbed = /*#__PURE__*/function (_EmbedBlot) {
-  _inherits(BlockEmbed, _EmbedBlot);
-  var _super2 = _createSuper(BlockEmbed);
   function BlockEmbed() {
     _classCallCheck(this, BlockEmbed);
-    return _super2.apply(this, arguments);
+    return _callSuper(this, BlockEmbed, arguments);
   }
-  _createClass(BlockEmbed, [{
+  _inherits(BlockEmbed, _EmbedBlot);
+  return _createClass(BlockEmbed, [{
     key: "attach",
     value: function attach() {
       _superPropGet(BlockEmbed, "attach", this, 3)([]);
@@ -518,7 +511,6 @@ var BlockEmbed = /*#__PURE__*/function (_EmbedBlot) {
       }
     }
   }]);
-  return BlockEmbed;
 }(parchment.EmbedBlot);
 BlockEmbed.scope = parchment.Scope.BLOCK_BLOT;
 // It is important for cursor behavior BlockEmbeds use tags that are block level elements
@@ -552,36 +544,35 @@ function bubbleFormats(blot) {
 
 /***/ },
 
-/***/ 4285
+/***/ 9072
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var Break = /*#__PURE__*/function (_EmbedBlot) {
-  _inherits(Break, _EmbedBlot);
-  var _super = _createSuper(Break);
   function Break() {
     _classCallCheck(this, Break);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Break, arguments);
   }
-  _createClass(Break, [{
+  _inherits(Break, _EmbedBlot);
+  return _createClass(Break, [{
     key: "optimize",
     value: function optimize() {
       if (this.prev || this.next) {
@@ -604,7 +595,6 @@ var Break = /*#__PURE__*/function (_EmbedBlot) {
       return undefined;
     }
   }]);
-  return Break;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.EmbedBlot);
 Break.blotName = 'break';
 Break.tagName = 'BR';
@@ -612,82 +602,80 @@ Break.tagName = 'BR';
 
 /***/ },
 
-/***/ 3637
+/***/ 5304
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var Container = /*#__PURE__*/function (_ContainerBlot) {
-  _inherits(Container, _ContainerBlot);
-  var _super = _createSuper(Container);
   function Container() {
     _classCallCheck(this, Container);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Container, arguments);
   }
+  _inherits(Container, _ContainerBlot);
   return _createClass(Container);
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.ContainerBlot);
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Container);
 
 /***/ },
 
-/***/ 2390
+/***/ 3913
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2167);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6424);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 var Cursor = /*#__PURE__*/function (_EmbedBlot) {
-  _inherits(Cursor, _EmbedBlot);
-  var _super = _createSuper(Cursor);
   function Cursor(scroll, domNode, selection) {
     var _this;
     _classCallCheck(this, Cursor);
-    _this = _super.call(this, scroll, domNode);
+    _this = _callSuper(this, Cursor, [scroll, domNode]);
     _this.selection = selection;
     _this.textNode = document.createTextNode(Cursor.CONTENTS);
     _this.domNode.appendChild(_this.textNode);
     _this.savedLength = 0;
     return _this;
   }
-  _createClass(Cursor, [{
+  _inherits(Cursor, _EmbedBlot);
+  return _createClass(Cursor, [{
     key: "detach",
     value: function detach() {
       // super.detach() will also clear domNode.__blot
@@ -824,7 +812,6 @@ var Cursor = /*#__PURE__*/function (_EmbedBlot) {
       return undefined;
     }
   }]);
-  return Cursor;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.EmbedBlot);
 Cursor.blotName = 'cursor';
 Cursor.className = 'ql-cursor';
@@ -835,41 +822,39 @@ Cursor.CONTENTS = "\uFEFF"; // Zero width no break space
 
 /***/ },
 
-/***/ 967
+/***/ 7170
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2167);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6424);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 var GUARD_TEXT = "\uFEFF";
 var Embed = /*#__PURE__*/function (_EmbedBlot) {
-  _inherits(Embed, _EmbedBlot);
-  var _super = _createSuper(Embed);
   function Embed(scroll, node) {
     var _this;
     _classCallCheck(this, Embed);
-    _this = _super.call(this, scroll, node);
+    _this = _callSuper(this, Embed, [scroll, node]);
     _this.contentNode = document.createElement('span');
     _this.contentNode.setAttribute('contenteditable', false);
     Array.from(_this.domNode.childNodes).forEach(function (childNode) {
@@ -882,7 +867,8 @@ var Embed = /*#__PURE__*/function (_EmbedBlot) {
     _this.domNode.appendChild(_this.rightGuard);
     return _this;
   }
-  _createClass(Embed, [{
+  _inherits(Embed, _EmbedBlot);
+  return _createClass(Embed, [{
     key: "index",
     value: function index(node, offset) {
       if (node === this.leftGuard) return 0;
@@ -942,49 +928,47 @@ var Embed = /*#__PURE__*/function (_EmbedBlot) {
       });
     }
   }]);
-  return Embed;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.EmbedBlot);
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Embed);
 
 /***/ },
 
-/***/ 4633
+/***/ 18
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4285);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2167);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6424);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 var Inline = /*#__PURE__*/function (_InlineBlot) {
-  _inherits(Inline, _InlineBlot);
-  var _super = _createSuper(Inline);
   function Inline() {
     _classCallCheck(this, Inline);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Inline, arguments);
   }
-  _createClass(Inline, [{
+  _inherits(Inline, _InlineBlot);
+  return _createClass(Inline, [{
     key: "formatAt",
     value: function formatAt(index, length, name, value) {
       if (Inline.compare(this.statics.blotName, name) < 0 && this.scroll.query(name, parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.BLOT)) {
@@ -1023,7 +1007,6 @@ var Inline = /*#__PURE__*/function (_InlineBlot) {
       return 1;
     }
   }]);
-  return Inline;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.InlineBlot);
 Inline.allowedChildren = [Inline, _break__WEBPACK_IMPORTED_MODULE_1__/* ["default"] */ .A, parchment__WEBPACK_IMPORTED_MODULE_0__.EmbedBlot, _text__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A];
 // Lower index means deeper in the DOM tree, since not found (-1) is for embeds
@@ -1037,19 +1020,19 @@ Inline.order = ['cursor', 'inline',
 
 /***/ },
 
-/***/ 537
+/***/ 6014
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5881);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(279);
-/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(4285);
-/* harmony import */ var _container__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3637);
-/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1635);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9733);
+/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(9072);
+/* harmony import */ var _container__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5304);
+/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(298);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -1062,16 +1045,16 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -1082,14 +1065,12 @@ function isLine(blot) {
   return blot instanceof _block__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .Ay || blot instanceof _block__WEBPACK_IMPORTED_MODULE_2__/* .BlockEmbed */ .zo;
 }
 var Scroll = /*#__PURE__*/function (_ScrollBlot) {
-  _inherits(Scroll, _ScrollBlot);
-  var _super = _createSuper(Scroll);
   function Scroll(registry, domNode, _ref) {
     var _this;
     var emitter = _ref.emitter,
       toggleBlankClass = _ref.toggleBlankClass;
     _classCallCheck(this, Scroll);
-    _this = _super.call(this, registry, domNode);
+    _this = _callSuper(this, Scroll, [registry, domNode]);
     _this.emitter = emitter;
     _this.toggleBlankClass = toggleBlankClass;
     _this.batch = false;
@@ -1100,7 +1081,8 @@ var Scroll = /*#__PURE__*/function (_ScrollBlot) {
     });
     return _this;
   }
-  _createClass(Scroll, [{
+  _inherits(Scroll, _ScrollBlot);
+  return _createClass(Scroll, [{
     key: "batchStart",
     value: function batchStart() {
       if (!Array.isArray(this.batch)) {
@@ -1218,20 +1200,20 @@ var Scroll = /*#__PURE__*/function (_ScrollBlot) {
     value: function lines() {
       var index = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 0;
       var length = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : Number.MAX_VALUE;
-      var getLines = function getLines(blot, blotIndex, blotLength) {
+      var _getLines = function getLines(blot, blotIndex, blotLength) {
         var lines = [];
         var lengthLeft = blotLength;
         blot.children.forEachAt(blotIndex, blotLength, function (child, childIndex, childLength) {
           if (isLine(child)) {
             lines.push(child);
           } else if (child instanceof parchment__WEBPACK_IMPORTED_MODULE_0__.ContainerBlot) {
-            lines = lines.concat(getLines(child, childIndex, lengthLeft));
+            lines = lines.concat(_getLines(child, childIndex, lengthLeft));
           }
           lengthLeft -= childLength;
         });
         return lines;
       };
-      return getLines(this, index, length);
+      return _getLines(this, index, length);
     }
   }, {
     key: "optimize",
@@ -1286,7 +1268,6 @@ var Scroll = /*#__PURE__*/function (_ScrollBlot) {
       }
     }
   }]);
-  return Scroll;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.ScrollBlot);
 Scroll.blotName = 'scroll';
 Scroll.className = 'ql-editor';
@@ -1297,7 +1278,7 @@ Scroll.allowedChildren = [_block__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .
 
 /***/ },
 
-/***/ 2167
+/***/ 6424
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1305,28 +1286,27 @@ Scroll.allowedChildren = [_block__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .
 /* harmony export */   A: () => (/* binding */ Text),
 /* harmony export */   X: () => (/* binding */ escapeText)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var Text = /*#__PURE__*/function (_TextBlot) {
-  _inherits(Text, _TextBlot);
-  var _super = _createSuper(Text);
   function Text() {
     _classCallCheck(this, Text);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Text, arguments);
   }
+  _inherits(Text, _TextBlot);
   return _createClass(Text);
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.TextBlot);
 function escapeText(text) {
@@ -1348,27 +1328,27 @@ function escapeText(text) {
 
 /***/ },
 
-/***/ 1388
+/***/ 7627
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7498);
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(279);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4285);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(3637);
-/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(2390);
-/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(967);
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(4633);
-/* harmony import */ var _blots_scroll__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(537);
-/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(2167);
-/* harmony import */ var _modules_clipboard__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(3875);
-/* harmony import */ var _modules_history__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(413);
-/* harmony import */ var _modules_keyboard__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(9015);
-/* harmony import */ var _modules_uploader__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(9435);
-/* harmony import */ var _modules_input__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(8001);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(37);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9733);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9072);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5304);
+/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3913);
+/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(7170);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(18);
+/* harmony import */ var _blots_scroll__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(6014);
+/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(6424);
+/* harmony import */ var _modules_clipboard__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(4946);
+/* harmony import */ var _modules_history__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(108);
+/* harmony import */ var _modules_keyboard__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(8451);
+/* harmony import */ var _modules_uploader__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(6496);
+/* harmony import */ var _modules_input__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(4792);
 
 
 
@@ -1403,15 +1383,15 @@ _core_quill__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .Ay.register({
 
 /***/ },
 
-/***/ 8237
+/***/ 8502
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(967);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5881);
+/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7170);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -1438,7 +1418,7 @@ var Composition = /*#__PURE__*/function () {
       }
     });
   }
-  _createClass(Composition, [{
+  return _createClass(Composition, [{
     key: "isCompositionInProgress",
     value: function isCompositionInProgress() {
       return this.isComposing;
@@ -1463,13 +1443,12 @@ var Composition = /*#__PURE__*/function () {
       this.isComposing = false;
     }
   }]);
-  return Composition;
 }();
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Composition);
 
 /***/ },
 
-/***/ 5882
+/***/ 7732
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1479,29 +1458,29 @@ __webpack_require__.d(__webpack_exports__, {
   A: () => (/* binding */ editor)
 });
 
-// EXTERNAL MODULE: ./node_modules/lodash.clonedeep/index.js
-var lodash_clonedeep = __webpack_require__(9739);
+// EXTERNAL MODULE: ./node_modules/.pnpm/lodash.clonedeep@4.5.0/node_modules/lodash.clonedeep/index.js
+var lodash_clonedeep = __webpack_require__(830);
 var lodash_clonedeep_default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep);
-// EXTERNAL MODULE: ./node_modules/lodash.merge/index.js
-var lodash_merge = __webpack_require__(1124);
+// EXTERNAL MODULE: ./node_modules/.pnpm/lodash.merge@4.6.2/node_modules/lodash.merge/index.js
+var lodash_merge = __webpack_require__(4621);
 var lodash_merge_default = /*#__PURE__*/__webpack_require__.n(lodash_merge);
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
-// EXTERNAL MODULE: ./node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(8051);
+// EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
+var parchment = __webpack_require__(7516);
 // EXTERNAL MODULE: ./utils/is_equal.js
-var is_equal = __webpack_require__(6502);
+var is_equal = __webpack_require__(6229);
 // EXTERNAL MODULE: ./core/selection.js
-var selection = __webpack_require__(9649);
+var selection = __webpack_require__(7978);
 // EXTERNAL MODULE: ./blots/cursor.js
-var cursor = __webpack_require__(2390);
+var cursor = __webpack_require__(3913);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var blots_block = __webpack_require__(279);
+var blots_block = __webpack_require__(9733);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(4285);
+var blots_break = __webpack_require__(9072);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(2167);
+var blots_text = __webpack_require__(6424);
 ;// ./utils/remove_class.js
 function removeClass(node, className) {
   node.classList.remove(className);
@@ -1510,7 +1489,7 @@ function removeClass(node, className) {
   }
 }
 // EXTERNAL MODULE: ./utils/is_defined.js
-var is_defined = __webpack_require__(1967);
+var is_defined = __webpack_require__(2372);
 ;// ./core/editor.js
 function _toArray(r) { return _arrayWithHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableRest(); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
@@ -1549,7 +1528,7 @@ var Editor = /*#__PURE__*/function () {
     this.delta = this.getDelta();
     this.immediateFormats = new Set();
   }
-  _createClass(Editor, [{
+  return _createClass(Editor, [{
     key: "addImmediateFormat",
     value: function addImmediateFormat(name) {
       this.immediateFormats.add(name);
@@ -1817,7 +1796,6 @@ var Editor = /*#__PURE__*/function () {
       });
     }
   }]);
-  return Editor;
 }();
 function convertListHTML(items, lastIndent, types) {
   if (items.length === 0) {
@@ -2009,34 +1987,34 @@ function splitOpLines(ops) {
 
 /***/ },
 
-/***/ 5881
+/***/ 1730
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(6418);
+/* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9540);
 /* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(eventemitter3__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2088);
-/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(8559);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5203);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8583);
+/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(8076);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8042);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -2065,17 +2043,16 @@ if ((0,_utils_has_window__WEBPACK_IMPORTED_MODULE_1__/* ["default"] */ .A)()) {
   });
 }
 var Emitter = /*#__PURE__*/function (_EventEmitter) {
-  _inherits(Emitter, _EventEmitter);
-  var _super = _createSuper(Emitter);
   function Emitter() {
     var _this;
     _classCallCheck(this, Emitter);
-    _this = _super.call(this);
+    _this = _callSuper(this, Emitter);
     _this.listeners = {};
     _this.on('error', debug.error);
     return _this;
   }
-  _createClass(Emitter, [{
+  _inherits(Emitter, _EventEmitter);
+  return _createClass(Emitter, [{
     key: "emit",
     value: function emit() {
       var _debug$log;
@@ -2111,7 +2088,6 @@ var Emitter = /*#__PURE__*/function (_EventEmitter) {
       });
     }
   }]);
-  return Emitter;
 }((eventemitter3__WEBPACK_IMPORTED_MODULE_0___default()));
 Emitter.events = {
   EDITOR_CHANGE: 'editor-change',
@@ -2137,7 +2113,7 @@ Emitter.sources = {
 
 /***/ },
 
-/***/ 8559
+/***/ 8076
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2148,7 +2124,7 @@ Emitter.sources = {
 
 /***/ },
 
-/***/ 5203
+/***/ 8042
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2180,7 +2156,7 @@ debug.level = namespace.level;
 
 /***/ },
 
-/***/ 7031
+/***/ 6274
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2204,7 +2180,7 @@ Module.DEFAULTS = {};
 
 /***/ },
 
-/***/ 7498
+/***/ 37
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2212,22 +2188,22 @@ Module.DEFAULTS = {};
 /* harmony export */   Ay: () => (/* binding */ Quill)
 /* harmony export */ });
 /* unused harmony exports globalRegistry, expandConfig, overload */
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9739);
+/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(830);
 /* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1124);
+/* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4621);
 /* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(lodash_merge__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8051);
-/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5882);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(5881);
-/* harmony import */ var _module__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(7031);
-/* harmony import */ var _selection__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(9649);
-/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(8559);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(5203);
-/* harmony import */ var _theme__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(3582);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1967);
-/* harmony import */ var _composition__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(8237);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(7516);
+/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(7732);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1730);
+/* harmony import */ var _module__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(6274);
+/* harmony import */ var _selection__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(7978);
+/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(8076);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(8042);
+/* harmony import */ var _theme__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(6457);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2372);
+/* harmony import */ var _composition__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(8502);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
@@ -2323,7 +2299,7 @@ var Quill = /*#__PURE__*/function () {
     }
     this.allowReadOnlyEdits = false;
   }
-  _createClass(Quill, [{
+  return _createClass(Quill, [{
     key: "getInitialContent",
     value: function getInitialContent(html) {
       return this.clipboard.convert({
@@ -2745,7 +2721,6 @@ var Quill = /*#__PURE__*/function () {
       }
     }
   }]);
-  return Quill;
 }();
 Quill.DEFAULTS = {
   bounds: null,
@@ -2759,12 +2734,12 @@ Quill.DEFAULTS = {
 Quill.events = _emitter__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A.events;
 Quill.sources = _emitter__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A.sources;
 // eslint-disable-next-line no-undef
-Quill.version =  false ? 0 : "1.7.9";
+Quill.version =  false ? 0 : "1.7.10";
 Quill.MS_LIST_DATA_KEY = 'mso-list-data';
 Quill.replaceStyleAttribute = function (html) {
-  var tagAttrsRegex = /(?:(<[a-z0-9]+\s*))([\s\S]*?)(>|\/>)/gi;
+  var tagAttrsRegex = /(<[a-z0-9]+)([^>]*)(>)/gi;
   return html.replace(tagAttrsRegex, function (allTagAttrs, tagStart, tagAttrs, tagEnd) {
-    var contentWithoutStyle = tagAttrs.replace(/style\s*=/gi, "".concat(STYLE_ATTRIBUTE_KEY, "="));
+    var contentWithoutStyle = tagAttrs.replace(/style\s{0,10}=/gi, "".concat(STYLE_ATTRIBUTE_KEY, "="));
     return tagStart + contentWithoutStyle + tagEnd;
   });
 };
@@ -2937,7 +2912,7 @@ function shiftRange(range, index, length, source) {
 
 /***/ },
 
-/***/ 9649
+/***/ 7978
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2945,12 +2920,12 @@ function shiftRange(range, index, length, source) {
 /* harmony export */   A: () => (/* binding */ Selection),
 /* harmony export */   Q: () => (/* binding */ Range)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9739);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(830);
 /* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _utils_is_equal__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6502);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5881);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5203);
+/* harmony import */ var _utils_is_equal__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6229);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1730);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(8042);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -3034,7 +3009,7 @@ var Selection = /*#__PURE__*/function () {
     });
     this.update(_emitter__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A.sources.SILENT);
   }
-  _createClass(Selection, [{
+  return _createClass(Selection, [{
     key: "handleDragging",
     value: function handleDragging() {
       var _this2 = this;
@@ -3383,7 +3358,6 @@ var Selection = /*#__PURE__*/function () {
       }
     }
   }]);
-  return Selection;
 }();
 function contains(parent, descendant) {
   try {
@@ -3406,7 +3380,7 @@ function contains(parent, descendant) {
 
 /***/ },
 
-/***/ 3582
+/***/ 6457
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3426,7 +3400,7 @@ var Theme = /*#__PURE__*/function () {
     this.options = options;
     this.modules = {};
   }
-  _createClass(Theme, [{
+  return _createClass(Theme, [{
     key: "init",
     value: function init() {
       var _this = this;
@@ -3444,7 +3418,6 @@ var Theme = /*#__PURE__*/function () {
       return this.modules[name];
     }
   }]);
-  return Theme;
 }();
 Theme.DEFAULTS = {
   modules: {}
@@ -3456,7 +3429,7 @@ Theme.themes = {
 
 /***/ },
 
-/***/ 7753
+/***/ 8232
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3465,7 +3438,7 @@ Theme.themes = {
 /* harmony export */   gS: () => (/* binding */ AlignAttribute),
 /* harmony export */   qh: () => (/* binding */ AlignClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 
 var config = {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.BLOCK,
@@ -3478,7 +3451,7 @@ var AlignStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('ali
 
 /***/ },
 
-/***/ 8870
+/***/ 4253
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3486,8 +3459,8 @@ var AlignStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('ali
 /* harmony export */   l: () => (/* binding */ BackgroundClass),
 /* harmony export */   s: () => (/* binding */ BackgroundStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8983);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2262);
 
 
 var BackgroundClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('background', 'ql-bg', {
@@ -3500,39 +3473,38 @@ var BackgroundStyle = new _color__WEBPACK_IMPORTED_MODULE_1__/* .ColorAttributor
 
 /***/ },
 
-/***/ 1017
+/***/ 1214
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4633);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(18);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var Bold = /*#__PURE__*/function (_Inline) {
-  _inherits(Bold, _Inline);
-  var _super = _createSuper(Bold);
   function Bold() {
     _classCallCheck(this, Bold);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Bold, arguments);
   }
-  _createClass(Bold, [{
+  _inherits(Bold, _Inline);
+  return _createClass(Bold, [{
     key: "optimize",
     value: function optimize(context) {
       _superPropGet(Bold, "optimize", this, 3)([context]);
@@ -3551,7 +3523,6 @@ var Bold = /*#__PURE__*/function (_Inline) {
       return true;
     }
   }]);
-  return Bold;
 }(_blots_inline__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .A);
 Bold.blotName = 'bold';
 Bold.tagName = ['STRONG', 'B'];
@@ -3559,7 +3530,7 @@ Bold.tagName = ['STRONG', 'B'];
 
 /***/ },
 
-/***/ 6115
+/***/ 8100
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3568,29 +3539,29 @@ Bold.tagName = ['STRONG', 'B'];
 /* harmony export */   Cy: () => (/* binding */ Code),
 /* harmony export */   EJ: () => (/* binding */ CodeBlockContainer)
 /* harmony export */ });
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(279);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4285);
-/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2390);
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(4633);
-/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(2167);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(3637);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(7498);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9733);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
+/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3913);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(18);
+/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(6424);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(5304);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(37);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -3599,13 +3570,12 @@ function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? O
 
 
 var CodeBlockContainer = /*#__PURE__*/function (_Container) {
-  _inherits(CodeBlockContainer, _Container);
-  var _super = _createSuper(CodeBlockContainer);
   function CodeBlockContainer() {
     _classCallCheck(this, CodeBlockContainer);
-    return _super.apply(this, arguments);
+    return _callSuper(this, CodeBlockContainer, arguments);
   }
-  _createClass(CodeBlockContainer, [{
+  _inherits(CodeBlockContainer, _Container);
+  return _createClass(CodeBlockContainer, [{
     key: "code",
     value: function code(index, length) {
       var text = this.children.map(function (child) {
@@ -3628,30 +3598,26 @@ var CodeBlockContainer = /*#__PURE__*/function (_Container) {
       return domNode;
     }
   }]);
-  return CodeBlockContainer;
 }(_blots_container__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A);
 var CodeBlock = /*#__PURE__*/function (_Block) {
-  _inherits(CodeBlock, _Block);
-  var _super2 = _createSuper(CodeBlock);
   function CodeBlock() {
     _classCallCheck(this, CodeBlock);
-    return _super2.apply(this, arguments);
+    return _callSuper(this, CodeBlock, arguments);
   }
-  _createClass(CodeBlock, null, [{
+  _inherits(CodeBlock, _Block);
+  return _createClass(CodeBlock, null, [{
     key: "register",
     value: function register() {
       _core_quill__WEBPACK_IMPORTED_MODULE_6__/* ["default"] */ .Ay.register(CodeBlockContainer);
     }
   }]);
-  return CodeBlock;
 }(_blots_block__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .Ay);
 var Code = /*#__PURE__*/function (_Inline) {
-  _inherits(Code, _Inline);
-  var _super3 = _createSuper(Code);
   function Code() {
     _classCallCheck(this, Code);
-    return _super3.apply(this, arguments);
+    return _callSuper(this, Code, arguments);
   }
+  _inherits(Code, _Inline);
   return _createClass(Code);
 }(_blots_inline__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A);
 Code.blotName = 'code';
@@ -3672,7 +3638,7 @@ CodeBlock.TAB = '  ';
 
 /***/ },
 
-/***/ 8983
+/***/ 2262
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3681,32 +3647,31 @@ CodeBlock.TAB = '  ';
 /* harmony export */   a2: () => (/* binding */ ColorAttributor),
 /* harmony export */   g3: () => (/* binding */ ColorClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var ColorAttributor = /*#__PURE__*/function (_StyleAttributor) {
-  _inherits(ColorAttributor, _StyleAttributor);
-  var _super = _createSuper(ColorAttributor);
   function ColorAttributor() {
     _classCallCheck(this, ColorAttributor);
-    return _super.apply(this, arguments);
+    return _callSuper(this, ColorAttributor, arguments);
   }
-  _createClass(ColorAttributor, [{
+  _inherits(ColorAttributor, _StyleAttributor);
+  return _createClass(ColorAttributor, [{
     key: "value",
     value: function value(domNode) {
       var value = _superPropGet(ColorAttributor, "value", this, 3)([domNode]);
@@ -3718,7 +3683,6 @@ var ColorAttributor = /*#__PURE__*/function (_StyleAttributor) {
       return "#".concat(hex);
     }
   }]);
-  return ColorAttributor;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor);
 var ColorClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('color', 'ql-color', {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.INLINE
@@ -3730,7 +3694,7 @@ var ColorStyle = new ColorAttributor('color', 'color', {
 
 /***/ },
 
-/***/ 1181
+/***/ 5012
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3739,7 +3703,7 @@ var ColorStyle = new ColorAttributor('color', 'color', {
 /* harmony export */   VL: () => (/* binding */ DirectionStyle),
 /* harmony export */   sY: () => (/* binding */ DirectionClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 
 var config = {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.BLOCK,
@@ -3752,7 +3716,7 @@ var DirectionStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor(
 
 /***/ },
 
-/***/ 1839
+/***/ 728
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3760,23 +3724,23 @@ var DirectionStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor(
 /* harmony export */   q: () => (/* binding */ FontClass),
 /* harmony export */   z: () => (/* binding */ FontStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var config = {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.INLINE,
@@ -3784,26 +3748,24 @@ var config = {
 };
 var FontClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('font', 'ql-font', config);
 var FontStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
-  _inherits(FontStyleAttributor, _StyleAttributor);
-  var _super = _createSuper(FontStyleAttributor);
   function FontStyleAttributor() {
     _classCallCheck(this, FontStyleAttributor);
-    return _super.apply(this, arguments);
+    return _callSuper(this, FontStyleAttributor, arguments);
   }
-  _createClass(FontStyleAttributor, [{
+  _inherits(FontStyleAttributor, _StyleAttributor);
+  return _createClass(FontStyleAttributor, [{
     key: "value",
     value: function value(node) {
       return _superPropGet(FontStyleAttributor, "value", this, 3)([node]).replace(/["']/g, '');
     }
   }]);
-  return FontStyleAttributor;
 }(parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor);
 var FontStyle = new FontStyleAttributor('font', 'font-family', config);
 
 
 /***/ },
 
-/***/ 2210
+/***/ 7805
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3811,32 +3773,31 @@ var FontStyle = new FontStyleAttributor('font', 'font-family', config);
 /* harmony export */   A: () => (/* binding */ Link),
 /* harmony export */   a: () => (/* binding */ _sanitize)
 /* harmony export */ });
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4633);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(18);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var Link = /*#__PURE__*/function (_Inline) {
-  _inherits(Link, _Inline);
-  var _super = _createSuper(Link);
   function Link() {
     _classCallCheck(this, Link);
-    return _super.apply(this, arguments);
+    return _callSuper(this, Link, arguments);
   }
-  _createClass(Link, [{
+  _inherits(Link, _Inline);
+  return _createClass(Link, [{
     key: "format",
     value: function format(name, value) {
       if (name !== this.statics.blotName || !value) {
@@ -3865,7 +3826,6 @@ var Link = /*#__PURE__*/function (_Inline) {
       return _sanitize(url, this.PROTOCOL_WHITELIST) ? url : this.SANITIZED_URL;
     }
   }]);
-  return Link;
 }(_blots_inline__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .A);
 Link.blotName = 'link';
 Link.tagName = 'A';
@@ -3883,7 +3843,7 @@ function _sanitize(url, protocols) {
 
 /***/ },
 
-/***/ 6235
+/***/ 8568
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3891,7 +3851,7 @@ function _sanitize(url, protocols) {
 /* harmony export */   U: () => (/* binding */ SizeClass),
 /* harmony export */   r: () => (/* binding */ SizeStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
 
 var SizeClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('size', 'ql-size', {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.INLINE,
@@ -3905,7 +3865,7 @@ var SizeStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('size
 
 /***/ },
 
-/***/ 9001
+/***/ 4454
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3915,9 +3875,9 @@ var SizeStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('size
 /* harmony export */   ko: () => (/* binding */ CELL_FORMATS),
 /* harmony export */   wr: () => (/* binding */ TABLE_CELL_STYLE_ATTRIBUTORS)
 /* harmony export */ });
-/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7013);
-/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6583);
-/* harmony import */ var _cell_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7546);
+/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3034);
+/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7508);
+/* harmony import */ var _cell_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(519);
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -3944,7 +3904,7 @@ var CELL_ATTRIBUTORS = [].concat(_toConsumableArray(TABLE_CELL_ATTR_ATTRIBUTORS)
 
 /***/ },
 
-/***/ 7546
+/***/ 519
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3964,16 +3924,16 @@ var TABLE_CELL_KEY_NAME_SET = new Set([].concat(TABLE_CELL_ATTRIBUTES, TABLE_CEL
 
 /***/ },
 
-/***/ 7013
+/***/ 3034
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ prepareAttributor)
 /* harmony export */ });
-/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(6981);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4095);
-/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2144);
+/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2962);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9872);
+/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
 var _excluded = ["name"];
 function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
 function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
@@ -3990,16 +3950,16 @@ function prepareAttributor(_ref, domAttrName) {
 
 /***/ },
 
-/***/ 6583
+/***/ 7508
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ prepareStyleAttributor)
 /* harmony export */ });
-/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8151);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4095);
-/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2144);
+/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1596);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9872);
+/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
 var _excluded = ["name", "formatName"];
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -4027,7 +3987,7 @@ function prepareStyleAttributor(_ref, prop) {
 
 /***/ },
 
-/***/ 3205
+/***/ 1028
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4037,9 +3997,9 @@ function prepareStyleAttributor(_ref, prop) {
 /* harmony export */   fx: () => (/* binding */ TABLE_ATTRIBUTORS),
 /* harmony export */   h2: () => (/* binding */ TABLE_ATTR_ATTRIBUTORS)
 /* harmony export */ });
-/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7013);
-/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6583);
-/* harmony import */ var _table_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(5446);
+/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3034);
+/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7508);
+/* harmony import */ var _table_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3265);
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -4066,7 +4026,7 @@ var TABLE_ATTRIBUTORS = [].concat(_toConsumableArray(TABLE_ATTR_ATTRIBUTORS), _t
 
 /***/ },
 
-/***/ 5446
+/***/ 3265
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4086,7 +4046,7 @@ var TABLE_KEY_NAME_SET = new Set([].concat(TABLE_ATTRIBUTES, TABLE_STYLES));
 
 /***/ },
 
-/***/ 2939
+/***/ 384
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4099,7 +4059,7 @@ function getId() {
 
 /***/ },
 
-/***/ 1635
+/***/ 298
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4116,14 +4076,14 @@ function getId() {
 /* harmony export */   s_: () => (/* binding */ tableId)
 /* harmony export */ });
 /* unused harmony export TABLE_TAGS */
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(279);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4285);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3637);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1967);
-/* harmony import */ var _attributors_cell__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(9001);
-/* harmony import */ var _attributors_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(3205);
-/* harmony import */ var _get_id__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2939);
-/* harmony import */ var _toggle_attribute__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(1800);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9733);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(5304);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2372);
+/* harmony import */ var _attributors_cell__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(4454);
+/* harmony import */ var _attributors_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1028);
+/* harmony import */ var _get_id__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(384);
+/* harmony import */ var _toggle_attribute__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(5039);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -4135,21 +4095,22 @@ function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) 
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
 function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
 function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _readOnlyError(r) { throw new TypeError('"' + r + '" is read-only'); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -4167,13 +4128,12 @@ function deleteChildrenAt(children, index, length) {
   });
 }
 var CellLine = /*#__PURE__*/function (_Block) {
-  _inherits(CellLine, _Block);
-  var _super = _createSuper(CellLine);
   function CellLine() {
     _classCallCheck(this, CellLine);
-    return _super.apply(this, arguments);
+    return _callSuper(this, CellLine, arguments);
   }
-  _createClass(CellLine, [{
+  _inherits(CellLine, _Block);
+  return _createClass(CellLine, [{
     key: "optimize",
     value: function optimize() {
       var rowId = this.domNode.getAttribute("".concat(DATA_PREFIX, "row"));
@@ -4246,30 +4206,27 @@ var CellLine = /*#__PURE__*/function (_Block) {
       }, {});
     }
   }]);
-  return CellLine;
 }(_blots_block__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .Ay);
 CellLine.blotName = 'tableCellLine';
 CellLine.className = 'ql-table-cell-line';
 CellLine.tagName = 'P';
 var HeaderCellLine = /*#__PURE__*/function (_CellLine) {
-  _inherits(HeaderCellLine, _CellLine);
-  var _super2 = _createSuper(HeaderCellLine);
   function HeaderCellLine() {
     _classCallCheck(this, HeaderCellLine);
-    return _super2.apply(this, arguments);
+    return _callSuper(this, HeaderCellLine, arguments);
   }
+  _inherits(HeaderCellLine, _CellLine);
   return _createClass(HeaderCellLine);
 }(CellLine);
 HeaderCellLine.blotName = 'tableHeaderCellLine';
 HeaderCellLine.className = 'ql-table-header-cell-line';
 var BaseCell = /*#__PURE__*/function (_Container) {
-  _inherits(BaseCell, _Container);
-  var _super3 = _createSuper(BaseCell);
   function BaseCell() {
     _classCallCheck(this, BaseCell);
-    return _super3.apply(this, arguments);
+    return _callSuper(this, BaseCell, arguments);
   }
-  _createClass(BaseCell, [{
+  _inherits(BaseCell, _Container);
+  return _createClass(BaseCell, [{
     key: "format",
     value: function format(name, value) {
       var _CELL_FORMATS$name;
@@ -4372,17 +4329,15 @@ var BaseCell = /*#__PURE__*/function (_Container) {
       return formats;
     }
   }]);
-  return BaseCell;
 }(_blots_container__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 BaseCell.tagName = ['TD', 'TH'];
 var TableCell = /*#__PURE__*/function (_BaseCell) {
-  _inherits(TableCell, _BaseCell);
-  var _super4 = _createSuper(TableCell);
   function TableCell() {
     _classCallCheck(this, TableCell);
-    return _super4.apply(this, arguments);
+    return _callSuper(this, TableCell, arguments);
   }
-  _createClass(TableCell, [{
+  _inherits(TableCell, _BaseCell);
+  return _createClass(TableCell, [{
     key: "format",
     value: function format(name, value) {
       if (name === 'row') {
@@ -4405,20 +4360,18 @@ var TableCell = /*#__PURE__*/function (_BaseCell) {
       return node;
     }
   }]);
-  return TableCell;
 }(BaseCell);
 TableCell.blotName = 'tableCell';
 TableCell.className = 'ql-table-data-cell';
 TableCell.dataAttribute = "".concat(DATA_PREFIX, "row");
 TableCell.defaultChild = CellLine;
 var TableHeaderCell = /*#__PURE__*/function (_BaseCell2) {
-  _inherits(TableHeaderCell, _BaseCell2);
-  var _super5 = _createSuper(TableHeaderCell);
   function TableHeaderCell() {
     _classCallCheck(this, TableHeaderCell);
-    return _super5.apply(this, arguments);
+    return _callSuper(this, TableHeaderCell, arguments);
   }
-  _createClass(TableHeaderCell, [{
+  _inherits(TableHeaderCell, _BaseCell2);
+  return _createClass(TableHeaderCell, [{
     key: "format",
     value: function format(name, value) {
       if (name === 'row') {
@@ -4441,7 +4394,6 @@ var TableHeaderCell = /*#__PURE__*/function (_BaseCell2) {
       return node;
     }
   }]);
-  return TableHeaderCell;
 }(BaseCell);
 TableHeaderCell.tagName = ['TH', 'TD'];
 TableHeaderCell.className = 'ql-table-header-cell';
@@ -4449,13 +4401,12 @@ TableHeaderCell.blotName = 'tableHeaderCell';
 TableHeaderCell.dataAttribute = "".concat(DATA_PREFIX, "header-row");
 TableHeaderCell.defaultChild = HeaderCellLine;
 var BaseRow = /*#__PURE__*/function (_Container2) {
-  _inherits(BaseRow, _Container2);
-  var _super6 = _createSuper(BaseRow);
   function BaseRow() {
     _classCallCheck(this, BaseRow);
-    return _super6.apply(this, arguments);
+    return _callSuper(this, BaseRow, arguments);
   }
-  _createClass(BaseRow, [{
+  _inherits(BaseRow, _Container2);
+  return _createClass(BaseRow, [{
     key: "checkMerge",
     value: function checkMerge() {
       if (_superPropGet(BaseRow, "checkMerge", this, 3)([]) && (0,_utils_is_defined__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A)(this.next.children.head)) {
@@ -4528,49 +4479,44 @@ var BaseRow = /*#__PURE__*/function (_Container2) {
       return node;
     }
   }]);
-  return BaseRow;
 }(_blots_container__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 BaseRow.tagName = 'TR';
 var TableRow = /*#__PURE__*/function (_BaseRow) {
-  _inherits(TableRow, _BaseRow);
-  var _super7 = _createSuper(TableRow);
   function TableRow(scroll, domNode) {
     var _this2;
     _classCallCheck(this, TableRow);
-    _this2 = _super7.call(this, scroll, domNode);
+    _this2 = _callSuper(this, TableRow, [scroll, domNode]);
     _this2.childFormatName = 'table';
     return _this2;
   }
-  _createClass(TableRow, [{
+  _inherits(TableRow, _BaseRow);
+  return _createClass(TableRow, [{
     key: "deleteAt",
     value: function deleteAt(index, length) {
       deleteChildrenAt(this.children, index, length);
     }
   }]);
-  return TableRow;
 }(BaseRow);
 TableRow.blotName = 'tableRow';
 var TableHeaderRow = /*#__PURE__*/function (_BaseRow2) {
-  _inherits(TableHeaderRow, _BaseRow2);
-  var _super8 = _createSuper(TableHeaderRow);
   function TableHeaderRow(scroll, domNode) {
     var _this3;
     _classCallCheck(this, TableHeaderRow);
-    _this3 = _super8.call(this, scroll, domNode);
+    _this3 = _callSuper(this, TableHeaderRow, [scroll, domNode]);
     _this3.childFormatName = 'tableHeaderCell';
     return _this3;
   }
+  _inherits(TableHeaderRow, _BaseRow2);
   return _createClass(TableHeaderRow);
 }(BaseRow);
 TableHeaderRow.blotName = 'tableHeaderRow';
 var RowContainer = /*#__PURE__*/function (_Container3) {
-  _inherits(RowContainer, _Container3);
-  var _super9 = _createSuper(RowContainer);
   function RowContainer() {
     _classCallCheck(this, RowContainer);
-    return _super9.apply(this, arguments);
+    return _callSuper(this, RowContainer, arguments);
   }
-  _createClass(RowContainer, [{
+  _inherits(RowContainer, _Container3);
+  return _createClass(RowContainer, [{
     key: "optimize",
     value: function optimize() {
       if (this.statics.requiredContainer && !(this.parent instanceof this.statics.requiredContainer)) {
@@ -4593,38 +4539,34 @@ var RowContainer = /*#__PURE__*/function (_Container3) {
       _superPropGet(RowContainer, "optimize", this, 3)(args);
     }
   }]);
-  return RowContainer;
 }(_blots_container__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 var TableBody = /*#__PURE__*/function (_RowContainer) {
-  _inherits(TableBody, _RowContainer);
-  var _super0 = _createSuper(TableBody);
   function TableBody() {
     _classCallCheck(this, TableBody);
-    return _super0.apply(this, arguments);
+    return _callSuper(this, TableBody, arguments);
   }
+  _inherits(TableBody, _RowContainer);
   return _createClass(TableBody);
 }(RowContainer);
 TableBody.blotName = 'tableBody';
 TableBody.tagName = 'TBODY';
 var TableHeader = /*#__PURE__*/function (_RowContainer2) {
-  _inherits(TableHeader, _RowContainer2);
-  var _super1 = _createSuper(TableHeader);
   function TableHeader() {
     _classCallCheck(this, TableHeader);
-    return _super1.apply(this, arguments);
+    return _callSuper(this, TableHeader, arguments);
   }
+  _inherits(TableHeader, _RowContainer2);
   return _createClass(TableHeader);
 }(RowContainer);
 TableHeader.blotName = 'tableHeader';
 TableHeader.tagName = 'THEAD';
 var TableContainer = /*#__PURE__*/function (_Container4) {
-  _inherits(TableContainer, _Container4);
-  var _super10 = _createSuper(TableContainer);
   function TableContainer() {
     _classCallCheck(this, TableContainer);
-    return _super10.apply(this, arguments);
+    return _callSuper(this, TableContainer, arguments);
   }
-  _createClass(TableContainer, [{
+  _inherits(TableContainer, _Container4);
+  return _createClass(TableContainer, [{
     key: "balanceCells",
     value: function balanceCells() {
       var headerRows = this.descendants(TableHeaderRow);
@@ -4826,7 +4768,6 @@ var TableContainer = /*#__PURE__*/function (_Container4) {
       return node;
     }
   }]);
-  return TableContainer;
 }(_blots_container__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 TableContainer.blotName = 'tableContainer';
 TableContainer.tagName = 'TABLE';
@@ -4855,7 +4796,7 @@ function cellId() {
 
 /***/ },
 
-/***/ 1800
+/***/ 5039
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4872,7 +4813,7 @@ function toggleAttribute(domNode, attrName, value) {
 
 /***/ },
 
-/***/ 3875
+/***/ 4946
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4883,22 +4824,22 @@ function toggleAttribute(domNode, attrName, value) {
 /* harmony export */   hV: () => (/* binding */ traverse)
 /* harmony export */ });
 /* unused harmony exports matchAttributor, matchBlot, matchNewline, matchText */
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8051);
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(279);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(7498);
-/* harmony import */ var _core_logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5203);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(7031);
-/* harmony import */ var _formats_align__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(7753);
-/* harmony import */ var _formats_background__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(8870);
-/* harmony import */ var _formats_code__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(6115);
-/* harmony import */ var _formats_color__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(8983);
-/* harmony import */ var _formats_direction__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(1181);
-/* harmony import */ var _formats_font__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1839);
-/* harmony import */ var _formats_size__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(6235);
-/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(9015);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(4095);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7516);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9733);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(37);
+/* harmony import */ var _core_logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(8042);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6274);
+/* harmony import */ var _formats_align__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(8232);
+/* harmony import */ var _formats_background__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(4253);
+/* harmony import */ var _formats_code__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(8100);
+/* harmony import */ var _formats_color__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(2262);
+/* harmony import */ var _formats_direction__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(5012);
+/* harmony import */ var _formats_font__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(728);
+/* harmony import */ var _formats_size__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(8568);
+/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(8451);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(9872);
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
@@ -4914,13 +4855,13 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -4950,20 +4891,18 @@ var STYLE_ATTRIBUTORS = [_formats_align__WEBPACK_IMPORTED_MODULE_6__/* .AlignSty
   return memo;
 }, {});
 var Clipboard = /*#__PURE__*/function (_Module) {
-  _inherits(Clipboard, _Module);
-  var _super = _createSuper(Clipboard);
   function Clipboard(quill, options) {
     var _options$tableBlots;
     var _this;
     _classCallCheck(this, Clipboard);
-    _this = _super.call(this, quill, options);
+    _this = _callSuper(this, Clipboard, [quill, options]);
     _this.quill.root.addEventListener('copy', function (e) {
       return _this.onCaptureCopy(e, false);
     });
     _this.quill.root.addEventListener('cut', function (e) {
       return _this.onCaptureCopy(e, true);
     });
-    _this.quill.root.addEventListener('paste', _this.onCapturePaste.bind(_assertThisInitialized(_this)));
+    _this.quill.root.addEventListener('paste', _this.onCapturePaste.bind(_this));
     _this.matchers = [];
     _this.tableBlots = (_options$tableBlots = options.tableBlots) !== null && _options$tableBlots !== void 0 ? _options$tableBlots : [];
     _this.multilineParagraph = false;
@@ -4975,7 +4914,8 @@ var Clipboard = /*#__PURE__*/function (_Module) {
     });
     return _this;
   }
-  _createClass(Clipboard, [{
+  _inherits(Clipboard, _Module);
+  return _createClass(Clipboard, [{
     key: "addMatcher",
     value: function addMatcher(selector, matcher) {
       this.matchers.push([selector, matcher]);
@@ -5210,7 +5150,6 @@ var Clipboard = /*#__PURE__*/function (_Module) {
       return textMatchers;
     }
   }]);
-  return Clipboard;
 }(_core_module__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A);
 Clipboard.DEFAULTS = {
   matchers: []
@@ -5464,7 +5403,7 @@ function matchText(node, delta) {
 
 /***/ },
 
-/***/ 413
+/***/ 108
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5472,34 +5411,32 @@ function matchText(node, delta) {
 /* harmony export */   A: () => (/* binding */ History)
 /* harmony export */ });
 /* unused harmony export getLastChangeIndex */
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7498);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7031);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2088);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6274);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8583);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 
 var History = /*#__PURE__*/function (_Module) {
-  _inherits(History, _Module);
-  var _super = _createSuper(History);
   function History(quill, options) {
     var _this;
     _classCallCheck(this, History);
-    _this = _super.call(this, quill, options);
+    _this = _callSuper(this, History, [quill, options]);
     _this.lastRecorded = 0;
     _this.ignoreChange = false;
     _this.clear();
@@ -5514,17 +5451,17 @@ var History = /*#__PURE__*/function (_Module) {
     _this.quill.keyboard.addBinding({
       key: 'z',
       shortKey: true
-    }, _this.undo.bind(_assertThisInitialized(_this)));
+    }, _this.undo.bind(_this));
     _this.quill.keyboard.addBinding({
       key: 'z',
       shortKey: true,
       shiftKey: true
-    }, _this.redo.bind(_assertThisInitialized(_this)));
+    }, _this.redo.bind(_this));
     if ((0,_utils_has_window__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A)() && /Win/i.test(navigator.platform)) {
       _this.quill.keyboard.addBinding({
         key: 'y',
         shortKey: true
-      }, _this.redo.bind(_assertThisInitialized(_this)));
+      }, _this.redo.bind(_this));
     }
     _this.quill.root.addEventListener('beforeinput', function (event) {
       if (event.inputType === 'historyUndo') {
@@ -5537,7 +5474,8 @@ var History = /*#__PURE__*/function (_Module) {
     });
     return _this;
   }
-  _createClass(History, [{
+  _inherits(History, _Module);
+  return _createClass(History, [{
     key: "change",
     value: function change(source, dest) {
       if (this.stack[source].length === 0) return;
@@ -5601,7 +5539,6 @@ var History = /*#__PURE__*/function (_Module) {
       this.change('undo', 'redo');
     }
   }]);
-  return History;
 }(_core_module__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 History.DEFAULTS = {
   delay: 1000,
@@ -5648,43 +5585,41 @@ function getLastChangeIndex(scroll, delta) {
 
 /***/ },
 
-/***/ 8001
+/***/ 4792
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7031);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7498);
-/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(9015);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6274);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(37);
+/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8451);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 
 var INSERT_TYPES = ['insertText', 'insertReplacementText'];
 var Input = /*#__PURE__*/function (_Module) {
-  _inherits(Input, _Module);
-  var _super = _createSuper(Input);
   function Input(quill, options) {
     var _this;
     _classCallCheck(this, Input);
-    _this = _super.call(this, quill, options);
+    _this = _callSuper(this, Input, [quill, options]);
     quill.root.addEventListener('beforeinput', function (event) {
       _this.handleBeforeInput(event);
     });
@@ -5698,7 +5633,8 @@ var Input = /*#__PURE__*/function (_Module) {
     }
     return _this;
   }
-  _createClass(Input, [{
+  _inherits(Input, _Module);
+  return _createClass(Input, [{
     key: "deleteRange",
     value: function deleteRange(range) {
       (0,_keyboard__WEBPACK_IMPORTED_MODULE_3__/* .deleteRange */ .Xo)({
@@ -5759,7 +5695,6 @@ var Input = /*#__PURE__*/function (_Module) {
       }
     }
   }]);
-  return Input;
 }(_core_module__WEBPACK_IMPORTED_MODULE_1__/* ["default"] */ .A);
 function getPlainTextFromInputEvent(event) {
   var _event$dataTransfer;
@@ -5782,7 +5717,7 @@ function getPlainTextFromInputEvent(event) {
 
 /***/ },
 
-/***/ 9015
+/***/ 8451
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5795,24 +5730,24 @@ __webpack_require__.d(__webpack_exports__, {
 
 // UNUSED EXPORTS: SHORTKEY, normalize
 
-// EXTERNAL MODULE: ./node_modules/lodash.clonedeep/index.js
-var lodash_clonedeep = __webpack_require__(9739);
+// EXTERNAL MODULE: ./node_modules/.pnpm/lodash.clonedeep@4.5.0/node_modules/lodash.clonedeep/index.js
+var lodash_clonedeep = __webpack_require__(830);
 var lodash_clonedeep_default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep);
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
-// EXTERNAL MODULE: ./node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(8051);
+// EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
+var parchment = __webpack_require__(7516);
 // EXTERNAL MODULE: ./utils/is_equal.js
-var is_equal = __webpack_require__(6502);
+var is_equal = __webpack_require__(6229);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(7498);
+var core_quill = __webpack_require__(37);
 // EXTERNAL MODULE: ./core/logger.js
-var logger = __webpack_require__(5203);
+var logger = __webpack_require__(8042);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(7031);
+var core_module = __webpack_require__(6274);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(2088);
+var has_window = __webpack_require__(8583);
 ;// ./utils/get_scroll_into_view_config.js
 function getScrollIntoViewConfig(element) {
   var _window = window,
@@ -5844,13 +5779,13 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -5918,12 +5853,10 @@ var KEY_CODES = {
 };
 var SHORTKEY = (0,has_window/* default */.A)() && /Mac/i.test(navigator.platform) ? 'metaKey' : 'ctrlKey';
 var Keyboard = /*#__PURE__*/function (_Module) {
-  _inherits(Keyboard, _Module);
-  var _super = _createSuper(Keyboard);
   function Keyboard(quill, options) {
     var _this;
     _classCallCheck(this, Keyboard);
-    _this = _super.call(this, quill, options);
+    _this = _callSuper(this, Keyboard, [quill, options]);
     _this.bindings = {};
     Object.keys(_this.options.bindings).forEach(function (name) {
       if (_this.options.bindings[name]) {
@@ -5934,7 +5867,8 @@ var Keyboard = /*#__PURE__*/function (_Module) {
     _this.listen();
     return _this;
   }
-  _createClass(Keyboard, [{
+  _inherits(Keyboard, _Module);
+  return _createClass(Keyboard, [{
     key: "addInternalBindings",
     value: function addInternalBindings() {
       var _this2 = this;
@@ -6253,7 +6187,6 @@ var Keyboard = /*#__PURE__*/function (_Module) {
       return normalizedKey;
     }
   }]);
-  return Keyboard;
 }(core_module/* default */.A);
 Keyboard.DEFAULTS = {
   bindings: {
@@ -6580,7 +6513,7 @@ function deleteRange(_ref6) {
 
 /***/ },
 
-/***/ 9589
+/***/ 654
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6592,31 +6525,31 @@ __webpack_require__.d(__webpack_exports__, {
 
 // UNUSED EXPORTS: CodeBlock, CodeToken
 
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
-// EXTERNAL MODULE: ./node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(8051);
+// EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
+var parchment = __webpack_require__(7516);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(4633);
+var inline = __webpack_require__(18);
 // EXTERNAL MODULE: ./core/quill.js
-var quill = __webpack_require__(7498);
+var quill = __webpack_require__(37);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(7031);
+var core_module = __webpack_require__(6274);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(279);
+var block = __webpack_require__(9733);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(4285);
+var blots_break = __webpack_require__(9072);
 // EXTERNAL MODULE: ./blots/cursor.js
-var cursor = __webpack_require__(2390);
+var cursor = __webpack_require__(3913);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(2167);
+var blots_text = __webpack_require__(6424);
 // EXTERNAL MODULE: ./formats/code.js
-var code = __webpack_require__(6115);
+var code = __webpack_require__(8100);
 // EXTERNAL MODULE: ./modules/clipboard.js
-var clipboard = __webpack_require__(3875);
+var clipboard = __webpack_require__(4946);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(2088);
+var has_window = __webpack_require__(8583);
 ;// ./utils/is_version_not_less_than.js
 function isVersionNotLessThan(version, versionToCompare) {
   var aVersionArray = version.split('.').map(Number);
@@ -6646,12 +6579,12 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
 function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
 function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
@@ -6673,16 +6606,15 @@ var TokenAttributor = new parchment.ClassAttributor('code-token', 'hljs', {
   scope: parchment.Scope.INLINE
 });
 var CodeToken = /*#__PURE__*/function (_Inline) {
-  _inherits(CodeToken, _Inline);
-  var _super = _createSuper(CodeToken);
   function CodeToken(scroll, domNode, value) {
     var _this;
     _classCallCheck(this, CodeToken);
-    _this = _super.call(this, scroll, domNode, value);
+    _this = _callSuper(this, CodeToken, [scroll, domNode, value]);
     TokenAttributor.add(_this.domNode, value);
     return _this;
   }
-  _createClass(CodeToken, [{
+  _inherits(CodeToken, _Inline);
+  return _createClass(CodeToken, [{
     key: "format",
     value: function format(_format, value) {
       if (_format !== CodeToken.blotName) {
@@ -6717,18 +6649,16 @@ var CodeToken = /*#__PURE__*/function (_Inline) {
       return undefined;
     }
   }]);
-  return CodeToken;
 }(inline/* default */.A);
 CodeToken.blotName = 'code-token';
 CodeToken.className = 'ql-token';
 var SyntaxCodeBlock = /*#__PURE__*/function (_CodeBlock) {
-  _inherits(SyntaxCodeBlock, _CodeBlock);
-  var _super2 = _createSuper(SyntaxCodeBlock);
   function SyntaxCodeBlock() {
     _classCallCheck(this, SyntaxCodeBlock);
-    return _super2.apply(this, arguments);
+    return _callSuper(this, SyntaxCodeBlock, arguments);
   }
-  _createClass(SyntaxCodeBlock, [{
+  _inherits(SyntaxCodeBlock, _CodeBlock);
+  return _createClass(SyntaxCodeBlock, [{
     key: "format",
     value:
     // Syntax module will register
@@ -6764,16 +6694,14 @@ var SyntaxCodeBlock = /*#__PURE__*/function (_CodeBlock) {
     key: "register",
     value: function register() {}
   }]);
-  return SyntaxCodeBlock;
 }(code/* default */.Ay);
 var SyntaxCodeBlockContainer = /*#__PURE__*/function (_CodeBlockContainer) {
-  _inherits(SyntaxCodeBlockContainer, _CodeBlockContainer);
-  var _super3 = _createSuper(SyntaxCodeBlockContainer);
   function SyntaxCodeBlockContainer() {
     _classCallCheck(this, SyntaxCodeBlockContainer);
-    return _super3.apply(this, arguments);
+    return _callSuper(this, SyntaxCodeBlockContainer, arguments);
   }
-  _createClass(SyntaxCodeBlockContainer, [{
+  _inherits(SyntaxCodeBlockContainer, _CodeBlockContainer);
+  return _createClass(SyntaxCodeBlockContainer, [{
     key: "attach",
     value: function attach() {
       _superPropGet(SyntaxCodeBlockContainer, "attach", this, 3)([]);
@@ -6857,18 +6785,15 @@ var SyntaxCodeBlockContainer = /*#__PURE__*/function (_CodeBlockContainer) {
       }
     }
   }]);
-  return SyntaxCodeBlockContainer;
 }(code/* CodeBlockContainer */.EJ);
 SyntaxCodeBlockContainer.allowedChildren = [SyntaxCodeBlock];
 SyntaxCodeBlock.requiredContainer = SyntaxCodeBlockContainer;
 SyntaxCodeBlock.allowedChildren = [CodeToken, cursor/* default */.A, blots_text/* default */.A, blots_break/* default */.A];
 var Syntax = /*#__PURE__*/function (_Module) {
-  _inherits(Syntax, _Module);
-  var _super4 = _createSuper(Syntax);
   function Syntax(quill, options) {
     var _this3;
     _classCallCheck(this, Syntax);
-    _this3 = _super4.call(this, quill, options);
+    _this3 = _callSuper(this, Syntax, [quill, options]);
     if (_this3.options.hljs == null) {
       throw new Error('Syntax module requires highlight.js. Please include the library on the page before Quill.');
     }
@@ -6877,12 +6802,13 @@ var Syntax = /*#__PURE__*/function (_Module) {
       memo[key] = true;
       return memo;
     }, {});
-    _this3.highlightBlot = _this3.highlightBlot.bind(_assertThisInitialized(_this3));
+    _this3.highlightBlot = _this3.highlightBlot.bind(_this3);
     _this3.initListener();
     _this3.initTimer();
     return _this3;
   }
-  _createClass(Syntax, [{
+  _inherits(Syntax, _Module);
+  return _createClass(Syntax, [{
     key: "initListener",
     value: function initListener() {
       var _this4 = this;
@@ -6986,7 +6912,6 @@ var Syntax = /*#__PURE__*/function (_Module) {
       quill/* default */.Ay.register(SyntaxCodeBlockContainer, true);
     }
   }]);
-  return Syntax;
 }(core_module/* default */.A);
 Syntax.DEFAULTS = {
   hljs: function () {
@@ -7046,26 +6971,26 @@ Syntax.DEFAULTS = {
 
 /***/ },
 
-/***/ 8442
+/***/ 1483
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8051);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7498);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(7031);
-/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1635);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1967);
-/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(3875);
-/* harmony import */ var _utils_make_table_arrow_handler__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(8294);
-/* harmony import */ var _utils_prepare_attr_matcher__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(6756);
-/* harmony import */ var _formats_table_attributors_table__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(3205);
-/* harmony import */ var _formats_table_attributors_cell__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(9001);
-/* harmony import */ var _utils_insert_pr_above__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(3918);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7516);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(37);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(6274);
+/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(298);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(2372);
+/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(4946);
+/* harmony import */ var _utils_make_table_arrow_handler__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(2545);
+/* harmony import */ var _utils_prepare_attr_matcher__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(5419);
+/* harmony import */ var _formats_table_attributors_table__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(1028);
+/* harmony import */ var _formats_table_attributors_cell__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(4454);
+/* harmony import */ var _utils_insert_pr_above__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(9351);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
@@ -7079,13 +7004,13 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -7101,15 +7026,13 @@ function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? O
 var EMPTY_RESULT = [null, null, null, -1];
 var ELEMENT_NODE = 1;
 var Table = /*#__PURE__*/function (_Module) {
-  _inherits(Table, _Module);
-  var _super = _createSuper(Table);
   function Table() {
     var _this;
     _classCallCheck(this, Table);
     for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
       args[_key] = arguments[_key];
     }
-    _this = _super.call.apply(_super, [this].concat(args));
+    _this = _callSuper(this, Table, [].concat(args));
     _this.tableBlots = [_formats_table__WEBPACK_IMPORTED_MODULE_4__/* .CellLine */ .ZB.blotName, _formats_table__WEBPACK_IMPORTED_MODULE_4__/* .HeaderCellLine */ .cu.blotName];
     _this.tableBlots.forEach(function (blotName) {
       _this.quill.editor.addImmediateFormat(blotName);
@@ -7119,7 +7042,8 @@ var Table = /*#__PURE__*/function (_Module) {
     _this.listenBalanceCells();
     return _this;
   }
-  _createClass(Table, [{
+  _inherits(Table, _Module);
+  return _createClass(Table, [{
     key: "integrateClipboard",
     value: function integrateClipboard() {
       var _this2 = this;
@@ -7351,7 +7275,6 @@ var Table = /*#__PURE__*/function (_Module) {
       });
     }
   }]);
-  return Table;
 }(_core_module__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A);
 Table.keyboardBindings = {
   'table backspace': {
@@ -7469,7 +7392,7 @@ function matchCell(node, delta) {
 
 /***/ },
 
-/***/ 8981
+/***/ 7400
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7479,27 +7402,28 @@ __webpack_require__.d(__webpack_exports__, {
   A: () => (/* binding */ lite)
 });
 
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(7498);
+var core_quill = __webpack_require__(37);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(7031);
+var core_module = __webpack_require__(6274);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(279);
+var block = __webpack_require__(9733);
 // EXTERNAL MODULE: ./blots/container.js
-var container = __webpack_require__(3637);
+var container = __webpack_require__(5304);
 // EXTERNAL MODULE: ./utils/is_defined.js
-var is_defined = __webpack_require__(1967);
+var is_defined = __webpack_require__(2372);
 // EXTERNAL MODULE: ./formats/table/attributors/table.js
-var table = __webpack_require__(3205);
+var table = __webpack_require__(1028);
 // EXTERNAL MODULE: ./formats/table/get_id.js
-var get_id = __webpack_require__(2939);
+var get_id = __webpack_require__(384);
 // EXTERNAL MODULE: ./formats/table/toggle_attribute.js
-var toggle_attribute = __webpack_require__(1800);
+var toggle_attribute = __webpack_require__(5039);
 ;// ./formats/table/lite.js
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _readOnlyError(r) { throw new TypeError('"' + r + '" is read-only'); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
@@ -7515,16 +7439,16 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
@@ -7534,13 +7458,12 @@ function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? O
 var TABLE_TAGS = (/* unused pure expression or super */ null && (['TD', 'TH', 'TR', 'TBODY', 'THEAD', 'TABLE']));
 var DATA_PREFIX = 'data-tablelite-';
 var BaseCell = /*#__PURE__*/function (_Block) {
-  _inherits(BaseCell, _Block);
-  var _super = _createSuper(BaseCell);
   function BaseCell() {
     _classCallCheck(this, BaseCell);
-    return _super.apply(this, arguments);
+    return _callSuper(this, BaseCell, arguments);
   }
-  _createClass(BaseCell, [{
+  _inherits(BaseCell, _Block);
+  return _createClass(BaseCell, [{
     key: "format",
     value: function format(name, value) {
       if (table/* TABLE_FORMATS */.Aj[name]) {
@@ -7597,17 +7520,15 @@ var BaseCell = /*#__PURE__*/function (_Block) {
       return undefined;
     }
   }]);
-  return BaseCell;
 }(block/* default */.Ay);
 BaseCell.tagName = ['TD', 'TH'];
 var TableCell = /*#__PURE__*/function (_BaseCell) {
-  _inherits(TableCell, _BaseCell);
-  var _super2 = _createSuper(TableCell);
   function TableCell() {
     _classCallCheck(this, TableCell);
-    return _super2.apply(this, arguments);
+    return _callSuper(this, TableCell, arguments);
   }
-  _createClass(TableCell, [{
+  _inherits(TableCell, _BaseCell);
+  return _createClass(TableCell, [{
     key: "format",
     value: function format(name, value) {
       if (name === TableCell.blotName && value) {
@@ -7617,18 +7538,16 @@ var TableCell = /*#__PURE__*/function (_BaseCell) {
       }
     }
   }]);
-  return TableCell;
 }(BaseCell);
 TableCell.blotName = 'table';
 TableCell.dataAttribute = "".concat(DATA_PREFIX, "row");
 var TableHeaderCell = /*#__PURE__*/function (_BaseCell2) {
-  _inherits(TableHeaderCell, _BaseCell2);
-  var _super3 = _createSuper(TableHeaderCell);
   function TableHeaderCell() {
     _classCallCheck(this, TableHeaderCell);
-    return _super3.apply(this, arguments);
+    return _callSuper(this, TableHeaderCell, arguments);
   }
-  _createClass(TableHeaderCell, [{
+  _inherits(TableHeaderCell, _BaseCell2);
+  return _createClass(TableHeaderCell, [{
     key: "format",
     value: function format(name, value) {
       if (name === TableHeaderCell.blotName && value) {
@@ -7638,19 +7557,17 @@ var TableHeaderCell = /*#__PURE__*/function (_BaseCell2) {
       }
     }
   }]);
-  return TableHeaderCell;
 }(BaseCell);
 TableHeaderCell.tagName = ['TH', 'TD'];
 TableHeaderCell.blotName = 'tableHeaderCell';
 TableHeaderCell.dataAttribute = "".concat(DATA_PREFIX, "header-row");
 var BaseRow = /*#__PURE__*/function (_Container) {
-  _inherits(BaseRow, _Container);
-  var _super4 = _createSuper(BaseRow);
   function BaseRow() {
     _classCallCheck(this, BaseRow);
-    return _super4.apply(this, arguments);
+    return _callSuper(this, BaseRow, arguments);
   }
-  _createClass(BaseRow, [{
+  _inherits(BaseRow, _Container);
+  return _createClass(BaseRow, [{
     key: "checkMerge",
     value: function checkMerge() {
       if (_superPropGet(BaseRow, "checkMerge", this, 3)([]) && (0,is_defined/* default */.A)(this.next.children.head)) {
@@ -7705,43 +7622,39 @@ var BaseRow = /*#__PURE__*/function (_Container) {
       return (_this$parent = this.parent) === null || _this$parent === void 0 ? void 0 : _this$parent.parent;
     }
   }]);
-  return BaseRow;
 }(container/* default */.A);
 BaseRow.tagName = 'TR';
 var TableRow = /*#__PURE__*/function (_BaseRow) {
-  _inherits(TableRow, _BaseRow);
-  var _super5 = _createSuper(TableRow);
   function TableRow(scroll, domNode) {
     var _this2;
     _classCallCheck(this, TableRow);
-    _this2 = _super5.call(this, scroll, domNode);
+    _this2 = _callSuper(this, TableRow, [scroll, domNode]);
     _this2.childFormatName = 'table';
     return _this2;
   }
+  _inherits(TableRow, _BaseRow);
   return _createClass(TableRow);
 }(BaseRow);
 TableRow.blotName = 'tableRow';
 var TableHeaderRow = /*#__PURE__*/function (_BaseRow2) {
-  _inherits(TableHeaderRow, _BaseRow2);
-  var _super6 = _createSuper(TableHeaderRow);
   function TableHeaderRow(scroll, domNode) {
     var _this3;
     _classCallCheck(this, TableHeaderRow);
-    _this3 = _super6.call(this, scroll, domNode);
+    _this3 = _callSuper(this, TableHeaderRow, [scroll, domNode]);
     _this3.childFormatName = 'tableHeaderCell';
     return _this3;
   }
+  _inherits(TableHeaderRow, _BaseRow2);
   return _createClass(TableHeaderRow);
 }(BaseRow);
 TableHeaderRow.blotName = 'tableHeaderRow';
 var RowContainer = /*#__PURE__*/function (_Container2) {
-  _inherits(RowContainer, _Container2);
-  var _super7 = _createSuper(RowContainer);
   function RowContainer() {
     _classCallCheck(this, RowContainer);
-    return _super7.apply(this, arguments);
+    return _callSuper(this, RowContainer, arguments);
   }
-  _createClass(RowContainer, [{
+  _inherits(RowContainer, _Container2);
+  return _createClass(RowContainer, [{
     key: "optimize",
     value: function optimize() {
       if (this.statics.requiredContainer && !(this.parent instanceof this.statics.requiredContainer)) {
@@ -7761,38 +7674,34 @@ var RowContainer = /*#__PURE__*/function (_Container2) {
       _superPropGet(RowContainer, "optimize", this, 3)(args);
     }
   }]);
-  return RowContainer;
 }(container/* default */.A);
 var TableBody = /*#__PURE__*/function (_RowContainer) {
-  _inherits(TableBody, _RowContainer);
-  var _super8 = _createSuper(TableBody);
   function TableBody() {
     _classCallCheck(this, TableBody);
-    return _super8.apply(this, arguments);
+    return _callSuper(this, TableBody, arguments);
   }
+  _inherits(TableBody, _RowContainer);
   return _createClass(TableBody);
 }(RowContainer);
 TableBody.blotName = 'tableBody';
 TableBody.tagName = ['TBODY'];
 var TableHeader = /*#__PURE__*/function (_RowContainer2) {
-  _inherits(TableHeader, _RowContainer2);
-  var _super9 = _createSuper(TableHeader);
   function TableHeader() {
     _classCallCheck(this, TableHeader);
-    return _super9.apply(this, arguments);
+    return _callSuper(this, TableHeader, arguments);
   }
+  _inherits(TableHeader, _RowContainer2);
   return _createClass(TableHeader);
 }(RowContainer);
 TableHeader.blotName = 'tableHeader';
 TableHeader.tagName = ['THEAD'];
 var TableContainer = /*#__PURE__*/function (_Container3) {
-  _inherits(TableContainer, _Container3);
-  var _super0 = _createSuper(TableContainer);
   function TableContainer() {
     _classCallCheck(this, TableContainer);
-    return _super0.apply(this, arguments);
+    return _callSuper(this, TableContainer, arguments);
   }
-  _createClass(TableContainer, [{
+  _inherits(TableContainer, _Container3);
+  return _createClass(TableContainer, [{
     key: "balanceCells",
     value: function balanceCells() {
       var headerRows = this.descendants(TableHeaderRow);
@@ -7965,7 +7874,6 @@ var TableContainer = /*#__PURE__*/function (_Container3) {
       return node;
     }
   }]);
-  return TableContainer;
 }(container/* default */.A);
 TableContainer.blotName = 'tableContainer';
 TableContainer.tagName = 'TABLE';
@@ -7985,9 +7893,9 @@ function tableId() {
 }
 
 // EXTERNAL MODULE: ./modules/clipboard.js
-var clipboard = __webpack_require__(3875);
+var clipboard = __webpack_require__(4946);
 // EXTERNAL MODULE: ./modules/table/utils/make_table_arrow_handler.js
-var make_table_arrow_handler = __webpack_require__(8294);
+var make_table_arrow_handler = __webpack_require__(2545);
 ;// ./modules/table/utils/insert_pr_below.js
 
 
@@ -8001,7 +7909,7 @@ function insertParagraphAbove(_ref) {
   quill.setSelection(range.index + 1, range.length, core_quill/* default */.Ay.sources.SILENT);
 }
 // EXTERNAL MODULE: ./modules/table/utils/insert_pr_above.js
-var insert_pr_above = __webpack_require__(3918);
+var insert_pr_above = __webpack_require__(9351);
 ;// ./modules/table/utils/table_side.js
 function tableSide(row, cell, offset) {
   if (row.prev == null && row.next == null) {
@@ -8019,9 +7927,9 @@ function tableSide(row, cell, offset) {
   return null;
 }
 // EXTERNAL MODULE: ./modules/table/utils/prepare_attr_matcher.js
-var prepare_attr_matcher = __webpack_require__(6756);
+var prepare_attr_matcher = __webpack_require__(5419);
 // EXTERNAL MODULE: ./formats/table/attributors/cell.js
-var cell = __webpack_require__(9001);
+var cell = __webpack_require__(4454);
 ;// ./modules/table/lite.js
 function lite_typeof(o) { "@babel/helpers - typeof"; return lite_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, lite_typeof(o); }
 function _defineProperty(e, r, t) { return (r = lite_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -8036,13 +7944,13 @@ function lite_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var 
 function lite_createClass(e, r, t) { return r && lite_defineProperties(e.prototype, r), t && lite_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function lite_toPropertyKey(t) { var i = lite_toPrimitive(t, "string"); return "symbol" == lite_typeof(i) ? i : i + ""; }
 function lite_toPrimitive(t, r) { if ("object" != lite_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != lite_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function lite_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && lite_setPrototypeOf(t, e); }
-function lite_setPrototypeOf(t, e) { return lite_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, lite_setPrototypeOf(t, e); }
-function lite_createSuper(t) { var r = lite_isNativeReflectConstruct(); return function () { var e, o = lite_getPrototypeOf(t); if (r) { var s = lite_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return lite_possibleConstructorReturn(this, e); }; }
+function lite_callSuper(t, o, e) { return o = lite_getPrototypeOf(o), lite_possibleConstructorReturn(t, lite_isNativeReflectConstruct() ? Reflect.construct(o, e || [], lite_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function lite_possibleConstructorReturn(t, e) { if (e && ("object" == lite_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return lite_assertThisInitialized(t); }
 function lite_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function lite_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (lite_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function lite_getPrototypeOf(t) { return lite_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, lite_getPrototypeOf(t); }
+function lite_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && lite_setPrototypeOf(t, e); }
+function lite_setPrototypeOf(t, e) { return lite_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, lite_setPrototypeOf(t, e); }
 
 
 
@@ -8058,15 +7966,13 @@ function lite_getPrototypeOf(t) { return lite_getPrototypeOf = Object.setPrototy
 
 var EMPTY_RESULT = [null, null, null, -1];
 var TableLite = /*#__PURE__*/function (_Module) {
-  lite_inherits(TableLite, _Module);
-  var _super = lite_createSuper(TableLite);
   function TableLite() {
     var _this;
     lite_classCallCheck(this, TableLite);
     for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
       args[_key] = arguments[_key];
     }
-    _this = _super.call.apply(_super, [this].concat(args));
+    _this = lite_callSuper(this, TableLite, [].concat(args));
     _this.tableBlots = [TableCell.blotName, TableHeaderCell.blotName];
     _this.tableBlots.forEach(function (blotName) {
       _this.quill.editor.addImmediateFormat(blotName);
@@ -8076,7 +7982,8 @@ var TableLite = /*#__PURE__*/function (_Module) {
     _this.listenBalanceCells();
     return _this;
   }
-  lite_createClass(TableLite, [{
+  lite_inherits(TableLite, _Module);
+  return lite_createClass(TableLite, [{
     key: "integrateClipboard",
     value: function integrateClipboard() {
       var _this2 = this;
@@ -8299,7 +8206,6 @@ var TableLite = /*#__PURE__*/function (_Module) {
       });
     }
   }]);
-  return TableLite;
 }(core_module/* default */.A);
 TableLite.keyboardBindings = {
   'table backspace': {
@@ -8417,16 +8323,16 @@ function matchTable(node, delta) {
 
 /***/ },
 
-/***/ 3918
+/***/ 9351
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ insertParagraphBelow)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7498);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
 
 
 function insertParagraphBelow(_ref) {
@@ -8441,14 +8347,14 @@ function insertParagraphBelow(_ref) {
 
 /***/ },
 
-/***/ 8294
+/***/ 2545
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ makeTableArrowHandler)
 /* harmony export */ });
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7498);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(37);
 
 function makeTableArrowHandler(up, formats) {
   return {
@@ -8489,7 +8395,7 @@ function makeTableArrowHandler(up, formats) {
 
 /***/ },
 
-/***/ 6756
+/***/ 5419
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8497,10 +8403,10 @@ function makeTableArrowHandler(up, formats) {
 /* harmony export */   A: () => (/* binding */ prepareCellAttributeMatcher),
 /* harmony export */   M: () => (/* binding */ prepareAttributeMatcher)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8051);
-/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6981);
-/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(8151);
-/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(3875);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2962);
+/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1596);
+/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(4946);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
@@ -8565,19 +8471,19 @@ function prepareCellAttributeMatcher(attributors) {
 
 /***/ },
 
-/***/ 9435
+/***/ 6496
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8802);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5881);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7031);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2088);
-/* harmony import */ var _utils_sanitize_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(7303);
+/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6274);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8583);
+/* harmony import */ var _utils_sanitize_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(4944);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -8585,31 +8491,30 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 
 
 
 
 var Uploader = /*#__PURE__*/function (_Module) {
-  _inherits(Uploader, _Module);
-  var _super = _createSuper(Uploader);
   function Uploader(quill, options) {
     var _this;
     _classCallCheck(this, Uploader);
-    _this = _super.call(this, quill, options);
+    _this = _callSuper(this, Uploader, [quill, options]);
     _this.preventImageUploading(false);
     _this.addDragOverHandler();
     _this.addDropHandler();
     return _this;
   }
-  _createClass(Uploader, [{
+  _inherits(Uploader, _Module);
+  return _createClass(Uploader, [{
     key: "addDragOverHandler",
     value: function addDragOverHandler() {
       if ((0,_utils_has_window__WEBPACK_IMPORTED_MODULE_3__/* ["default"] */ .A)()) {
@@ -8678,7 +8583,6 @@ var Uploader = /*#__PURE__*/function (_Module) {
       }
     }
   }]);
-  return Uploader;
 }(_core_module__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A);
 Uploader.DEFAULTS = {
   mimetypes: ['image/png', 'image/jpeg', 'image/pjpeg', 'image/gif', 'image/webp', 'image/bmp', 'image/svg+xml', 'image/vnd.microsoft.icon'],
@@ -8724,7 +8628,7 @@ Uploader.DEFAULTS = {
 
 /***/ },
 
-/***/ 4095
+/***/ 9872
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8737,7 +8641,7 @@ function capitalize(text) {
 
 /***/ },
 
-/***/ 2088
+/***/ 8583
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8751,7 +8655,7 @@ var hasWindow = function hasWindow() {
 
 /***/ },
 
-/***/ 1967
+/***/ 2372
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8764,7 +8668,7 @@ function isDefined(object) {
 
 /***/ },
 
-/***/ 6502
+/***/ 6229
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8796,7 +8700,7 @@ function isEqual(a, b) {
 
 /***/ },
 
-/***/ 7303
+/***/ 4944
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8864,7 +8768,7 @@ function sanitizeSvg(svgString) {
 
 /***/ },
 
-/***/ 8051
+/***/ 7516
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8889,7 +8793,7 @@ __webpack_require__.d(__webpack_exports__, {
   TextBlot: () => (/* reexport */ blot_text)
 });
 
-;// ./node_modules/parchment/src/scope.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/scope.ts
 var Scope;
 (function (Scope) {
   Scope[Scope["TYPE"] = 3] = "TYPE";
@@ -8905,7 +8809,7 @@ var Scope;
   Scope[Scope["ANY"] = 15] = "ANY";
 })(Scope || (Scope = {}));
 /* harmony default export */ const src_scope = (Scope);
-;// ./node_modules/parchment/src/collection/linked-list.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/collection/linked-list.ts
 var LinkedList = /** @class */function () {
   function LinkedList() {
     this.head = null;
@@ -9087,7 +8991,7 @@ var LinkedList = /** @class */function () {
   return LinkedList;
 }();
 /* harmony default export */ const linked_list = (LinkedList);
-;// ./node_modules/parchment/src/error.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/error.ts
 var __extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -9121,7 +9025,7 @@ var ParchmentError = /** @class */function (_super) {
   return ParchmentError;
 }(Error);
 /* harmony default export */ const error = (ParchmentError);
-;// ./node_modules/parchment/src/registry.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/registry.ts
 
 
 var Registry = /** @class */function () {
@@ -9258,7 +9162,7 @@ var Registry = /** @class */function () {
   return Registry;
 }();
 /* harmony default export */ const registry = (Registry);
-;// ./node_modules/parchment/src/blot/abstract/shadow.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/abstract/shadow.ts
 
 
 
@@ -9397,7 +9301,7 @@ var ShadowBlot = /** @class */function () {
   return ShadowBlot;
 }();
 /* harmony default export */ const shadow = (ShadowBlot);
-;// ./node_modules/parchment/src/blot/abstract/parent.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/abstract/parent.ts
 var parent_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -9745,7 +9649,7 @@ var ParentBlot = /** @class */function (_super) {
   return ParentBlot;
 }(shadow);
 /* harmony default export */ const abstract_parent = (ParentBlot);
-;// ./node_modules/parchment/src/blot/abstract/container.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/abstract/container.ts
 var container_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -9800,7 +9704,7 @@ var ContainerBlot = /** @class */function (_super) {
   return ContainerBlot;
 }(abstract_parent);
 /* harmony default export */ const container = (ContainerBlot);
-;// ./node_modules/parchment/src/blot/abstract/leaf.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/abstract/leaf.ts
 var leaf_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -9853,7 +9757,7 @@ var LeafBlot = /** @class */function (_super) {
   return LeafBlot;
 }(shadow);
 /* harmony default export */ const leaf = (LeafBlot);
-;// ./node_modules/parchment/src/attributor/attributor.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/attributor/attributor.ts
 
 var Attributor = /** @class */function () {
   function Attributor(attrName, keyName, options) {
@@ -9905,7 +9809,7 @@ var Attributor = /** @class */function () {
   return Attributor;
 }();
 /* harmony default export */ const attributor = (Attributor);
-;// ./node_modules/parchment/src/attributor/class.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/attributor/class.ts
 var class_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -9968,7 +9872,7 @@ var ClassAttributor = /** @class */function (_super) {
   return ClassAttributor;
 }(attributor);
 /* harmony default export */ const attributor_class = (ClassAttributor);
-;// ./node_modules/parchment/src/attributor/style.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/attributor/style.ts
 var style_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10031,7 +9935,7 @@ var StyleAttributor = /** @class */function (_super) {
   return StyleAttributor;
 }(attributor);
 /* harmony default export */ const style = (StyleAttributor);
-;// ./node_modules/parchment/src/attributor/store.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/attributor/store.ts
 
 
 
@@ -10100,7 +10004,7 @@ var AttributorStore = /** @class */function () {
   return AttributorStore;
 }();
 /* harmony default export */ const store = (AttributorStore);
-;// ./node_modules/parchment/src/blot/inline.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/inline.ts
 var inline_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10236,7 +10140,7 @@ var InlineBlot = /** @class */function (_super) {
   return InlineBlot;
 }(abstract_parent);
 /* harmony default export */ const inline = (InlineBlot);
-;// ./node_modules/parchment/src/blot/block.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/block.ts
 var block_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10343,7 +10247,7 @@ var BlockBlot = /** @class */function (_super) {
   return BlockBlot;
 }(abstract_parent);
 /* harmony default export */ const block = (BlockBlot);
-;// ./node_modules/parchment/src/blot/embed.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/embed.ts
 var embed_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10392,7 +10296,7 @@ var EmbedBlot = /** @class */function (_super) {
   return EmbedBlot;
 }(leaf);
 /* harmony default export */ const blot_embed = (EmbedBlot);
-;// ./node_modules/parchment/src/blot/scroll.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/scroll.ts
 var scroll_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10516,7 +10420,7 @@ var ScrollBlot = /** @class */function (_super) {
     while (records.length > 0) {
       mutations.push(records.pop());
     }
-    var mark = function mark(blot, markParent) {
+    var _mark = function mark(blot, markParent) {
       if (markParent === void 0) {
         markParent = true;
       }
@@ -10530,16 +10434,16 @@ var ScrollBlot = /** @class */function (_super) {
         mutationsMap.set(blot.domNode, []);
       }
       if (markParent) {
-        mark(blot.parent);
+        _mark(blot.parent);
       }
     };
-    var optimize = function optimize(blot) {
+    var _optimize = function optimize(blot) {
       // Post-order traversal
       if (!mutationsMap.has(blot.domNode)) {
         return;
       }
       if (blot instanceof abstract_parent) {
-        blot.children.forEach(optimize);
+        blot.children.forEach(_optimize);
       }
       mutationsMap.delete(blot.domNode);
       blot.optimize(context);
@@ -10556,23 +10460,23 @@ var ScrollBlot = /** @class */function (_super) {
         }
         if (blot.domNode === mutation.target) {
           if (mutation.type === 'childList') {
-            mark(_this.find(mutation.previousSibling, false));
+            _mark(_this.find(mutation.previousSibling, false));
             Array.from(mutation.addedNodes).forEach(function (node) {
               var child = _this.find(node, false);
-              mark(child, false);
+              _mark(child, false);
               if (child instanceof abstract_parent) {
                 child.children.forEach(function (grandChild) {
-                  mark(grandChild, false);
+                  _mark(grandChild, false);
                 });
               }
             });
           } else if (mutation.type === 'attributes') {
-            mark(blot.prev);
+            _mark(blot.prev);
           }
         }
-        mark(blot);
+        _mark(blot);
       });
-      this.children.forEach(optimize);
+      this.children.forEach(_optimize);
       remaining = Array.from(this.observer.takeRecords());
       records = remaining.slice();
       while (records.length > 0) {
@@ -10618,7 +10522,7 @@ var ScrollBlot = /** @class */function (_super) {
   return ScrollBlot;
 }(abstract_parent);
 /* harmony default export */ const blot_scroll = (ScrollBlot);
-;// ./node_modules/parchment/src/blot/text.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/blot/text.ts
 var text_extends = undefined && undefined.__extends || function () {
   var _extendStatics = function extendStatics(d, b) {
     _extendStatics = Object.setPrototypeOf || {
@@ -10723,7 +10627,7 @@ var TextBlot = /** @class */function (_super) {
   return TextBlot;
 }(leaf);
 /* harmony default export */ const blot_text = (TextBlot);
-;// ./node_modules/parchment/src/parchment.ts
+;// ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts
 
 
 
@@ -10742,7 +10646,7 @@ var TextBlot = /** @class */function (_super) {
 
 /***/ },
 
-/***/ 6418
+/***/ 9540
 (module, exports) {
 
 'use strict';
@@ -11085,7 +10989,61 @@ if ('undefined' !== typeof module) {
 
 /***/ },
 
-/***/ 7284
+/***/ 1508
+(module) {
+
+"use strict";
+
+
+// do not edit .js files directly - edit src/index.jst
+
+
+
+module.exports = function equal(a, b) {
+  if (a === b) return true;
+
+  if (a && b && typeof a == 'object' && typeof b == 'object') {
+    if (a.constructor !== b.constructor) return false;
+
+    var length, i, keys;
+    if (Array.isArray(a)) {
+      length = a.length;
+      if (length != b.length) return false;
+      for (i = length; i-- !== 0;)
+        if (!equal(a[i], b[i])) return false;
+      return true;
+    }
+
+
+
+    if (a.constructor === RegExp) return a.source === b.source && a.flags === b.flags;
+    if (a.valueOf !== Object.prototype.valueOf) return a.valueOf() === b.valueOf();
+    if (a.toString !== Object.prototype.toString) return a.toString() === b.toString();
+
+    keys = Object.keys(a);
+    length = keys.length;
+    if (length !== Object.keys(b).length) return false;
+
+    for (i = length; i-- !== 0;)
+      if (!Object.prototype.hasOwnProperty.call(b, keys[i])) return false;
+
+    for (i = length; i-- !== 0;) {
+      var key = keys[i];
+
+      if (!equal(a[key], b[key])) return false;
+    }
+
+    return true;
+  }
+
+  // true if both NaN, false otherwise
+  return a!==a && b!==b;
+};
+
+
+/***/ },
+
+/***/ 7840
 (module) {
 
 /**
@@ -11113,7 +11071,6 @@ if ('undefined' !== typeof module) {
  * limitations under the License.
  */
 
-
 /**
  * The data structure representing a diff is an array of tuples:
  * [[DIFF_DELETE, 'Hello'], [DIFF_INSERT, 'Goodbye'], [DIFF_EQUAL, ' world.']]
@@ -11123,16 +11080,16 @@ var DIFF_DELETE = -1;
 var DIFF_INSERT = 1;
 var DIFF_EQUAL = 0;
 
-
 /**
  * Find the differences between two texts.  Simplifies the problem by stripping
  * any common prefix or suffix off the texts before diffing.
  * @param {string} text1 Old string to be diffed.
  * @param {string} text2 New string to be diffed.
  * @param {Int|Object} [cursor_pos] Edit position in text1 or object with more info
+ * @param {boolean} [cleanup] Apply semantic cleanup before returning.
  * @return {Array} Array of diff tuples.
  */
-function diff_main(text1, text2, cursor_pos, _fix_unicode) {
+function diff_main(text1, text2, cursor_pos, cleanup, _fix_unicode) {
   // Check for equality
   if (text1 === text2) {
     if (text1) {
@@ -11171,9 +11128,11 @@ function diff_main(text1, text2, cursor_pos, _fix_unicode) {
     diffs.push([DIFF_EQUAL, commonsuffix]);
   }
   diff_cleanupMerge(diffs, _fix_unicode);
+  if (cleanup) {
+    diff_cleanupSemantic(diffs);
+  }
   return diffs;
-};
-
+}
 
 /**
  * Find the differences between two texts.  Assumes that the texts do not
@@ -11203,7 +11162,7 @@ function diff_compute_(text1, text2) {
     diffs = [
       [DIFF_INSERT, longtext.substring(0, i)],
       [DIFF_EQUAL, shorttext],
-      [DIFF_INSERT, longtext.substring(i + shorttext.length)]
+      [DIFF_INSERT, longtext.substring(i + shorttext.length)],
     ];
     // Swap insertions for deletions if diff is reversed.
     if (text1.length > text2.length) {
@@ -11215,7 +11174,10 @@ function diff_compute_(text1, text2) {
   if (shorttext.length === 1) {
     // Single character string.
     // After the previous speedup, the character can't be an equality.
-    return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
+    return [
+      [DIFF_DELETE, text1],
+      [DIFF_INSERT, text2],
+    ];
   }
 
   // Check to see if the problem can be split in two.
@@ -11235,8 +11197,7 @@ function diff_compute_(text1, text2) {
   }
 
   return diff_bisect_(text1, text2);
-};
-
+}
 
 /**
  * Find the 'middle snake' of a diff, split the problem in two
@@ -11267,7 +11228,7 @@ function diff_bisect_(text1, text2) {
   var delta = text1_length - text2_length;
   // If the total number of characters is odd, then the front path will collide
   // with the reverse path.
-  var front = (delta % 2 !== 0);
+  var front = delta % 2 !== 0;
   // Offsets for start and end of k loop.
   // Prevents mapping of space beyond the grid.
   var k1start = 0;
@@ -11286,7 +11247,8 @@ function diff_bisect_(text1, text2) {
       }
       var y1 = x1 - k1;
       while (
-        x1 < text1_length && y1 < text2_length &&
+        x1 < text1_length &&
+        y1 < text2_length &&
         text1.charAt(x1) === text2.charAt(y1)
       ) {
         x1++;
@@ -11323,8 +11285,10 @@ function diff_bisect_(text1, text2) {
       }
       var y2 = x2 - k2;
       while (
-        x2 < text1_length && y2 < text2_length &&
-        text1.charAt(text1_length - x2 - 1) === text2.charAt(text2_length - y2 - 1)
+        x2 < text1_length &&
+        y2 < text2_length &&
+        text1.charAt(text1_length - x2 - 1) ===
+          text2.charAt(text2_length - y2 - 1)
       ) {
         x2++;
         y2++;
@@ -11353,9 +11317,11 @@ function diff_bisect_(text1, text2) {
   }
   // Diff took too long and hit the deadline or
   // number of diffs equals number of characters, no commonality at all.
-  return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
-};
-
+  return [
+    [DIFF_DELETE, text1],
+    [DIFF_INSERT, text2],
+  ];
+}
 
 /**
  * Given the location of the 'middle snake', split the diff in two parts
@@ -11377,8 +11343,7 @@ function diff_bisectSplit_(text1, text2, x, y) {
   var diffsb = diff_main(text1b, text2b);
 
   return diffs.concat(diffsb);
-};
-
+}
 
 /**
  * Determine the common prefix of two strings.
@@ -11416,8 +11381,57 @@ function diff_commonPrefix(text1, text2) {
   }
 
   return pointermid;
-};
+}
 
+/**
+ * Determine if the suffix of one string is the prefix of another.
+ * @param {string} text1 First string.
+ * @param {string} text2 Second string.
+ * @return {number} The number of characters common to the end of the first
+ *     string and the start of the second string.
+ * @private
+ */
+function diff_commonOverlap_(text1, text2) {
+  // Cache the text lengths to prevent multiple calls.
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  // Eliminate the null case.
+  if (text1_length == 0 || text2_length == 0) {
+    return 0;
+  }
+  // Truncate the longer string.
+  if (text1_length > text2_length) {
+    text1 = text1.substring(text1_length - text2_length);
+  } else if (text1_length < text2_length) {
+    text2 = text2.substring(0, text1_length);
+  }
+  var text_length = Math.min(text1_length, text2_length);
+  // Quick check for the worst case.
+  if (text1 == text2) {
+    return text_length;
+  }
+
+  // Start by looking for a single character match
+  // and increase length until no match is found.
+  // Performance analysis: http://neil.fraser.name/news/2010/11/04/
+  var best = 0;
+  var length = 1;
+  while (true) {
+    var pattern = text1.substring(text_length - length);
+    var found = text2.indexOf(pattern);
+    if (found == -1) {
+      return best;
+    }
+    length += found;
+    if (
+      found == 0 ||
+      text1.substring(text_length - length) == text2.substring(0, length)
+    ) {
+      best = length;
+      length++;
+    }
+  }
+}
 
 /**
  * Determine the common suffix of two strings.
@@ -11454,8 +11468,7 @@ function diff_commonSuffix(text1, text2) {
   }
 
   return pointermid;
-};
-
+}
 
 /**
  * Do the two texts share a substring which is at least half the length of the
@@ -11471,7 +11484,7 @@ function diff_halfMatch_(text1, text2) {
   var longtext = text1.length > text2.length ? text1 : text2;
   var shorttext = text1.length > text2.length ? text2 : text1;
   if (longtext.length < 4 || shorttext.length * 2 < longtext.length) {
-    return null;  // Pointless.
+    return null; // Pointless.
   }
 
   /**
@@ -11490,16 +11503,21 @@ function diff_halfMatch_(text1, text2) {
     // Start with a 1/4 length substring at position i as a seed.
     var seed = longtext.substring(i, i + Math.floor(longtext.length / 4));
     var j = -1;
-    var best_common = '';
+    var best_common = "";
     var best_longtext_a, best_longtext_b, best_shorttext_a, best_shorttext_b;
     while ((j = shorttext.indexOf(seed, j + 1)) !== -1) {
       var prefixLength = diff_commonPrefix(
-        longtext.substring(i), shorttext.substring(j));
+        longtext.substring(i),
+        shorttext.substring(j)
+      );
       var suffixLength = diff_commonSuffix(
-        longtext.substring(0, i), shorttext.substring(0, j));
+        longtext.substring(0, i),
+        shorttext.substring(0, j)
+      );
       if (best_common.length < suffixLength + prefixLength) {
-        best_common = shorttext.substring(
-          j - suffixLength, j) + shorttext.substring(j, j + prefixLength);
+        best_common =
+          shorttext.substring(j - suffixLength, j) +
+          shorttext.substring(j, j + prefixLength);
         best_longtext_a = longtext.substring(0, i - suffixLength);
         best_longtext_b = longtext.substring(i + prefixLength);
         best_shorttext_a = shorttext.substring(0, j - suffixLength);
@@ -11508,8 +11526,11 @@ function diff_halfMatch_(text1, text2) {
     }
     if (best_common.length * 2 >= longtext.length) {
       return [
-        best_longtext_a, best_longtext_b,
-        best_shorttext_a, best_shorttext_b, best_common
+        best_longtext_a,
+        best_longtext_b,
+        best_shorttext_a,
+        best_shorttext_b,
+        best_common,
       ];
     } else {
       return null;
@@ -11517,9 +11538,17 @@ function diff_halfMatch_(text1, text2) {
   }
 
   // First check if the second quarter is the seed for a half-match.
-  var hm1 = diff_halfMatchI_(longtext, shorttext, Math.ceil(longtext.length / 4));
+  var hm1 = diff_halfMatchI_(
+    longtext,
+    shorttext,
+    Math.ceil(longtext.length / 4)
+  );
   // Check again based on the third quarter.
-  var hm2 = diff_halfMatchI_(longtext, shorttext, Math.ceil(longtext.length / 2));
+  var hm2 = diff_halfMatchI_(
+    longtext,
+    shorttext,
+    Math.ceil(longtext.length / 2)
+  );
   var hm;
   if (!hm1 && !hm2) {
     return null;
@@ -11547,8 +11576,267 @@ function diff_halfMatch_(text1, text2) {
   }
   var mid_common = hm[4];
   return [text1_a, text1_b, text2_a, text2_b, mid_common];
-};
+}
 
+/**
+ * Reduce the number of edits by eliminating semantically trivial equalities.
+ * @param {!Array.<!diff_match_patch.Diff>} diffs Array of diff tuples.
+ */
+function diff_cleanupSemantic(diffs) {
+  var changes = false;
+  var equalities = []; // Stack of indices where equalities are found.
+  var equalitiesLength = 0; // Keeping our own length var is faster in JS.
+  /** @type {?string} */
+  var lastequality = null;
+  // Always equal to diffs[equalities[equalitiesLength - 1]][1]
+  var pointer = 0; // Index of current position.
+  // Number of characters that changed prior to the equality.
+  var length_insertions1 = 0;
+  var length_deletions1 = 0;
+  // Number of characters that changed after the equality.
+  var length_insertions2 = 0;
+  var length_deletions2 = 0;
+  while (pointer < diffs.length) {
+    if (diffs[pointer][0] == DIFF_EQUAL) {
+      // Equality found.
+      equalities[equalitiesLength++] = pointer;
+      length_insertions1 = length_insertions2;
+      length_deletions1 = length_deletions2;
+      length_insertions2 = 0;
+      length_deletions2 = 0;
+      lastequality = diffs[pointer][1];
+    } else {
+      // An insertion or deletion.
+      if (diffs[pointer][0] == DIFF_INSERT) {
+        length_insertions2 += diffs[pointer][1].length;
+      } else {
+        length_deletions2 += diffs[pointer][1].length;
+      }
+      // Eliminate an equality that is smaller or equal to the edits on both
+      // sides of it.
+      if (
+        lastequality &&
+        lastequality.length <=
+          Math.max(length_insertions1, length_deletions1) &&
+        lastequality.length <= Math.max(length_insertions2, length_deletions2)
+      ) {
+        // Duplicate record.
+        diffs.splice(equalities[equalitiesLength - 1], 0, [
+          DIFF_DELETE,
+          lastequality,
+        ]);
+        // Change second copy to insert.
+        diffs[equalities[equalitiesLength - 1] + 1][0] = DIFF_INSERT;
+        // Throw away the equality we just deleted.
+        equalitiesLength--;
+        // Throw away the previous equality (it needs to be reevaluated).
+        equalitiesLength--;
+        pointer = equalitiesLength > 0 ? equalities[equalitiesLength - 1] : -1;
+        length_insertions1 = 0; // Reset the counters.
+        length_deletions1 = 0;
+        length_insertions2 = 0;
+        length_deletions2 = 0;
+        lastequality = null;
+        changes = true;
+      }
+    }
+    pointer++;
+  }
+
+  // Normalize the diff.
+  if (changes) {
+    diff_cleanupMerge(diffs);
+  }
+  diff_cleanupSemanticLossless(diffs);
+
+  // Find any overlaps between deletions and insertions.
+  // e.g: <del>abcxxx</del><ins>xxxdef</ins>
+  //   -> <del>abc</del>xxx<ins>def</ins>
+  // e.g: <del>xxxabc</del><ins>defxxx</ins>
+  //   -> <ins>def</ins>xxx<del>abc</del>
+  // Only extract an overlap if it is as big as the edit ahead or behind it.
+  pointer = 1;
+  while (pointer < diffs.length) {
+    if (
+      diffs[pointer - 1][0] == DIFF_DELETE &&
+      diffs[pointer][0] == DIFF_INSERT
+    ) {
+      var deletion = diffs[pointer - 1][1];
+      var insertion = diffs[pointer][1];
+      var overlap_length1 = diff_commonOverlap_(deletion, insertion);
+      var overlap_length2 = diff_commonOverlap_(insertion, deletion);
+      if (overlap_length1 >= overlap_length2) {
+        if (
+          overlap_length1 >= deletion.length / 2 ||
+          overlap_length1 >= insertion.length / 2
+        ) {
+          // Overlap found.  Insert an equality and trim the surrounding edits.
+          diffs.splice(pointer, 0, [
+            DIFF_EQUAL,
+            insertion.substring(0, overlap_length1),
+          ]);
+          diffs[pointer - 1][1] = deletion.substring(
+            0,
+            deletion.length - overlap_length1
+          );
+          diffs[pointer + 1][1] = insertion.substring(overlap_length1);
+          pointer++;
+        }
+      } else {
+        if (
+          overlap_length2 >= deletion.length / 2 ||
+          overlap_length2 >= insertion.length / 2
+        ) {
+          // Reverse overlap found.
+          // Insert an equality and swap and trim the surrounding edits.
+          diffs.splice(pointer, 0, [
+            DIFF_EQUAL,
+            deletion.substring(0, overlap_length2),
+          ]);
+          diffs[pointer - 1][0] = DIFF_INSERT;
+          diffs[pointer - 1][1] = insertion.substring(
+            0,
+            insertion.length - overlap_length2
+          );
+          diffs[pointer + 1][0] = DIFF_DELETE;
+          diffs[pointer + 1][1] = deletion.substring(overlap_length2);
+          pointer++;
+        }
+      }
+      pointer++;
+    }
+    pointer++;
+  }
+}
+
+var nonAlphaNumericRegex_ = /[^a-zA-Z0-9]/;
+var whitespaceRegex_ = /\s/;
+var linebreakRegex_ = /[\r\n]/;
+var blanklineEndRegex_ = /\n\r?\n$/;
+var blanklineStartRegex_ = /^\r?\n\r?\n/;
+
+/**
+ * Look for single edits surrounded on both sides by equalities
+ * which can be shifted sideways to align the edit to a word boundary.
+ * e.g: The c<ins>at c</ins>ame. -> The <ins>cat </ins>came.
+ * @param {!Array.<!diff_match_patch.Diff>} diffs Array of diff tuples.
+ */
+function diff_cleanupSemanticLossless(diffs) {
+  /**
+   * Given two strings, compute a score representing whether the internal
+   * boundary falls on logical boundaries.
+   * Scores range from 6 (best) to 0 (worst).
+   * Closure, but does not reference any external variables.
+   * @param {string} one First string.
+   * @param {string} two Second string.
+   * @return {number} The score.
+   * @private
+   */
+  function diff_cleanupSemanticScore_(one, two) {
+    if (!one || !two) {
+      // Edges are the best.
+      return 6;
+    }
+
+    // Each port of this function behaves slightly differently due to
+    // subtle differences in each language's definition of things like
+    // 'whitespace'.  Since this function's purpose is largely cosmetic,
+    // the choice has been made to use each language's native features
+    // rather than force total conformity.
+    var char1 = one.charAt(one.length - 1);
+    var char2 = two.charAt(0);
+    var nonAlphaNumeric1 = char1.match(nonAlphaNumericRegex_);
+    var nonAlphaNumeric2 = char2.match(nonAlphaNumericRegex_);
+    var whitespace1 = nonAlphaNumeric1 && char1.match(whitespaceRegex_);
+    var whitespace2 = nonAlphaNumeric2 && char2.match(whitespaceRegex_);
+    var lineBreak1 = whitespace1 && char1.match(linebreakRegex_);
+    var lineBreak2 = whitespace2 && char2.match(linebreakRegex_);
+    var blankLine1 = lineBreak1 && one.match(blanklineEndRegex_);
+    var blankLine2 = lineBreak2 && two.match(blanklineStartRegex_);
+
+    if (blankLine1 || blankLine2) {
+      // Five points for blank lines.
+      return 5;
+    } else if (lineBreak1 || lineBreak2) {
+      // Four points for line breaks.
+      return 4;
+    } else if (nonAlphaNumeric1 && !whitespace1 && whitespace2) {
+      // Three points for end of sentences.
+      return 3;
+    } else if (whitespace1 || whitespace2) {
+      // Two points for whitespace.
+      return 2;
+    } else if (nonAlphaNumeric1 || nonAlphaNumeric2) {
+      // One point for non-alphanumeric.
+      return 1;
+    }
+    return 0;
+  }
+
+  var pointer = 1;
+  // Intentionally ignore the first and last element (don't need checking).
+  while (pointer < diffs.length - 1) {
+    if (
+      diffs[pointer - 1][0] == DIFF_EQUAL &&
+      diffs[pointer + 1][0] == DIFF_EQUAL
+    ) {
+      // This is a single edit surrounded by equalities.
+      var equality1 = diffs[pointer - 1][1];
+      var edit = diffs[pointer][1];
+      var equality2 = diffs[pointer + 1][1];
+
+      // First, shift the edit as far left as possible.
+      var commonOffset = diff_commonSuffix(equality1, edit);
+      if (commonOffset) {
+        var commonString = edit.substring(edit.length - commonOffset);
+        equality1 = equality1.substring(0, equality1.length - commonOffset);
+        edit = commonString + edit.substring(0, edit.length - commonOffset);
+        equality2 = commonString + equality2;
+      }
+
+      // Second, step character by character right, looking for the best fit.
+      var bestEquality1 = equality1;
+      var bestEdit = edit;
+      var bestEquality2 = equality2;
+      var bestScore =
+        diff_cleanupSemanticScore_(equality1, edit) +
+        diff_cleanupSemanticScore_(edit, equality2);
+      while (edit.charAt(0) === equality2.charAt(0)) {
+        equality1 += edit.charAt(0);
+        edit = edit.substring(1) + equality2.charAt(0);
+        equality2 = equality2.substring(1);
+        var score =
+          diff_cleanupSemanticScore_(equality1, edit) +
+          diff_cleanupSemanticScore_(edit, equality2);
+        // The >= encourages trailing rather than leading whitespace on edits.
+        if (score >= bestScore) {
+          bestScore = score;
+          bestEquality1 = equality1;
+          bestEdit = edit;
+          bestEquality2 = equality2;
+        }
+      }
+
+      if (diffs[pointer - 1][1] != bestEquality1) {
+        // We have an improvement, save it back to the diff.
+        if (bestEquality1) {
+          diffs[pointer - 1][1] = bestEquality1;
+        } else {
+          diffs.splice(pointer - 1, 1);
+          pointer--;
+        }
+        diffs[pointer][1] = bestEdit;
+        if (bestEquality2) {
+          diffs[pointer + 1][1] = bestEquality2;
+        } else {
+          diffs.splice(pointer + 1, 1);
+          pointer--;
+        }
+      }
+    }
+    pointer++;
+  }
+}
 
 /**
  * Reorder and merge like edit sections.  Merge equalities.
@@ -11557,12 +11845,12 @@ function diff_halfMatch_(text1, text2) {
  * @param {boolean} fix_unicode Whether to normalize to a unicode-correct diff
  */
 function diff_cleanupMerge(diffs, fix_unicode) {
-  diffs.push([DIFF_EQUAL, '']);  // Add a dummy entry at the end.
+  diffs.push([DIFF_EQUAL, ""]); // Add a dummy entry at the end.
   var pointer = 0;
   var count_delete = 0;
   var count_insert = 0;
-  var text_delete = '';
-  var text_insert = '';
+  var text_delete = "";
+  var text_insert = "";
   var commonlength;
   while (pointer < diffs.length) {
     if (pointer < diffs.length - 1 && !diffs[pointer][1]) {
@@ -11571,7 +11859,6 @@ function diff_cleanupMerge(diffs, fix_unicode) {
     }
     switch (diffs[pointer][0]) {
       case DIFF_INSERT:
-
         count_insert++;
         text_insert += diffs[pointer][1];
         pointer++;
@@ -11594,9 +11881,15 @@ function diff_cleanupMerge(diffs, fix_unicode) {
           // inserting 'AC', and then the common suffix 'AC' will be eliminated.  in this
           // particular case, both equalities go away, we absorb any previous inequalities,
           // and we keep scanning for the next equality before rewriting the tuples.
-          if (previous_equality >= 0 && ends_with_pair_start(diffs[previous_equality][1])) {
+          if (
+            previous_equality >= 0 &&
+            ends_with_pair_start(diffs[previous_equality][1])
+          ) {
             var stray = diffs[previous_equality][1].slice(-1);
-            diffs[previous_equality][1] = diffs[previous_equality][1].slice(0, -1);
+            diffs[previous_equality][1] = diffs[previous_equality][1].slice(
+              0,
+              -1
+            );
             text_delete = stray + text_delete;
             text_insert = stray + text_insert;
             if (!diffs[previous_equality][1]) {
@@ -11636,9 +11929,15 @@ function diff_cleanupMerge(diffs, fix_unicode) {
             commonlength = diff_commonPrefix(text_insert, text_delete);
             if (commonlength !== 0) {
               if (previous_equality >= 0) {
-                diffs[previous_equality][1] += text_insert.substring(0, commonlength);
+                diffs[previous_equality][1] += text_insert.substring(
+                  0,
+                  commonlength
+                );
               } else {
-                diffs.splice(0, 0, [DIFF_EQUAL, text_insert.substring(0, commonlength)]);
+                diffs.splice(0, 0, [
+                  DIFF_EQUAL,
+                  text_insert.substring(0, commonlength),
+                ]);
                 pointer++;
               }
               text_insert = text_insert.substring(commonlength);
@@ -11648,9 +11947,16 @@ function diff_cleanupMerge(diffs, fix_unicode) {
             commonlength = diff_commonSuffix(text_insert, text_delete);
             if (commonlength !== 0) {
               diffs[pointer][1] =
-                text_insert.substring(text_insert.length - commonlength) + diffs[pointer][1];
-              text_insert = text_insert.substring(0, text_insert.length - commonlength);
-              text_delete = text_delete.substring(0, text_delete.length - commonlength);
+                text_insert.substring(text_insert.length - commonlength) +
+                diffs[pointer][1];
+              text_insert = text_insert.substring(
+                0,
+                text_insert.length - commonlength
+              );
+              text_delete = text_delete.substring(
+                0,
+                text_delete.length - commonlength
+              );
             }
           }
           // Delete the offending records and add the merged ones.
@@ -11665,7 +11971,12 @@ function diff_cleanupMerge(diffs, fix_unicode) {
             diffs.splice(pointer - n, n, [DIFF_DELETE, text_delete]);
             pointer = pointer - n + 1;
           } else {
-            diffs.splice(pointer - n, n, [DIFF_DELETE, text_delete], [DIFF_INSERT, text_insert]);
+            diffs.splice(
+              pointer - n,
+              n,
+              [DIFF_DELETE, text_delete],
+              [DIFF_INSERT, text_insert]
+            );
             pointer = pointer - n + 2;
           }
         }
@@ -11678,13 +11989,13 @@ function diff_cleanupMerge(diffs, fix_unicode) {
         }
         count_insert = 0;
         count_delete = 0;
-        text_delete = '';
-        text_insert = '';
+        text_delete = "";
+        text_insert = "";
         break;
     }
   }
-  if (diffs[diffs.length - 1][1] === '') {
-    diffs.pop();  // Remove the dummy entry at the end.
+  if (diffs[diffs.length - 1][1] === "") {
+    diffs.pop(); // Remove the dummy entry at the end.
   }
 
   // Second pass: look for single edits surrounded on both sides by equalities
@@ -11694,20 +12005,30 @@ function diff_cleanupMerge(diffs, fix_unicode) {
   pointer = 1;
   // Intentionally ignore the first and last element (don't need checking).
   while (pointer < diffs.length - 1) {
-    if (diffs[pointer - 1][0] === DIFF_EQUAL &&
-      diffs[pointer + 1][0] === DIFF_EQUAL) {
+    if (
+      diffs[pointer - 1][0] === DIFF_EQUAL &&
+      diffs[pointer + 1][0] === DIFF_EQUAL
+    ) {
       // This is a single edit surrounded by equalities.
-      if (diffs[pointer][1].substring(diffs[pointer][1].length -
-        diffs[pointer - 1][1].length) === diffs[pointer - 1][1]) {
+      if (
+        diffs[pointer][1].substring(
+          diffs[pointer][1].length - diffs[pointer - 1][1].length
+        ) === diffs[pointer - 1][1]
+      ) {
         // Shift the edit over the previous equality.
-        diffs[pointer][1] = diffs[pointer - 1][1] +
-          diffs[pointer][1].substring(0, diffs[pointer][1].length -
-            diffs[pointer - 1][1].length);
+        diffs[pointer][1] =
+          diffs[pointer - 1][1] +
+          diffs[pointer][1].substring(
+            0,
+            diffs[pointer][1].length - diffs[pointer - 1][1].length
+          );
         diffs[pointer + 1][1] = diffs[pointer - 1][1] + diffs[pointer + 1][1];
         diffs.splice(pointer - 1, 1);
         changes = true;
-      } else if (diffs[pointer][1].substring(0, diffs[pointer + 1][1].length) ==
-        diffs[pointer + 1][1]) {
+      } else if (
+        diffs[pointer][1].substring(0, diffs[pointer + 1][1].length) ==
+        diffs[pointer + 1][1]
+      ) {
         // Shift the edit over the next equality.
         diffs[pointer - 1][1] += diffs[pointer + 1][1];
         diffs[pointer][1] =
@@ -11723,14 +12044,14 @@ function diff_cleanupMerge(diffs, fix_unicode) {
   if (changes) {
     diff_cleanupMerge(diffs, fix_unicode);
   }
-};
+}
 
 function is_surrogate_pair_start(charCode) {
-  return charCode >= 0xD800 && charCode <= 0xDBFF;
+  return charCode >= 0xd800 && charCode <= 0xdbff;
 }
 
 function is_surrogate_pair_end(charCode) {
-  return charCode >= 0xDC00 && charCode <= 0xDFFF;
+  return charCode >= 0xdc00 && charCode <= 0xdfff;
 }
 
 function starts_with_pair_end(str) {
@@ -11759,16 +12080,17 @@ function make_edit_splice(before, oldMiddle, newMiddle, after) {
     [DIFF_EQUAL, before],
     [DIFF_DELETE, oldMiddle],
     [DIFF_INSERT, newMiddle],
-    [DIFF_EQUAL, after]
+    [DIFF_EQUAL, after],
   ]);
 }
 
 function find_cursor_edit_diff(oldText, newText, cursor_pos) {
   // note: this runs after equality check has ruled out exact equality
-  var oldRange = typeof cursor_pos === 'number' ?
-    { index: cursor_pos, length: 0 } : cursor_pos.oldRange;
-  var newRange = typeof cursor_pos === 'number' ?
-    null : cursor_pos.newRange;
+  var oldRange =
+    typeof cursor_pos === "number"
+      ? { index: cursor_pos, length: 0 }
+      : cursor_pos.oldRange;
+  var newRange = typeof cursor_pos === "number" ? null : cursor_pos.newRange;
   // take into account the old and new selection to generate the best diff
   // possible for a text edit.  for example, a text change from "xxx" to "xx"
   // could be a delete or forwards-delete of any one of the x's, or the
@@ -11851,10 +12173,10 @@ function find_cursor_edit_diff(oldText, newText, cursor_pos) {
   return null;
 }
 
-function diff(text1, text2, cursor_pos) {
+function diff(text1, text2, cursor_pos, cleanup) {
   // only pass fix_unicode=true at the top level, not when diff_main is
   // recursively invoked
-  return diff_main(text1, text2, cursor_pos, true);
+  return diff_main(text1, text2, cursor_pos, cleanup, true);
 }
 
 diff.INSERT = DIFF_INSERT;
@@ -11866,7 +12188,7 @@ module.exports = diff;
 
 /***/ },
 
-/***/ 9739
+/***/ 830
 (module, exports, __webpack_require__) {
 
 /* module decorator */ module = __webpack_require__.nmd(module);
@@ -13622,7 +13944,7 @@ module.exports = cloneDeep;
 
 /***/ },
 
-/***/ 1124
+/***/ 4621
 (module, exports, __webpack_require__) {
 
 /* module decorator */ module = __webpack_require__.nmd(module);
@@ -15607,14 +15929,14 @@ module.exports = merge;
 
 /***/ },
 
-/***/ 6204
+/***/ 818
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
-const cloneDeep = __webpack_require__(9739);
-const isEqual = __webpack_require__(5576);
+const cloneDeep = __webpack_require__(830);
+const isEqual = __webpack_require__(1508);
 var AttributeMap;
 (function (AttributeMap) {
     function compose(a = {}, b = {}, keepNull = false) {
@@ -15700,21 +16022,21 @@ exports["default"] = AttributeMap;
 
 /***/ },
 
-/***/ 8802
+/***/ 9732
 (module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.AttributeMap = exports.OpIterator = exports.Op = void 0;
-const diff = __webpack_require__(7284);
-const cloneDeep = __webpack_require__(9739);
-const isEqual = __webpack_require__(5576);
-const AttributeMap_1 = __webpack_require__(6204);
+const diff = __webpack_require__(7840);
+const cloneDeep = __webpack_require__(830);
+const isEqual = __webpack_require__(1508);
+const AttributeMap_1 = __webpack_require__(818);
 exports.AttributeMap = AttributeMap_1.default;
-const Op_1 = __webpack_require__(2933);
+const Op_1 = __webpack_require__(9071);
 exports.Op = Op_1.default;
-const OpIterator_1 = __webpack_require__(8551);
+const OpIterator_1 = __webpack_require__(2253);
 exports.OpIterator = OpIterator_1.default;
 const NULL_CHARACTER = String.fromCharCode(0); // Placeholder char for embed in diff()
 const getEmbedTypeAndData = (a, b) => {
@@ -15997,7 +16319,7 @@ class Delta {
                 .join('');
         });
         const retDelta = new Delta();
-        const diffResult = diff(strings[0], strings[1], cursor);
+        const diffResult = diff(strings[0], strings[1], cursor, true);
         const thisIter = new OpIterator_1.default(this.ops);
         const otherIter = new OpIterator_1.default(other.ops);
         diffResult.forEach((component) => {
@@ -16185,7 +16507,7 @@ if (true) {
 
 /***/ },
 
-/***/ 2933
+/***/ 9071
 (__unused_webpack_module, exports) {
 
 "use strict";
@@ -16214,13 +16536,13 @@ exports["default"] = Op;
 
 /***/ },
 
-/***/ 8551
+/***/ 2253
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
-const Op_1 = __webpack_require__(2933);
+const Op_1 = __webpack_require__(9071);
 class Iterator {
     constructor(ops) {
         this.ops = ops;
@@ -16327,256 +16649,202 @@ exports["default"] = Iterator;
 
 /***/ },
 
-/***/ 5576
-(module) {
-
-"use strict";
-
-
-// do not edit .js files directly - edit src/index.jst
-
-
-
-module.exports = function equal(a, b) {
-  if (a === b) return true;
-
-  if (a && b && typeof a == 'object' && typeof b == 'object') {
-    if (a.constructor !== b.constructor) return false;
-
-    var length, i, keys;
-    if (Array.isArray(a)) {
-      length = a.length;
-      if (length != b.length) return false;
-      for (i = length; i-- !== 0;)
-        if (!equal(a[i], b[i])) return false;
-      return true;
-    }
-
-
-
-    if (a.constructor === RegExp) return a.source === b.source && a.flags === b.flags;
-    if (a.valueOf !== Object.prototype.valueOf) return a.valueOf() === b.valueOf();
-    if (a.toString !== Object.prototype.toString) return a.toString() === b.toString();
-
-    keys = Object.keys(a);
-    length = keys.length;
-    if (length !== Object.keys(b).length) return false;
-
-    for (i = length; i-- !== 0;)
-      if (!Object.prototype.hasOwnProperty.call(b, keys[i])) return false;
-
-    for (i = length; i-- !== 0;) {
-      var key = keys[i];
-
-      if (!equal(a[key], b[key])) return false;
-    }
-
-    return true;
-  }
-
-  // true if both NaN, false otherwise
-  return a!==a && b!==b;
-};
-
-
-/***/ },
-
-/***/ 8023
+/***/ 7278
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(52);
+var parent = __webpack_require__(3721);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 8118
+/***/ 4179
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(2217);
+var parent = __webpack_require__(6256);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 1864
+/***/ 7087
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(7117);
+var parent = __webpack_require__(1906);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 3299
+/***/ 9094
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(9660);
+var parent = __webpack_require__(6981);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 8825
+/***/ 6516
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(8303);
-var entryUnbind = __webpack_require__(9563);
+__webpack_require__(5566);
+var entryUnbind = __webpack_require__(7252);
 
 module.exports = entryUnbind('Array', 'fill');
 
 
 /***/ },
 
-/***/ 608
+/***/ 8665
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(5648);
-__webpack_require__(9886);
-var path = __webpack_require__(8203);
+__webpack_require__(2851);
+__webpack_require__(4899);
+var path = __webpack_require__(2816);
 
 module.exports = path.Array.from;
 
 
 /***/ },
 
-/***/ 1042
+/***/ 9133
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(6638);
-var path = __webpack_require__(8203);
+__webpack_require__(673);
+var path = __webpack_require__(2816);
 
 module.exports = path.Object.values;
 
 
 /***/ },
 
-/***/ 6373
+/***/ 2316
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(1821);
-var entryUnbind = __webpack_require__(9563);
+__webpack_require__(7460);
+var entryUnbind = __webpack_require__(7252);
 
 module.exports = entryUnbind('String', 'endsWith');
 
 
 /***/ },
 
-/***/ 2912
+/***/ 4721
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(8770);
+/* unused reexport */ __webpack_require__(2567);
 
 
 /***/ },
 
-/***/ 3797
+/***/ 1832
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(5863);
+/* unused reexport */ __webpack_require__(5926);
 
 
 /***/ },
 
-/***/ 2433
+/***/ 2026
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(3659);
+/* unused reexport */ __webpack_require__(7864);
 
 
 /***/ },
 
-/***/ 4808
+/***/ 5757
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(5418);
+/* unused reexport */ __webpack_require__(979);
 
 
 /***/ },
 
-/***/ 8770
+/***/ 2567
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(8023);
+var parent = __webpack_require__(7278);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 5863
+/***/ 5926
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(8118);
+var parent = __webpack_require__(4179);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 3659
+/***/ 7864
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(1864);
+var parent = __webpack_require__(7087);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 5418
+/***/ 979
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(3299);
+var parent = __webpack_require__(9094);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 1078
+/***/ 5329
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(8681);
-var tryToString = __webpack_require__(8819);
+var isCallable = __webpack_require__(5340);
+var tryToString = __webpack_require__(4262);
 
 var $TypeError = TypeError;
 
@@ -16589,32 +16857,32 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 7222
+/***/ 5993
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(8681);
+var isPossiblePrototype = __webpack_require__(3576);
 
 var $String = String;
 var $TypeError = TypeError;
 
 module.exports = function (argument) {
-  if (typeof argument == 'object' || isCallable(argument)) return argument;
+  if (isPossiblePrototype(argument)) return argument;
   throw new $TypeError("Can't set " + $String(argument) + ' as a prototype');
 };
 
 
 /***/ },
 
-/***/ 1825
+/***/ 2642
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(8663);
-var create = __webpack_require__(4860);
-var defineProperty = (__webpack_require__(2333).f);
+var wellKnownSymbol = __webpack_require__(4458);
+var create = __webpack_require__(4473);
+var defineProperty = (__webpack_require__(3202).f);
 
 var UNSCOPABLES = wellKnownSymbol('unscopables');
 var ArrayPrototype = Array.prototype;
@@ -16636,12 +16904,12 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 2091
+/***/ 7786
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isObject = __webpack_require__(3598);
+var isObject = __webpack_require__(1839);
 
 var $String = String;
 var $TypeError = TypeError;
@@ -16655,14 +16923,14 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 3161
+/***/ 5110
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toObject = __webpack_require__(3297);
-var toAbsoluteIndex = __webpack_require__(4918);
-var lengthOfArrayLike = __webpack_require__(4730);
+var toObject = __webpack_require__(1260);
+var toAbsoluteIndex = __webpack_require__(4947);
+var lengthOfArrayLike = __webpack_require__(2909);
 
 // `Array.prototype.fill` method implementation
 // https://tc39.es/ecma262/#sec-array.prototype.fill
@@ -16680,44 +16948,50 @@ module.exports = function fill(value /* , start = 0, end = @length */) {
 
 /***/ },
 
-/***/ 9344
+/***/ 971
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var bind = __webpack_require__(9876);
-var call = __webpack_require__(8993);
-var toObject = __webpack_require__(3297);
-var callWithSafeIterationClosing = __webpack_require__(6907);
-var isArrayIteratorMethod = __webpack_require__(4965);
-var isConstructor = __webpack_require__(7225);
-var lengthOfArrayLike = __webpack_require__(4730);
-var createProperty = __webpack_require__(3412);
-var getIterator = __webpack_require__(6709);
-var getIteratorMethod = __webpack_require__(5375);
+var bind = __webpack_require__(9501);
+var call = __webpack_require__(920);
+var toObject = __webpack_require__(1260);
+var callWithSafeIterationClosing = __webpack_require__(9260);
+var isArrayIteratorMethod = __webpack_require__(8882);
+var isConstructor = __webpack_require__(7986);
+var lengthOfArrayLike = __webpack_require__(2909);
+var createProperty = __webpack_require__(6593);
+var setArrayLength = __webpack_require__(2368);
+var getIterator = __webpack_require__(1486);
+var getIteratorMethod = __webpack_require__(210);
+var iteratorClose = __webpack_require__(1988);
 
 var $Array = Array;
 
 // `Array.from` method implementation
 // https://tc39.es/ecma262/#sec-array.from
 module.exports = function from(arrayLike /* , mapfn = undefined, thisArg = undefined */) {
-  var O = toObject(arrayLike);
   var IS_CONSTRUCTOR = isConstructor(this);
   var argumentsLength = arguments.length;
   var mapfn = argumentsLength > 1 ? arguments[1] : undefined;
   var mapping = mapfn !== undefined;
   if (mapping) mapfn = bind(mapfn, argumentsLength > 2 ? arguments[2] : undefined);
+  var O = toObject(arrayLike);
   var iteratorMethod = getIteratorMethod(O);
   var index = 0;
   var length, result, step, iterator, next, value;
   // if the target is not iterable or it's an array with the default iterator - use a simple case
   if (iteratorMethod && !(this === $Array && isArrayIteratorMethod(iteratorMethod))) {
+    result = IS_CONSTRUCTOR ? new this() : [];
     iterator = getIterator(O, iteratorMethod);
     next = iterator.next;
-    result = IS_CONSTRUCTOR ? new this() : [];
     for (;!(step = call(next, iterator)).done; index++) {
       value = mapping ? callWithSafeIterationClosing(iterator, mapfn, [step.value, index], true) : step.value;
-      createProperty(result, index, value);
+      try {
+        createProperty(result, index, value);
+      } catch (error) {
+        iteratorClose(iterator, 'throw', error);
+      }
     }
   } else {
     length = lengthOfArrayLike(O);
@@ -16727,27 +17001,28 @@ module.exports = function from(arrayLike /* , mapfn = undefined, thisArg = undef
       createProperty(result, index, value);
     }
   }
-  result.length = index;
+  setArrayLength(result, index);
   return result;
 };
 
 
 /***/ },
 
-/***/ 789
+/***/ 7938
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIndexedObject = __webpack_require__(5137);
-var toAbsoluteIndex = __webpack_require__(4918);
-var lengthOfArrayLike = __webpack_require__(4730);
+var toIndexedObject = __webpack_require__(1724);
+var toAbsoluteIndex = __webpack_require__(4947);
+var lengthOfArrayLike = __webpack_require__(2909);
 
 // `Array.prototype.{ indexOf, includes }` methods implementation
 var createMethod = function (IS_INCLUDES) {
   return function ($this, el, fromIndex) {
     var O = toIndexedObject($this);
     var length = lengthOfArrayLike(O);
+    if (length === 0) return !IS_INCLUDES && -1;
     var index = toAbsoluteIndex(fromIndex, length);
     var value;
     // Array#includes uses SameValueZero equality algorithm
@@ -16775,13 +17050,48 @@ module.exports = {
 
 /***/ },
 
-/***/ 6907
+/***/ 2368
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var anObject = __webpack_require__(2091);
-var iteratorClose = __webpack_require__(4983);
+var DESCRIPTORS = __webpack_require__(7613);
+var isArray = __webpack_require__(2703);
+
+var $TypeError = TypeError;
+// eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
+var getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+
+// Safari < 13 does not throw an error in this case
+var SILENT_ON_NON_WRITABLE_LENGTH_SET = DESCRIPTORS && !function () {
+  // makes no sense without proper strict mode support
+  if (this !== undefined) return true;
+  try {
+    // eslint-disable-next-line es/no-object-defineproperty -- safe
+    Object.defineProperty([], 'length', { writable: false }).length = 1;
+  } catch (error) {
+    return error instanceof TypeError;
+  }
+}();
+
+module.exports = SILENT_ON_NON_WRITABLE_LENGTH_SET ? function (O, length) {
+  if (isArray(O) && !getOwnPropertyDescriptor(O, 'length').writable) {
+    throw new $TypeError('Cannot set read only .length');
+  } return O.length = length;
+} : function (O, length) {
+  return O.length = length;
+};
+
+
+/***/ },
+
+/***/ 9260
+(module, __unused_webpack_exports, __webpack_require__) {
+
+"use strict";
+
+var anObject = __webpack_require__(7786);
+var iteratorClose = __webpack_require__(1988);
 
 // call something on iterator step with safe closing on error
 module.exports = function (iterator, fn, value, ENTRIES) {
@@ -16795,12 +17105,12 @@ module.exports = function (iterator, fn, value, ENTRIES) {
 
 /***/ },
 
-/***/ 5392
+/***/ 195
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(8663);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var SAFE_CLOSING = false;
@@ -16815,6 +17125,7 @@ try {
       SAFE_CLOSING = true;
     }
   };
+  // eslint-disable-next-line unicorn/no-immediate-mutation -- ES3 syntax limitation
   iteratorWithReturn[ITERATOR] = function () {
     return this;
   };
@@ -16829,6 +17140,7 @@ module.exports = function (exec, SKIP_CLOSING) {
   var ITERATION_SUPPORT = false;
   try {
     var object = {};
+    // eslint-disable-next-line unicorn/no-immediate-mutation -- ES3 syntax limitation
     object[ITERATOR] = function () {
       return {
         next: function () {
@@ -16844,12 +17156,12 @@ module.exports = function (exec, SKIP_CLOSING) {
 
 /***/ },
 
-/***/ 8420
+/***/ 8833
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
+var uncurryThis = __webpack_require__(9585);
 
 var toString = uncurryThis({}.toString);
 var stringSlice = uncurryThis(''.slice);
@@ -16861,15 +17173,15 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 9391
+/***/ 1598
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var TO_STRING_TAG_SUPPORT = __webpack_require__(7920);
-var isCallable = __webpack_require__(8681);
-var classofRaw = __webpack_require__(8420);
-var wellKnownSymbol = __webpack_require__(8663);
+var TO_STRING_TAG_SUPPORT = __webpack_require__(4625);
+var isCallable = __webpack_require__(5340);
+var classofRaw = __webpack_require__(8833);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 var $Object = Object;
@@ -16899,15 +17211,15 @@ module.exports = TO_STRING_TAG_SUPPORT ? classofRaw : function (it) {
 
 /***/ },
 
-/***/ 8032
+/***/ 7889
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var hasOwn = __webpack_require__(6341);
-var ownKeys = __webpack_require__(7523);
-var getOwnPropertyDescriptorModule = __webpack_require__(423);
-var definePropertyModule = __webpack_require__(2333);
+var hasOwn = __webpack_require__(6450);
+var ownKeys = __webpack_require__(3792);
+var getOwnPropertyDescriptorModule = __webpack_require__(3944);
+var definePropertyModule = __webpack_require__(3202);
 
 module.exports = function (target, source, exceptions) {
   var keys = ownKeys(source);
@@ -16924,12 +17236,12 @@ module.exports = function (target, source, exceptions) {
 
 /***/ },
 
-/***/ 2744
+/***/ 1593
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(8663);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var MATCH = wellKnownSymbol('match');
 
@@ -16948,12 +17260,12 @@ module.exports = function (METHOD_NAME) {
 
 /***/ },
 
-/***/ 5071
+/***/ 1864
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(299);
+var fails = __webpack_require__(4562);
 
 module.exports = !fails(function () {
   function F() { /* empty */ }
@@ -16965,7 +17277,7 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 9445
+/***/ 9088
 (module) {
 
 "use strict";
@@ -16979,14 +17291,14 @@ module.exports = function (value, done) {
 
 /***/ },
 
-/***/ 5719
+/***/ 4648
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var definePropertyModule = __webpack_require__(2333);
-var createPropertyDescriptor = __webpack_require__(8264);
+var DESCRIPTORS = __webpack_require__(7613);
+var definePropertyModule = __webpack_require__(3202);
+var createPropertyDescriptor = __webpack_require__(8339);
 
 module.exports = DESCRIPTORS ? function (object, key, value) {
   return definePropertyModule.f(object, key, createPropertyDescriptor(1, value));
@@ -16998,7 +17310,7 @@ module.exports = DESCRIPTORS ? function (object, key, value) {
 
 /***/ },
 
-/***/ 8264
+/***/ 8339
 (module) {
 
 "use strict";
@@ -17015,33 +17327,32 @@ module.exports = function (bitmap, value) {
 
 /***/ },
 
-/***/ 3412
+/***/ 6593
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toPropertyKey = __webpack_require__(1413);
-var definePropertyModule = __webpack_require__(2333);
-var createPropertyDescriptor = __webpack_require__(8264);
+var DESCRIPTORS = __webpack_require__(7613);
+var definePropertyModule = __webpack_require__(3202);
+var createPropertyDescriptor = __webpack_require__(8339);
 
 module.exports = function (object, key, value) {
-  var propertyKey = toPropertyKey(key);
-  if (propertyKey in object) definePropertyModule.f(object, propertyKey, createPropertyDescriptor(0, value));
-  else object[propertyKey] = value;
+  if (DESCRIPTORS) definePropertyModule.f(object, key, createPropertyDescriptor(0, value));
+  else object[key] = value;
 };
 
 
 /***/ },
 
-/***/ 4092
+/***/ 4357
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(8681);
-var definePropertyModule = __webpack_require__(2333);
-var makeBuiltIn = __webpack_require__(3383);
-var defineGlobalProperty = __webpack_require__(7309);
+var isCallable = __webpack_require__(5340);
+var definePropertyModule = __webpack_require__(3202);
+var makeBuiltIn = __webpack_require__(6402);
+var defineGlobalProperty = __webpack_require__(1854);
 
 module.exports = function (O, key, value, options) {
   if (!options) options = {};
@@ -17069,33 +17380,33 @@ module.exports = function (O, key, value, options) {
 
 /***/ },
 
-/***/ 7309
+/***/ 1854
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
+var globalThis = __webpack_require__(5341);
 
 // eslint-disable-next-line es/no-object-defineproperty -- safe
 var defineProperty = Object.defineProperty;
 
 module.exports = function (key, value) {
   try {
-    defineProperty(global, key, { value: value, configurable: true, writable: true });
+    defineProperty(globalThis, key, { value: value, configurable: true, writable: true });
   } catch (error) {
-    global[key] = value;
+    globalThis[key] = value;
   } return value;
 };
 
 
 /***/ },
 
-/***/ 5144
+/***/ 7613
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(299);
+var fails = __webpack_require__(4562);
 
 // Detect IE8's incomplete defineProperty implementation
 module.exports = !fails(function () {
@@ -17106,34 +17417,15 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 7151
-(module) {
-
-"use strict";
-
-var documentAll = typeof document == 'object' && document.all;
-
-// https://tc39.es/ecma262/#sec-IsHTMLDDA-internal-slot
-// eslint-disable-next-line unicorn/no-typeof-undefined -- required for testing
-var IS_HTMLDDA = typeof documentAll == 'undefined' && documentAll !== undefined;
-
-module.exports = {
-  all: documentAll,
-  IS_HTMLDDA: IS_HTMLDDA
-};
-
-
-/***/ },
-
-/***/ 2283
+/***/ 2534
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var isObject = __webpack_require__(3598);
+var globalThis = __webpack_require__(5341);
+var isObject = __webpack_require__(1839);
 
-var document = global.document;
+var document = globalThis.document;
 // typeof document.createElement is 'object' in old IE
 var EXISTS = isObject(document) && isObject(document.createElement);
 
@@ -17144,26 +17436,65 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 6372
-(module) {
-
-"use strict";
-
-module.exports = typeof navigator != 'undefined' && String(navigator.userAgent) || '';
-
-
-/***/ },
-
-/***/ 3160
+/***/ 7252
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var userAgent = __webpack_require__(6372);
+var globalThis = __webpack_require__(5341);
+var uncurryThis = __webpack_require__(9585);
 
-var process = global.process;
-var Deno = global.Deno;
+module.exports = function (CONSTRUCTOR, METHOD) {
+  return uncurryThis(globalThis[CONSTRUCTOR].prototype[METHOD]);
+};
+
+
+/***/ },
+
+/***/ 6554
+(module) {
+
+"use strict";
+
+// IE8- don't enum bug keys
+module.exports = [
+  'constructor',
+  'hasOwnProperty',
+  'isPrototypeOf',
+  'propertyIsEnumerable',
+  'toLocaleString',
+  'toString',
+  'valueOf'
+];
+
+
+/***/ },
+
+/***/ 9292
+(module, __unused_webpack_exports, __webpack_require__) {
+
+"use strict";
+
+var globalThis = __webpack_require__(5341);
+
+var navigator = globalThis.navigator;
+var userAgent = navigator && navigator.userAgent;
+
+module.exports = userAgent ? String(userAgent) : '';
+
+
+/***/ },
+
+/***/ 5568
+(module, __unused_webpack_exports, __webpack_require__) {
+
+"use strict";
+
+var globalThis = __webpack_require__(5341);
+var userAgent = __webpack_require__(9292);
+
+var process = globalThis.process;
+var Deno = globalThis.Deno;
 var versions = process && process.versions || Deno && Deno.version;
 var v8 = versions && versions.v8;
 var match, version;
@@ -17190,52 +17521,18 @@ module.exports = version;
 
 /***/ },
 
-/***/ 9563
+/***/ 2477
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var uncurryThis = __webpack_require__(1212);
-
-module.exports = function (CONSTRUCTOR, METHOD) {
-  return uncurryThis(global[CONSTRUCTOR].prototype[METHOD]);
-};
-
-
-/***/ },
-
-/***/ 2555
-(module) {
-
-"use strict";
-
-// IE8- don't enum bug keys
-module.exports = [
-  'constructor',
-  'hasOwnProperty',
-  'isPrototypeOf',
-  'propertyIsEnumerable',
-  'toLocaleString',
-  'toString',
-  'valueOf'
-];
-
-
-/***/ },
-
-/***/ 3762
-(module, __unused_webpack_exports, __webpack_require__) {
-
-"use strict";
-
-var global = __webpack_require__(1983);
-var getOwnPropertyDescriptor = (__webpack_require__(423).f);
-var createNonEnumerableProperty = __webpack_require__(5719);
-var defineBuiltIn = __webpack_require__(4092);
-var defineGlobalProperty = __webpack_require__(7309);
-var copyConstructorProperties = __webpack_require__(8032);
-var isForced = __webpack_require__(5888);
+var globalThis = __webpack_require__(5341);
+var getOwnPropertyDescriptor = (__webpack_require__(3944).f);
+var createNonEnumerableProperty = __webpack_require__(4648);
+var defineBuiltIn = __webpack_require__(4357);
+var defineGlobalProperty = __webpack_require__(1854);
+var copyConstructorProperties = __webpack_require__(7889);
+var isForced = __webpack_require__(3833);
 
 /*
   options.target         - name of the target object
@@ -17258,11 +17555,11 @@ module.exports = function (options, source) {
   var STATIC = options.stat;
   var FORCED, target, key, targetProperty, sourceProperty, descriptor;
   if (GLOBAL) {
-    target = global;
+    target = globalThis;
   } else if (STATIC) {
-    target = global[TARGET] || defineGlobalProperty(TARGET, {});
+    target = globalThis[TARGET] || defineGlobalProperty(TARGET, {});
   } else {
-    target = (global[TARGET] || {}).prototype;
+    target = globalThis[TARGET] && globalThis[TARGET].prototype;
   }
   if (target) for (key in source) {
     sourceProperty = source[key];
@@ -17287,7 +17584,7 @@ module.exports = function (options, source) {
 
 /***/ },
 
-/***/ 299
+/***/ 4562
 (module) {
 
 "use strict";
@@ -17303,14 +17600,14 @@ module.exports = function (exec) {
 
 /***/ },
 
-/***/ 9876
+/***/ 9501
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(5336);
-var aCallable = __webpack_require__(1078);
-var NATIVE_BIND = __webpack_require__(1676);
+var uncurryThis = __webpack_require__(7755);
+var aCallable = __webpack_require__(5329);
+var NATIVE_BIND = __webpack_require__(2991);
 
 var bind = uncurryThis(uncurryThis.bind);
 
@@ -17325,16 +17622,16 @@ module.exports = function (fn, that) {
 
 /***/ },
 
-/***/ 1676
+/***/ 2991
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(299);
+var fails = __webpack_require__(4562);
 
 module.exports = !fails(function () {
   // eslint-disable-next-line es/no-function-prototype-bind -- safe
-  var test = (function () { /* empty */ }).bind();
+  var test = function () { /* empty */ }.bind();
   // eslint-disable-next-line no-prototype-builtins -- safe
   return typeof test != 'function' || test.hasOwnProperty('prototype');
 });
@@ -17342,15 +17639,15 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 8993
+/***/ 920
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_BIND = __webpack_require__(1676);
+var NATIVE_BIND = __webpack_require__(2991);
 
 var call = Function.prototype.call;
-
+// eslint-disable-next-line es/no-function-prototype-bind -- safe
 module.exports = NATIVE_BIND ? call.bind(call) : function () {
   return call.apply(call, arguments);
 };
@@ -17358,13 +17655,13 @@ module.exports = NATIVE_BIND ? call.bind(call) : function () {
 
 /***/ },
 
-/***/ 4378
+/***/ 2191
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var hasOwn = __webpack_require__(6341);
+var DESCRIPTORS = __webpack_require__(7613);
+var hasOwn = __webpack_require__(6450);
 
 var FunctionPrototype = Function.prototype;
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
@@ -17372,7 +17669,7 @@ var getDescriptor = DESCRIPTORS && Object.getOwnPropertyDescriptor;
 
 var EXISTS = hasOwn(FunctionPrototype, 'name');
 // additional protection from minified / mangled / dropped function names
-var PROPER = EXISTS && (function something() { /* empty */ }).name === 'something';
+var PROPER = EXISTS && function something() { /* empty */ }.name === 'something';
 var CONFIGURABLE = EXISTS && (!DESCRIPTORS || (DESCRIPTORS && getDescriptor(FunctionPrototype, 'name').configurable));
 
 module.exports = {
@@ -17384,13 +17681,13 @@ module.exports = {
 
 /***/ },
 
-/***/ 4494
+/***/ 8369
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var aCallable = __webpack_require__(1078);
+var uncurryThis = __webpack_require__(9585);
+var aCallable = __webpack_require__(5329);
 
 module.exports = function (object, key, method) {
   try {
@@ -17402,13 +17699,13 @@ module.exports = function (object, key, method) {
 
 /***/ },
 
-/***/ 5336
+/***/ 7755
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classofRaw = __webpack_require__(8420);
-var uncurryThis = __webpack_require__(1212);
+var classofRaw = __webpack_require__(8833);
+var uncurryThis = __webpack_require__(9585);
 
 module.exports = function (fn) {
   // Nashorn bug:
@@ -17420,15 +17717,16 @@ module.exports = function (fn) {
 
 /***/ },
 
-/***/ 1212
+/***/ 9585
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_BIND = __webpack_require__(1676);
+var NATIVE_BIND = __webpack_require__(2991);
 
 var FunctionPrototype = Function.prototype;
 var call = FunctionPrototype.call;
+// eslint-disable-next-line es/no-function-prototype-bind -- safe
 var uncurryThisWithBind = NATIVE_BIND && FunctionPrototype.bind.bind(call, call);
 
 module.exports = NATIVE_BIND ? uncurryThisWithBind : function (fn) {
@@ -17440,35 +17738,35 @@ module.exports = NATIVE_BIND ? uncurryThisWithBind : function (fn) {
 
 /***/ },
 
-/***/ 7139
+/***/ 3988
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var isCallable = __webpack_require__(8681);
+var globalThis = __webpack_require__(5341);
+var isCallable = __webpack_require__(5340);
 
 var aFunction = function (argument) {
   return isCallable(argument) ? argument : undefined;
 };
 
 module.exports = function (namespace, method) {
-  return arguments.length < 2 ? aFunction(global[namespace]) : global[namespace] && global[namespace][method];
+  return arguments.length < 2 ? aFunction(globalThis[namespace]) : globalThis[namespace] && globalThis[namespace][method];
 };
 
 
 /***/ },
 
-/***/ 5375
+/***/ 210
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classof = __webpack_require__(9391);
-var getMethod = __webpack_require__(9738);
-var isNullOrUndefined = __webpack_require__(6297);
-var Iterators = __webpack_require__(5849);
-var wellKnownSymbol = __webpack_require__(8663);
+var classof = __webpack_require__(1598);
+var getMethod = __webpack_require__(2561);
+var isNullOrUndefined = __webpack_require__(4158);
+var Iterators = __webpack_require__(5836);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var ITERATOR = wellKnownSymbol('iterator');
 
@@ -17481,16 +17779,16 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 6709
+/***/ 1486
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(8993);
-var aCallable = __webpack_require__(1078);
-var anObject = __webpack_require__(2091);
-var tryToString = __webpack_require__(8819);
-var getIteratorMethod = __webpack_require__(5375);
+var call = __webpack_require__(920);
+var aCallable = __webpack_require__(5329);
+var anObject = __webpack_require__(7786);
+var tryToString = __webpack_require__(4262);
+var getIteratorMethod = __webpack_require__(210);
 
 var $TypeError = TypeError;
 
@@ -17503,13 +17801,13 @@ module.exports = function (argument, usingIterator) {
 
 /***/ },
 
-/***/ 9738
+/***/ 2561
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var aCallable = __webpack_require__(1078);
-var isNullOrUndefined = __webpack_require__(6297);
+var aCallable = __webpack_require__(5329);
+var isNullOrUndefined = __webpack_require__(4158);
 
 // `GetMethod` abstract operation
 // https://tc39.es/ecma262/#sec-getmethod
@@ -17521,7 +17819,7 @@ module.exports = function (V, P) {
 
 /***/ },
 
-/***/ 1983
+/***/ 5341
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
@@ -17545,13 +17843,13 @@ module.exports =
 
 /***/ },
 
-/***/ 6341
+/***/ 6450
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var toObject = __webpack_require__(3297);
+var uncurryThis = __webpack_require__(9585);
+var toObject = __webpack_require__(1260);
 
 var hasOwnProperty = uncurryThis({}.hasOwnProperty);
 
@@ -17565,7 +17863,7 @@ module.exports = Object.hasOwn || function hasOwn(it, key) {
 
 /***/ },
 
-/***/ 2993
+/***/ 180
 (module) {
 
 "use strict";
@@ -17575,26 +17873,26 @@ module.exports = {};
 
 /***/ },
 
-/***/ 4329
+/***/ 7122
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(7139);
+var getBuiltIn = __webpack_require__(3988);
 
 module.exports = getBuiltIn('document', 'documentElement');
 
 
 /***/ },
 
-/***/ 7657
+/***/ 3046
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var fails = __webpack_require__(299);
-var createElement = __webpack_require__(2283);
+var DESCRIPTORS = __webpack_require__(7613);
+var fails = __webpack_require__(4562);
+var createElement = __webpack_require__(2534);
 
 // Thanks to IE8 for its funny defineProperty
 module.exports = !DESCRIPTORS && !fails(function () {
@@ -17607,14 +17905,14 @@ module.exports = !DESCRIPTORS && !fails(function () {
 
 /***/ },
 
-/***/ 2203
+/***/ 3776
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var fails = __webpack_require__(299);
-var classof = __webpack_require__(8420);
+var uncurryThis = __webpack_require__(9585);
+var fails = __webpack_require__(4562);
+var classof = __webpack_require__(8833);
 
 var $Object = Object;
 var split = uncurryThis(''.split);
@@ -17631,14 +17929,14 @@ module.exports = fails(function () {
 
 /***/ },
 
-/***/ 4550
+/***/ 3285
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var isCallable = __webpack_require__(8681);
-var store = __webpack_require__(3793);
+var uncurryThis = __webpack_require__(9585);
+var isCallable = __webpack_require__(5340);
+var store = __webpack_require__(5350);
 
 var functionToString = uncurryThis(Function.toString);
 
@@ -17654,23 +17952,23 @@ module.exports = store.inspectSource;
 
 /***/ },
 
-/***/ 6921
+/***/ 1662
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_WEAK_MAP = __webpack_require__(1194);
-var global = __webpack_require__(1983);
-var isObject = __webpack_require__(3598);
-var createNonEnumerableProperty = __webpack_require__(5719);
-var hasOwn = __webpack_require__(6341);
-var shared = __webpack_require__(3793);
-var sharedKey = __webpack_require__(7099);
-var hiddenKeys = __webpack_require__(2993);
+var NATIVE_WEAK_MAP = __webpack_require__(3769);
+var globalThis = __webpack_require__(5341);
+var isObject = __webpack_require__(1839);
+var createNonEnumerableProperty = __webpack_require__(4648);
+var hasOwn = __webpack_require__(6450);
+var shared = __webpack_require__(5350);
+var sharedKey = __webpack_require__(4536);
+var hiddenKeys = __webpack_require__(180);
 
 var OBJECT_ALREADY_INITIALIZED = 'Object already initialized';
-var TypeError = global.TypeError;
-var WeakMap = global.WeakMap;
+var TypeError = globalThis.TypeError;
+var WeakMap = globalThis.WeakMap;
 var set, get, has;
 
 var enforce = function (it) {
@@ -17733,13 +18031,13 @@ module.exports = {
 
 /***/ },
 
-/***/ 4965
+/***/ 8882
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(8663);
-var Iterators = __webpack_require__(5849);
+var wellKnownSymbol = __webpack_require__(4458);
+var Iterators = __webpack_require__(5836);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var ArrayPrototype = Array.prototype;
@@ -17752,18 +18050,35 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 8681
+/***/ 2703
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $documentAll = __webpack_require__(7151);
+var classof = __webpack_require__(8833);
 
-var documentAll = $documentAll.all;
+// `IsArray` abstract operation
+// https://tc39.es/ecma262/#sec-isarray
+// eslint-disable-next-line es/no-array-isarray -- safe
+module.exports = Array.isArray || function isArray(argument) {
+  return classof(argument) === 'Array';
+};
+
+
+/***/ },
+
+/***/ 5340
+(module) {
+
+"use strict";
+
+// https://tc39.es/ecma262/#sec-IsHTMLDDA-internal-slot
+var documentAll = typeof document == 'object' && document.all;
 
 // `IsCallable` abstract operation
 // https://tc39.es/ecma262/#sec-iscallable
-module.exports = $documentAll.IS_HTMLDDA ? function (argument) {
+// eslint-disable-next-line unicorn/no-typeof-undefined -- required for testing
+module.exports = typeof documentAll == 'undefined' && documentAll !== undefined ? function (argument) {
   return typeof argument == 'function' || argument === documentAll;
 } : function (argument) {
   return typeof argument == 'function';
@@ -17772,20 +18087,19 @@ module.exports = $documentAll.IS_HTMLDDA ? function (argument) {
 
 /***/ },
 
-/***/ 7225
+/***/ 7986
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var fails = __webpack_require__(299);
-var isCallable = __webpack_require__(8681);
-var classof = __webpack_require__(9391);
-var getBuiltIn = __webpack_require__(7139);
-var inspectSource = __webpack_require__(4550);
+var uncurryThis = __webpack_require__(9585);
+var fails = __webpack_require__(4562);
+var isCallable = __webpack_require__(5340);
+var classof = __webpack_require__(1598);
+var getBuiltIn = __webpack_require__(3988);
+var inspectSource = __webpack_require__(3285);
 
 var noop = function () { /* empty */ };
-var empty = [];
 var construct = getBuiltIn('Reflect', 'construct');
 var constructorRegExp = /^\s*(?:class|function)\b/;
 var exec = uncurryThis(constructorRegExp.exec);
@@ -17794,7 +18108,7 @@ var INCORRECT_TO_STRING = !constructorRegExp.test(noop);
 var isConstructorModern = function isConstructor(argument) {
   if (!isCallable(argument)) return false;
   try {
-    construct(noop, empty, argument);
+    construct(noop, [], argument);
     return true;
   } catch (error) {
     return false;
@@ -17833,13 +18147,13 @@ module.exports = !construct || fails(function () {
 
 /***/ },
 
-/***/ 5888
+/***/ 3833
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(299);
-var isCallable = __webpack_require__(8681);
+var fails = __webpack_require__(4562);
+var isCallable = __webpack_require__(5340);
 
 var replacement = /#|\.prototype\./;
 
@@ -17864,7 +18178,7 @@ module.exports = isForced;
 
 /***/ },
 
-/***/ 6297
+/***/ 4158
 (module) {
 
 "use strict";
@@ -17878,26 +18192,35 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 3598
+/***/ 1839
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(8681);
-var $documentAll = __webpack_require__(7151);
+var isCallable = __webpack_require__(5340);
 
-var documentAll = $documentAll.all;
-
-module.exports = $documentAll.IS_HTMLDDA ? function (it) {
-  return typeof it == 'object' ? it !== null : isCallable(it) || it === documentAll;
-} : function (it) {
+module.exports = function (it) {
   return typeof it == 'object' ? it !== null : isCallable(it);
 };
 
 
 /***/ },
 
-/***/ 7695
+/***/ 3576
+(module, __unused_webpack_exports, __webpack_require__) {
+
+"use strict";
+
+var isObject = __webpack_require__(1839);
+
+module.exports = function (argument) {
+  return isObject(argument) || argument === null;
+};
+
+
+/***/ },
+
+/***/ 5494
 (module) {
 
 "use strict";
@@ -17907,14 +18230,14 @@ module.exports = false;
 
 /***/ },
 
-/***/ 2672
+/***/ 5321
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isObject = __webpack_require__(3598);
-var classof = __webpack_require__(8420);
-var wellKnownSymbol = __webpack_require__(8663);
+var isObject = __webpack_require__(1839);
+var classof = __webpack_require__(8833);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var MATCH = wellKnownSymbol('match');
 
@@ -17928,15 +18251,15 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 5985
+/***/ 9888
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(7139);
-var isCallable = __webpack_require__(8681);
-var isPrototypeOf = __webpack_require__(9877);
-var USE_SYMBOL_AS_UID = __webpack_require__(8300);
+var getBuiltIn = __webpack_require__(3988);
+var isCallable = __webpack_require__(5340);
+var isPrototypeOf = __webpack_require__(2594);
+var USE_SYMBOL_AS_UID = __webpack_require__(7777);
 
 var $Object = Object;
 
@@ -17950,14 +18273,14 @@ module.exports = USE_SYMBOL_AS_UID ? function (it) {
 
 /***/ },
 
-/***/ 4983
+/***/ 1988
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(8993);
-var anObject = __webpack_require__(2091);
-var getMethod = __webpack_require__(9738);
+var call = __webpack_require__(920);
+var anObject = __webpack_require__(7786);
+var getMethod = __webpack_require__(2561);
 
 module.exports = function (iterator, kind, value) {
   var innerResult, innerError;
@@ -17982,16 +18305,16 @@ module.exports = function (iterator, kind, value) {
 
 /***/ },
 
-/***/ 1966
+/***/ 9111
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var IteratorPrototype = (__webpack_require__(8469).IteratorPrototype);
-var create = __webpack_require__(4860);
-var createPropertyDescriptor = __webpack_require__(8264);
-var setToStringTag = __webpack_require__(667);
-var Iterators = __webpack_require__(5849);
+var IteratorPrototype = (__webpack_require__(3026).IteratorPrototype);
+var create = __webpack_require__(4473);
+var createPropertyDescriptor = __webpack_require__(8339);
+var setToStringTag = __webpack_require__(5690);
+var Iterators = __webpack_require__(5836);
 
 var returnThis = function () { return this; };
 
@@ -18006,25 +18329,25 @@ module.exports = function (IteratorConstructor, NAME, next, ENUMERABLE_NEXT) {
 
 /***/ },
 
-/***/ 540
+/***/ 8065
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(3762);
-var call = __webpack_require__(8993);
-var IS_PURE = __webpack_require__(7695);
-var FunctionName = __webpack_require__(4378);
-var isCallable = __webpack_require__(8681);
-var createIteratorConstructor = __webpack_require__(1966);
-var getPrototypeOf = __webpack_require__(8607);
-var setPrototypeOf = __webpack_require__(443);
-var setToStringTag = __webpack_require__(667);
-var createNonEnumerableProperty = __webpack_require__(5719);
-var defineBuiltIn = __webpack_require__(4092);
-var wellKnownSymbol = __webpack_require__(8663);
-var Iterators = __webpack_require__(5849);
-var IteratorsCore = __webpack_require__(8469);
+var $ = __webpack_require__(2477);
+var call = __webpack_require__(920);
+var IS_PURE = __webpack_require__(5494);
+var FunctionName = __webpack_require__(2191);
+var isCallable = __webpack_require__(5340);
+var createIteratorConstructor = __webpack_require__(9111);
+var getPrototypeOf = __webpack_require__(90);
+var setPrototypeOf = __webpack_require__(9246);
+var setToStringTag = __webpack_require__(5690);
+var createNonEnumerableProperty = __webpack_require__(4648);
+var defineBuiltIn = __webpack_require__(4357);
+var wellKnownSymbol = __webpack_require__(4458);
+var Iterators = __webpack_require__(5836);
+var IteratorsCore = __webpack_require__(3026);
 
 var PROPER_FUNCTION_NAME = FunctionName.PROPER;
 var CONFIGURABLE_FUNCTION_NAME = FunctionName.CONFIGURABLE;
@@ -18116,19 +18439,19 @@ module.exports = function (Iterable, NAME, IteratorConstructor, next, DEFAULT, I
 
 /***/ },
 
-/***/ 8469
+/***/ 3026
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(299);
-var isCallable = __webpack_require__(8681);
-var isObject = __webpack_require__(3598);
-var create = __webpack_require__(4860);
-var getPrototypeOf = __webpack_require__(8607);
-var defineBuiltIn = __webpack_require__(4092);
-var wellKnownSymbol = __webpack_require__(8663);
-var IS_PURE = __webpack_require__(7695);
+var fails = __webpack_require__(4562);
+var isCallable = __webpack_require__(5340);
+var isObject = __webpack_require__(1839);
+var create = __webpack_require__(4473);
+var getPrototypeOf = __webpack_require__(90);
+var defineBuiltIn = __webpack_require__(4357);
+var wellKnownSymbol = __webpack_require__(4458);
+var IS_PURE = __webpack_require__(5494);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var BUGGY_SAFARI_ITERATORS = false;
@@ -18173,7 +18496,7 @@ module.exports = {
 
 /***/ },
 
-/***/ 5849
+/***/ 5836
 (module) {
 
 "use strict";
@@ -18183,12 +18506,12 @@ module.exports = {};
 
 /***/ },
 
-/***/ 4730
+/***/ 2909
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toLength = __webpack_require__(8266);
+var toLength = __webpack_require__(5851);
 
 // `LengthOfArrayLike` abstract operation
 // https://tc39.es/ecma262/#sec-lengthofarraylike
@@ -18199,19 +18522,19 @@ module.exports = function (obj) {
 
 /***/ },
 
-/***/ 3383
+/***/ 6402
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var fails = __webpack_require__(299);
-var isCallable = __webpack_require__(8681);
-var hasOwn = __webpack_require__(6341);
-var DESCRIPTORS = __webpack_require__(5144);
-var CONFIGURABLE_FUNCTION_NAME = (__webpack_require__(4378).CONFIGURABLE);
-var inspectSource = __webpack_require__(4550);
-var InternalStateModule = __webpack_require__(6921);
+var uncurryThis = __webpack_require__(9585);
+var fails = __webpack_require__(4562);
+var isCallable = __webpack_require__(5340);
+var hasOwn = __webpack_require__(6450);
+var DESCRIPTORS = __webpack_require__(7613);
+var CONFIGURABLE_FUNCTION_NAME = (__webpack_require__(2191).CONFIGURABLE);
+var inspectSource = __webpack_require__(3285);
+var InternalStateModule = __webpack_require__(1662);
 
 var enforceInternalState = InternalStateModule.enforce;
 var getInternalState = InternalStateModule.get;
@@ -18230,7 +18553,7 @@ var TEMPLATE = String(String).split('String');
 
 var makeBuiltIn = module.exports = function (value, name, options) {
   if (stringSlice($String(name), 0, 7) === 'Symbol(') {
-    name = '[' + replace($String(name), /^Symbol\(([^)]*)\)/, '$1') + ']';
+    name = '[' + replace($String(name), /^Symbol\(([^)]*)\).*$/, '$1') + ']';
   }
   if (options && options.getter) name = 'get ' + name;
   if (options && options.setter) name = 'set ' + name;
@@ -18262,7 +18585,7 @@ Function.prototype.toString = makeBuiltIn(function toString() {
 
 /***/ },
 
-/***/ 2537
+/***/ 3422
 (module) {
 
 "use strict";
@@ -18281,12 +18604,12 @@ module.exports = Math.trunc || function trunc(x) {
 
 /***/ },
 
-/***/ 627
+/***/ 6052
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isRegExp = __webpack_require__(2672);
+var isRegExp = __webpack_require__(5321);
 
 var $TypeError = TypeError;
 
@@ -18299,19 +18622,19 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 4860
+/***/ 4473
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* global ActiveXObject -- old IE, WSH */
-var anObject = __webpack_require__(2091);
-var definePropertiesModule = __webpack_require__(2197);
-var enumBugKeys = __webpack_require__(2555);
-var hiddenKeys = __webpack_require__(2993);
-var html = __webpack_require__(4329);
-var documentCreateElement = __webpack_require__(2283);
-var sharedKey = __webpack_require__(7099);
+var anObject = __webpack_require__(7786);
+var definePropertiesModule = __webpack_require__(6158);
+var enumBugKeys = __webpack_require__(6554);
+var hiddenKeys = __webpack_require__(180);
+var html = __webpack_require__(7122);
+var documentCreateElement = __webpack_require__(2534);
+var sharedKey = __webpack_require__(4536);
 
 var GT = '>';
 var LT = '<';
@@ -18330,7 +18653,8 @@ var NullProtoObjectViaActiveX = function (activeXDocument) {
   activeXDocument.write(scriptTag(''));
   activeXDocument.close();
   var temp = activeXDocument.parentWindow.Object;
-  activeXDocument = null; // avoid memory leak
+  // eslint-disable-next-line no-useless-assignment -- avoid memory leak
+  activeXDocument = null;
   return temp;
 };
 
@@ -18391,17 +18715,17 @@ module.exports = Object.create || function create(O, Properties) {
 
 /***/ },
 
-/***/ 2197
+/***/ 6158
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(2538);
-var definePropertyModule = __webpack_require__(2333);
-var anObject = __webpack_require__(2091);
-var toIndexedObject = __webpack_require__(5137);
-var objectKeys = __webpack_require__(9428);
+var DESCRIPTORS = __webpack_require__(7613);
+var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(5331);
+var definePropertyModule = __webpack_require__(3202);
+var anObject = __webpack_require__(7786);
+var toIndexedObject = __webpack_require__(1724);
+var objectKeys = __webpack_require__(8689);
 
 // `Object.defineProperties` method
 // https://tc39.es/ecma262/#sec-object.defineproperties
@@ -18420,16 +18744,16 @@ exports.f = DESCRIPTORS && !V8_PROTOTYPE_DEFINE_BUG ? Object.defineProperties : 
 
 /***/ },
 
-/***/ 2333
+/***/ 3202
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var IE8_DOM_DEFINE = __webpack_require__(7657);
-var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(2538);
-var anObject = __webpack_require__(2091);
-var toPropertyKey = __webpack_require__(1413);
+var DESCRIPTORS = __webpack_require__(7613);
+var IE8_DOM_DEFINE = __webpack_require__(3046);
+var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(5331);
+var anObject = __webpack_require__(7786);
+var toPropertyKey = __webpack_require__(1768);
 
 var $TypeError = TypeError;
 // eslint-disable-next-line es/no-object-defineproperty -- safe
@@ -18472,19 +18796,19 @@ exports.f = DESCRIPTORS ? V8_PROTOTYPE_DEFINE_BUG ? function defineProperty(O, P
 
 /***/ },
 
-/***/ 423
+/***/ 3944
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var call = __webpack_require__(8993);
-var propertyIsEnumerableModule = __webpack_require__(4961);
-var createPropertyDescriptor = __webpack_require__(8264);
-var toIndexedObject = __webpack_require__(5137);
-var toPropertyKey = __webpack_require__(1413);
-var hasOwn = __webpack_require__(6341);
-var IE8_DOM_DEFINE = __webpack_require__(7657);
+var DESCRIPTORS = __webpack_require__(7613);
+var call = __webpack_require__(920);
+var propertyIsEnumerableModule = __webpack_require__(2592);
+var createPropertyDescriptor = __webpack_require__(8339);
+var toIndexedObject = __webpack_require__(1724);
+var toPropertyKey = __webpack_require__(1768);
+var hasOwn = __webpack_require__(6450);
+var IE8_DOM_DEFINE = __webpack_require__(3046);
 
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
 var $getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
@@ -18503,13 +18827,13 @@ exports.f = DESCRIPTORS ? $getOwnPropertyDescriptor : function getOwnPropertyDes
 
 /***/ },
 
-/***/ 5412
+/***/ 9149
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var internalObjectKeys = __webpack_require__(3120);
-var enumBugKeys = __webpack_require__(2555);
+var internalObjectKeys = __webpack_require__(5699);
+var enumBugKeys = __webpack_require__(6554);
 
 var hiddenKeys = enumBugKeys.concat('length', 'prototype');
 
@@ -18523,7 +18847,7 @@ exports.f = Object.getOwnPropertyNames || function getOwnPropertyNames(O) {
 
 /***/ },
 
-/***/ 4073
+/***/ 4380
 (__unused_webpack_module, exports) {
 
 "use strict";
@@ -18534,16 +18858,16 @@ exports.f = Object.getOwnPropertySymbols;
 
 /***/ },
 
-/***/ 8607
+/***/ 90
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var hasOwn = __webpack_require__(6341);
-var isCallable = __webpack_require__(8681);
-var toObject = __webpack_require__(3297);
-var sharedKey = __webpack_require__(7099);
-var CORRECT_PROTOTYPE_GETTER = __webpack_require__(5071);
+var hasOwn = __webpack_require__(6450);
+var isCallable = __webpack_require__(5340);
+var toObject = __webpack_require__(1260);
+var sharedKey = __webpack_require__(4536);
+var CORRECT_PROTOTYPE_GETTER = __webpack_require__(1864);
 
 var IE_PROTO = sharedKey('IE_PROTO');
 var $Object = Object;
@@ -18564,28 +18888,28 @@ module.exports = CORRECT_PROTOTYPE_GETTER ? $Object.getPrototypeOf : function (O
 
 /***/ },
 
-/***/ 9877
+/***/ 2594
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
+var uncurryThis = __webpack_require__(9585);
 
 module.exports = uncurryThis({}.isPrototypeOf);
 
 
 /***/ },
 
-/***/ 3120
+/***/ 5699
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var hasOwn = __webpack_require__(6341);
-var toIndexedObject = __webpack_require__(5137);
-var indexOf = (__webpack_require__(789).indexOf);
-var hiddenKeys = __webpack_require__(2993);
+var uncurryThis = __webpack_require__(9585);
+var hasOwn = __webpack_require__(6450);
+var toIndexedObject = __webpack_require__(1724);
+var indexOf = (__webpack_require__(7938).indexOf);
+var hiddenKeys = __webpack_require__(180);
 
 var push = uncurryThis([].push);
 
@@ -18605,13 +18929,13 @@ module.exports = function (object, names) {
 
 /***/ },
 
-/***/ 9428
+/***/ 8689
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var internalObjectKeys = __webpack_require__(3120);
-var enumBugKeys = __webpack_require__(2555);
+var internalObjectKeys = __webpack_require__(5699);
+var enumBugKeys = __webpack_require__(6554);
 
 // `Object.keys` method
 // https://tc39.es/ecma262/#sec-object.keys
@@ -18623,7 +18947,7 @@ module.exports = Object.keys || function keys(O) {
 
 /***/ },
 
-/***/ 4961
+/***/ 2592
 (__unused_webpack_module, exports) {
 
 "use strict";
@@ -18645,15 +18969,16 @@ exports.f = NASHORN_BUG ? function propertyIsEnumerable(V) {
 
 /***/ },
 
-/***/ 443
+/***/ 9246
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable no-proto -- safe */
-var uncurryThisAccessor = __webpack_require__(4494);
-var anObject = __webpack_require__(2091);
-var aPossiblePrototype = __webpack_require__(7222);
+var uncurryThisAccessor = __webpack_require__(8369);
+var isObject = __webpack_require__(1839);
+var requireObjectCoercible = __webpack_require__(6677);
+var aPossiblePrototype = __webpack_require__(5993);
 
 // `Object.setPrototypeOf` method
 // https://tc39.es/ecma262/#sec-object.setprototypeof
@@ -18669,8 +18994,9 @@ module.exports = Object.setPrototypeOf || ('__proto__' in {} ? function () {
     CORRECT_SETTER = test instanceof Array;
   } catch (error) { /* empty */ }
   return function setPrototypeOf(O, proto) {
-    anObject(O);
+    requireObjectCoercible(O);
     aPossiblePrototype(proto);
+    if (!isObject(O)) return O;
     if (CORRECT_SETTER) setter(O, proto);
     else O.__proto__ = proto;
     return O;
@@ -18680,18 +19006,18 @@ module.exports = Object.setPrototypeOf || ('__proto__' in {} ? function () {
 
 /***/ },
 
-/***/ 8761
+/***/ 8396
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var fails = __webpack_require__(299);
-var uncurryThis = __webpack_require__(1212);
-var objectGetPrototypeOf = __webpack_require__(8607);
-var objectKeys = __webpack_require__(9428);
-var toIndexedObject = __webpack_require__(5137);
-var $propertyIsEnumerable = (__webpack_require__(4961).f);
+var DESCRIPTORS = __webpack_require__(7613);
+var fails = __webpack_require__(4562);
+var uncurryThis = __webpack_require__(9585);
+var objectGetPrototypeOf = __webpack_require__(90);
+var objectKeys = __webpack_require__(8689);
+var toIndexedObject = __webpack_require__(1724);
+var $propertyIsEnumerable = (__webpack_require__(2592).f);
 
 var propertyIsEnumerable = uncurryThis($propertyIsEnumerable);
 var push = uncurryThis([].push);
@@ -18737,14 +19063,14 @@ module.exports = {
 
 /***/ },
 
-/***/ 290
+/***/ 9215
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(8993);
-var isCallable = __webpack_require__(8681);
-var isObject = __webpack_require__(3598);
+var call = __webpack_require__(920);
+var isCallable = __webpack_require__(5340);
+var isObject = __webpack_require__(1839);
 
 var $TypeError = TypeError;
 
@@ -18761,16 +19087,16 @@ module.exports = function (input, pref) {
 
 /***/ },
 
-/***/ 7523
+/***/ 3792
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(7139);
-var uncurryThis = __webpack_require__(1212);
-var getOwnPropertyNamesModule = __webpack_require__(5412);
-var getOwnPropertySymbolsModule = __webpack_require__(4073);
-var anObject = __webpack_require__(2091);
+var getBuiltIn = __webpack_require__(3988);
+var uncurryThis = __webpack_require__(9585);
+var getOwnPropertyNamesModule = __webpack_require__(9149);
+var getOwnPropertySymbolsModule = __webpack_require__(4380);
+var anObject = __webpack_require__(7786);
 
 var concat = uncurryThis([].concat);
 
@@ -18784,24 +19110,24 @@ module.exports = getBuiltIn('Reflect', 'ownKeys') || function ownKeys(it) {
 
 /***/ },
 
-/***/ 8203
+/***/ 2816
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
+var globalThis = __webpack_require__(5341);
 
-module.exports = global;
+module.exports = globalThis;
 
 
 /***/ },
 
-/***/ 5034
+/***/ 6677
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isNullOrUndefined = __webpack_require__(6297);
+var isNullOrUndefined = __webpack_require__(4158);
 
 var $TypeError = TypeError;
 
@@ -18815,14 +19141,14 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 667
+/***/ 5690
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var defineProperty = (__webpack_require__(2333).f);
-var hasOwn = __webpack_require__(6341);
-var wellKnownSymbol = __webpack_require__(8663);
+var defineProperty = (__webpack_require__(3202).f);
+var hasOwn = __webpack_require__(6450);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 
@@ -18836,13 +19162,13 @@ module.exports = function (target, TAG, STATIC) {
 
 /***/ },
 
-/***/ 7099
+/***/ 4536
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var shared = __webpack_require__(997);
-var uid = __webpack_require__(6044);
+var shared = __webpack_require__(5434);
+var uid = __webpack_require__(2017);
 
 var keys = shared('keys');
 
@@ -18853,52 +19179,52 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 3793
+/***/ 5350
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var defineGlobalProperty = __webpack_require__(7309);
+var IS_PURE = __webpack_require__(5494);
+var globalThis = __webpack_require__(5341);
+var defineGlobalProperty = __webpack_require__(1854);
 
 var SHARED = '__core-js_shared__';
-var store = global[SHARED] || defineGlobalProperty(SHARED, {});
+var store = module.exports = globalThis[SHARED] || defineGlobalProperty(SHARED, {});
 
-module.exports = store;
-
-
-/***/ },
-
-/***/ 997
-(module, __unused_webpack_exports, __webpack_require__) {
-
-"use strict";
-
-var IS_PURE = __webpack_require__(7695);
-var store = __webpack_require__(3793);
-
-(module.exports = function (key, value) {
-  return store[key] || (store[key] = value !== undefined ? value : {});
-})('versions', []).push({
-  version: '3.34.0',
+(store.versions || (store.versions = [])).push({
+  version: '3.49.0',
   mode: IS_PURE ? 'pure' : 'global',
-  copyright: '© 2014-2023 Denis Pushkarev (zloirock.ru)',
-  license: 'https://github.com/zloirock/core-js/blob/v3.34.0/LICENSE',
+  copyright: '© 2013–2025 Denis Pushkarev (zloirock.ru), 2025–2026 CoreJS Company (core-js.io). All rights reserved.',
+  license: 'https://github.com/zloirock/core-js/blob/v3.49.0/LICENSE',
   source: 'https://github.com/zloirock/core-js'
 });
 
 
 /***/ },
 
-/***/ 9387
+/***/ 5434
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
-var toIntegerOrInfinity = __webpack_require__(2119);
-var toString = __webpack_require__(9723);
-var requireObjectCoercible = __webpack_require__(5034);
+var store = __webpack_require__(5350);
+
+module.exports = function (key, value) {
+  return store[key] || (store[key] = value || {});
+};
+
+
+/***/ },
+
+/***/ 2788
+(module, __unused_webpack_exports, __webpack_require__) {
+
+"use strict";
+
+var uncurryThis = __webpack_require__(9585);
+var toIntegerOrInfinity = __webpack_require__(1464);
+var toString = __webpack_require__(7162);
+var requireObjectCoercible = __webpack_require__(6677);
 
 var charAt = uncurryThis(''.charAt);
 var charCodeAt = uncurryThis(''.charCodeAt);
@@ -18935,17 +19261,17 @@ module.exports = {
 
 /***/ },
 
-/***/ 4483
+/***/ 8320
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable es/no-symbol -- required for testing */
-var V8_VERSION = __webpack_require__(3160);
-var fails = __webpack_require__(299);
-var global = __webpack_require__(1983);
+var V8_VERSION = __webpack_require__(5568);
+var fails = __webpack_require__(4562);
+var globalThis = __webpack_require__(5341);
 
-var $String = global.String;
+var $String = globalThis.String;
 
 // eslint-disable-next-line es/no-object-getownpropertysymbols -- required for testing
 module.exports = !!Object.getOwnPropertySymbols && !fails(function () {
@@ -18962,12 +19288,12 @@ module.exports = !!Object.getOwnPropertySymbols && !fails(function () {
 
 /***/ },
 
-/***/ 4918
+/***/ 4947
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIntegerOrInfinity = __webpack_require__(2119);
+var toIntegerOrInfinity = __webpack_require__(1464);
 
 var max = Math.max;
 var min = Math.min;
@@ -18983,14 +19309,14 @@ module.exports = function (index, length) {
 
 /***/ },
 
-/***/ 5137
+/***/ 1724
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 // toObject with fallback for non-array-like ES3 strings
-var IndexedObject = __webpack_require__(2203);
-var requireObjectCoercible = __webpack_require__(5034);
+var IndexedObject = __webpack_require__(3776);
+var requireObjectCoercible = __webpack_require__(6677);
 
 module.exports = function (it) {
   return IndexedObject(requireObjectCoercible(it));
@@ -18999,12 +19325,12 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 2119
+/***/ 1464
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var trunc = __webpack_require__(2537);
+var trunc = __webpack_require__(3422);
 
 // `ToIntegerOrInfinity` abstract operation
 // https://tc39.es/ecma262/#sec-tointegerorinfinity
@@ -19017,30 +19343,31 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 8266
+/***/ 5851
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIntegerOrInfinity = __webpack_require__(2119);
+var toIntegerOrInfinity = __webpack_require__(1464);
 
 var min = Math.min;
 
 // `ToLength` abstract operation
 // https://tc39.es/ecma262/#sec-tolength
 module.exports = function (argument) {
-  return argument > 0 ? min(toIntegerOrInfinity(argument), 0x1FFFFFFFFFFFFF) : 0; // 2 ** 53 - 1 == 9007199254740991
+  var len = toIntegerOrInfinity(argument);
+  return len > 0 ? min(len, 0x1FFFFFFFFFFFFF) : 0; // 2 ** 53 - 1 == 9007199254740991
 };
 
 
 /***/ },
 
-/***/ 3297
+/***/ 1260
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var requireObjectCoercible = __webpack_require__(5034);
+var requireObjectCoercible = __webpack_require__(6677);
 
 var $Object = Object;
 
@@ -19053,17 +19380,17 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 3301
+/***/ 1042
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(8993);
-var isObject = __webpack_require__(3598);
-var isSymbol = __webpack_require__(5985);
-var getMethod = __webpack_require__(9738);
-var ordinaryToPrimitive = __webpack_require__(290);
-var wellKnownSymbol = __webpack_require__(8663);
+var call = __webpack_require__(920);
+var isObject = __webpack_require__(1839);
+var isSymbol = __webpack_require__(9888);
+var getMethod = __webpack_require__(2561);
+var ordinaryToPrimitive = __webpack_require__(9215);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var $TypeError = TypeError;
 var TO_PRIMITIVE = wellKnownSymbol('toPrimitive');
@@ -19087,13 +19414,13 @@ module.exports = function (input, pref) {
 
 /***/ },
 
-/***/ 1413
+/***/ 1768
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toPrimitive = __webpack_require__(3301);
-var isSymbol = __webpack_require__(5985);
+var toPrimitive = __webpack_require__(1042);
+var isSymbol = __webpack_require__(9888);
 
 // `ToPropertyKey` abstract operation
 // https://tc39.es/ecma262/#sec-topropertykey
@@ -19105,16 +19432,16 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 7920
+/***/ 4625
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(8663);
+var wellKnownSymbol = __webpack_require__(4458);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 var test = {};
-
+// eslint-disable-next-line unicorn/no-immediate-mutation -- ES3 syntax limitation
 test[TO_STRING_TAG] = 'z';
 
 module.exports = String(test) === '[object z]';
@@ -19122,12 +19449,12 @@ module.exports = String(test) === '[object z]';
 
 /***/ },
 
-/***/ 9723
+/***/ 7162
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classof = __webpack_require__(9391);
+var classof = __webpack_require__(1598);
 
 var $String = String;
 
@@ -19139,7 +19466,7 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 8819
+/***/ 4262
 (module) {
 
 "use strict";
@@ -19157,16 +19484,16 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 6044
+/***/ 2017
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(1212);
+var uncurryThis = __webpack_require__(9585);
 
 var id = 0;
 var postfix = Math.random();
-var toString = uncurryThis(1.0.toString);
+var toString = uncurryThis(1.1.toString);
 
 module.exports = function (key) {
   return 'Symbol(' + (key === undefined ? '' : key) + ')_' + toString(++id + postfix, 36);
@@ -19175,28 +19502,28 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 8300
+/***/ 7777
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable es/no-symbol -- required for testing */
-var NATIVE_SYMBOL = __webpack_require__(4483);
+var NATIVE_SYMBOL = __webpack_require__(8320);
 
-module.exports = NATIVE_SYMBOL
-  && !Symbol.sham
-  && typeof Symbol.iterator == 'symbol';
+module.exports = NATIVE_SYMBOL &&
+  !Symbol.sham &&
+  typeof Symbol.iterator == 'symbol';
 
 
 /***/ },
 
-/***/ 2538
+/***/ 5331
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(5144);
-var fails = __webpack_require__(299);
+var DESCRIPTORS = __webpack_require__(7613);
+var fails = __webpack_require__(4562);
 
 // V8 ~ Chrome 36-
 // https://bugs.chromium.org/p/v8/issues/detail?id=3334
@@ -19211,34 +19538,34 @@ module.exports = DESCRIPTORS && fails(function () {
 
 /***/ },
 
-/***/ 1194
+/***/ 3769
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var isCallable = __webpack_require__(8681);
+var globalThis = __webpack_require__(5341);
+var isCallable = __webpack_require__(5340);
 
-var WeakMap = global.WeakMap;
+var WeakMap = globalThis.WeakMap;
 
 module.exports = isCallable(WeakMap) && /native code/.test(String(WeakMap));
 
 
 /***/ },
 
-/***/ 8663
+/***/ 4458
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(1983);
-var shared = __webpack_require__(997);
-var hasOwn = __webpack_require__(6341);
-var uid = __webpack_require__(6044);
-var NATIVE_SYMBOL = __webpack_require__(4483);
-var USE_SYMBOL_AS_UID = __webpack_require__(8300);
+var globalThis = __webpack_require__(5341);
+var shared = __webpack_require__(5434);
+var hasOwn = __webpack_require__(6450);
+var uid = __webpack_require__(2017);
+var NATIVE_SYMBOL = __webpack_require__(8320);
+var USE_SYMBOL_AS_UID = __webpack_require__(7777);
 
-var Symbol = global.Symbol;
+var Symbol = globalThis.Symbol;
 var WellKnownSymbolsStore = shared('wks');
 var createWellKnownSymbol = USE_SYMBOL_AS_UID ? Symbol['for'] || Symbol : Symbol && Symbol.withoutSetter || uid;
 
@@ -19253,14 +19580,14 @@ module.exports = function (name) {
 
 /***/ },
 
-/***/ 8303
+/***/ 5566
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(3762);
-var fill = __webpack_require__(3161);
-var addToUnscopables = __webpack_require__(1825);
+var $ = __webpack_require__(2477);
+var fill = __webpack_require__(5110);
+var addToUnscopables = __webpack_require__(2642);
 
 // `Array.prototype.fill` method
 // https://tc39.es/ecma262/#sec-array.prototype.fill
@@ -19274,14 +19601,14 @@ addToUnscopables('fill');
 
 /***/ },
 
-/***/ 9886
+/***/ 4899
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(3762);
-var from = __webpack_require__(9344);
-var checkCorrectnessOfIteration = __webpack_require__(5392);
+var $ = __webpack_require__(2477);
+var from = __webpack_require__(971);
+var checkCorrectnessOfIteration = __webpack_require__(195);
 
 var INCORRECT_ITERATION = !checkCorrectnessOfIteration(function (iterable) {
   // eslint-disable-next-line es/no-array-from -- required for testing
@@ -19297,13 +19624,13 @@ $({ target: 'Array', stat: true, forced: INCORRECT_ITERATION }, {
 
 /***/ },
 
-/***/ 6638
+/***/ 673
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(3762);
-var $values = (__webpack_require__(8761).values);
+var $ = __webpack_require__(2477);
+var $values = (__webpack_require__(8396).values);
 
 // `Object.values` method
 // https://tc39.es/ecma262/#sec-object.values
@@ -19316,23 +19643,21 @@ $({ target: 'Object', stat: true }, {
 
 /***/ },
 
-/***/ 1821
+/***/ 7460
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(3762);
-var uncurryThis = __webpack_require__(5336);
-var getOwnPropertyDescriptor = (__webpack_require__(423).f);
-var toLength = __webpack_require__(8266);
-var toString = __webpack_require__(9723);
-var notARegExp = __webpack_require__(627);
-var requireObjectCoercible = __webpack_require__(5034);
-var correctIsRegExpLogic = __webpack_require__(2744);
-var IS_PURE = __webpack_require__(7695);
+var $ = __webpack_require__(2477);
+var uncurryThis = __webpack_require__(7755);
+var getOwnPropertyDescriptor = (__webpack_require__(3944).f);
+var toLength = __webpack_require__(5851);
+var toString = __webpack_require__(7162);
+var notARegExp = __webpack_require__(6052);
+var requireObjectCoercible = __webpack_require__(6677);
+var correctIsRegExpLogic = __webpack_require__(1593);
+var IS_PURE = __webpack_require__(5494);
 
-// eslint-disable-next-line es/no-string-prototype-endswith -- safe
-var nativeEndsWith = uncurryThis(''.endsWith);
 var slice = uncurryThis(''.slice);
 var min = Math.min;
 
@@ -19349,29 +19674,27 @@ $({ target: 'String', proto: true, forced: !MDN_POLYFILL_BUG && !CORRECT_IS_REGE
   endsWith: function endsWith(searchString /* , endPosition = @length */) {
     var that = toString(requireObjectCoercible(this));
     notARegExp(searchString);
+    var search = toString(searchString);
     var endPosition = arguments.length > 1 ? arguments[1] : undefined;
     var len = that.length;
     var end = endPosition === undefined ? len : min(toLength(endPosition), len);
-    var search = toString(searchString);
-    return nativeEndsWith
-      ? nativeEndsWith(that, search, end)
-      : slice(that, end - search.length, end) === search;
+    return slice(that, end - search.length, end) === search;
   }
 });
 
 
 /***/ },
 
-/***/ 5648
+/***/ 2851
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var charAt = (__webpack_require__(9387).charAt);
-var toString = __webpack_require__(9723);
-var InternalStateModule = __webpack_require__(6921);
-var defineIterator = __webpack_require__(540);
-var createIterResultObject = __webpack_require__(9445);
+var charAt = (__webpack_require__(2788).charAt);
+var toString = __webpack_require__(7162);
+var InternalStateModule = __webpack_require__(1662);
+var defineIterator = __webpack_require__(8065);
+var createIterResultObject = __webpack_require__(9088);
 
 var STRING_ITERATOR = 'String Iterator';
 var setInternalState = InternalStateModule.set;
@@ -19401,48 +19724,48 @@ defineIterator(String, 'String', function (iterated) {
 
 /***/ },
 
-/***/ 52
+/***/ 3721
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(8825);
+var parent = __webpack_require__(6516);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 2217
+/***/ 6256
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(608);
+var parent = __webpack_require__(8665);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 7117
+/***/ 1906
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(1042);
+var parent = __webpack_require__(9133);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 9660
+/***/ 6981
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(6373);
+var parent = __webpack_require__(2316);
 
 module.exports = parent;
 
@@ -19551,14 +19874,14 @@ __webpack_require__.d(__webpack_exports__, {
   "default": () => (/* binding */ quill)
 });
 
-// EXTERNAL MODULE: ./node_modules/core-js/features/array/from.js
-var from = __webpack_require__(3797);
-// EXTERNAL MODULE: ./node_modules/core-js/features/array/fill.js
-var fill = __webpack_require__(2912);
-// EXTERNAL MODULE: ./node_modules/core-js/features/object/values.js
-var values = __webpack_require__(2433);
-// EXTERNAL MODULE: ./node_modules/core-js/features/string/ends-with.js
-var ends_with = __webpack_require__(4808);
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/array/from.js
+var from = __webpack_require__(1832);
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/array/fill.js
+var fill = __webpack_require__(4721);
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/object/values.js
+var values = __webpack_require__(2026);
+// EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/string/ends-with.js
+var ends_with = __webpack_require__(5757);
 ;// ./polyfills.js
 // IE11 support
 
@@ -19567,13 +19890,13 @@ var ends_with = __webpack_require__(4808);
 
 
 // EXTERNAL MODULE: ./core.js
-var core = __webpack_require__(1388);
+var core = __webpack_require__(7627);
 // EXTERNAL MODULE: ./formats/align.js
-var align = __webpack_require__(7753);
+var align = __webpack_require__(8232);
 // EXTERNAL MODULE: ./formats/direction.js
-var direction = __webpack_require__(1181);
-// EXTERNAL MODULE: ./node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(8051);
+var direction = __webpack_require__(5012);
+// EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
+var parchment = __webpack_require__(7516);
 ;// ./formats/indent.js
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -19581,25 +19904,24 @@ function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = 
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
-function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
-function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
-function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
-function _createSuper(t) { var r = _isNativeReflectConstruct(); return function () { var e, o = _getPrototypeOf(t); if (r) { var s = _getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return _possibleConstructorReturn(this, e); }; }
+function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleConstructorReturn(t, _isNativeReflectConstruct() ? Reflect.construct(o, e || [], _getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function _possibleConstructorReturn(t, e) { if (e && ("object" == _typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return _assertThisInitialized(t); }
 function _assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function _isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function _superPropGet(t, o, e, r) { var p = _get(_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function _get() { return _get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = _superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, _get.apply(null, arguments); }
+function _superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = _getPrototypeOf(t));); return t; }
 function _getPrototypeOf(t) { return _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, _getPrototypeOf(t); }
+function _inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && _setPrototypeOf(t, e); }
+function _setPrototypeOf(t, e) { return _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, _setPrototypeOf(t, e); }
 
 var IndentAttributor = /*#__PURE__*/function (_ClassAttributor) {
-  _inherits(IndentAttributor, _ClassAttributor);
-  var _super = _createSuper(IndentAttributor);
   function IndentAttributor() {
     _classCallCheck(this, IndentAttributor);
-    return _super.apply(this, arguments);
+    return _callSuper(this, IndentAttributor, arguments);
   }
-  _createClass(IndentAttributor, [{
+  _inherits(IndentAttributor, _ClassAttributor);
+  return _createClass(IndentAttributor, [{
     key: "add",
     value: function add(node, value) {
       if (value === '+1' || value === '-1') {
@@ -19623,7 +19945,6 @@ var IndentAttributor = /*#__PURE__*/function (_ClassAttributor) {
       return parseInt(_superPropGet(IndentAttributor, "value", this, 3)([node]), 10) || undefined; // Don't return NaN
     }
   }]);
-  return IndentAttributor;
 }(parchment.ClassAttributor);
 var IndentClass = new IndentAttributor('indent', 'ql-indent', {
   scope: parchment.Scope.BLOCK,
@@ -19631,7 +19952,7 @@ var IndentClass = new IndentAttributor('indent', 'ql-indent', {
 });
 /* harmony default export */ const indent = (IndentClass);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(279);
+var block = __webpack_require__(9733);
 ;// ./formats/blockquote.js
 function blockquote_typeof(o) { "@babel/helpers - typeof"; return blockquote_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, blockquote_typeof(o); }
 function blockquote_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, blockquote_toPropertyKey(o.key), o); } }
@@ -19639,21 +19960,20 @@ function blockquote_createClass(e, r, t) { return r && blockquote_defineProperti
 function blockquote_toPropertyKey(t) { var i = blockquote_toPrimitive(t, "string"); return "symbol" == blockquote_typeof(i) ? i : i + ""; }
 function blockquote_toPrimitive(t, r) { if ("object" != blockquote_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != blockquote_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function blockquote_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function blockquote_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && blockquote_setPrototypeOf(t, e); }
-function blockquote_setPrototypeOf(t, e) { return blockquote_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, blockquote_setPrototypeOf(t, e); }
-function blockquote_createSuper(t) { var r = blockquote_isNativeReflectConstruct(); return function () { var e, o = blockquote_getPrototypeOf(t); if (r) { var s = blockquote_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return blockquote_possibleConstructorReturn(this, e); }; }
+function blockquote_callSuper(t, o, e) { return o = blockquote_getPrototypeOf(o), blockquote_possibleConstructorReturn(t, blockquote_isNativeReflectConstruct() ? Reflect.construct(o, e || [], blockquote_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function blockquote_possibleConstructorReturn(t, e) { if (e && ("object" == blockquote_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return blockquote_assertThisInitialized(t); }
 function blockquote_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function blockquote_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (blockquote_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function blockquote_getPrototypeOf(t) { return blockquote_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, blockquote_getPrototypeOf(t); }
+function blockquote_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && blockquote_setPrototypeOf(t, e); }
+function blockquote_setPrototypeOf(t, e) { return blockquote_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, blockquote_setPrototypeOf(t, e); }
 
 var Blockquote = /*#__PURE__*/function (_Block) {
-  blockquote_inherits(Blockquote, _Block);
-  var _super = blockquote_createSuper(Blockquote);
   function Blockquote() {
     blockquote_classCallCheck(this, Blockquote);
-    return _super.apply(this, arguments);
+    return blockquote_callSuper(this, Blockquote, arguments);
   }
+  blockquote_inherits(Blockquote, _Block);
   return blockquote_createClass(Blockquote);
 }(block/* default */.Ay);
 Blockquote.blotName = 'blockquote';
@@ -19666,36 +19986,34 @@ function header_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { va
 function header_createClass(e, r, t) { return r && header_defineProperties(e.prototype, r), t && header_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function header_toPropertyKey(t) { var i = header_toPrimitive(t, "string"); return "symbol" == header_typeof(i) ? i : i + ""; }
 function header_toPrimitive(t, r) { if ("object" != header_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != header_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function header_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && header_setPrototypeOf(t, e); }
-function header_setPrototypeOf(t, e) { return header_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, header_setPrototypeOf(t, e); }
-function header_createSuper(t) { var r = header_isNativeReflectConstruct(); return function () { var e, o = header_getPrototypeOf(t); if (r) { var s = header_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return header_possibleConstructorReturn(this, e); }; }
+function header_callSuper(t, o, e) { return o = header_getPrototypeOf(o), header_possibleConstructorReturn(t, header_isNativeReflectConstruct() ? Reflect.construct(o, e || [], header_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function header_possibleConstructorReturn(t, e) { if (e && ("object" == header_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return header_assertThisInitialized(t); }
 function header_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function header_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (header_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function header_getPrototypeOf(t) { return header_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, header_getPrototypeOf(t); }
+function header_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && header_setPrototypeOf(t, e); }
+function header_setPrototypeOf(t, e) { return header_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, header_setPrototypeOf(t, e); }
 
 var Header = /*#__PURE__*/function (_Block) {
-  header_inherits(Header, _Block);
-  var _super = header_createSuper(Header);
   function Header() {
     header_classCallCheck(this, Header);
-    return _super.apply(this, arguments);
+    return header_callSuper(this, Header, arguments);
   }
-  header_createClass(Header, null, [{
+  header_inherits(Header, _Block);
+  return header_createClass(Header, null, [{
     key: "formats",
     value: function formats(domNode) {
       return this.tagName.indexOf(domNode.tagName) + 1;
     }
   }]);
-  return Header;
 }(block/* default */.Ay);
 Header.blotName = 'header';
 Header.tagName = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6'];
 /* harmony default export */ const header = (Header);
 // EXTERNAL MODULE: ./blots/container.js
-var container = __webpack_require__(3637);
+var container = __webpack_require__(5304);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(7498);
+var core_quill = __webpack_require__(37);
 ;// ./formats/list.js
 function list_typeof(o) { "@babel/helpers - typeof"; return list_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, list_typeof(o); }
 function list_superPropGet(t, o, e, r) { var p = list_get(list_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
@@ -19706,34 +20024,31 @@ function list_createClass(e, r, t) { return r && list_defineProperties(e.prototy
 function list_toPropertyKey(t) { var i = list_toPrimitive(t, "string"); return "symbol" == list_typeof(i) ? i : i + ""; }
 function list_toPrimitive(t, r) { if ("object" != list_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != list_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function list_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function list_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && list_setPrototypeOf(t, e); }
-function list_setPrototypeOf(t, e) { return list_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, list_setPrototypeOf(t, e); }
-function list_createSuper(t) { var r = list_isNativeReflectConstruct(); return function () { var e, o = list_getPrototypeOf(t); if (r) { var s = list_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return list_possibleConstructorReturn(this, e); }; }
+function list_callSuper(t, o, e) { return o = list_getPrototypeOf(o), list_possibleConstructorReturn(t, list_isNativeReflectConstruct() ? Reflect.construct(o, e || [], list_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function list_possibleConstructorReturn(t, e) { if (e && ("object" == list_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return list_assertThisInitialized(t); }
 function list_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function list_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (list_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function list_getPrototypeOf(t) { return list_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, list_getPrototypeOf(t); }
+function list_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && list_setPrototypeOf(t, e); }
+function list_setPrototypeOf(t, e) { return list_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, list_setPrototypeOf(t, e); }
 
 
 
 var ListContainer = /*#__PURE__*/function (_Container) {
-  list_inherits(ListContainer, _Container);
-  var _super = list_createSuper(ListContainer);
   function ListContainer() {
     list_classCallCheck(this, ListContainer);
-    return _super.apply(this, arguments);
+    return list_callSuper(this, ListContainer, arguments);
   }
+  list_inherits(ListContainer, _Container);
   return list_createClass(ListContainer);
 }(container/* default */.A);
 ListContainer.blotName = 'list-container';
 ListContainer.tagName = 'OL';
 var ListItem = /*#__PURE__*/function (_Block) {
-  list_inherits(ListItem, _Block);
-  var _super2 = list_createSuper(ListItem);
   function ListItem(scroll, domNode) {
     var _this;
     list_classCallCheck(this, ListItem);
-    _this = _super2.call(this, scroll, domNode);
+    _this = list_callSuper(this, ListItem, [scroll, domNode]);
     var ui = domNode.ownerDocument.createElement('span');
     var listEventHandler = function listEventHandler(e) {
       if (!scroll.isEnabled()) return;
@@ -19751,7 +20066,8 @@ var ListItem = /*#__PURE__*/function (_Block) {
     _this.attachUI(ui);
     return _this;
   }
-  list_createClass(ListItem, [{
+  list_inherits(ListItem, _Block);
+  return list_createClass(ListItem, [{
     key: "format",
     value: function format(name, value) {
       if (name === this.statics.blotName && value) {
@@ -19778,7 +20094,6 @@ var ListItem = /*#__PURE__*/function (_Block) {
       core_quill/* default */.Ay.register(ListContainer);
     }
   }]);
-  return ListItem;
 }(block/* default */.Ay);
 ListItem.blotName = 'list';
 ListItem.tagName = 'LI';
@@ -19788,15 +20103,15 @@ ListItem.requiredContainer = ListContainer;
 // eslint-disable-next-line no-restricted-exports
 
 // EXTERNAL MODULE: ./formats/background.js
-var background = __webpack_require__(8870);
+var background = __webpack_require__(4253);
 // EXTERNAL MODULE: ./formats/color.js
-var color = __webpack_require__(8983);
+var color = __webpack_require__(2262);
 // EXTERNAL MODULE: ./formats/font.js
-var font = __webpack_require__(1839);
+var font = __webpack_require__(728);
 // EXTERNAL MODULE: ./formats/size.js
-var size = __webpack_require__(6235);
+var size = __webpack_require__(8568);
 // EXTERNAL MODULE: ./formats/bold.js
-var bold = __webpack_require__(1017);
+var bold = __webpack_require__(1214);
 ;// ./formats/italic.js
 function italic_typeof(o) { "@babel/helpers - typeof"; return italic_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, italic_typeof(o); }
 function italic_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, italic_toPropertyKey(o.key), o); } }
@@ -19804,30 +20119,29 @@ function italic_createClass(e, r, t) { return r && italic_defineProperties(e.pro
 function italic_toPropertyKey(t) { var i = italic_toPrimitive(t, "string"); return "symbol" == italic_typeof(i) ? i : i + ""; }
 function italic_toPrimitive(t, r) { if ("object" != italic_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != italic_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function italic_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function italic_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && italic_setPrototypeOf(t, e); }
-function italic_setPrototypeOf(t, e) { return italic_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, italic_setPrototypeOf(t, e); }
-function italic_createSuper(t) { var r = italic_isNativeReflectConstruct(); return function () { var e, o = italic_getPrototypeOf(t); if (r) { var s = italic_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return italic_possibleConstructorReturn(this, e); }; }
+function italic_callSuper(t, o, e) { return o = italic_getPrototypeOf(o), italic_possibleConstructorReturn(t, italic_isNativeReflectConstruct() ? Reflect.construct(o, e || [], italic_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function italic_possibleConstructorReturn(t, e) { if (e && ("object" == italic_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return italic_assertThisInitialized(t); }
 function italic_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function italic_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (italic_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function italic_getPrototypeOf(t) { return italic_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, italic_getPrototypeOf(t); }
+function italic_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && italic_setPrototypeOf(t, e); }
+function italic_setPrototypeOf(t, e) { return italic_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, italic_setPrototypeOf(t, e); }
 
 var Italic = /*#__PURE__*/function (_Bold) {
-  italic_inherits(Italic, _Bold);
-  var _super = italic_createSuper(Italic);
   function Italic() {
     italic_classCallCheck(this, Italic);
-    return _super.apply(this, arguments);
+    return italic_callSuper(this, Italic, arguments);
   }
+  italic_inherits(Italic, _Bold);
   return italic_createClass(Italic);
 }(bold/* default */.A);
 Italic.blotName = 'italic';
 Italic.tagName = ['EM', 'I'];
 /* harmony default export */ const italic = (Italic);
 // EXTERNAL MODULE: ./formats/link.js
-var formats_link = __webpack_require__(2210);
+var formats_link = __webpack_require__(7805);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(4633);
+var inline = __webpack_require__(18);
 ;// ./formats/script.js
 function script_typeof(o) { "@babel/helpers - typeof"; return script_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, script_typeof(o); }
 function script_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -19835,25 +20149,24 @@ function script_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { va
 function script_createClass(e, r, t) { return r && script_defineProperties(e.prototype, r), t && script_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function script_toPropertyKey(t) { var i = script_toPrimitive(t, "string"); return "symbol" == script_typeof(i) ? i : i + ""; }
 function script_toPrimitive(t, r) { if ("object" != script_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != script_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function script_superPropGet(t, o, e, r) { var p = script_get(script_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function script_get() { return script_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = script_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, script_get.apply(null, arguments); }
-function script_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = script_getPrototypeOf(t));); return t; }
-function script_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && script_setPrototypeOf(t, e); }
-function script_setPrototypeOf(t, e) { return script_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, script_setPrototypeOf(t, e); }
-function script_createSuper(t) { var r = script_isNativeReflectConstruct(); return function () { var e, o = script_getPrototypeOf(t); if (r) { var s = script_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return script_possibleConstructorReturn(this, e); }; }
+function script_callSuper(t, o, e) { return o = script_getPrototypeOf(o), script_possibleConstructorReturn(t, script_isNativeReflectConstruct() ? Reflect.construct(o, e || [], script_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function script_possibleConstructorReturn(t, e) { if (e && ("object" == script_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return script_assertThisInitialized(t); }
 function script_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function script_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (script_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function script_superPropGet(t, o, e, r) { var p = script_get(script_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function script_get() { return script_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = script_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, script_get.apply(null, arguments); }
+function script_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = script_getPrototypeOf(t));); return t; }
 function script_getPrototypeOf(t) { return script_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, script_getPrototypeOf(t); }
+function script_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && script_setPrototypeOf(t, e); }
+function script_setPrototypeOf(t, e) { return script_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, script_setPrototypeOf(t, e); }
 
 var Script = /*#__PURE__*/function (_Inline) {
-  script_inherits(Script, _Inline);
-  var _super = script_createSuper(Script);
   function Script() {
     script_classCallCheck(this, Script);
-    return _super.apply(this, arguments);
+    return script_callSuper(this, Script, arguments);
   }
-  script_createClass(Script, null, [{
+  script_inherits(Script, _Inline);
+  return script_createClass(Script, null, [{
     key: "create",
     value: function create(value) {
       if (value === 'super') {
@@ -19872,7 +20185,6 @@ var Script = /*#__PURE__*/function (_Inline) {
       return undefined;
     }
   }]);
-  return Script;
 }(inline/* default */.A);
 Script.blotName = 'script';
 Script.tagName = ['SUB', 'SUP'];
@@ -19884,21 +20196,20 @@ function strike_createClass(e, r, t) { return r && strike_defineProperties(e.pro
 function strike_toPropertyKey(t) { var i = strike_toPrimitive(t, "string"); return "symbol" == strike_typeof(i) ? i : i + ""; }
 function strike_toPrimitive(t, r) { if ("object" != strike_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != strike_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function strike_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function strike_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && strike_setPrototypeOf(t, e); }
-function strike_setPrototypeOf(t, e) { return strike_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, strike_setPrototypeOf(t, e); }
-function strike_createSuper(t) { var r = strike_isNativeReflectConstruct(); return function () { var e, o = strike_getPrototypeOf(t); if (r) { var s = strike_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return strike_possibleConstructorReturn(this, e); }; }
+function strike_callSuper(t, o, e) { return o = strike_getPrototypeOf(o), strike_possibleConstructorReturn(t, strike_isNativeReflectConstruct() ? Reflect.construct(o, e || [], strike_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function strike_possibleConstructorReturn(t, e) { if (e && ("object" == strike_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return strike_assertThisInitialized(t); }
 function strike_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function strike_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (strike_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function strike_getPrototypeOf(t) { return strike_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, strike_getPrototypeOf(t); }
+function strike_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && strike_setPrototypeOf(t, e); }
+function strike_setPrototypeOf(t, e) { return strike_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, strike_setPrototypeOf(t, e); }
 
 var Strike = /*#__PURE__*/function (_Bold) {
-  strike_inherits(Strike, _Bold);
-  var _super = strike_createSuper(Strike);
   function Strike() {
     strike_classCallCheck(this, Strike);
-    return _super.apply(this, arguments);
+    return strike_callSuper(this, Strike, arguments);
   }
+  strike_inherits(Strike, _Bold);
   return strike_createClass(Strike);
 }(bold/* default */.A);
 Strike.blotName = 'strike';
@@ -19911,30 +20222,29 @@ function underline_createClass(e, r, t) { return r && underline_defineProperties
 function underline_toPropertyKey(t) { var i = underline_toPrimitive(t, "string"); return "symbol" == underline_typeof(i) ? i : i + ""; }
 function underline_toPrimitive(t, r) { if ("object" != underline_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != underline_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function underline_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
-function underline_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && underline_setPrototypeOf(t, e); }
-function underline_setPrototypeOf(t, e) { return underline_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, underline_setPrototypeOf(t, e); }
-function underline_createSuper(t) { var r = underline_isNativeReflectConstruct(); return function () { var e, o = underline_getPrototypeOf(t); if (r) { var s = underline_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return underline_possibleConstructorReturn(this, e); }; }
+function underline_callSuper(t, o, e) { return o = underline_getPrototypeOf(o), underline_possibleConstructorReturn(t, underline_isNativeReflectConstruct() ? Reflect.construct(o, e || [], underline_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function underline_possibleConstructorReturn(t, e) { if (e && ("object" == underline_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return underline_assertThisInitialized(t); }
 function underline_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function underline_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (underline_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function underline_getPrototypeOf(t) { return underline_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, underline_getPrototypeOf(t); }
+function underline_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && underline_setPrototypeOf(t, e); }
+function underline_setPrototypeOf(t, e) { return underline_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, underline_setPrototypeOf(t, e); }
 
 var Underline = /*#__PURE__*/function (_Inline) {
-  underline_inherits(Underline, _Inline);
-  var _super = underline_createSuper(Underline);
   function Underline() {
     underline_classCallCheck(this, Underline);
-    return _super.apply(this, arguments);
+    return underline_callSuper(this, Underline, arguments);
   }
+  underline_inherits(Underline, _Inline);
   return underline_createClass(Underline);
 }(inline/* default */.A);
 Underline.blotName = 'underline';
 Underline.tagName = 'U';
 /* harmony default export */ const underline = (Underline);
 // EXTERNAL MODULE: ./blots/embed.js
-var blots_embed = __webpack_require__(967);
+var blots_embed = __webpack_require__(7170);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(2088);
+var has_window = __webpack_require__(8583);
 ;// ./formats/formula.js
 function formula_typeof(o) { "@babel/helpers - typeof"; return formula_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, formula_typeof(o); }
 function formula_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -19942,26 +20252,25 @@ function formula_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { v
 function formula_createClass(e, r, t) { return r && formula_defineProperties(e.prototype, r), t && formula_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function formula_toPropertyKey(t) { var i = formula_toPrimitive(t, "string"); return "symbol" == formula_typeof(i) ? i : i + ""; }
 function formula_toPrimitive(t, r) { if ("object" != formula_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != formula_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function formula_superPropGet(t, o, e, r) { var p = formula_get(formula_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function formula_get() { return formula_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = formula_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, formula_get.apply(null, arguments); }
-function formula_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = formula_getPrototypeOf(t));); return t; }
-function formula_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && formula_setPrototypeOf(t, e); }
-function formula_setPrototypeOf(t, e) { return formula_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, formula_setPrototypeOf(t, e); }
-function formula_createSuper(t) { var r = formula_isNativeReflectConstruct(); return function () { var e, o = formula_getPrototypeOf(t); if (r) { var s = formula_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return formula_possibleConstructorReturn(this, e); }; }
+function formula_callSuper(t, o, e) { return o = formula_getPrototypeOf(o), formula_possibleConstructorReturn(t, formula_isNativeReflectConstruct() ? Reflect.construct(o, e || [], formula_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function formula_possibleConstructorReturn(t, e) { if (e && ("object" == formula_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return formula_assertThisInitialized(t); }
 function formula_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function formula_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (formula_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function formula_superPropGet(t, o, e, r) { var p = formula_get(formula_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function formula_get() { return formula_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = formula_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, formula_get.apply(null, arguments); }
+function formula_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = formula_getPrototypeOf(t));); return t; }
 function formula_getPrototypeOf(t) { return formula_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, formula_getPrototypeOf(t); }
+function formula_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && formula_setPrototypeOf(t, e); }
+function formula_setPrototypeOf(t, e) { return formula_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, formula_setPrototypeOf(t, e); }
 
 
 var Formula = /*#__PURE__*/function (_Embed) {
-  formula_inherits(Formula, _Embed);
-  var _super = formula_createSuper(Formula);
   function Formula() {
     formula_classCallCheck(this, Formula);
-    return _super.apply(this, arguments);
+    return formula_callSuper(this, Formula, arguments);
   }
-  formula_createClass(Formula, [{
+  formula_inherits(Formula, _Embed);
+  return formula_createClass(Formula, [{
     key: "html",
     value: function html() {
       var _this$value = this.value(),
@@ -19994,7 +20303,6 @@ var Formula = /*#__PURE__*/function (_Embed) {
       return domNode.getAttribute('data-value');
     }
   }]);
-  return Formula;
 }(blots_embed/* default */.A);
 Formula.blotName = 'formula';
 Formula.className = 'ql-formula';
@@ -20007,28 +20315,27 @@ function image_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var
 function image_createClass(e, r, t) { return r && image_defineProperties(e.prototype, r), t && image_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function image_toPropertyKey(t) { var i = image_toPrimitive(t, "string"); return "symbol" == image_typeof(i) ? i : i + ""; }
 function image_toPrimitive(t, r) { if ("object" != image_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != image_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function image_superPropGet(t, o, e, r) { var p = image_get(image_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function image_get() { return image_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = image_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, image_get.apply(null, arguments); }
-function image_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = image_getPrototypeOf(t));); return t; }
-function image_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && image_setPrototypeOf(t, e); }
-function image_setPrototypeOf(t, e) { return image_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, image_setPrototypeOf(t, e); }
-function image_createSuper(t) { var r = image_isNativeReflectConstruct(); return function () { var e, o = image_getPrototypeOf(t); if (r) { var s = image_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return image_possibleConstructorReturn(this, e); }; }
+function image_callSuper(t, o, e) { return o = image_getPrototypeOf(o), image_possibleConstructorReturn(t, image_isNativeReflectConstruct() ? Reflect.construct(o, e || [], image_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function image_possibleConstructorReturn(t, e) { if (e && ("object" == image_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return image_assertThisInitialized(t); }
 function image_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function image_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (image_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function image_superPropGet(t, o, e, r) { var p = image_get(image_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function image_get() { return image_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = image_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, image_get.apply(null, arguments); }
+function image_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = image_getPrototypeOf(t));); return t; }
 function image_getPrototypeOf(t) { return image_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, image_getPrototypeOf(t); }
+function image_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && image_setPrototypeOf(t, e); }
+function image_setPrototypeOf(t, e) { return image_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, image_setPrototypeOf(t, e); }
 
 
 
 var ATTRIBUTES = ['alt', 'height', 'width'];
 var Image = /*#__PURE__*/function (_EmbedBlot) {
-  image_inherits(Image, _EmbedBlot);
-  var _super = image_createSuper(Image);
   function Image() {
     image_classCallCheck(this, Image);
-    return _super.apply(this, arguments);
+    return image_callSuper(this, Image, arguments);
   }
-  image_createClass(Image, [{
+  image_inherits(Image, _EmbedBlot);
+  return image_createClass(Image, [{
     key: "format",
     value: function format(name, value) {
       if (ATTRIBUTES.indexOf(name) > -1) {
@@ -20086,7 +20393,6 @@ var Image = /*#__PURE__*/function (_EmbedBlot) {
       return domNode.getAttribute('src');
     }
   }]);
-  return Image;
 }(parchment.EmbedBlot);
 Image.blotName = 'image';
 Image.tagName = 'IMG';
@@ -20098,27 +20404,26 @@ function video_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var
 function video_createClass(e, r, t) { return r && video_defineProperties(e.prototype, r), t && video_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function video_toPropertyKey(t) { var i = video_toPrimitive(t, "string"); return "symbol" == video_typeof(i) ? i : i + ""; }
 function video_toPrimitive(t, r) { if ("object" != video_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != video_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function video_superPropGet(t, o, e, r) { var p = video_get(video_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
-function video_get() { return video_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = video_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, video_get.apply(null, arguments); }
-function video_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = video_getPrototypeOf(t));); return t; }
-function video_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && video_setPrototypeOf(t, e); }
-function video_setPrototypeOf(t, e) { return video_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, video_setPrototypeOf(t, e); }
-function video_createSuper(t) { var r = video_isNativeReflectConstruct(); return function () { var e, o = video_getPrototypeOf(t); if (r) { var s = video_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return video_possibleConstructorReturn(this, e); }; }
+function video_callSuper(t, o, e) { return o = video_getPrototypeOf(o), video_possibleConstructorReturn(t, video_isNativeReflectConstruct() ? Reflect.construct(o, e || [], video_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function video_possibleConstructorReturn(t, e) { if (e && ("object" == video_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return video_assertThisInitialized(t); }
 function video_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function video_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (video_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
+function video_superPropGet(t, o, e, r) { var p = video_get(video_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
+function video_get() { return video_get = "undefined" != typeof Reflect && Reflect.get ? Reflect.get.bind() : function (e, t, r) { var p = video_superPropBase(e, t); if (p) { var n = Object.getOwnPropertyDescriptor(p, t); return n.get ? n.get.call(arguments.length < 3 ? e : r) : n.value; } }, video_get.apply(null, arguments); }
+function video_superPropBase(t, o) { for (; !{}.hasOwnProperty.call(t, o) && null !== (t = video_getPrototypeOf(t));); return t; }
 function video_getPrototypeOf(t) { return video_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, video_getPrototypeOf(t); }
+function video_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && video_setPrototypeOf(t, e); }
+function video_setPrototypeOf(t, e) { return video_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, video_setPrototypeOf(t, e); }
 
 
 var video_ATTRIBUTES = ['height', 'width'];
 var Video = /*#__PURE__*/function (_BlockEmbed) {
-  video_inherits(Video, _BlockEmbed);
-  var _super = video_createSuper(Video);
   function Video() {
     video_classCallCheck(this, Video);
-    return _super.apply(this, arguments);
+    return video_callSuper(this, Video, arguments);
   }
-  video_createClass(Video, [{
+  video_inherits(Video, _BlockEmbed);
+  return video_createClass(Video, [{
     key: "format",
     value: function format(name, value) {
       if (video_ATTRIBUTES.indexOf(name) > -1) {
@@ -20168,20 +20473,19 @@ var Video = /*#__PURE__*/function (_BlockEmbed) {
       return domNode.getAttribute('src');
     }
   }]);
-  return Video;
 }(block/* BlockEmbed */.zo);
 Video.blotName = 'video';
 Video.className = 'ql-video';
 Video.tagName = 'IFRAME';
 /* harmony default export */ const video = (Video);
 // EXTERNAL MODULE: ./formats/code.js
-var code = __webpack_require__(6115);
+var code = __webpack_require__(8100);
 // EXTERNAL MODULE: ./modules/syntax.js + 1 modules
-var syntax = __webpack_require__(9589);
+var syntax = __webpack_require__(654);
 // EXTERNAL MODULE: ./modules/table/index.js
-var table = __webpack_require__(8442);
-// EXTERNAL MODULE: ./node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(8802);
+var table = __webpack_require__(1483);
+// EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
+var Delta = __webpack_require__(9732);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 ;// ./blots/multiline_break.js
 function multiline_break_typeof(o) { "@babel/helpers - typeof"; return multiline_break_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, multiline_break_typeof(o); }
@@ -20190,22 +20494,21 @@ function multiline_break_defineProperties(e, r) { for (var t = 0; t < r.length; 
 function multiline_break_createClass(e, r, t) { return r && multiline_break_defineProperties(e.prototype, r), t && multiline_break_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function multiline_break_toPropertyKey(t) { var i = multiline_break_toPrimitive(t, "string"); return "symbol" == multiline_break_typeof(i) ? i : i + ""; }
 function multiline_break_toPrimitive(t, r) { if ("object" != multiline_break_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != multiline_break_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function multiline_break_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && multiline_break_setPrototypeOf(t, e); }
-function multiline_break_setPrototypeOf(t, e) { return multiline_break_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, multiline_break_setPrototypeOf(t, e); }
-function multiline_break_createSuper(t) { var r = multiline_break_isNativeReflectConstruct(); return function () { var e, o = multiline_break_getPrototypeOf(t); if (r) { var s = multiline_break_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return multiline_break_possibleConstructorReturn(this, e); }; }
+function multiline_break_callSuper(t, o, e) { return o = multiline_break_getPrototypeOf(o), multiline_break_possibleConstructorReturn(t, multiline_break_isNativeReflectConstruct() ? Reflect.construct(o, e || [], multiline_break_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function multiline_break_possibleConstructorReturn(t, e) { if (e && ("object" == multiline_break_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return multiline_break_assertThisInitialized(t); }
 function multiline_break_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function multiline_break_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (multiline_break_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function multiline_break_getPrototypeOf(t) { return multiline_break_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, multiline_break_getPrototypeOf(t); }
+function multiline_break_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && multiline_break_setPrototypeOf(t, e); }
+function multiline_break_setPrototypeOf(t, e) { return multiline_break_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, multiline_break_setPrototypeOf(t, e); }
 
 var MultilineBreak = /*#__PURE__*/function (_EmbedBlot) {
-  multiline_break_inherits(MultilineBreak, _EmbedBlot);
-  var _super = multiline_break_createSuper(MultilineBreak);
   function MultilineBreak() {
     multiline_break_classCallCheck(this, MultilineBreak);
-    return _super.apply(this, arguments);
+    return multiline_break_callSuper(this, MultilineBreak, arguments);
   }
-  multiline_break_createClass(MultilineBreak, [{
+  multiline_break_inherits(MultilineBreak, _EmbedBlot);
+  return multiline_break_createClass(MultilineBreak, [{
     key: "length",
     value: function length() {
       return 1;
@@ -20228,13 +20531,12 @@ var MultilineBreak = /*#__PURE__*/function (_EmbedBlot) {
       return '\n';
     }
   }]);
-  return MultilineBreak;
 }(parchment.EmbedBlot);
 MultilineBreak.blotName = 'multilineBreak';
 MultilineBreak.tagName = 'BR';
 /* harmony default export */ const multiline_break = (MultilineBreak);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(7031);
+var core_module = __webpack_require__(6274);
 ;// ./modules/multiline.js
 function multiline_typeof(o) { "@babel/helpers - typeof"; return multiline_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, multiline_typeof(o); }
 function _defineProperty(e, r, t) { return (r = multiline_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -20243,13 +20545,13 @@ function multiline_defineProperties(e, r) { for (var t = 0; t < r.length; t++) {
 function multiline_createClass(e, r, t) { return r && multiline_defineProperties(e.prototype, r), t && multiline_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
 function multiline_toPropertyKey(t) { var i = multiline_toPrimitive(t, "string"); return "symbol" == multiline_typeof(i) ? i : i + ""; }
 function multiline_toPrimitive(t, r) { if ("object" != multiline_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != multiline_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function multiline_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && multiline_setPrototypeOf(t, e); }
-function multiline_setPrototypeOf(t, e) { return multiline_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, multiline_setPrototypeOf(t, e); }
-function multiline_createSuper(t) { var r = multiline_isNativeReflectConstruct(); return function () { var e, o = multiline_getPrototypeOf(t); if (r) { var s = multiline_getPrototypeOf(this).constructor; e = Reflect.construct(o, arguments, s); } else e = o.apply(this, arguments); return multiline_possibleConstructorReturn(this, e); }; }
+function multiline_callSuper(t, o, e) { return o = multiline_getPrototypeOf(o), multiline_possibleConstructorReturn(t, multiline_isNativeReflectConstruct() ? Reflect.construct(o, e || [], multiline_getPrototypeOf(t).constructor) : o.apply(t, e)); }
 function multiline_possibleConstructorReturn(t, e) { if (e && ("object" == multiline_typeof(e) || "function" == typeof e)) return e; if (void 0 !== e) throw new TypeError("Derived constructors may only return object or undefined"); return multiline_assertThisInitialized(t); }
 function multiline_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function multiline_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (multiline_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function multiline_getPrototypeOf(t) { return multiline_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, multiline_getPrototypeOf(t); }
+function multiline_inherits(t, e) { if ("function" != typeof e && null !== e) throw new TypeError("Super expression must either be null or a function"); t.prototype = Object.create(e && e.prototype, { constructor: { value: t, writable: !0, configurable: !0 } }), Object.defineProperty(t, "prototype", { writable: !1 }), e && multiline_setPrototypeOf(t, e); }
+function multiline_setPrototypeOf(t, e) { return multiline_setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function (t, e) { return t.__proto__ = e, t; }, multiline_setPrototypeOf(t, e); }
 
 
 
@@ -20263,23 +20565,22 @@ function breakMatcher(node) {
   });
 }
 var Multiline = /*#__PURE__*/function (_Module) {
-  multiline_inherits(Multiline, _Module);
-  var _super = multiline_createSuper(Multiline);
   function Multiline(quill, options) {
     var _this;
     multiline_classCallCheck(this, Multiline);
     var path = 'blots/multilineBreak';
-    _this = _super.call(this, quill, options);
+    _this = multiline_callSuper(this, Multiline, [quill, options]);
     core_quill/* default */.Ay.register(_defineProperty({}, path, multiline_break), true);
     quill.keyboard.addBinding({
       key: 'enter',
       shiftKey: true
-    }, _this.enterHandler.bind(multiline_assertThisInitialized(_this)));
+    }, _this.enterHandler.bind(_this));
     quill.keyboard.bindings.enter.unshift(quill.keyboard.bindings.enter.pop());
     quill.clipboard.addMatcher('BR', breakMatcher);
     return _this;
   }
-  multiline_createClass(Multiline, [{
+  multiline_inherits(Multiline, _Module);
+  return multiline_createClass(Multiline, [{
     key: "enterHandler",
     value: function enterHandler(range) {
       var currentLeaf = this.quill.getLeaf(range.index)[0];
@@ -20291,15 +20592,14 @@ var Multiline = /*#__PURE__*/function (_Module) {
       this.quill.setSelection(range.index + 1, core_quill/* default */.Ay.sources.SILENT);
     }
   }]);
-  return Multiline;
 }(core_module/* default */.A);
 /* harmony default export */ const multiline = (Multiline);
 // EXTERNAL MODULE: ./modules/table/lite.js + 3 modules
-var lite = __webpack_require__(8981);
+var lite = __webpack_require__(7400);
 // EXTERNAL MODULE: ./formats/table/attributors/cell.js
-var cell = __webpack_require__(9001);
+var cell = __webpack_require__(4454);
 // EXTERNAL MODULE: ./formats/table/attributors/table.js
-var attributors_table = __webpack_require__(3205);
+var attributors_table = __webpack_require__(1028);
 ;// ./quill.js
 function quill_typeof(o) { "@babel/helpers - typeof"; return quill_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, quill_typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }

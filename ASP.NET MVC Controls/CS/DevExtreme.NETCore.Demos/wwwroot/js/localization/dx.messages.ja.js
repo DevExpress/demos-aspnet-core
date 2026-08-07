@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ja.js)
-* Version: 26.1.3
-* Build date: Wed Jun 10 2026
+* Version: 26.1.4
+* Build date: Fri Jul 24 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -267,6 +267,7 @@
             "dxPagination-ariaLabel": "ページ ナビゲーション",
             "dxPagination-ariaPageSize": "ページ サイズ",
             "dxPagination-ariaPageNumber": "ページ番号",
+            "dxPivotGrid-ariaLabel": "Pivot grid",
             "dxPivotGrid-grandTotal": "総計",
             "dxPivotGrid-total": "{0} 合計",
             "dxPivotGrid-fieldChooserTitle": "フィールドの選択",

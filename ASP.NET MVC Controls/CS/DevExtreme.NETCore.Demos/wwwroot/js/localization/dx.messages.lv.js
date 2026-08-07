@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.lv.js)
-* Version: 26.1.3
-* Build date: Wed Jun 10 2026
+* Version: 26.1.4
+* Build date: Fri Jul 24 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -267,6 +267,7 @@
             "dxPagination-ariaLabel": "Lapu navigācija",
             "dxPagination-ariaPageSize": "Lapas izmērs",
             "dxPagination-ariaPageNumber": "Lapas numurs",
+            "dxPivotGrid-ariaLabel": "Pivot grid",
             "dxPivotGrid-grandTotal": "Kopsummā",
             "dxPivotGrid-total": "{0} Summā",
             "dxPivotGrid-fieldChooserTitle": "Lauka izvēle",

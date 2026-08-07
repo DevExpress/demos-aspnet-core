@@ -16,11 +16,15 @@
     <DefineConstants>$(DefineConstants);DB_SQLITE;PUBLISH</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Azure.AI.OpenAI" />
     <PackageReference Include="BuildBundlerMinifier" />
     <PackageReference Include="CommonMark.NET" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
     <!--<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />-->
     <PackageReference Include="DevExtreme.AspNet.Core" VersionOverride="26.1.*-*" />
+    <PackageReference Include="Microsoft.Extensions.AI" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="**" />

@@ -71,7 +71,7 @@
             <span>First day of week</span>
             @(Html.DevExtreme().SelectBox()
                 .DataSource(weekDays)
-                .Value(FirstDayOfWeek.Sunday)
+                .Value(DayOfWeek.Sunday)
                 .InputAttr("aria-label", "First Day of Week")
                 .ValueExpr("Id")
                 .DisplayExpr("Text")
