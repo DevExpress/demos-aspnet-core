@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.css)
-* Version: 26.1.4
+* Version: 26.1.5
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -153,7 +153,7 @@
   font-family: "dxss-icons";
   src: url("./icons/dxss-icons.woff2") format("woff2"), url("./icons/dxss-icons.woff") format("woff"), url("./icons/dxss-icons.ttf") format("truetype");
 }
-.dxss-icon-UnfreezePanes:before, .dxss-icon-FreezeTopRow:before, .dxss-icon-FreezePanes:before, .dxss-icon-FreezeFirstColumn:before, .dxss-icon-FullScreen:before, .dxss-icon-TableConvertToRange:before, .dxss-icon-ShowHideComment:before, .dxss-icon-InsertComment:before, .dxss-icon-EditComment:before, .dxss-icon-DeleteComment:before, .dxss-icon-InsertTable:before, .dxss-icon-Hyperlink:before, .dxss-icon-InsertFloatingObjectImage:before, .dxss-icon-PivotTable:before, .dxss-icon-CreateStockChartVolumeOpenHighLowClose:before, .dxss-icon-CreateStockChartVolumeHighLowClose:before, .dxss-icon-CreateStockChartOpenHighLowClose:before, .dxss-icon-CreateStockChartHighLowClose:before, .dxss-icon-CreateStackedLineChartNoMarkers:before, .dxss-icon-CreateStackedLineChart:before, .dxss-icon-CreateStackedBarChart:before, .dxss-icon-CreateStackedBar3DChart:before, .dxss-icon-CreateStackedAreaChart:before, .dxss-icon-CreateStackedArea3DChart:before, .dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before, .dxss-icon-CreateScatterChartSmoothLines:before, .dxss-icon-CreateScatterChartMarkersOnly:before, .dxss-icon-CreateScatterChartLinesAndMarkers:before, .dxss-icon-CreateScatterChartLines:before, .dxss-icon-CreateRotatedStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedStackedConeBar3DChart:before, .dxss-icon-CreateRotatedStackedBarChart:before, .dxss-icon-CreateRotatedStackedBar3DChart:before, .dxss-icon-CreateRotatedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedFullStackedConeBar3DChart:before, .dxss-icon-CreateRotatedFullStackedBarChart:before, .dxss-icon-CreateRotatedFullStackedBar3DChart:before, .dxss-icon-CreateRotatedCylinderBar3DChart:before, .dxss-icon-CreateRotatedConeBar3DChart:before, .dxss-icon-CreateRotatedBarChart:before, .dxss-icon-CreateRotatedBar3DChart:before, .dxss-icon-CreateRadarLineChartNoMarkers:before, .dxss-icon-CreateRadarLineChartFilled:before, .dxss-icon-CreateRadarLineChart:before, .dxss-icon-CreatePyramidStackedBar3DChart:before, .dxss-icon-CreatePyramidManhattanBarChart:before, .dxss-icon-CreatePyramidFullStackedBar3DChart:before, .dxss-icon-CreatePyramidBar3DChart:before, .dxss-icon-CreatePieChart:before, .dxss-icon-CreatePie3DChart:before, .dxss-icon-CreateManhattanBarChart:before, .dxss-icon-CreateLineChartNoMarkers:before, .dxss-icon-CreateLineChart:before, .dxss-icon-CreateLine3DChart:before, .dxss-icon-CreateFullStackedLineChartNoMarkers:before, .dxss-icon-CreateFullStackedLineChart:before, .dxss-icon-CreateFullStackedBarChart:before, .dxss-icon-CreateFullStackedBar3DChart:before, .dxss-icon-CreateFullStackedAreaChart:before, .dxss-icon-CreateFullStackedArea3DChart:before, .dxss-icon-CreateExplodedPieChart:before, .dxss-icon-CreateExplodedPie3DChart:before, .dxss-icon-CreateExplodedDoughnutChart:before, .dxss-icon-CreateDoughnutChart:before, .dxss-icon-CreateCylinderStackedBar3DChart:before, .dxss-icon-CreateCylinderManhattanBarChart:before, .dxss-icon-CreateCylinderFullStackedBar3DChart:before, .dxss-icon-CreateCylinderBar3DChart:before, .dxss-icon-CreateConeStackedBar3DChart:before, .dxss-icon-CreateConeManhattanBarChart:before, .dxss-icon-CreateConeFullStackedBar3DChart:before, .dxss-icon-CreateConeBar3DChart:before, .dxss-icon-CreateBubbleChart:before, .dxss-icon-CreateBubble3DChart:before, .dxss-icon-CreateBarChart:before, .dxss-icon-CreateBar3DChart:before, .dxss-icon-CreateAreaChart:before, .dxss-icon-CreateArea3DChart:before, .dxss-icon-ChartGroupScatter:before, .dxss-icon-ChartGroupPie:before, .dxss-icon-ChartGroupOther:before, .dxss-icon-ChartGroupLine:before, .dxss-icon-ChartGroupColumn:before, .dxss-icon-ChartGroupBar:before, .dxss-icon-ChartGroupArea:before, .dxss-icon-Undo:before, .dxss-icon-Redo:before, .dxss-icon-FormatAsTable:before, .dxss-icon-PrintDialog:before, .dxss-icon-FormatNumberPercent:before, .dxss-icon-FormatNumberIncreaseDecimal:before, .dxss-icon-FormatNumberDecreaseDecimal:before, .dxss-icon-FormatNumberCurrency:before, .dxss-icon-FormatNumberCommaStyle:before, .dxss-icon-Underline:before, .dxss-icon-Strikeout:before, .dxss-icon-LineColor:before, .dxss-icon-Italic:before, .dxss-icon-FontSizeIncrease:before, .dxss-icon-FontSizeDecrease:before, .dxss-icon-FontColor:before, .dxss-icon-FillBackground:before, .dxss-icon-BorderTopAndBottomThick:before, .dxss-icon-BorderTopAndBottom:before, .dxss-icon-BorderTop:before, .dxss-icon-BordersOutsideThick:before, .dxss-icon-BordersOutside:before, .dxss-icon-BordersAll:before, .dxss-icon-BorderRight:before, .dxss-icon-BorderNone:before, .dxss-icon-BorderLineStyle:before, .dxss-icon-BorderLeft:before, .dxss-icon-BorderBottomThick:before, .dxss-icon-BorderBottom:before, .dxss-icon-Bold:before, .dxss-icon-SortDesc:before, .dxss-icon-SortAsc:before, .dxss-icon-SortAndFilter:before, .dxss-icon-FormatCells:before, .dxss-icon-Find:before, .dxss-icon-EditingFillUp:before, .dxss-icon-EditingFillRight:before, .dxss-icon-EditingFillLeft:before, .dxss-icon-EditingFillDown:before, .dxss-icon-Delete_Hyperlink:before, .dxss-icon-ClearFormats:before, .dxss-icon-ClearAll:before, .dxss-icon-Paste:before, .dxss-icon-Cut:before, .dxss-icon-Copy:before, .dxss-icon-RemoveSheetRows:before, .dxss-icon-RemoveSheetColumns:before, .dxss-icon-RemoveSheet:before, .dxss-icon-RemoveCellsCommandGroup:before, .dxss-icon-InsertSheetRows:before, .dxss-icon-InsertSheetColumns:before, .dxss-icon-InsertSheet:before, .dxss-icon-InsertCellsCommandGroup:before, .dxss-icon-Format:before, .dxss-icon-IndentIncrease:before, .dxss-icon-IndentDecrease:before, .dxss-icon-FormatWrapText:before, .dxss-icon-EditingUnmergeCells:before, .dxss-icon-EditingMergeCellsAcross:before, .dxss-icon-EditingMergeCells:before, .dxss-icon-EditingMergeAndCenterCells:before, .dxss-icon-AlignTopCenter:before, .dxss-icon-AlignRight:before, .dxss-icon-AlignMiddleCenter:before, .dxss-icon-AlignLeft:before, .dxss-icon-AlignCenter:before, .dxss-icon-AlignBottomCenter:before, .dxss-icon-FunctionSum:before, .dxss-icon-FunctionsText:before, .dxss-icon-FunctionsStatistical:before, .dxss-icon-FunctionsMore:before, .dxss-icon-FunctionsMathAndTrigonometry:before, .dxss-icon-FunctionsLookupAndReference:before, .dxss-icon-FunctionsLogical:before, .dxss-icon-FunctionsInformation:before, .dxss-icon-FunctionsFinancial:before, .dxss-icon-FunctionsEngineering:before, .dxss-icon-FunctionsDateAndTime:before, .dxss-icon-FunctionsCompatibility:before, .dxss-icon-CalculationOptions:before, .dxss-icon-CalculateSheet:before, .dxss-icon-CalculateNow:before, .dxss-icon-ReapplyFilter:before, .dxss-icon-Filter:before, .dxss-icon-ClearFilter:before, .dxss-icon-DataValidation:before, .dxss-icon-ClearValidationCircles:before, .dxss-icon-CircleInvalidData:before, .dxss-icon-ChartTitleNone:before, .dxss-icon-ChartTitleGroup:before, .dxss-icon-ChartTitleCenteredOverlay:before, .dxss-icon-ChartTitleAbove:before, .dxss-icon-ChartLegend_Top:before, .dxss-icon-ChartLegend_RightOverlay:before, .dxss-icon-ChartLegend_Right:before, .dxss-icon-ChartLegend_None:before, .dxss-icon-ChartLegend_LeftOverlay:before, .dxss-icon-ChartLegend_Left:before, .dxss-icon-ChartLegend_Bottom:before, .dxss-icon-ChartLabels_OutsideEnd:before, .dxss-icon-ChartLabels_None:before, .dxss-icon-ChartLabels_InsideEnd:before, .dxss-icon-ChartLabels_InsideCenter:before, .dxss-icon-ChartLabels_InsideBase:before, .dxss-icon-ChartAxisTitleVertical_VerticalText:before, .dxss-icon-ChartAxisTitleVertical_RotatedText:before, .dxss-icon-ChartAxisTitleVertical_None:before, .dxss-icon-ChartAxisTitleVertical_HorizonlalText:before, .dxss-icon-ChartAxisTitleVertical:before, .dxss-icon-ChartAxisTitleHorizontal_None:before, .dxss-icon-ChartAxisTitleHorizontal:before, .dxss-icon-ChartAxisTitleGroup:before, .dxss-icon-ChartVerticalAxis_Thousands:before, .dxss-icon-ChartVerticalAxis_None:before, .dxss-icon-ChartVerticalAxis_Millions:before, .dxss-icon-ChartVerticalAxis_LogScale:before, .dxss-icon-ChartVerticalAxis_Default:before, .dxss-icon-ChartVerticalAxis_Billions:before, .dxss-icon-ChartUpDownBars_None:before, .dxss-icon-ChartHorizontalAxis_WithoutLabeling:before, .dxss-icon-ChartHorizontalAxis_RightToLeft:before, .dxss-icon-ChartHorizontalAxis_None:before, .dxss-icon-ChartHorizontalAxis_LeftToRight:before, .dxss-icon-ChartHorizontalAxis_Default:before, .dxss-icon-ChartGridlinesVertical_None:before, .dxss-icon-ChartGridlinesVertical_Minor:before, .dxss-icon-ChartGridlinesVertical_MajorMinor:before, .dxss-icon-ChartGridlinesVertical_Major:before, .dxss-icon-ChartGridlinesHorizontal_None:before, .dxss-icon-ChartGridlinesHorizontal_Minor:before, .dxss-icon-ChartGridlinesHorizontal_MajorMinor:before, .dxss-icon-ChartGridlinesHorizontal_Major:before, .dxss-icon-ChartGridlines:before, .dxss-icon-ChartAxesGroup:before, .dxss-icon-FloatingObjectSendToBack:before, .dxss-icon-FloatingObjectSendBackward:before, .dxss-icon-FloatingObjectBringToFront:before, .dxss-icon-FloatingObjectBringForward:before, .dxss-icon-ChartSwitchRowColumn:before, .dxss-icon-ChartSelectData:before, .dxss-icon-ChartChangeType:before, .dxss-icon-ChartChangeStyle:before, .dxss-icon-ChartChangeLayout:before {
+.dxss-icon-UnfreezePanes:before, .dxss-icon-FreezeTopRow:before, .dxss-icon-FreezePanes:before, .dxss-icon-FreezeFirstColumn:before, .dxss-icon-FullScreen:before, .dxss-icon-TableConvertToRange:before, .dxss-icon-ShowHideComment:before, .dxss-icon-InsertComment:before, .dxss-icon-EditComment:before, .dxss-icon-DeleteComment:before, .dxss-icon-InsertTable:before, .dxss-icon-Hyperlink:before, .dxss-icon-InsertFloatingObjectImage:before, .dxss-icon-PivotTable:before, .dxss-icon-CreateStockChartVolumeOpenHighLowClose:before, .dxss-icon-CreateStockChartVolumeHighLowClose:before, .dxss-icon-CreateStockChartOpenHighLowClose:before, .dxss-icon-CreateStockChartHighLowClose:before, .dxss-icon-CreateStackedLineChartNoMarkers:before, .dxss-icon-CreateStackedLineChart:before, .dxss-icon-CreateStackedBarChart:before, .dxss-icon-CreateStackedBar3DChart:before, .dxss-icon-CreateStackedAreaChart:before, .dxss-icon-CreateStackedArea3DChart:before, .dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before, .dxss-icon-CreateScatterChartSmoothLines:before, .dxss-icon-CreateScatterChartMarkersOnly:before, .dxss-icon-CreateScatterChartLinesAndMarkers:before, .dxss-icon-CreateScatterChartLines:before, .dxss-icon-CreateRotatedStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedStackedConeBar3DChart:before, .dxss-icon-CreateRotatedStackedBarChart:before, .dxss-icon-CreateRotatedStackedBar3DChart:before, .dxss-icon-CreateRotatedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedFullStackedConeBar3DChart:before, .dxss-icon-CreateRotatedFullStackedBarChart:before, .dxss-icon-CreateRotatedFullStackedBar3DChart:before, .dxss-icon-CreateRotatedCylinderBar3DChart:before, .dxss-icon-CreateRotatedConeBar3DChart:before, .dxss-icon-CreateRotatedBarChart:before, .dxss-icon-CreateRotatedBar3DChart:before, .dxss-icon-CreateRadarLineChartNoMarkers:before, .dxss-icon-CreateRadarLineChartFilled:before, .dxss-icon-CreateRadarLineChart:before, .dxss-icon-CreatePyramidStackedBar3DChart:before, .dxss-icon-CreatePyramidManhattanBarChart:before, .dxss-icon-CreatePyramidFullStackedBar3DChart:before, .dxss-icon-CreatePyramidBar3DChart:before, .dxss-icon-CreatePieChart:before, .dxss-icon-CreatePie3DChart:before, .dxss-icon-CreateManhattanBarChart:before, .dxss-icon-CreateLineChartNoMarkers:before, .dxss-icon-CreateLineChart:before, .dxss-icon-CreateLine3DChart:before, .dxss-icon-CreateFullStackedLineChartNoMarkers:before, .dxss-icon-CreateFullStackedLineChart:before, .dxss-icon-CreateFullStackedBarChart:before, .dxss-icon-CreateFullStackedBar3DChart:before, .dxss-icon-CreateFullStackedAreaChart:before, .dxss-icon-CreateFullStackedArea3DChart:before, .dxss-icon-CreateExplodedPieChart:before, .dxss-icon-CreateExplodedPie3DChart:before, .dxss-icon-CreateExplodedDoughnutChart:before, .dxss-icon-CreateDoughnutChart:before, .dxss-icon-CreateCylinderStackedBar3DChart:before, .dxss-icon-CreateCylinderManhattanBarChart:before, .dxss-icon-CreateCylinderFullStackedBar3DChart:before, .dxss-icon-CreateCylinderBar3DChart:before, .dxss-icon-CreateConeStackedBar3DChart:before, .dxss-icon-CreateConeManhattanBarChart:before, .dxss-icon-CreateConeFullStackedBar3DChart:before, .dxss-icon-CreateConeBar3DChart:before, .dxss-icon-CreateBubbleChart:before, .dxss-icon-CreateBubble3DChart:before, .dxss-icon-CreateBarChart:before, .dxss-icon-CreateBar3DChart:before, .dxss-icon-CreateAreaChart:before, .dxss-icon-CreateArea3DChart:before, .dxss-icon-ChartGroupScatter:before, .dxss-icon-ChartGroupPie:before, .dxss-icon-ChartGroupOther:before, .dxss-icon-ChartGroupLine:before, .dxss-icon-ChartGroupColumn:before, .dxss-icon-ChartGroupBar:before, .dxss-icon-ChartGroupArea:before, .dxss-icon-Undo:before, .dxss-icon-Redo:before, .dxss-icon-FormatAsTable:before, .dxss-icon-PrintDialog:before, .dxss-icon-FormatNumberPercent:before, .dxss-icon-FormatNumberIncreaseDecimal:before, .dxss-icon-FormatNumberDecreaseDecimal:before, .dxss-icon-FormatNumberCurrency:before, .dxss-icon-FormatNumberCommaStyle:before, .dxss-icon-Underline:before, .dxss-icon-Strikeout:before, .dxss-icon-LineColor:before, .dxss-icon-Italic:before, .dxss-icon-FontSizeIncrease:before, .dxss-icon-FontSizeDecrease:before, .dxss-icon-FontColor:before, .dxss-icon-FillBackground:before, .dxss-icon-BordersOutsideThick:before, .dxss-icon-BordersOutside:before, .dxss-icon-BordersAll:before, .dxss-icon-BorderTopAndBottomThick:before, .dxss-icon-BorderTopAndBottom:before, .dxss-icon-BorderTop:before, .dxss-icon-BorderRight:before, .dxss-icon-BorderNone:before, .dxss-icon-BorderLineStyle:before, .dxss-icon-BorderLeft:before, .dxss-icon-BorderBottomThick:before, .dxss-icon-BorderBottom:before, .dxss-icon-Bold:before, .dxss-icon-SortDesc:before, .dxss-icon-SortAsc:before, .dxss-icon-SortAndFilter:before, .dxss-icon-FormatCells:before, .dxss-icon-Find:before, .dxss-icon-EditingFillUp:before, .dxss-icon-EditingFillRight:before, .dxss-icon-EditingFillLeft:before, .dxss-icon-EditingFillDown:before, .dxss-icon-Delete_Hyperlink:before, .dxss-icon-ClearFormats:before, .dxss-icon-ClearAll:before, .dxss-icon-Paste:before, .dxss-icon-Cut:before, .dxss-icon-Copy:before, .dxss-icon-RemoveSheetRows:before, .dxss-icon-RemoveSheetColumns:before, .dxss-icon-RemoveSheet:before, .dxss-icon-RemoveCellsCommandGroup:before, .dxss-icon-InsertSheetRows:before, .dxss-icon-InsertSheetColumns:before, .dxss-icon-InsertSheet:before, .dxss-icon-InsertCellsCommandGroup:before, .dxss-icon-Format:before, .dxss-icon-IndentIncrease:before, .dxss-icon-IndentDecrease:before, .dxss-icon-FormatWrapText:before, .dxss-icon-EditingUnmergeCells:before, .dxss-icon-EditingMergeCellsAcross:before, .dxss-icon-EditingMergeCells:before, .dxss-icon-EditingMergeAndCenterCells:before, .dxss-icon-AlignTopCenter:before, .dxss-icon-AlignRight:before, .dxss-icon-AlignMiddleCenter:before, .dxss-icon-AlignLeft:before, .dxss-icon-AlignCenter:before, .dxss-icon-AlignBottomCenter:before, .dxss-icon-FunctionsText:before, .dxss-icon-FunctionsStatistical:before, .dxss-icon-FunctionsMore:before, .dxss-icon-FunctionsMathAndTrigonometry:before, .dxss-icon-FunctionsLookupAndReference:before, .dxss-icon-FunctionsLogical:before, .dxss-icon-FunctionsInformation:before, .dxss-icon-FunctionsFinancial:before, .dxss-icon-FunctionsEngineering:before, .dxss-icon-FunctionsDateAndTime:before, .dxss-icon-FunctionsCompatibility:before, .dxss-icon-FunctionSum:before, .dxss-icon-CalculationOptions:before, .dxss-icon-CalculateSheet:before, .dxss-icon-CalculateNow:before, .dxss-icon-ReapplyFilter:before, .dxss-icon-Filter:before, .dxss-icon-ClearFilter:before, .dxss-icon-DataValidation:before, .dxss-icon-ClearValidationCircles:before, .dxss-icon-CircleInvalidData:before, .dxss-icon-ChartTitleNone:before, .dxss-icon-ChartTitleGroup:before, .dxss-icon-ChartTitleCenteredOverlay:before, .dxss-icon-ChartTitleAbove:before, .dxss-icon-ChartLegend_Top:before, .dxss-icon-ChartLegend_RightOverlay:before, .dxss-icon-ChartLegend_Right:before, .dxss-icon-ChartLegend_None:before, .dxss-icon-ChartLegend_LeftOverlay:before, .dxss-icon-ChartLegend_Left:before, .dxss-icon-ChartLegend_Bottom:before, .dxss-icon-ChartLabels_OutsideEnd:before, .dxss-icon-ChartLabels_None:before, .dxss-icon-ChartLabels_InsideEnd:before, .dxss-icon-ChartLabels_InsideCenter:before, .dxss-icon-ChartLabels_InsideBase:before, .dxss-icon-ChartAxisTitleVertical_VerticalText:before, .dxss-icon-ChartAxisTitleVertical_RotatedText:before, .dxss-icon-ChartAxisTitleVertical_None:before, .dxss-icon-ChartAxisTitleVertical_HorizonlalText:before, .dxss-icon-ChartAxisTitleVertical:before, .dxss-icon-ChartAxisTitleHorizontal_None:before, .dxss-icon-ChartAxisTitleHorizontal:before, .dxss-icon-ChartAxisTitleGroup:before, .dxss-icon-ChartVerticalAxis_Thousands:before, .dxss-icon-ChartVerticalAxis_None:before, .dxss-icon-ChartVerticalAxis_Millions:before, .dxss-icon-ChartVerticalAxis_LogScale:before, .dxss-icon-ChartVerticalAxis_Default:before, .dxss-icon-ChartVerticalAxis_Billions:before, .dxss-icon-ChartUpDownBars_None:before, .dxss-icon-ChartHorizontalAxis_WithoutLabeling:before, .dxss-icon-ChartHorizontalAxis_RightToLeft:before, .dxss-icon-ChartHorizontalAxis_None:before, .dxss-icon-ChartHorizontalAxis_LeftToRight:before, .dxss-icon-ChartHorizontalAxis_Default:before, .dxss-icon-ChartGridlinesVertical_None:before, .dxss-icon-ChartGridlinesVertical_Minor:before, .dxss-icon-ChartGridlinesVertical_MajorMinor:before, .dxss-icon-ChartGridlinesVertical_Major:before, .dxss-icon-ChartGridlinesHorizontal_None:before, .dxss-icon-ChartGridlinesHorizontal_Minor:before, .dxss-icon-ChartGridlinesHorizontal_MajorMinor:before, .dxss-icon-ChartGridlinesHorizontal_Major:before, .dxss-icon-ChartGridlines:before, .dxss-icon-ChartAxesGroup:before, .dxss-icon-FloatingObjectSendToBack:before, .dxss-icon-FloatingObjectSendBackward:before, .dxss-icon-FloatingObjectBringToFront:before, .dxss-icon-FloatingObjectBringForward:before, .dxss-icon-ChartSwitchRowColumn:before, .dxss-icon-ChartSelectData:before, .dxss-icon-ChartChangeType:before, .dxss-icon-ChartChangeStyle:before, .dxss-icon-ChartChangeLayout:before {
   font-family: "dxss-icons";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -420,51 +420,51 @@
   content: "";
 }
 
-.dxss-icon-FunctionsCompatibility:before {
+.dxss-icon-FunctionSum:before {
   content: "";
 }
 
-.dxss-icon-FunctionsDateAndTime:before {
+.dxss-icon-FunctionsCompatibility:before {
   content: "";
 }
 
-.dxss-icon-FunctionsEngineering:before {
+.dxss-icon-FunctionsDateAndTime:before {
   content: "";
 }
 
-.dxss-icon-FunctionsFinancial:before {
+.dxss-icon-FunctionsEngineering:before {
   content: "";
 }
 
-.dxss-icon-FunctionsInformation:before {
+.dxss-icon-FunctionsFinancial:before {
   content: "";
 }
 
-.dxss-icon-FunctionsLogical:before {
+.dxss-icon-FunctionsInformation:before {
   content: "";
 }
 
-.dxss-icon-FunctionsLookupAndReference:before {
+.dxss-icon-FunctionsLogical:before {
   content: "";
 }
 
-.dxss-icon-FunctionsMathAndTrigonometry:before {
+.dxss-icon-FunctionsLookupAndReference:before {
   content: "";
 }
 
-.dxss-icon-FunctionsMore:before {
+.dxss-icon-FunctionsMathAndTrigonometry:before {
   content: "";
 }
 
-.dxss-icon-FunctionsStatistical:before {
+.dxss-icon-FunctionsMore:before {
   content: "";
 }
 
-.dxss-icon-FunctionsText:before {
+.dxss-icon-FunctionsStatistical:before {
   content: "";
 }
 
-.dxss-icon-FunctionSum:before {
+.dxss-icon-FunctionsText:before {
   content: "";
 }
 
@@ -644,27 +644,27 @@
   content: "";
 }
 
-.dxss-icon-BordersAll:before {
+.dxss-icon-BorderTop:before {
   content: "";
 }
 
-.dxss-icon-BordersOutside:before {
+.dxss-icon-BorderTopAndBottom:before {
   content: "";
 }
 
-.dxss-icon-BordersOutsideThick:before {
+.dxss-icon-BorderTopAndBottomThick:before {
   content: "";
 }
 
-.dxss-icon-BorderTop:before {
+.dxss-icon-BordersAll:before {
   content: "";
 }
 
-.dxss-icon-BorderTopAndBottom:before {
+.dxss-icon-BordersOutside:before {
   content: "";
 }
 
-.dxss-icon-BorderTopAndBottomThick:before {
+.dxss-icon-BordersOutsideThick:before {
   content: "";
 }
 

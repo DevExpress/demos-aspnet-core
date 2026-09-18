@@ -50,6 +50,6 @@
     .Linear(false)
     .ElementAttr("aria-labelledby", "label-iconOnly")
     .ItemTemplate(@<text>
-        <i class="dx-icon dx-icon-<%- icon %>"></i>
+        <i class="dx-icon dx-icon-<%- icon %>" role="img" aria-label="<%- label %>"></i>
     </text>)
 )

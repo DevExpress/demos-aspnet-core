@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.js)
-* Version: 26.1.4
+* Version: 26.1.5
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -8019,7 +8019,7 @@ AccessKeysHelper = ASPx.CreateClass(KbdHelper, {
             if(this.onClosedOnEscape && (keyCode == ASPx.Key.Esc || stopProcessing.fireEvent))
                 this.onClosedOnEscape();
         }
-        return stopProcessing;
+        return stopProcessing.value;
     },
     HandleNoFocusAction: function (e, actionName) {
         var keyCode = ASPx.Evt.GetKeyCode(e);
@@ -62432,18 +62432,79 @@ Object.defineProperty(ASPxClientSpreadsheet, 'Functions', {
 
 /**
 * DevExpress ASPxSpreadsheet (dx-aspnetcore-ribbon.js)
-* Version: 26.1.4
+* Version: 26.1.5
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
 var DevExpress;
 /******/ (function() { // webpackBootstrap
 /******/ 	"use strict";
-/******/ 	var __webpack_modules__ = ({
+/******/ 	// The require scope
+/******/ 	var __webpack_require__ = {};
+/******/ 	
+/************************************************************************/
+/******/ 	/* webpack/runtime/compat get default export */
+/******/ 	// getDefaultExport function for compatibility with non-harmony modules
+/******/ 	__webpack_require__.n = function(module) {
+/******/ 		var getter = module && module.__esModule ?
+/******/ 			function() { return module['default']; } :
+/******/ 			function() { return module; };
+/******/ 		__webpack_require__.d(getter, { a: getter });
+/******/ 		return getter;
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/concatenation wrap */
+/******/ 	// wrap a concatenated module body as a lazy, memoized accessor; mod is
+/******/ 	// set before the body runs so re-entrant calls (require cycles) observe
+/******/ 	// the partial exports like Node.js
+/******/ 	__webpack_require__.cw = function(body) {
+/******/ 		var mod;
+/******/ 		return function() {
+/******/ 			if (body) {
+/******/ 				var fn = body;
+/******/ 				body = 0;
+/******/ 				mod = { exports: {} };
+/******/ 				fn.call(mod.exports, mod, mod.exports);
+/******/ 			}
+/******/ 			return mod.exports;
+/******/ 		};
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/define property getters */
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = function(exports, definition) {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 			}
+/******/ 		}
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
+/******/ 	__webpack_require__.o = function(obj, prop) { return Object.prototype.hasOwnProperty.call(obj, prop); };
+/******/ 	
+/******/ 	/* webpack/runtime/make namespace object */
+/******/ 	// define __esModule on exports
+/******/ 	__webpack_require__.r = function(exports) {
+/******/ 		if(typeof Symbol !== 'undefined' && Symbol.toStringTag) {
+/******/ 			Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+/******/ 		}
+/******/ 		Object.defineProperty(exports, '__esModule', { value: true });
+/******/ 	};
+/******/ 	
+/************************************************************************/
+var __webpack_exports__ = {};
+// ESM COMPAT FLAG
+__webpack_require__.r(__webpack_exports__);
 
-/***/ 910:
-/***/ (function(__unused_webpack_module, exports) {
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  DxtThemeCssClasses: function() { return /* reexport */ DxtThemeCssClasses; },
+  Ribbon: function() { return /* reexport */ Ribbon; }
+});
 
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
+var browser_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Browser = exports.addBrowserClassNamesToHtml = void 0;
@@ -62675,12 +62736,10 @@ var Browser = (function () {
 }());
 exports.Browser = Browser;
 
+});
 
-/***/ }),
-
-/***/ 531:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
+var flag_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Flag = void 0;
@@ -62727,16 +62786,14 @@ var Flag = (function () {
 }());
 exports.Flag = Flag;
 
+});
 
-/***/ }),
-
-/***/ 118:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
+var min_max_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ExtendedMinMax = exports.ExtendedMax = exports.ExtendedMin = exports.MinMaxNumber = exports.MinMax = void 0;
-var tslib_1 = __webpack_require__(841);
+var tslib_1 = (tslib_es6_namespaceFn());
 var MinMax = (function () {
     function MinMax(minElement, maxElement) {
         this.minElement = minElement;
@@ -62788,12 +62845,10 @@ var ExtendedMinMax = (function (_super) {
 }(MinMax));
 exports.ExtendedMinMax = ExtendedMinMax;
 
+});
 
-/***/ }),
-
-/***/ 33:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
+var point_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Point = void 0;
@@ -62868,21 +62923,19 @@ var Point = (function () {
 }());
 exports.Point = Point;
 
+});
 
-/***/ }),
-
-/***/ 966:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+var rectangle_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 __webpack_unused_export__ = exports.Ne = exports.M_ = void 0;
-var flag_1 = __webpack_require__(531);
-var algorithms_1 = __webpack_require__(157);
-var fixed_1 = __webpack_require__(877);
-var point_1 = __webpack_require__(33);
-var size_1 = __webpack_require__(498);
+var flag_1 = (flag_namespaceFn());
+var algorithms_1 = (algorithms_namespaceFn());
+var fixed_1 = (fixed_namespaceFn());
+var point_1 = (point_namespaceFn());
+var size_1 = (size_namespaceFn());
 var Rectangle = (function () {
     function Rectangle(x, y, width, height) {
         this.x = x;
@@ -63189,12 +63242,10 @@ var RectangleDeviation = (function () {
 }());
 __webpack_unused_export__ = RectangleDeviation;
 
+});
 
-/***/ }),
-
-/***/ 498:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
+var size_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Size = void 0;
@@ -63259,19 +63310,17 @@ var Size = (function () {
 }());
 exports.Size = Size;
 
+});
 
-/***/ }),
-
-/***/ 157:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+var algorithms_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IntervalAlgorithms = void 0;
-var list_1 = __webpack_require__(106);
-var search_1 = __webpack_require__(10);
-var fixed_1 = __webpack_require__(877);
-var collector_1 = __webpack_require__(759);
+var list_1 = (list_namespaceFn());
+var search_1 = (search_namespaceFn());
+var fixed_1 = (fixed_namespaceFn());
+var collector_1 = (collector_namespaceFn());
 var IntervalAlgorithms = (function () {
     function IntervalAlgorithms() {
     }
@@ -63428,12 +63477,10 @@ var IntervalAlgorithms = (function () {
 }());
 exports.IntervalAlgorithms = IntervalAlgorithms;
 
+});
 
-/***/ }),
-
-/***/ 808:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
+var const_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ConstInterval = void 0;
@@ -63478,17 +63525,15 @@ var ConstInterval = (function () {
 }());
 exports.ConstInterval = ConstInterval;
 
+});
 
-/***/ }),
-
-/***/ 877:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+var fixed_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FixedInterval = void 0;
-var tslib_1 = __webpack_require__(841);
-var mutable_1 = __webpack_require__(389);
+var tslib_1 = (tslib_es6_namespaceFn());
+var mutable_1 = (mutable_namespaceFn());
 var FixedInterval = (function (_super) {
     tslib_1.__extends(FixedInterval, _super);
     function FixedInterval(start, length) {
@@ -63549,17 +63594,15 @@ var FixedInterval = (function (_super) {
 }(mutable_1.MutableInterval));
 exports.FixedInterval = FixedInterval;
 
+});
 
-/***/ }),
-
-/***/ 389:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/mutable.js
+var mutable_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MutableInterval = void 0;
-var tslib_1 = __webpack_require__(841);
-var const_1 = __webpack_require__(808);
+var tslib_1 = (tslib_es6_namespaceFn());
+var const_1 = (const_namespaceFn());
 var MutableInterval = (function (_super) {
     tslib_1.__extends(MutableInterval, _super);
     function MutableInterval() {
@@ -63574,16 +63617,14 @@ var MutableInterval = (function (_super) {
 }(const_1.ConstInterval));
 exports.MutableInterval = MutableInterval;
 
+});
 
-/***/ }),
-
-/***/ 759:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/collector.js
+var collector_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsCollector = void 0;
-var intervals_1 = __webpack_require__(834);
+var intervals_1 = (intervals_namespaceFn());
 var SparseIntervalsCollector = (function () {
     function SparseIntervalsCollector(template) {
         this.intervals = [];
@@ -63604,17 +63645,15 @@ var SparseIntervalsCollector = (function () {
 }());
 exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
+});
 
-/***/ }),
-
-/***/ 834:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+var intervals_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervals = void 0;
-var iterator_1 = __webpack_require__(700);
-var objects_iterator_1 = __webpack_require__(951);
+var iterator_1 = (iterator_namespaceFn());
+var objects_iterator_1 = (objects_iterator_namespaceFn());
 var SparseIntervals = (function () {
     function SparseIntervals(list) {
         if (list === void 0) { list = []; }
@@ -63654,12 +63693,10 @@ var SparseIntervals = (function () {
 }());
 exports.SparseIntervals = SparseIntervals;
 
+});
 
-/***/ }),
-
-/***/ 700:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/iterator.js
+var iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseIntervalsIterator = void 0;
@@ -63718,17 +63755,15 @@ var SparseIntervalsIterator = (function () {
 }());
 exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
+});
 
-/***/ }),
-
-/***/ 951:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/objects-iterator.js
+var objects_iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SparseObjectsIterator = void 0;
-var tslib_1 = __webpack_require__(841);
-var iterator_1 = __webpack_require__(700);
+var tslib_1 = (tslib_es6_namespaceFn());
+var iterator_1 = (iterator_namespaceFn());
 var SparseObjectsIterator = (function (_super) {
     tslib_1.__extends(SparseObjectsIterator, _super);
     function SparseObjectsIterator(sparseIntervals, objects) {
@@ -63743,17 +63778,15 @@ var SparseObjectsIterator = (function (_super) {
 }(iterator_1.SparseIntervalsIterator));
 exports.SparseObjectsIterator = SparseObjectsIterator;
 
+});
 
-/***/ }),
-
-/***/ 341:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+var base64_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Base64Utils = void 0;
-var file_1 = __webpack_require__(464);
-var mime_type_1 = __webpack_require__(111);
+var file_1 = (file_namespaceFn());
+var mime_type_1 = (mime_type_namespaceFn());
 var Base64Utils = (function () {
     function Base64Utils() {
     }
@@ -63815,16 +63848,14 @@ var Base64Utils = (function () {
 }());
 exports.Base64Utils = Base64Utils;
 
+});
 
-/***/ }),
-
-/***/ 443:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+var common_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.numberToStringHex = exports.numberToStringBin = exports.isOdd = exports.isEven = exports.isNonNullString = exports.isString = exports.isNumber = exports.boolToString = exports.boolToInt = exports.isDefined = void 0;
-var string_1 = __webpack_require__(975);
+var string_1 = (string_namespaceFn());
 function isDefined(value) {
     return value !== undefined && value !== null;
 }
@@ -63868,12 +63899,10 @@ function numberToStringHex(num, minLength) {
 }
 exports.numberToStringHex = numberToStringHex;
 
+});
 
-/***/ }),
-
-/***/ 472:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
+var comparers_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.Equals = exports.Comparers = void 0;
@@ -63907,20 +63936,18 @@ var Equals = (function () {
 }());
 exports.Equals = Equals;
 
+});
 
-/***/ }),
-
-/***/ 840:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+var dom_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
 __webpack_unused_export__ = ({ value: true });
 exports.E = void 0;
-var browser_1 = __webpack_require__(910);
-var common_1 = __webpack_require__(443);
-var math_1 = __webpack_require__(396);
-var string_1 = __webpack_require__(975);
+var browser_1 = (browser_namespaceFn());
+var common_1 = (common_namespaceFn());
+var math_1 = (math_namespaceFn());
+var string_1 = (string_namespaceFn());
 var DomUtils = (function () {
     function DomUtils() {
     }
@@ -64385,18 +64412,16 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
     return pos;
 }
 
+});
 
-/***/ }),
-
-/***/ 464:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+var file_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.FileUtils = void 0;
-var browser_1 = __webpack_require__(910);
-var base64_1 = __webpack_require__(341);
-var common_1 = __webpack_require__(443);
+var browser_1 = (browser_namespaceFn());
+var base64_1 = (base64_namespaceFn());
+var common_1 = (common_namespaceFn());
 var FileUtils = (function () {
     function FileUtils() {
     }
@@ -64455,17 +64480,15 @@ var FileUtils = (function () {
 }());
 exports.FileUtils = FileUtils;
 
+});
 
-/***/ }),
-
-/***/ 106:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+var list_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ListUtils = void 0;
-var min_max_1 = __webpack_require__(118);
-var comparers_1 = __webpack_require__(472);
+var min_max_1 = (min_max_namespaceFn());
+var comparers_1 = (comparers_namespaceFn());
 var ListUtils = (function () {
     function ListUtils() {
     }
@@ -64910,16 +64933,14 @@ var ListUtils = (function () {
 }());
 exports.ListUtils = ListUtils;
 
+});
 
-/***/ }),
-
-/***/ 396:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
+var math_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.MathUtils = void 0;
-var list_1 = __webpack_require__(106);
+var list_1 = (list_namespaceFn());
 var MathUtils = (function () {
     function MathUtils() {
     }
@@ -64971,12 +64992,10 @@ var MathUtils = (function () {
 }());
 exports.MathUtils = MathUtils;
 
+});
 
-/***/ }),
-
-/***/ 111:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+var mime_type_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 var _a, _b, _c;
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -65110,12 +65129,10 @@ var MimeTypeUtils = (function () {
 }());
 exports.MimeTypeUtils = MimeTypeUtils;
 
+});
 
-/***/ }),
-
-/***/ 10:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
+var search_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SearchUtils = void 0;
@@ -65184,12 +65201,10 @@ var SearchUtils = (function () {
 }());
 exports.SearchUtils = SearchUtils;
 
+});
 
-/***/ }),
-
-/***/ 975:
-/***/ (function(__unused_webpack_module, exports) {
-
+// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+var string_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.StringUtils = void 0;
@@ -65309,12 +65324,10 @@ var StringUtils = (function () {
 }());
 exports.StringUtils = StringUtils;
 
+});
 
-/***/ }),
-
-/***/ 841:
-/***/ (function(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
-
+// MODULE: ./node_modules/.pnpm/tslib@2.3.1/node_modules/tslib/tslib.es6.js
+var tslib_es6_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, __webpack_exports__) {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   __assign: function() { return /* binding */ __assign; },
@@ -65582,100 +65595,6 @@ function __classPrivateFieldSet(receiver, state, value, kind, f) {
     return (kind === "a" ? f.call(receiver, value) : f ? f.value = value : state.set(receiver, value)), value;
 }
 
-
-/***/ })
-
-/******/ 	});
-/************************************************************************/
-/******/ 	// The module cache
-/******/ 	var __webpack_module_cache__ = {};
-/******/ 	
-/******/ 	// The require function
-/******/ 	function __webpack_require__(moduleId) {
-/******/ 		// Check if module is in cache
-/******/ 		var cachedModule = __webpack_module_cache__[moduleId];
-/******/ 		if (cachedModule !== undefined) {
-/******/ 			return cachedModule.exports;
-/******/ 		}
-/******/ 		// Create a new module (and put it into the cache)
-/******/ 		var module = __webpack_module_cache__[moduleId] = {
-/******/ 			// no module.id needed
-/******/ 			// no module.loaded needed
-/******/ 			exports: {}
-/******/ 		};
-/******/ 	
-/******/ 		// Execute the module function
-/******/ 		__webpack_modules__[moduleId](module, module.exports, __webpack_require__);
-/******/ 	
-/******/ 		// Return the exports of the module
-/******/ 		return module.exports;
-/******/ 	}
-/******/ 	
-/************************************************************************/
-/******/ 	/* webpack/runtime/compat get default export */
-/******/ 	!function() {
-/******/ 		// getDefaultExport function for compatibility with non-harmony modules
-/******/ 		__webpack_require__.n = function(module) {
-/******/ 			var getter = module && module.__esModule ?
-/******/ 				function() { return module['default']; } :
-/******/ 				function() { return module; };
-/******/ 			__webpack_require__.d(getter, { a: getter });
-/******/ 			return getter;
-/******/ 		};
-/******/ 	}();
-/******/ 	
-/******/ 	/* webpack/runtime/define property getters */
-/******/ 	!function() {
-/******/ 		// define getter/value functions for harmony exports
-/******/ 		__webpack_require__.d = function(exports, definition) {
-/******/ 			if(Array.isArray(definition)) {
-/******/ 				var i = 0;
-/******/ 				while(i < definition.length) {
-/******/ 					var key = definition[i++];
-/******/ 					var binding = definition[i++];
-/******/ 					if(!__webpack_require__.o(exports, key)) {
-/******/ 						if(binding === 0) {
-/******/ 							Object.defineProperty(exports, key, { enumerable: true, value: definition[i++] });
-/******/ 						} else {
-/******/ 							Object.defineProperty(exports, key, { enumerable: true, get: binding });
-/******/ 						}
-/******/ 					} else if(binding === 0) { i++; }
-/******/ 				}
-/******/ 			} else {
-/******/ 				for(var key in definition) {
-/******/ 					if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
-/******/ 						Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
-/******/ 					}
-/******/ 				}
-/******/ 			}
-/******/ 		};
-/******/ 	}();
-/******/ 	
-/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
-/******/ 	!function() {
-/******/ 		__webpack_require__.o = function(obj, prop) { return Object.prototype.hasOwnProperty.call(obj, prop); }
-/******/ 	}();
-/******/ 	
-/******/ 	/* webpack/runtime/make namespace object */
-/******/ 	!function() {
-/******/ 		// define __esModule on exports
-/******/ 		__webpack_require__.r = function(exports) {
-/******/ 			if(typeof Symbol !== 'undefined' && Symbol.toStringTag) {
-/******/ 				Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
-/******/ 			}
-/******/ 			Object.defineProperty(exports, '__esModule', { value: true });
-/******/ 		};
-/******/ 	}();
-/******/ 	
-/************************************************************************/
-var __webpack_exports__ = {};
-// ESM COMPAT FLAG
-__webpack_require__.r(__webpack_exports__);
-
-// EXPORTS
-__webpack_require__.d(__webpack_exports__, {
-  DxtThemeCssClasses: function() { return /* reexport */ DxtThemeCssClasses; },
-  Ribbon: function() { return /* reexport */ Ribbon; }
 });
 
 ;// external "DevExpress.ui.dxTabPanel"
@@ -66012,10 +65931,24 @@ class ToolbarColorBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/geometry/rectangle.js
-var rectangle = __webpack_require__(966);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/common.js
-var common = __webpack_require__(443);
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+list_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+fixed_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+algorithms_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+rectangle_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+string_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+common_namespaceFn();
+
 ;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
 
 
@@ -66096,12 +66029,12 @@ class MenuToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
             return result;
         for (let i = 1; i < array.length; i++) {
             const rect = array[i].getBoundingClientRect();
-            result = rectangle/* Rectangle */.M_.union(result, this.toRectangle(rect));
+            result = (rectangle_namespaceFn().M_).union(result, this.toRectangle(rect));
         }
         return result;
     }
     toRectangle(rect) {
-        return new rectangle/* Rectangle */.M_(rect.x, rect.y, rect.width, rect.height);
+        return new (rectangle_namespaceFn().M_)(rect.x, rect.y, rect.width, rect.height);
     }
     ;
 }
@@ -66113,7 +66046,7 @@ const setHeight = function (content, value) {
     const style = view.getComputedStyle && view.getComputedStyle(element);
     if (!style)
         return;
-    if ((0,common.isDefined)(value)) {
+    if ((0,common_namespaceFn().isDefined)(value)) {
         if (style.boxSizing === 'content-box') {
             const border = (parseFloat(style.borderTopWidth) || 0) + (parseFloat(style.borderBottomWidth) || 0);
             const padding = (parseFloat(style.paddingTop) || 0) + (parseFloat(style.paddingBottom) || 0);
@@ -66443,10 +66376,12 @@ class ToolbarSeparatorItem extends ToolbarItemBase {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/dom.js
-var dom = __webpack_require__(840);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/mime-type.js
-var mime_type = __webpack_require__(111);
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+dom_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+mime_type_namespaceFn();
+
 ;// ./src/common/document-format.ts
 
 var DocumentFormat;
@@ -66463,27 +66398,25 @@ var DocumentFormat;
     DocumentFormat[DocumentFormat["Doc"] = 10] = "Doc";
 })(DocumentFormat || (DocumentFormat = {}));
 const mimeTypeIntoDocumentFormat = {
-    [mime_type.DxMimeType.OpenXml]: DocumentFormat.OpenXml,
-    [mime_type.DxMimeType.Docm]: DocumentFormat.OpenXml,
-    [mime_type.DxMimeType.Rtf]: DocumentFormat.Rtf,
-    [mime_type.DxMimeType.PlainText]: DocumentFormat.PlainText,
-    [mime_type.DxMimeType.Html]: DocumentFormat.Html,
+    [(mime_type_namespaceFn().DxMimeType).OpenXml]: DocumentFormat.OpenXml,
+    [(mime_type_namespaceFn().DxMimeType).Docm]: DocumentFormat.OpenXml,
+    [(mime_type_namespaceFn().DxMimeType).Rtf]: DocumentFormat.Rtf,
+    [(mime_type_namespaceFn().DxMimeType).PlainText]: DocumentFormat.PlainText,
+    [(mime_type_namespaceFn().DxMimeType).Html]: DocumentFormat.Html,
 };
 const documentFormatIntoMimeType = {
-    [DocumentFormat.OpenXml]: mime_type.DxMimeType.OpenXml,
-    [DocumentFormat.Rtf]: mime_type.DxMimeType.Rtf,
-    [DocumentFormat.PlainText]: mime_type.DxMimeType.PlainText,
-    [DocumentFormat.Html]: mime_type.DxMimeType.Html,
+    [DocumentFormat.OpenXml]: (mime_type_namespaceFn().DxMimeType).OpenXml,
+    [DocumentFormat.Rtf]: (mime_type_namespaceFn().DxMimeType).Rtf,
+    [DocumentFormat.PlainText]: (mime_type_namespaceFn().DxMimeType).PlainText,
+    [DocumentFormat.Html]: (mime_type_namespaceFn().DxMimeType).Html,
 };
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/string.js
-var string = __webpack_require__(975);
 ;// ./src/common/formats/file-name-helper.ts
 
 
 class FileNameHelper {
     constructor(fullPath, isPDF, documentFormat) {
-        const pattern = string.StringUtils.trim(fullPath).replace(/\//g, "\\").match(/(.*?\\?)([^\\]*)(\..+?)$/i);
+        const pattern = (string_namespaceFn().StringUtils).trim(fullPath).replace(/\//g, "\\").match(/(.*?\\?)([^\\]*)(\..+?)$/i);
         this.isPDF = isPDF;
         this.folderPath = pattern ? FileNameHelper.normalizeVirtualFolderPath(pattern[1], false) : "";
         this.name = pattern ? pattern[2] : fullPath;
@@ -66503,13 +66436,13 @@ class FileNameHelper {
     }
     static normalizeVirtualFolderPath(folderPath, isNormalizePath) {
         if (isNormalizePath)
-            folderPath = string.StringUtils.trim(folderPath).replace(/\//g, "\\");
+            folderPath = (string_namespaceFn().StringUtils).trim(folderPath).replace(/\//g, "\\");
         if (folderPath.length == 0 || folderPath == "\\")
             return "";
-        return string.StringUtils.getSymbolFromEnd(folderPath, 1) == "\\" ? folderPath : folderPath + "\\";
+        return (string_namespaceFn().StringUtils).getSymbolFromEnd(folderPath, 1) == "\\" ? folderPath : folderPath + "\\";
     }
     static convertToDocumentFormat(fileName) {
-        const fName = string.StringUtils.trim(fileName);
+        const fName = (string_namespaceFn().StringUtils).trim(fileName);
         if (FileNameHelper.testFormat(fName, "doc"))
             return DocumentFormat.Doc;
         if (FileNameHelper.testFormat(fName, "epub"))
@@ -66580,16 +66513,12 @@ class FileNameHelper {
     }
 }
 
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/algorithms.js
-var algorithms = __webpack_require__(157);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/intervals/fixed.js
-var fixed = __webpack_require__(877);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/base64.js
-var base64 = __webpack_require__(341);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/file.js
-var file = __webpack_require__(464);
-// EXTERNAL MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.2/node_modules/@devexpress/utils/lib/utils/list.js
-var list = __webpack_require__(106);
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+file_namespaceFn();
+
+;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+base64_namespaceFn();
+
 ;// ./src/client/model-api/interval.ts
 
 class IntervalApi {
@@ -66603,7 +66532,7 @@ function convertToIntervalApi(curr) {
     return new IntervalApi(curr.start, curr.length);
 }
 function convertFromIntervalApi(curr) {
-    return new fixed.FixedInterval(curr.start, curr.length);
+    return new (fixed_namespaceFn().FixedInterval)(curr.start, curr.length);
 }
 
 ;// external "DevExpress.localization"
@@ -66639,7 +66568,7 @@ class FilePathInfo {
 }
 class Utils {
     static download(content, fileName) {
-        file.FileUtils.startDownloadFileLocal(content, fileName);
+        ;(file_namespaceFn().FileUtils).startDownloadFileLocal(content, fileName);
     }
     static parseFilePath(filePath) {
         return new FilePathInfo(filePath);
@@ -66654,23 +66583,23 @@ class Utils {
         return coreDocFormat === DocumentFormat.Undefined ? null : coreDocFormat;
     }
     static convertArrayBufferToBase64(content) {
-        return base64.Base64Utils.fromArrayBuffer(content);
+        return (base64_namespaceFn().Base64Utils).fromArrayBuffer(content);
     }
     static convertBlobToBase64(content, callback) {
-        base64.Base64Utils.fromBlobAsDataUrl(content, callback);
+        ;(base64_namespaceFn().Base64Utils).fromBlobAsDataUrl(content, callback);
     }
     static convertToBlob(content, options) {
-        return (0,common.isString)(content) ?
-            new Blob([base64.Base64Utils.getUint8Array(content)], options) :
+        return (0,common_namespaceFn().isString)(content) ?
+            new Blob([(base64_namespaceFn().Base64Utils).getUint8Array(content)], options) :
             new Blob([content], options);
     }
     static convertToFile(content, fileName = '', options) {
-        return (0,common.isString)(content) ?
-            base64.Base64Utils.getFileFromBase64(base64.Base64Utils.deleteDataUrlPrefix(content), fileName, options) :
-            file.FileUtils.createFile([content], fileName, options);
+        return (0,common_namespaceFn().isString)(content) ?
+            (base64_namespaceFn().Base64Utils).getFileFromBase64((base64_namespaceFn().Base64Utils).deleteDataUrlPrefix(content), fileName, options) :
+            (file_namespaceFn().FileUtils).createFile([content], fileName, options);
     }
     static convertBase64ToArrayBuffer(content) {
-        return base64.Base64Utils.getUint8Array(content);
+        return (base64_namespaceFn().Base64Utils).getUint8Array(content);
     }
     static convertBlobToArrayBuffer(content, callback) {
         const reader = new FileReader();
@@ -66678,13 +66607,13 @@ class Utils {
         reader.readAsArrayBuffer(content);
     }
     static getIntervalComplement(bound, intervals) {
-        const apiIntervals = list.ListUtils.map(intervals, curr => convertFromIntervalApi(curr));
-        const coreResult = algorithms.IntervalAlgorithms.reflectIntervalsTemplate(apiIntervals, convertFromIntervalApi(bound), new fixed.FixedInterval(0, 0));
-        return list.ListUtils.map(coreResult, curr => convertToIntervalApi(curr));
+        const apiIntervals = (list_namespaceFn().ListUtils).map(intervals, curr => convertFromIntervalApi(curr));
+        const coreResult = (algorithms_namespaceFn().IntervalAlgorithms).reflectIntervalsTemplate(apiIntervals, convertFromIntervalApi(bound), new (fixed_namespaceFn().FixedInterval)(0, 0));
+        return (list_namespaceFn().ListUtils).map(coreResult, curr => convertToIntervalApi(curr));
     }
     static getTrimmedMessage(id) {
         const message = (0,external_DevExpress_localization_namespaceObject.formatMessage)(id);
-        const trimmedFromEnd = string.StringUtils.trimEnd(message, ['\\.']);
+        const trimmedFromEnd = (string_namespaceFn().StringUtils).trimEnd(message, ['\\.']);
         return trimmedFromEnd
             .replace(/&&/g, '\u0000')
             .replace(/(\S)&/g, "$1")
@@ -66973,7 +66902,7 @@ class Ribbon {
         });
     }
     containsChild(element) {
-        return dom/* DomUtils */.E.isItParent(this.element, element);
+        return (dom_namespaceFn().E).isItParent(this.element, element);
     }
 }
 

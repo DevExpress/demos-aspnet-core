@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.d.ts)
-* Version: 26.1.4
+* Version: 26.1.5
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
