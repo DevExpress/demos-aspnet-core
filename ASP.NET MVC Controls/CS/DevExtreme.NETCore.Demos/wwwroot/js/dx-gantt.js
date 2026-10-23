@@ -1,7 +1,7 @@
 /*!
  * DevExpress Gantt (dx-gantt)
- * Version: 4.1.70
- * Build date: Wed Sep 02 2026
+ * Version: 4.1.71
+ * Build date: Wed Sep 30 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExpress licensing here: https://www.devexpress.com/Support/EULAs
@@ -4455,7 +4455,7 @@ var GanttExportCalculator = (function () {
     });
     Object.defineProperty(GanttExportCalculator.prototype, "layoutCalculator", {
         get: function () {
-            return this._taskAreaHelper.layoutCalculator;
+            return this.taskAreaHelper.layoutCalculator;
         },
         enumerable: false,
         configurable: true
@@ -4805,7 +4805,8 @@ var GanttExportCalculator = (function () {
         var start = ranges[index][0];
         var end = ranges[index][1];
         for (var j = start; j <= end; j++) {
-            var cell = new CellDef_1.CellDef(this._owner.renderHelper.getScaleItemText(j, helper.scales[index]));
+            var scaleStart = this.layoutCalculator.getScaleItemStart(j, helper.scales[index]);
+            var cell = new CellDef_1.CellDef(this._owner.renderHelper.getScaleItemTextByStart(scaleStart, helper.scales[index]));
             cell.styles.cellPadding.assign(0);
             cell.styles.minCellHeight = this.taskAreaHelper.headerRowHeight;
             var cellWidth = index === 0 ? helper.scaleTopWidths[j] : helper.scaleBottomWidths[j];
@@ -13206,6 +13207,9 @@ var TaskEditController = (function () {
         else
             showFunc();
     };
+    TaskEditController.prototype.beginEditingInteraction = function () {
+        this.isEditingInProgress = true;
+    };
     TaskEditController.prototype.endEditing = function () {
         this.isEditingInProgress = false;
         this.hide();
@@ -13279,11 +13283,12 @@ var TaskEditController = (function () {
             return;
         this.baseElement.className = this.baseElement.className + " move";
         this.isEditingInProgress = true;
-        var positionX = position.x > this.wrapInfo.position.x ? position.x : this.wrapInfo.position.x;
+        var calculator = this.renderHelper.gridLayoutCalculator;
+        var positionX = this.clampResizePosition(position.x, this.wrapInfo.position.x, calculator.getTotalWidth());
         var width = positionX - this.wrapInfo.position.x;
         this.baseElement.style.width = (width < 1 ? 0 : width) + "px";
         var startDate = this.task.start;
-        var date = this.renderHelper.gridLayoutCalculator.getDateByPos(positionX);
+        var date = calculator.getDateByPos(positionX);
         date.setSeconds(0);
         if (date < startDate || width < 1)
             this.taskDateRange.end.setTime(startDate.getTime());
@@ -13305,7 +13310,7 @@ var TaskEditController = (function () {
             return;
         this.baseElement.className = this.baseElement.className + " move";
         this.isEditingInProgress = true;
-        var positionX = position.x < this.wrapInfo.position.x + this.wrapInfo.size.width ? position.x : this.wrapInfo.position.x + this.wrapInfo.size.width;
+        var positionX = this.clampResizePosition(position.x, 0, this.wrapInfo.position.x + this.wrapInfo.size.width);
         var width = this.wrapInfo.size.width - (positionX - this.wrapInfo.position.x);
         this.baseElement.style.left = positionX + "px";
         this.baseElement.style.width = (width < 1 ? 0 : width) + "px";
@@ -13379,6 +13384,9 @@ var TaskEditController = (function () {
             return new Date(year, month, day, hours, minutes, sec, msec);
         }
         return newDate;
+    };
+    TaskEditController.prototype.clampResizePosition = function (positionX, minX, maxX) {
+        return Math.min(Math.max(positionX, minX), maxX);
     };
     TaskEditController.prototype.startDependency = function (pos) {
         this.dependencyLine = document.createElement("DIV");
@@ -14009,7 +14017,7 @@ var TaskAreaStateController = (function () {
         var touchCount = this._getActivePointersCount(evt);
         var isOutside = !this.isInTaskArea(evt);
         var processed = touchCount >= 2 || isOutside;
-        if (touchCount > 2 || isOutside)
+        if (touchCount > 2 || (isOutside && !this._state.stayActiveWhileOutside))
             this.switchState(TaskAreaDefaultState_1.TaskAreaDefaultState);
         else if (touchCount === 2)
             this.switchState(TaskAreaZoomState_1.TaskAreaZoomState);
@@ -14391,6 +14399,7 @@ var TaskAreaDomHelper_1 = __webpack_require__(9091);
 var TaskAreaStateEventNames_1 = __webpack_require__(6118);
 var TaskAreaStateBase = (function () {
     function TaskAreaStateBase(listener, taskArea, cellSize) {
+        this.stayActiveWhileOutside = false;
         this.position = new point_1.Point(-1, -1);
         this.isCursorInArea = false;
         this._listener = listener;
@@ -14445,7 +14454,8 @@ var TaskAreaStateBase = (function () {
         var isMouseLeave = this.isPointerEvent(evt) ? TaskAreaDomHelper_1.TaskAreaDomHelper.isMousePointer(evt) : true;
         if (isMouseLeave) {
             this.isCursorInArea = false;
-            this.raiseEvent(TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_END, evt);
+            if (!this.stayActiveWhileOutside)
+                this.raiseEvent(TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_END, evt);
         }
         this.onTaskAreaLeaveInternal(evt);
     };
@@ -14477,7 +14487,7 @@ var TaskAreaStateBase = (function () {
         (_a = this.position) !== null && _a !== void 0 ? _a : (this.position = new point_1.Point(evt_1.EvtUtils.getEventX(evt), evt_1.EvtUtils.getEventY(evt)));
         var isMove = Math.abs(this.position.x - evt_1.EvtUtils.getEventX(evt)) > 2 || Math.abs(this.position.y - evt_1.EvtUtils.getEventY(evt)) > 2;
         var isOutsideTouch = (isTouchEvent || isPointerEvent) && this.checkAndProcessTouchOutsideArea(evt);
-        if (isOutsideTouch || !isMove)
+        if ((isOutsideTouch && !this.stayActiveWhileOutside) || !isMove)
             return;
         if (isTouchEvent || isPointerEvent)
             evt.preventDefault();
@@ -14491,7 +14501,7 @@ var TaskAreaStateBase = (function () {
         }
     };
     TaskAreaStateBase.prototype.processPointerUp = function (evt) {
-        if (!this.checkAndProcessTouchOutsideArea(evt)) {
+        if (this.stayActiveWhileOutside || !this.checkAndProcessTouchOutsideArea(evt)) {
             evt.preventDefault();
             if (this.isTouchEvent(evt))
                 this.onTouchEndInternal(evt);
@@ -14510,7 +14520,7 @@ var TaskAreaStateBase = (function () {
     TaskAreaStateBase.prototype.onTaskAreaLeaveInternal = function (evt) { };
     TaskAreaStateBase.prototype.checkAndProcessTouchOutsideArea = function (evt) {
         var isOutside = !this.isInTaskArea(evt);
-        if (isOutside)
+        if (isOutside && !this.stayActiveWhileOutside)
             this.raiseEvent(TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_END, evt);
         this.isCursorInArea = !isOutside;
         return isOutside;
@@ -14587,6 +14597,7 @@ var TaskAreaStateEventNames = (function () {
     TaskAreaStateEventNames.STATE_EXIT = "stateExit";
     TaskAreaStateEventNames.TASK_SELECTION = "taskSelection";
     TaskAreaStateEventNames.TASK_EDIT_START = "taskEditStart";
+    TaskAreaStateEventNames.TASK_EDIT_INTERACTION_START = "taskEditInteractionStart";
     TaskAreaStateEventNames.TASK_EDIT_END = "taskEditEnd";
     TaskAreaStateEventNames.TASK_LEAVE = "taskLeave";
     TaskAreaStateEventNames.TASK_PROCESS_MOVE = "taskProcessMove";
@@ -14789,11 +14800,14 @@ var TaskDragBaseState_1 = __webpack_require__(7484);
 var TaskEditState = (function (_super) {
     tslib_1.__extends(TaskEditState, _super);
     function TaskEditState() {
-        return _super !== null && _super.apply(this, arguments) || this;
+        var _this = _super !== null && _super.apply(this, arguments) || this;
+        _this.stayActiveWhileOutside = true;
+        return _this;
     }
     TaskEditState.prototype.onStartInternal = function (evt) {
         var _a;
         (_a = this._source) !== null && _a !== void 0 ? _a : (this._source = TaskAreaDomHelper_1.TaskAreaDomHelper.getEventSource(evt_1.EvtUtils.getEventSource(evt)));
+        this.raiseEvent(TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_INTERACTION_START, evt);
     };
     TaskEditState.prototype.onEndInternal = function (_evt) { this.raiseEvent(this.getEventOnEndKey(), _evt); };
     TaskEditState.prototype.onDragInternal = function (position) {
@@ -14955,6 +14969,7 @@ var TaskAreaEventsListener = (function () {
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_SELECTION] = this.taskSelectionHandler.bind(this);
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.DEPENDENCY_SELECTION] = this.dependencySelectionHandler.bind(this);
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_START] = this.taskEditStartHandler.bind(this);
+        handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_INTERACTION_START] = this.taskEditInteractionStartHandler.bind(this);
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_EDIT_END] = this.taskEditEndHandler.bind(this);
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_LEAVE] = this.taskLeaveHandler.bind(this);
         handlers[TaskAreaStateEventNames_1.TaskAreaStateEventNames.TASK_PROCESS_MOVE] = this.taskProcessMoveHandler.bind(this);
@@ -15034,6 +15049,9 @@ var TaskAreaEventsListener = (function () {
     TaskAreaEventsListener.prototype.taskEditStartHandler = function (args) {
         this.taskEditController.show(args.rowIndex);
         this.taskEditController.showTaskInfo(evt_1.EvtUtils.getEventX(args.triggerEvent));
+    };
+    TaskAreaEventsListener.prototype.taskEditInteractionStartHandler = function () {
+        this.taskEditController.beginEditingInteraction();
     };
     TaskAreaEventsListener.prototype.taskLeaveHandler = function (args) {
         this.taskEditController.cancel();

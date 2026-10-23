@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.js)
-* Version: 26.1.5
+* Version: 26.2
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -72,7 +72,7 @@
 
 // UNUSED EXPORTS: ActiveSubDocumentChangedEvent, AuthenticationOptions, AutoCorrectEvent, AutoCorrectEventArgs, BeforeSendEvent, BeforeSendEventArgs, Bookmark, BookmarkBase, BookmarkCollectionBase, BorderLineStyle, CalculateDocumentVariableAsyncEvent, CalculateDocumentVariableEvent, CalculateDocumentVariableEventArgs, CharacterProperties, CharacterPropertiesChangedEvent, CharacterPropertiesScript, Characters, CommandStateChangedEvent, CommandStateChangedEventArgs, ContentChangedEventArgs, ContentInsertedEvent, ContentRemovedEvent, ContentRemovedEventArgs, ContextMenuCommandId, ContextMenuItem, ContextMenuShowingEvent, ContextMenuShowingEventArgs, CustomCommandExecutedEvent, CustomCommandExecutedEventArgs, DocumentChangedEvent, DocumentFormat, DocumentFormattedEvent, DocumentFormattedEventArgs, DocumentLinkType, DocumentLoadedEvent, DocumentProcessor, DocumentProcessorBase, Event, EventArgs, Events, Field, FieldName, FileTabCommandId, FileTabItemId, FloatingImage, FloatingObjectHorizontalAlignment, FloatingObjectHorizontalAnchorElement, FloatingObjectHorizontalPositionType, FloatingObjectVerticalAlignment, FloatingObjectVerticalAnchorElement, FloatingObjectVerticalPositionType, FloatingObjectsFormatTabCommandId, FloatingObjectsFormatTabItemId, Font, GotFocusEvent, HeaderAndFooterTabCommandId, HeaderAndFooterTabItemId, HeaderFooterType, HomeTabCommandId, HomeTabItemId, HorizontalAbsolutePosition, HorizontalAlignedPosition, HorizontalRelativePosition, HorizontalRulerVisibleChangedEvent, HorizontalRulerVisibleChangedEventArgs, Hyperlink, HyperlinkClickEvent, HyperlinkClickEventArgs, HyperlinkInfo, Image, ImageIterator, Images, InlineImage, InsertTabCommandId, InsertTabItemId, Interval, KeyCode, KeyDownEvent, KeyUpEvent, KeyboardEventArgs, List, ListLevelFormat, ListLevelNumberAlignment, ListLevelSettings, ListType, LoadingPanel, LostFocusEvent, MailMergeOptions, MailMergeTabCommandId, MailMergeTabItemId, Margins, MergeMode, Paddings, PageLayoutTabCommandId, PageLayoutTabItemId, PaperSize, Paragraph, ParagraphAlignment, ParagraphFirstLineIndent, ParagraphLineSpacingType, ParagraphProperties, ParagraphPropertiesChangedEvent, ParagraphPropertiesChangedEventArgs, PdfExportedEvent, PdfExportedEventArgs, PdfExportingEvent, PdfExportingEventArgs, PointerDownEvent, PointerEventArgs, PointerUpEvent, PrintMode, RangePermission, RangePermissionOptions, ReferencesTabCommandId, ReferencesTabItemId, Ribbon, RibbonButtonItem, RibbonColorBoxItem, RibbonContextTab, RibbonItemBase, RibbonItemType, RibbonMenuItem, RibbonNumberBoxItem, RibbonSelectBoxItem, RibbonSubMenuItem, RibbonTab, RibbonTabType, RichEdit, RichEditDocumentBase, RichEditEvent, RichEditUnit, SavedEvent, SavedEventArgs, SavingEvent, SavingEventArgs, Section, SectionBreakType, SelectionChangedEvent, ShortcutOptions, Size, SpellCheckerOptions, SubDocument, SubDocumentBase, SubDocumentCollectionBase, SubDocumentType, Table, TableBorder, TableBorders, TableBordersBase, TableCell, TableCellBorders, TableContentHorizontalAlignment, TableContentVerticalAlignment, TableDesignTabCommandId, TableDesignTabItemId, TableLayoutTabCommandId, TableLayoutTabItemId, TableRow, TableRowHeightType, TableStyleOptions, TableWidthType, UpdateFieldsOptions, Utils, VerticalAbsolutePosition, VerticalAlignedPosition, VerticalRelativePosition, ViewTabCommandId, ViewTabItemId, ViewType, ViewTypeChangedEvent, ViewTypeChangedEventArgs, WrapSide, WrapType, create, createOptions
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
 var browser_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -307,7 +307,7 @@ exports.Browser = Browser;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/batch-updatable.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/batch-updatable.js
 var batch_updatable_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -376,7 +376,7 @@ exports.tL = EmptyBatchUpdatableObject;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/chunked-text.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/chunked-text.js
 var chunked_text_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -524,7 +524,7 @@ exports.W = ChunkedText;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/delayed-manager.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/delayed-manager.js
 var delayed_manager_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -573,7 +573,7 @@ exports.S = DelayedActionManager;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
 var event_handlers_holder_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -622,7 +622,7 @@ exports.G = DomEventHandlersHolder;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
 var flag_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -672,7 +672,7 @@ exports.Flag = Flag;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/initializer.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/initializer.js
 var initializer_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -705,7 +705,7 @@ __webpack_unused_export__ = Initialize;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
 var min_max_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -764,7 +764,7 @@ exports.ExtendedMinMax = ExtendedMinMax;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/stack.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/stack.js
 var stack_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -806,7 +806,7 @@ exports.B = Stack;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/unit-converter.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/unit-converter.js
 var unit_converter_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -950,7 +950,7 @@ exports.Z = UnitConverter;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/constants.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/constants.js
 var constants_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -975,7 +975,7 @@ exports.Int32Constants = Int32Constants;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/errors.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/errors.js
 var errors_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -996,7 +996,7 @@ exports.I = Errors;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
 var date_time_field_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -1247,7 +1247,7 @@ var YearFormattingItem = (function (_super) {
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-utils.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-utils.js
 var date_utils_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -1289,7 +1289,7 @@ exports.DateUtils = DateUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date.js
 var date_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -1815,7 +1815,7 @@ exports.DateFormatter = DateFormatter;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/manager.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/manager.js
 var manager_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -1853,7 +1853,7 @@ exports.d = SimpleFormattersManager;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/number.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/number.js
 var number_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -2697,7 +2697,7 @@ exports.NumberFormatter = NumberFormatter;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/string.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/string.js
 var formatters_string_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -2839,7 +2839,7 @@ exports.StringFormatter = StringFormatter;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/margins.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/margins.js
 var margins_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -2864,7 +2864,7 @@ exports.e = Margins;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/metrics.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/metrics.js
 var metrics_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -2886,7 +2886,7 @@ exports.Metrics = Metrics;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/offsets.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/offsets.js
 var offsets_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -2998,7 +2998,7 @@ exports.Offsets = Offsets;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
 var point_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3076,7 +3076,7 @@ exports.Point = Point;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygon.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygon.js
 var polygon_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -3144,7 +3144,7 @@ var CollisionResult;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygonal-chain.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygonal-chain.js
 var polygonal_chain_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3202,7 +3202,7 @@ exports.PolygonalChain = PolygonalChain;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
 var rectangle_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3520,7 +3520,7 @@ exports.RectangleDeviation = RectangleDeviation;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/segment.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/segment.js
 var segment_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3614,7 +3614,7 @@ exports.Segment = Segment;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
 var size_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3682,7 +3682,7 @@ exports.Size = Size;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/vector.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/vector.js
 var vector_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3747,7 +3747,7 @@ exports.Vector = Vector;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
 var algorithms_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -3914,7 +3914,7 @@ exports.IntervalAlgorithms = IntervalAlgorithms;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/boundary.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/boundary.js
 var boundary_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -3985,7 +3985,7 @@ exports.m = BoundaryInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
 var const_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4033,7 +4033,7 @@ exports.ConstInterval = ConstInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
 var fixed_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4102,7 +4102,7 @@ exports.FixedInterval = FixedInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/mutable.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/mutable.js
 var mutable_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4125,7 +4125,7 @@ exports.MutableInterval = MutableInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/collector.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/collector.js
 var collector_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4153,7 +4153,7 @@ exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
 var intervals_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4201,7 +4201,7 @@ exports.SparseIntervals = SparseIntervals;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/iterator.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/iterator.js
 var iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4263,7 +4263,7 @@ exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
 var map_collector_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -4296,7 +4296,7 @@ exports.i = SparseIntervalsMapCollector;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-iterator.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-iterator.js
 var map_iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4340,7 +4340,7 @@ exports.SparseIntervalsMapIterator = SparseIntervalsMapIterator;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/objects-iterator.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/objects-iterator.js
 var objects_iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4363,7 +4363,7 @@ exports.SparseObjectsIterator = SparseObjectsIterator;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
 var helper_frame_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -4455,7 +4455,7 @@ exports.o = PdfHelperFrame;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/plugin-helper.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/plugin-helper.js
 var plugin_helper_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4515,7 +4515,7 @@ exports.PdfPluginHelper = PdfPluginHelper;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/attr.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/attr.js
 var attr_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -4601,7 +4601,7 @@ exports.h = AttrUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
 var base64_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4671,7 +4671,7 @@ exports.Base64Utils = Base64Utils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/color.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/color.js
 var color_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -4829,7 +4829,7 @@ exports.T = ColorUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
 var common_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4880,7 +4880,7 @@ exports.numberToStringHex = numberToStringHex;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
 var comparers_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -4917,7 +4917,7 @@ exports.Equals = Equals;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/data-transfer.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/data-transfer.js
 var data_transfer_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -4961,7 +4961,7 @@ exports.p = DataTransferUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
 var dom_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -5436,7 +5436,7 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/encode.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/encode.js
 var encode_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -5483,7 +5483,7 @@ exports.EncodeUtils = EncodeUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/enum.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/enum.js
 var enum_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -5519,7 +5519,7 @@ exports.h = EnumUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/evt.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/evt.js
 var evt_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -5626,7 +5626,7 @@ exports.Z = EvtUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
 var file_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -5694,7 +5694,7 @@ exports.FileUtils = FileUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/fonts.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/fonts.js
 var fonts_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -5730,7 +5730,7 @@ __webpack_unused_export__ = checkFont;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/key.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/key.js
 var key_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -6010,7 +6010,7 @@ var KeyCode;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
 var list_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -6463,7 +6463,7 @@ exports.ListUtils = ListUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/number.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/number.js
 var map_number_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -6694,7 +6694,7 @@ exports.l = NumberMapUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/string.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/string.js
 var string_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -6923,7 +6923,7 @@ exports.StringMapUtils = StringMapUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
 var math_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -6982,7 +6982,7 @@ exports.MathUtils = MathUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
 var mime_type_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 var _a, _b, _c;
@@ -7119,7 +7119,7 @@ exports.MimeTypeUtils = MimeTypeUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/popup.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/popup.js
 var popup_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -7141,7 +7141,7 @@ exports.E = PopupUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
 var search_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -7213,7 +7213,7 @@ exports.SearchUtils = SearchUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
 var utils_string_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -7336,7 +7336,7 @@ exports.StringUtils = StringUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/touch.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/touch.js
 var touch_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -7379,7 +7379,7 @@ exports.TouchUtils = TouchUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/url.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/url.js
 var url_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -7483,7 +7483,7 @@ exports.s = Url;
 
 });
 
-// MODULE: ./node_modules/.pnpm/tslib@2.3.1/node_modules/tslib/tslib.es6.js
+// MODULE: ../../node_modules/.pnpm/tslib@2.3.1/node_modules/tslib/tslib.es6.js
 var tslib_es6_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, __webpack_exports__) {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
@@ -7754,7 +7754,7 @@ function __classPrivateFieldSet(receiver, state, value, kind, f) {
 
 });
 
-// NAMESPACE OBJECT (decoupled): ./src/client/public/events.ts
+// NAMESPACE OBJECT (decoupled): ./src/public/events.ts
 var events_namespaceObject = {};
 __webpack_require__.r(events_namespaceObject);
 __webpack_require__.d(events_namespaceObject, {
@@ -7812,21 +7812,21 @@ __webpack_require__.d(events_namespaceObject, {
   ViewTypeChangedEventArgs: function() { return ViewTypeChangedEventArgs; }
 });
 
-// NAMESPACE OBJECT (decoupled): ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/core/localization/date.js
+// NAMESPACE OBJECT (decoupled): ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/core/localization/date.js
 var date_namespaceObject = {};
 __webpack_require__.r(date_namespaceObject);
 __webpack_require__.d(date_namespaceObject, {
   "default": function() { return core_localization_date; }
 });
 
-// NAMESPACE OBJECT (decoupled): ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/core/localization/number.js
+// NAMESPACE OBJECT (decoupled): ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/core/localization/number.js
 var number_namespaceObject = {};
 __webpack_require__.r(number_namespaceObject);
 __webpack_require__.d(number_namespaceObject, {
   "default": function() { return core_localization_number; }
 });
 
-// NAMESPACE OBJECT (decoupled): ./src/client/public/rich-edit.ts
+// NAMESPACE OBJECT (decoupled): ./src/public/rich-edit.ts
 var rich_edit_namespaceObject = {};
 __webpack_require__.r(rich_edit_namespaceObject);
 __webpack_require__.d(rich_edit_namespaceObject, {
@@ -7929,7 +7929,7 @@ __webpack_require__.d(rich_edit_namespaceObject, {
   WrapType: function() { return WrapTypeApi; }
 });
 
-// NAMESPACE OBJECT (decoupled): ./src/client/public/options.ts
+// NAMESPACE OBJECT (decoupled): ./src/public/options.ts
 var options_namespaceObject = {};
 __webpack_require__.r(options_namespaceObject);
 __webpack_require__.d(options_namespaceObject, {
@@ -7961,7 +7961,7 @@ __webpack_require__.d(options_namespaceObject, {
   createOptions: function() { return createOptions; }
 });
 
-;// ./src/common/model/json/enums/json-top-level-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-top-level-enums.js
 var IsModified;
 (function (IsModified) {
     IsModified[IsModified["False"] = 0] = "False";
@@ -8052,49 +8052,49 @@ var JSONInsertRtfCommand;
     JSONInsertRtfCommand[JSONInsertRtfCommand["Id"] = 2] = "Id";
 })(JSONInsertRtfCommand || (JSONInsertRtfCommand = {}));
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/unit-converter.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/unit-converter.js
 unit_converter_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
 min_max_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/constants.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/constants.js
 constants_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/string.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/string.js
 string_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
 utils_string_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/manager.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/manager.js
 manager_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
 comparers_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
 list_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/number.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/map/number.js
 map_number_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
 search_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
 common_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/enum.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/enum.js
 enum_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
 math_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/color.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/color.js
 color_namespaceFn();
 
-;// ./src/common/model/color/color.ts
+;// ../dev-richedit-common/dist/model/color/color.js
 
 
 class ColorHelper {
@@ -8158,10 +8158,10 @@ class ColorHelper {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/errors.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/errors.js
 errors_namespaceFn();
 
-;// ./src/common/model/json/enums/json-character-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-character-enums.js
 var JSONFontInfoProperty;
 (function (JSONFontInfoProperty) {
     JSONFontInfoProperty[JSONFontInfoProperty["Name"] = 0] = "Name";
@@ -8244,7 +8244,7 @@ var JSONLoadFontInfoCommand;
     JSONLoadFontInfoCommand[JSONLoadFontInfoCommand["FontInfoIndex"] = 1] = "FontInfoIndex";
 })(JSONLoadFontInfoCommand || (JSONLoadFontInfoCommand = {}));
 
-;// ./src/common/rich-utils/debug/logger/base-logger/log-source.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/log-source.js
 var LogSource;
 (function (LogSource) {
     LogSource[LogSource["Main"] = 1] = "Main";
@@ -8269,7 +8269,7 @@ var LogSource;
     LogSource[LogSource["DocxImporter"] = 20] = "DocxImporter";
 })(LogSource || (LogSource = {}));
 
-;// ./src/common/rich-utils/debug/logger/base-logger/log-source-params.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/log-source-params.js
 
 class LogSourceParams {
     constructor(enabled, logSource) {
@@ -8291,7 +8291,7 @@ class LogSourceParams {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/base-logger/model-params-holder.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/model-params-holder.js
 
 
 
@@ -8307,7 +8307,7 @@ class ModelParamsHolder {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/base-logger/logger.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/logger.js
 
 
 
@@ -8388,11 +8388,11 @@ class Logger {
     ;
 }
 
-;// ./src/common/rich-utils/debug/logger/base-logger/log.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/log.js
 
 const Log = Logger.getInstance();
 
-;// ./src/common/model/drawing/drawing-value-constants.ts
+;// ../dev-richedit-common/dist/model/drawing/drawing-value-constants.js
 class DrawingValueConstants {
     static { this.ThousandthOfPercentage = 100000; }
     static { this.MinCoordinate = -27273042329600; }
@@ -8416,7 +8416,7 @@ class DrawingValueConstants {
     static { this.EmusInPoint = 12700; }
 }
 
-;// ./src/common/model/color/dx-color.ts
+;// ../dev-richedit-common/dist/model/color/dx-color.js
 
 
 
@@ -8474,7 +8474,7 @@ class DXColor {
     }
 }
 
-;// ./src/common/model/color/color-hsl.ts
+;// ../dev-richedit-common/dist/model/color/color-hsl.js
 
 
 
@@ -8678,7 +8678,7 @@ class ColorHSL {
     }
 }
 
-;// ./src/common/model/color/enums.ts
+;// ../dev-richedit-common/dist/model/color/enums.js
 var ColorType;
 (function (ColorType) {
     ColorType[ColorType["Rgb"] = 0] = "Rgb";
@@ -8731,7 +8731,7 @@ var ThemeColorValues;
     ThemeColorValues[ThemeColorValues["Text2"] = 15] = "Text2";
 })(ThemeColorValues || (ThemeColorValues = {}));
 
-;// ./src/common/model/color/color-model-info.ts
+;// ../dev-richedit-common/dist/model/color/color-model-info.js
 
 
 
@@ -8910,7 +8910,7 @@ class ColorModelInfo {
     }
 }
 
-;// ./src/common/model/json/enums/json-general-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-general-enums.js
 var JSONBorderBaseProperty;
 (function (JSONBorderBaseProperty) {
     JSONBorderBaseProperty[JSONBorderBaseProperty["Style"] = 0] = "Style";
@@ -9001,7 +9001,7 @@ var JSONInsertContentFromServerCommand;
     JSONInsertContentFromServerCommand[JSONInsertContentFromServerCommand["SimpleText"] = 3] = "SimpleText";
 })(JSONInsertContentFromServerCommand || (JSONInsertContentFromServerCommand = {}));
 
-;// ./src/common/model/json/importers/json-color-model-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-color-model-info-converter.js
 
 
 
@@ -9023,7 +9023,7 @@ class JSONColorModelInfoConverter {
     }
 }
 
-;// ./src/common/model/json/importers/json-shading-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-shading-info-converter.js
 
 
 
@@ -9046,7 +9046,7 @@ class JSONShadingInfoConverter {
     }
 }
 
-;// ./src/common/model/shadings/shading-pattern.ts
+;// ../dev-richedit-common/dist/model/shadings/shading-pattern.js
 var ShadingPattern;
 (function (ShadingPattern) {
     ShadingPattern[ShadingPattern["Clear"] = 0] = "Clear";
@@ -9105,7 +9105,7 @@ var ShadingPattern;
     ShadingPattern[ShadingPattern["Pct97"] = 53] = "Pct97";
 })(ShadingPattern || (ShadingPattern = {}));
 
-;// ./src/common/model/shadings/shading-pattern-helper.ts
+;// ../dev-richedit-common/dist/model/shadings/shading-pattern-helper.js
 
 
 class ShadingPatternInfo {
@@ -9202,7 +9202,7 @@ class ShadingHelper {
     }
 }
 
-;// ./src/common/model/shadings/shading-info.ts
+;// ../dev-richedit-common/dist/model/shadings/shading-info.js
 
 
 
@@ -9256,7 +9256,7 @@ class ShadingInfo {
     }
 }
 
-;// ./src/common/model/history/base/history-item.ts
+;// ../dev-richedit-common/dist/model/history/base/history-item.js
 
 class HistoryItem {
     canBeMerged() {
@@ -9303,7 +9303,7 @@ class CompositionHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/base/interval-based-history-item.ts
+;// ../dev-richedit-common/dist/model/history/base/interval-based-history-item.js
 
 class IntervalBasedHistoryItem extends HistoryItem {
     get boundSubDocument() { return this.subDocInterval.subDocument; }
@@ -9314,7 +9314,7 @@ class IntervalBasedHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/character-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/character-properties-history-items.js
 /* unused harmony import specifier */ var character_properties_history_items_IntervalBasedHistoryItem;
 
 
@@ -9468,7 +9468,7 @@ class ResetCharacterPropertiesUseValuesHistoryItem extends (/* unused pure expre
     }
 }
 
-;// ./src/common/model/character/enums.ts
+;// ../dev-richedit-common/dist/model/character/enums.js
 var CharacterPropertiesMask;
 (function (CharacterPropertiesMask) {
     CharacterPropertiesMask[CharacterPropertiesMask["UseNone"] = 0] = "UseNone";
@@ -9549,7 +9549,7 @@ var UnderlineType;
     UnderlineType[UnderlineType["DashSmallGap"] = 17] = "DashSmallGap";
 })(UnderlineType || (UnderlineType = {}));
 
-;// ./src/common/model/character/composite-font-info.ts
+;// ../dev-richedit-common/dist/model/character/composite-font-info.js
 
 class CompositeFontInfo {
     constructor() {
@@ -9590,7 +9590,7 @@ class CompositeFontInfo {
     }
 }
 
-;// ./src/common/model/character/lang-info.ts
+;// ../dev-richedit-common/dist/model/character/lang-info.js
 class LangInfo {
     constructor(bidi, eastAsia, latin) {
         this.bidi = bidi || "";
@@ -9625,7 +9625,7 @@ class LangInfo {
     }
 }
 
-;// ./src/common/model/character/character-property-descriptor.ts
+;// ../dev-richedit-common/dist/model/character/character-property-descriptor.js
 
 
 
@@ -10117,7 +10117,7 @@ class CharacterPropertyDescriptor {
     ]; }
 }
 
-;// ./src/common/model/character/layout-character-properties-color-info.ts
+;// ../dev-richedit-common/dist/model/character/layout-character-properties-color-info.js
 class LayoutCharacterPropertiesColorInfo {
     constructor(textColor, foregroundColor, strikeoutColor, underlineColor) {
         this.textColor = textColor;
@@ -10137,7 +10137,7 @@ class LayoutCharacterPropertiesColorInfo {
     }
 }
 
-;// ./src/common/model/character/character-properties.ts
+;// ../dev-richedit-common/dist/model/character/character-properties.js
 
 
 
@@ -10352,7 +10352,7 @@ class MaskedCharacterProperties extends CharacterProperties {
     }
 }
 
-;// ./src/common/model/caches/hash-based-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hash-based-cache.js
 
 
 
@@ -10457,7 +10457,7 @@ class HashBasedCache extends HashBasedCacheCore {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/color-model-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/color-model-info-cache.js
 
 
 class ColorModelInfoCache extends HashBasedCache {
@@ -10476,7 +10476,7 @@ class ColorModelInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/borders/enums.ts
+;// ../dev-richedit-common/dist/model/borders/enums.js
 var BorderLineStyle;
 (function (BorderLineStyle) {
     BorderLineStyle[BorderLineStyle["Nil"] = -1] = "Nil";
@@ -10673,7 +10673,7 @@ var BorderLineStyle;
     BorderLineStyle[BorderLineStyle["Disabled"] = 2147483647] = "Disabled";
 })(BorderLineStyle || (BorderLineStyle = {}));
 
-;// ./src/common/model/borders/border-base.ts
+;// ../dev-richedit-common/dist/model/borders/border-base.js
 
 
 class BorderBase {
@@ -10697,12 +10697,12 @@ class BorderBase {
     }
 }
 
-;// ./src/common/model/borders/layout-border.ts
+;// ../dev-richedit-common/dist/model/borders/layout-border.js
 
 class LayoutBorder extends BorderBase {
 }
 
-;// ./src/common/model/borders/border-info.ts
+;// ../dev-richedit-common/dist/model/borders/border-info.js
 
 
 
@@ -10760,7 +10760,7 @@ class BorderInfo {
     }
 }
 
-;// ./src/common/model/history/items/paragraph-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/paragraph-properties-history-items.js
 
 
 
@@ -10949,7 +10949,7 @@ class ParagraphPropertiesHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/json/enums/json-paragraph-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-paragraph-enums.js
 var JSONParagraphFormattingProperty;
 (function (JSONParagraphFormattingProperty) {
     JSONParagraphFormattingProperty[JSONParagraphFormattingProperty["Alignment"] = 0] = "Alignment";
@@ -11017,7 +11017,7 @@ var JSONParagraphPropertiesChangedProperty;
     JSONParagraphPropertiesChangedProperty[JSONParagraphPropertiesChangedProperty["StyleName"] = 5] = "StyleName";
 })(JSONParagraphPropertiesChangedProperty || (JSONParagraphPropertiesChangedProperty = {}));
 
-;// ./src/common/model/paragraph/paragraph-property-descriptors.ts
+;// ../dev-richedit-common/dist/model/paragraph/paragraph-property-descriptors.js
 
 
 
@@ -11593,7 +11593,7 @@ class ParagraphPropertiesDivIdDescriptor {
     }
 }
 
-;// ./src/common/model/paragraph/paragraph-properties.ts
+;// ../dev-richedit-common/dist/model/paragraph/paragraph-properties.js
 
 
 
@@ -11929,7 +11929,7 @@ class LineSpacingUnit {
     }
 }
 
-;// ./src/common/model/borders/table-border-base.ts
+;// ../dev-richedit-common/dist/model/borders/table-border-base.js
 
 class TableBordersBase {
     getHashCode() {
@@ -11960,7 +11960,7 @@ class TableBordersBase {
     }
 }
 
-;// ./src/common/model/borders/table-cell-borders.ts
+;// ../dev-richedit-common/dist/model/borders/table-cell-borders.js
 
 
 class TableCellBorders extends TableBordersBase {
@@ -11998,7 +11998,7 @@ class TableCellBorders extends TableBordersBase {
     }
 }
 
-;// ./src/common/model/tables/secondary-structures/table-base-structures.ts
+;// ../dev-richedit-common/dist/model/tables/secondary-structures/table-base-structures.js
 class TableCellMargins {
     equals(obj) {
         if (!obj)
@@ -12128,7 +12128,7 @@ var ConditionalTableStyleFormatting;
     ConditionalTableStyleFormatting[ConditionalTableStyleFormatting["None"] = 0] = "None";
 })(ConditionalTableStyleFormatting || (ConditionalTableStyleFormatting = {}));
 
-;// ./src/common/model/tables/secondary-structures/table-units.ts
+;// ../dev-richedit-common/dist/model/tables/secondary-structures/table-units.js
 
 class TableCustomUnit {
     getHashCode() {
@@ -12219,7 +12219,7 @@ var TableWidthUnitType;
     TableWidthUnitType[TableWidthUnitType["ModelUnits"] = 3] = "ModelUnits";
 })(TableWidthUnitType || (TableWidthUnitType = {}));
 
-;// ./src/common/model/tables/properties/table-cell-descriptors.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-cell-descriptors.js
 
 class TableCellPropertiesTopBorderDescriptor {
     setProp(props, newValue) {
@@ -12420,7 +12420,7 @@ class TableCellPropertiesVerticalAlignmentDescriptor {
     }
 }
 
-;// ./src/common/model/tables/properties/table-cell-properties.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-cell-properties.js
 
 
 
@@ -12556,10 +12556,10 @@ class TableCellPropertyDescriptor {
     ]; }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
 flag_namespaceFn();
 
-;// ./src/common/model/borders/table-borders.ts
+;// ../dev-richedit-common/dist/model/borders/table-borders.js
 
 class TableBorders extends TableBordersBase {
     clone() {
@@ -12579,7 +12579,7 @@ class TableBorders extends TableBordersBase {
     }
 }
 
-;// ./src/common/model/tables/properties/table-descriptors.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-descriptors.js
 
 class TablePropertiesAvoidDoubleBordersDescriptor {
     setProp(props, newValue) {
@@ -12780,7 +12780,7 @@ class TablePropertiesStyleRowBandSizeDescriptor {
     }
 }
 
-;// ./src/common/model/tables/properties/table-properties.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-properties.js
 
 
 
@@ -12963,7 +12963,7 @@ class TablePropertyDescriptor {
     ]; }
 }
 
-;// ./src/common/model/tables/properties-mergers/table-properties-merger-base.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-properties-merger-base.js
 class TablePropertiesMergerBase {
     getProperty(container, style, condStyleFormattingFlags, defaultContainer) {
         if (this.getPropertyInternal(container))
@@ -13013,7 +13013,7 @@ class TableMergerNotMergedPropertyResult {
     }
 }
 
-;// ./src/common/model/tables/properties-mergers/table-properties-merger.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-properties-merger.js
 
 
 
@@ -13213,7 +13213,7 @@ class TablePropertiesMergerHorizontalAlignment extends TablePropertiesMerger {
     }
 }
 
-;// ./src/common/model/tables/properties-mergers/table-cell-properties-merger.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-cell-properties-merger.js
 
 
 
@@ -13421,7 +13421,7 @@ class TableCellVerticalAlignmentMerger extends TableCellPropertiesMerger {
     }
 }
 
-;// ./src/common/model/tables/properties-mergers/table-style-character-properties-merger.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-style-character-properties-merger.js
 
 
 
@@ -13588,7 +13588,7 @@ class TableStyleCharacterPropertiesMergerUnderlineWordsOnly extends TableStyleCh
     }
 }
 
-;// ./src/common/model/properties-merger/properties-merger-base.ts
+;// ../dev-richedit-common/dist/model/properties-merger/properties-merger-base.js
 class PropertiesMergerBase {
     constructor(initialialProperties, descriptors) {
         this.innerProperties = initialialProperties;
@@ -13644,7 +13644,7 @@ class PropertiesMergerBase {
     }
 }
 
-;// ./src/common/model/properties-merger/character-properties-merger.ts
+;// ../dev-richedit-common/dist/model/properties-merger/character-properties-merger.js
 
 
 
@@ -13709,7 +13709,7 @@ class CharacterPropertiesMerger extends PropertiesMergerBase {
     }
 }
 
-;// ./src/common/model/tables/properties-mergers/table-style-paragraph-properties-merger.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-style-paragraph-properties-merger.js
 
 
 
@@ -13948,7 +13948,7 @@ class TableStyleParagraphPropertiesMergerDivId extends TableStyleParagraphProper
     }
 }
 
-;// ./src/common/model/properties-merger/paragraph-properties-merger.ts
+;// ../dev-richedit-common/dist/model/properties-merger/paragraph-properties-merger.js
 
 
 
@@ -14047,7 +14047,7 @@ class ParagraphPropertiesMerger extends PropertiesMergerBase {
     }
 }
 
-;// ./src/common/model/numbering-lists/list-level.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/list-level.js
 
 
 class ListLevel {
@@ -14253,19 +14253,19 @@ class OverrideListLevel extends ListLevel {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
 const_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
 fixed_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
 intervals_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
 algorithms_namespaceFn();
 
-;// ./src/common/model/special-characters.ts
+;// ../dev-richedit-common/dist/model/special-characters.js
 class SpecialCharacters {
     constructor() {
         this.Dot = '.';
@@ -14348,7 +14348,7 @@ class SpecialCharacters {
     }
 }
 
-;// ./src/common/model/rich-utils.ts
+;// ../dev-richedit-common/dist/model/rich-utils.js
 
 
 
@@ -14418,7 +14418,7 @@ class RichUtils {
     }
 }
 
-;// ./src/common/model/numbering-lists/list-level-properties.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/list-level-properties.js
 
 
 
@@ -14561,7 +14561,7 @@ var ListNumberAlignment;
     ListNumberAlignment[ListNumberAlignment["Right"] = 2] = "Right";
 })(ListNumberAlignment || (ListNumberAlignment = {}));
 
-;// ./src/common/model/numbering-lists/numbering-list.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-list.js
 
 
 
@@ -14704,7 +14704,7 @@ var NumberingType;
     NumberingType[NumberingType["Bullet"] = 2] = "Bullet";
 })(NumberingType || (NumberingType = {}));
 
-;// ./src/common/rich-utils/properties-bundle.ts
+;// ../dev-richedit-common/dist/rich-utils/properties-bundle.js
 
 class PropertiesBundle {
     constructor(properties, style) {
@@ -14739,19 +14739,19 @@ class MaskedParagraphPropertiesBundleFull extends PropertiesBundle {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
 browser_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
 dom_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/fonts.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/fonts.js
 fonts_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/boundary.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/boundary.js
 boundary_namespaceFn();
 
-;// ./src/common/model/fonts/font-face-descriptors.ts
+;// ../dev-richedit-common/dist/model/fonts/font-face-descriptors.js
 
 
 
@@ -14852,7 +14852,7 @@ class FontFaceDescriptors {
     }
 }
 
-;// ./src/common/model/fonts/fonts-map.ts
+;// ../dev-richedit-common/dist/model/fonts/fonts-map.js
 const FONT_NAME_TO_FILE_NAME = {
     'Angsana New': 'angsana.ttc',
     'Angsana Newb': 'angsana.ttc',
@@ -15164,7 +15164,7 @@ const FONT_NAME_TO_FILE_NAME = {
     'Microsoft JhengHei Lightz': 'Msjhl.ttf',
 };
 
-;// ./src/common/model/fonts/control-font.ts
+;// ../dev-richedit-common/dist/model/fonts/control-font.js
 
 
 
@@ -15255,7 +15255,7 @@ class ControlFont {
     }
 }
 
-;// ./src/common/model/fonts/font-info.ts
+;// ../dev-richedit-common/dist/model/fonts/font-info.js
 
 
 
@@ -15357,7 +15357,7 @@ class FontInfo {
     }
 }
 
-;// ./src/common/model/caches/control-fonts.ts
+;// ../dev-richedit-common/dist/model/caches/control-fonts.js
 
 
 
@@ -15402,7 +15402,7 @@ class ControlFontsCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/character-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/character-properties-cache.js
 
 
 
@@ -15434,7 +15434,7 @@ class CharacterPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/color/d-xsystem-colors.ts
+;// ../dev-richedit-common/dist/model/color/d-xsystem-colors.js
 
 class DXSystemColors {
     static { this.control = (color_namespaceFn().T).fromArgbNumber(255, 240, 240, 240); }
@@ -15469,7 +15469,7 @@ class DXSystemColors {
     static { this.menuHighlight = (color_namespaceFn().T).fromArgbNumber(255, 51, 153, 255); }
 }
 
-;// ./src/common/model/color/sc-rgbcolor.ts
+;// ../dev-richedit-common/dist/model/color/sc-rgbcolor.js
 
 
 
@@ -15515,7 +15515,7 @@ class ScRGBColor {
     }
 }
 
-;// ./src/common/model/themes/enums.ts
+;// ../dev-richedit-common/dist/model/themes/enums.js
 var SchemeColorValues;
 (function (SchemeColorValues) {
     SchemeColorValues[SchemeColorValues["Accent1"] = 0] = "Accent1";
@@ -15585,7 +15585,7 @@ var StyleMatrixElementType;
     StyleMatrixElementType[StyleMatrixElementType["Intense"] = 3] = "Intense";
 })(StyleMatrixElementType || (StyleMatrixElementType = {}));
 
-;// ./src/common/model/drawing/drawing-color-model-info.ts
+;// ../dev-richedit-common/dist/model/drawing/drawing-color-model-info.js
 
 
 
@@ -15820,7 +15820,7 @@ class DrawingColorModelInfo {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/drawing-color-model-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/drawing-color-model-info-cache.js
 
 
 class DrawingColorModelInfoCache extends HashBasedCache {
@@ -15839,7 +15839,7 @@ class DrawingColorModelInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/rich-utils/html-converter.ts
+;// ../dev-richedit-common/dist/rich-utils/html-converter.js
 
 
 
@@ -15924,7 +15924,7 @@ class HtmlConverter {
     }
 }
 
-;// ./src/common/model/fonts/measurer.ts
+;// ../dev-richedit-common/dist/model/fonts/measurer.js
 
 class FontMeasurer {
     static { this.testSpanHeigth = 288; }
@@ -15970,7 +15970,7 @@ class FontMeasurerInfo {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/font-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/font-info-cache.js
 
 
 
@@ -16052,7 +16052,7 @@ class FontInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/list-level-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/list-level-properties-cache.js
 
 class ListLevelPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16065,7 +16065,7 @@ class ListLevelPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/masked-character-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/masked-character-properties-cache.js
 
 class MaskedCharacterPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16078,7 +16078,7 @@ class MaskedCharacterPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/masked-paragraph-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/masked-paragraph-properties-cache.js
 
 class MaskedParagraphPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16091,7 +16091,7 @@ class MaskedParagraphPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/paragraph-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/paragraph-properties-cache.js
 
 class ParagraphPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16104,7 +16104,7 @@ class ParagraphPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/drawing/scene3d-properties-info.ts
+;// ../dev-richedit-common/dist/model/drawing/scene3d-properties-info.js
 
 
 class Scene3DPropertiesInfo {
@@ -16165,7 +16165,7 @@ class Scene3DPropertiesInfo {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/scene3d-properties-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/scene3d-properties-info-cache.js
 
 
 class Scene3DPropertiesInfoCache extends HashBasedCache {
@@ -16180,7 +16180,7 @@ class Scene3DPropertiesInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/drawing/scene3d-rotation-info.ts
+;// ../dev-richedit-common/dist/model/drawing/scene3d-rotation-info.js
 
 class Scene3DRotationInfo {
     static { this.defaultInfo = new Scene3DRotationInfo(); }
@@ -16212,7 +16212,7 @@ class Scene3DRotationInfo {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/scene3d-rotation-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/scene3d-rotation-info-cache.js
 
 
 class Scene3DRotationInfoCache extends HashBasedCache {
@@ -16227,7 +16227,7 @@ class Scene3DRotationInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/shading-info-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/shading-info-cache.js
 
 class ShadingInfoCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16240,7 +16240,7 @@ class ShadingInfoCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/table-cell-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/table-cell-properties-cache.js
 
 class TableCellPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16253,7 +16253,7 @@ class TableCellPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./src/common/model/caches/hashed-caches/table-row-properties-cache.ts
+;// ../dev-richedit-common/dist/model/caches/hashed-caches/table-row-properties-cache.js
 
 class TableRowPropertiesCache extends HashBasedCache {
     copyFrom(obj) {
@@ -16266,19 +16266,19 @@ class TableRowPropertiesCache extends HashBasedCache {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
 size_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
 file_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
 mime_type_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
 base64_namespaceFn();
 
-;// ./src/common/model/caches/images.ts
+;// ../dev-richedit-common/dist/model/caches/images.js
 
 
 
@@ -16476,7 +16476,7 @@ class ImageCache {
     }
 }
 
-;// ./src/common/model/caches/caches.ts
+;// ../dev-richedit-common/dist/model/caches/caches.js
 
 
 
@@ -16557,7 +16557,7 @@ class DocumentCache {
     }
 }
 
-;// ./src/common/model/chunk.ts
+;// ../dev-richedit-common/dist/model/chunk.js
 
 class UndefinedRunError extends Error {
     constructor() {
@@ -16618,7 +16618,7 @@ class Chunk {
     }
 }
 
-;// ./src/common/model/options/protection.ts
+;// ../dev-richedit-common/dist/model/options/protection.js
 class DocumentProtectionSettings {
     static { this.defaultColors = [
         'rgb(213, 213, 255)',
@@ -16655,7 +16655,7 @@ class DocumentProtectionSettings {
     }
 }
 
-;// ./src/common/model/themes/theme-drawing-color-collection.ts
+;// ../dev-richedit-common/dist/model/themes/theme-drawing-color-collection.js
 
 
 
@@ -16750,7 +16750,7 @@ class ThemeDrawingColorCollection {
     }
 }
 
-;// ./src/common/model/drawing/enums.ts
+;// ../dev-richedit-common/dist/model/drawing/enums.js
 var DrawingEffectContainerType;
 (function (DrawingEffectContainerType) {
     DrawingEffectContainerType[DrawingEffectContainerType["Sibling"] = 0] = "Sibling";
@@ -16936,7 +16936,7 @@ var PresetBevelType;
     PresetBevelType[PresetBevelType["ArtDeco"] = 12] = "ArtDeco";
 })(PresetBevelType || (PresetBevelType = {}));
 
-;// ./src/common/model/drawing/drawing-text-font.ts
+;// ../dev-richedit-common/dist/model/drawing/drawing-text-font.js
 
 
 class DrawingTextFont {
@@ -17017,7 +17017,7 @@ class DrawingTextFont {
     }
 }
 
-;// ./src/common/model/themes/theme-font-scheme-part.ts
+;// ../dev-richedit-common/dist/model/themes/theme-font-scheme-part.js
 
 
 
@@ -17274,7 +17274,7 @@ class ThemeFontSchemePart {
     }
 }
 
-;// ./src/common/model/themes/theme-font-scheme.ts
+;// ../dev-richedit-common/dist/model/themes/theme-font-scheme.js
 
 
 
@@ -17304,7 +17304,7 @@ class ThemeFontScheme {
     }
 }
 
-;// ./src/common/model/themes/theme-format-scheme.ts
+;// ../dev-richedit-common/dist/model/themes/theme-format-scheme.js
 
 
 class ThemeFormatScheme {
@@ -17369,7 +17369,7 @@ class ThemeFormatScheme {
     }
 }
 
-;// ./src/common/model/themes/office-theme-base.ts
+;// ../dev-richedit-common/dist/model/themes/office-theme-base.js
 
 
 
@@ -17403,7 +17403,7 @@ class OfficeTheme {
     }
 }
 
-;// ./src/common/model/color/palette.ts
+;// ../dev-richedit-common/dist/model/color/palette.js
 
 
 
@@ -17678,7 +17678,7 @@ class Palette {
     }
 }
 
-;// ./src/common/model/color/color-provider.ts
+;// ../dev-richedit-common/dist/model/color/color-provider.js
 
 
 
@@ -17714,7 +17714,7 @@ class ColorProvider {
     }
 }
 
-;// ./src/common/model/enums.ts
+;// ../dev-richedit-common/dist/model/enums.js
 var SubDocumentInfoType;
 (function (SubDocumentInfoType) {
     SubDocumentInfoType[SubDocumentInfoType["Main"] = 0] = "Main";
@@ -17725,7 +17725,7 @@ var SubDocumentInfoType;
     SubDocumentInfoType[SubDocumentInfoType["EndNote"] = 5] = "EndNote";
 })(SubDocumentInfoType || (SubDocumentInfoType = {}));
 
-;// ./src/common/model/json/enums/json-document-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-document-enums.js
 var JSONModelPropertyProperty;
 (function (JSONModelPropertyProperty) {
     JSONModelPropertyProperty[JSONModelPropertyProperty["DefaultTabWidth"] = 0] = "DefaultTabWidth";
@@ -17784,7 +17784,7 @@ var JSONCompatibilitySettingsProperty;
     JSONCompatibilitySettingsProperty[JSONCompatibilitySettingsProperty["CompatibilityMode"] = 1] = "CompatibilityMode";
 })(JSONCompatibilitySettingsProperty || (JSONCompatibilitySettingsProperty = {}));
 
-;// ./src/common/model/json/importers/json-masked-character-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-masked-character-properties-converter.js
 
 
 
@@ -17861,7 +17861,7 @@ class JSONLangInfoConverter {
     }
 }
 
-;// ./src/common/model/json/importers/json-border-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-border-info-converter.js
 
 
 
@@ -17893,7 +17893,7 @@ class JSONBorderInfoConverter {
     }
 }
 
-;// ./src/common/model/json/importers/json-masked-paragraph-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-masked-paragraph-properties-converter.js
 
 
 
@@ -17966,7 +17966,7 @@ class JSONMaskedParagraphPropertiesConverter {
     }
 }
 
-;// ./src/common/model/numbering-lists/numbering-list-counters-calculator.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-list-counters-calculator.js
 class NumberingListCountersCalculator {
     constructor(list) {
         this.counters = [];
@@ -18044,7 +18044,7 @@ class NumberingListCountersCalculator {
     }
 }
 
-;// ./src/common/model/numbering-lists/numbering-list-id-provider.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-list-id-provider.js
 
 class ListIdProviderBase {
     constructor(documentModel) {
@@ -18089,7 +18089,7 @@ class AbstractNumberingListIdProvider extends ListIdProviderBase {
     }
 }
 
-;// ./src/common/model/options/document-protection.ts
+;// ../dev-richedit-common/dist/model/options/document-protection.js
 var HashAlgorithmType;
 (function (HashAlgorithmType) {
     HashAlgorithmType[HashAlgorithmType["None"] = 0] = "None";
@@ -18132,7 +18132,7 @@ class DocumentProtectionProperties {
     }
 }
 
-;// ./src/common/model/number-converters/ordinal-based-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/ordinal-based-number-converter.js
 
 
 class OrdinalBasedNumberConverter {
@@ -18267,7 +18267,7 @@ class OrdinalSwedishNumberConverter extends OrdinalLocalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/bullet-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/bullet-number-converter.js
 
 
 class BulletNumberConverter extends OrdinalBasedNumberConverter {
@@ -18280,7 +18280,7 @@ class BulletNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/decimal-enclosed-parentheses-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/decimal-enclosed-parentheses-number-converter.js
 
 
 class DecimalEnclosedParenthesesNumberConverter extends OrdinalBasedNumberConverter {
@@ -18294,7 +18294,7 @@ class DecimalEnclosedParenthesesNumberConverter extends OrdinalBasedNumberConver
     }
 }
 
-;// ./src/common/model/number-converters/decimal-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/decimal-number-converter.js
 
 
 class DecimalNumberConverter extends OrdinalBasedNumberConverter {
@@ -18307,7 +18307,7 @@ class DecimalNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/decimal-zero-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/decimal-zero-number-converter.js
 
 
 class DecimalZeroNumberConverter extends OrdinalBasedNumberConverter {
@@ -18324,7 +18324,7 @@ class DecimalZeroNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/numerics-provider.ts
+;// ../dev-richedit-common/dist/model/number-converters/numerics-provider.js
 class NumericsProvider {
     constructor(separator, singlesNumeral, singles, teens, tenths, hundreds, thousands, million, billion, trillion, quadrillion, quintillion) {
         this.separator = separator;
@@ -18352,7 +18352,7 @@ class CardinalEnglishNumericsProvider extends NumericsProvider {
     }
 }
 
-;// ./src/common/model/number-converters/descriptive-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/descriptive-number-converter.js
 
 
 
@@ -18626,7 +18626,7 @@ class DescriptiveOrdinalEnglishNumberConverter extends DescriptiveEnglishNumberC
     }
 }
 
-;// ./src/common/model/number-converters/hex-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/hex-number-converter.js
 
 
 class HexNumberConverter extends OrdinalBasedNumberConverter {
@@ -18639,7 +18639,7 @@ class HexNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/alphabet-based-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/alphabet-based-number-converter.js
 
 class AlphabetBasedNumberConverter extends OrdinalBasedNumberConverter {
     constructor(alphabet) {
@@ -18659,7 +18659,7 @@ class AlphabetBasedNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/latin-letter-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/latin-letter-number-converter.js
 
 
 class UpperLatinLetterNumberConverter extends AlphabetBasedNumberConverter {
@@ -18675,7 +18675,7 @@ class LowerLatinLetterNumberConverter extends AlphabetBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/none-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/none-number-converter.js
 
 
 class NoneNumberConverter extends OrdinalBasedNumberConverter {
@@ -18688,7 +18688,7 @@ class NoneNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/number-in-dash-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/number-in-dash-number-converter.js
 
 
 class NumberInDashNumberConverter extends OrdinalBasedNumberConverter {
@@ -18702,7 +18702,7 @@ class NumberInDashNumberConverter extends OrdinalBasedNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/roman-number-converter.ts
+;// ../dev-richedit-common/dist/model/number-converters/roman-number-converter.js
 
 
 class RomanNumberConverter extends OrdinalBasedNumberConverter {
@@ -18734,7 +18734,7 @@ class LowerRomanNumberConverterClassic extends RomanNumberConverter {
     }
 }
 
-;// ./src/common/model/number-converters/number-converter-creator.ts
+;// ../dev-richedit-common/dist/model/number-converters/number-converter-creator.js
 
 
 
@@ -18838,13 +18838,13 @@ class NumberConverterCreator {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
 point_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
 rectangle_namespaceFn();
 
-;// ./src/common/layout/table/layout-table-cell-info.ts
+;// ../dev-richedit-common/dist/layout/table/layout-table-cell-info.js
 
 
 
@@ -18906,7 +18906,7 @@ class LayoutTableCellInfo extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/model/tables/properties/table-row-properties.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-row-properties.js
 
 
 
@@ -18979,7 +18979,7 @@ var TableRowPropertiesMask;
     TableRowPropertiesMask[TableRowPropertiesMask["UseAll"] = 2147483647] = "UseAll";
 })(TableRowPropertiesMask || (TableRowPropertiesMask = {}));
 
-;// ./src/common/model/tables/properties-mergers/table-row-properties-merger.ts
+;// ../dev-richedit-common/dist/model/tables/properties-mergers/table-row-properties-merger.js
 
 
 
@@ -19066,7 +19066,7 @@ class TableRowPropertiesMergerDivId extends TableRowPropertiesMerger {
     }
 }
 
-;// ./src/common/layout-formatter/table/table-alignment-applier.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/table-alignment-applier.js
 
 
 
@@ -19161,7 +19161,7 @@ class TableAlignmentApplier {
     }
 }
 
-;// ./src/common/model/tables/main-structures/table.ts
+;// ../dev-richedit-common/dist/model/tables/main-structures/table.js
 
 
 
@@ -19470,7 +19470,7 @@ class TablePosition extends TablePositionIndexes {
     }
 }
 
-;// ./src/common/model/style-base.ts
+;// ../dev-richedit-common/dist/model/style-base.js
 class StyleBase {
     constructor(styleName, localizedName, deleted, hidden, semihidden, isDefault, base64EncodedImage, id) {
         this.styleName = styleName;
@@ -19487,7 +19487,7 @@ class StyleBase {
     }
 }
 
-;// ./src/common/model/paragraph/paragraph-style.ts
+;// ../dev-richedit-common/dist/model/paragraph/paragraph-style.js
 
 
 
@@ -19627,7 +19627,7 @@ class TabInfo extends TabInfoBase {
     }
 }
 
-;// ./src/common/model/paragraph/paragraph.ts
+;// ../dev-richedit-common/dist/model/paragraph/paragraph.js
 
 
 
@@ -19868,7 +19868,7 @@ class Paragraph {
     }
 }
 
-;// ./src/common/utils/number-converter.ts
+;// ../dev-richedit-common/dist/utils/number-converter.js
 
 class RichNumberConverter {
     static numberToBinary(num) {
@@ -19885,7 +19885,7 @@ class RichNumberConverter {
     }
 }
 
-;// ./src/common/model/protection/md5.ts
+;// ../dev-richedit-common/dist/model/protection/md5.js
 class MD5 {
     constructor() {
         this._t = [-680876936, -389564586, 606105819, -1044525330, -176418897, 1200080426, -1473231341, -45705983, 1770035416, -1958414417,
@@ -20039,7 +20039,7 @@ class MD5 {
     }
 }
 
-;// ./src/common/model/protection/ripemd160.ts
+;// ../dev-richedit-common/dist/model/protection/ripemd160.js
 class RIPEMD160 {
     constructor() {
         this._zl = [
@@ -20193,7 +20193,7 @@ class RIPEMD160 {
     }
 }
 
-;// ./src/common/model/protection/sha1.ts
+;// ../dev-richedit-common/dist/model/protection/sha1.js
 class SHA1 {
     computeHashCore(words) {
         const hash = this._hash;
@@ -20257,7 +20257,7 @@ class SHA1 {
     }
 }
 
-;// ./src/common/model/protection/sha256.ts
+;// ../dev-richedit-common/dist/model/protection/sha256.js
 class SHA256 {
     constructor() {
         this._constants = [1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216,
@@ -20336,7 +20336,7 @@ class SHA256 {
     }
 }
 
-;// ./src/common/model/protection/sha512.ts
+;// ../dev-richedit-common/dist/model/protection/sha512.js
 
 
 class SHA512 {
@@ -20601,7 +20601,7 @@ class SHA512 {
     }
 }
 
-;// ./src/common/model/protection/sha384.ts
+;// ../dev-richedit-common/dist/model/protection/sha384.js
 
 
 class SHA384 extends SHA512 {
@@ -20627,7 +20627,7 @@ class SHA384 extends SHA512 {
     }
 }
 
-;// ./src/common/model/protection/password-hash-code-calculator.ts
+;// ../dev-richedit-common/dist/model/protection/password-hash-code-calculator.js
 
 
 
@@ -20857,7 +20857,7 @@ class PasswordHashCodeCalculator {
     }
 }
 
-;// ./src/common/model/runs/run-base.ts
+;// ../dev-richedit-common/dist/model/runs/run-base.js
 
 
 
@@ -20975,7 +20975,7 @@ class TextBoxRun extends OneCharRun {
     }
 }
 
-;// ./src/common/model/runs/run-type.ts
+;// ../dev-richedit-common/dist/model/runs/run-type.js
 var RunType;
 (function (RunType) {
     RunType[RunType["Undefined"] = -1] = "Undefined";
@@ -20996,7 +20996,7 @@ var RunType;
     RunType[RunType["NoteContinuationSeparatorRun"] = 15] = "NoteContinuationSeparatorRun";
 })(RunType || (RunType = {}));
 
-;// ./src/common/model/runs/simple-runs.ts
+;// ../dev-richedit-common/dist/model/runs/simple-runs.js
 
 
 
@@ -21123,7 +21123,7 @@ class NoteContinuationSeparatorRun extends OneCharRun {
     }
 }
 
-;// ./src/common/model/character/character-style.ts
+;// ../dev-richedit-common/dist/model/character/character-style.js
 
 class CharacterStyle extends StyleBase {
     static { this.defaultParagraphCharacterStyleName = 'Default Paragraph Font'; }
@@ -21142,7 +21142,7 @@ class CharacterStyle extends StyleBase {
     }
 }
 
-;// ./src/common/model/json/enums/json-style-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-style-enums.js
 var JSONStylesProperty;
 (function (JSONStylesProperty) {
     JSONStylesProperty[JSONStylesProperty["Character"] = 0] = "Character";
@@ -21201,7 +21201,7 @@ var JSONStyleLinkCommandBaseProperty;
     JSONStyleLinkCommandBaseProperty[JSONStyleLinkCommandBaseProperty["StyleName"] = 0] = "StyleName";
 })(JSONStyleLinkCommandBaseProperty || (JSONStyleLinkCommandBaseProperty = {}));
 
-;// ./src/common/model/json/enums/json-sub-document-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-sub-document-enums.js
 var JSONEnumLoadPieceTableCommandParameters;
 (function (JSONEnumLoadPieceTableCommandParameters) {
     JSONEnumLoadPieceTableCommandParameters[JSONEnumLoadPieceTableCommandParameters["LoadOnOneRequest"] = 0] = "LoadOnOneRequest";
@@ -21268,7 +21268,7 @@ var JSONTabInfoProperty;
     JSONTabInfoProperty[JSONTabInfoProperty["IsDeleted"] = 4] = "IsDeleted";
 })(JSONTabInfoProperty || (JSONTabInfoProperty = {}));
 
-;// ./src/common/model/json/importers/json-tab-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-tab-converter.js
 
 
 
@@ -21299,7 +21299,7 @@ class JSONTabConverter {
     }
 }
 
-;// ./src/common/model/tables/styles/table-conditional-style.ts
+;// ../dev-richedit-common/dist/model/tables/styles/table-conditional-style.js
 class TableConditionalStyle {
     constructor(tableProperties, tableRowProperties, tableCellProperties, maskedParagraphProperties, maskedCharacterProperties, tabs) {
         this.tableProperties = tableProperties;
@@ -21314,7 +21314,7 @@ class TableConditionalStyle {
     }
 }
 
-;// ./src/common/model/json/enums/table/json-table-structures-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/table/json-table-structures-enums.js
 var JSONTableHeightUnitProperty;
 (function (JSONTableHeightUnitProperty) {
     JSONTableHeightUnitProperty[JSONTableHeightUnitProperty["Type"] = 0] = "Type";
@@ -21362,7 +21362,7 @@ var JSONTableConditionalStyleProperty;
     JSONTableConditionalStyleProperty[JSONTableConditionalStyleProperty["Tabs"] = 5] = "Tabs";
 })(JSONTableConditionalStyleProperty || (JSONTableConditionalStyleProperty = {}));
 
-;// ./src/common/model/json/enums/table/json-table-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/table/json-table-enums.js
 var JSONEnumTable;
 (function (JSONEnumTable) {
     JSONEnumTable[JSONEnumTable["StyleIndex"] = 0] = "StyleIndex";
@@ -21429,7 +21429,7 @@ var JSONEnumClientTablePosition;
     JSONEnumClientTablePosition[JSONEnumClientTablePosition["NestedLevel"] = 1] = "NestedLevel";
 })(JSONEnumClientTablePosition || (JSONEnumClientTablePosition = {}));
 
-;// ./src/common/model/json/importers/table/json-table-borders-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-borders-converter.js
 
 
 
@@ -21456,7 +21456,7 @@ class JSONTableBordersConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-unit-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-unit-converter.js
 
 
 class JSONTableHeightUnitConverter {
@@ -21488,7 +21488,7 @@ class JSONTableWidthUnitConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-cell-margins-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-cell-margins-converter.js
 
 
 
@@ -21511,7 +21511,7 @@ class JSONTableCellMarginsConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-properties-converter.js
 
 
 
@@ -21576,7 +21576,7 @@ class JSONTablePropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-conditional-style-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-conditional-style-converter.js
 
 
 
@@ -21619,7 +21619,7 @@ class JSONTableConditionalStyleConverter {
     }
 }
 
-;// ./src/common/model/section/enums.ts
+;// ../dev-richedit-common/dist/model/section/enums.js
 var SectionStartType;
 (function (SectionStartType) {
     SectionStartType[SectionStartType["NextPage"] = 0] = "NextPage";
@@ -21641,7 +21641,7 @@ var LineNumberingRestartType;
     LineNumberingRestartType[LineNumberingRestartType["Continuous"] = 2] = "Continuous";
 })(LineNumberingRestartType || (LineNumberingRestartType = {}));
 
-;// ./src/common/model/footnotes/footnote.ts
+;// ../dev-richedit-common/dist/model/footnotes/footnote.js
 
 var NotePosition;
 (function (NotePosition) {
@@ -21743,7 +21743,7 @@ class NoteSeparators {
     }
 }
 
-;// ./src/common/model/sub-document-infos.ts
+;// ../dev-richedit-common/dist/model/sub-document-infos.js
 
 
 
@@ -21883,7 +21883,7 @@ class FooterSubDocumentInfo extends HeaderFooterSubDocumentInfoBase {
     }
 }
 
-;// ./src/common/model/json/enums/json-field-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-field-enums.js
 var JSONFieldProperty;
 (function (JSONFieldProperty) {
     JSONFieldProperty[JSONFieldProperty["StartPos"] = 0] = "StartPos";
@@ -21931,7 +21931,7 @@ var JSONServerUpdateFieldType;
     JSONServerUpdateFieldType[JSONServerUpdateFieldType["MergeField"] = 2] = "MergeField";
 })(JSONServerUpdateFieldType || (JSONServerUpdateFieldType = {}));
 
-;// ./src/common/model/json/enums/json-run-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-run-enums.js
 var JSONRunBaseProperty;
 (function (JSONRunBaseProperty) {
     JSONRunBaseProperty[JSONRunBaseProperty["Type"] = 0] = "Type";
@@ -21979,7 +21979,7 @@ var JSONDeleteRunsCommandProperty;
     JSONDeleteRunsCommandProperty[JSONDeleteRunsCommandProperty["Length"] = 1] = "Length";
 })(JSONDeleteRunsCommandProperty || (JSONDeleteRunsCommandProperty = {}));
 
-;// ./src/common/model/json/enums/table/json-table-cell-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/table/json-table-cell-enums.js
 var JSONEnumTableCell;
 (function (JSONEnumTableCell) {
     JSONEnumTableCell[JSONEnumTableCell["StyleIndex"] = 0] = "StyleIndex";
@@ -22033,7 +22033,7 @@ var JSONServerTableCellProperty;
     JSONServerTableCellProperty[JSONServerTableCellProperty["VerticalMerging"] = 10] = "VerticalMerging";
 })(JSONServerTableCellProperty || (JSONServerTableCellProperty = {}));
 
-;// ./src/common/model/json/enums/table/json-table-row-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/table/json-table-row-enums.js
 var JSONEnumTableRow;
 (function (JSONEnumTableRow) {
     JSONEnumTableRow[JSONEnumTableRow["GridBefore"] = 0] = "GridBefore";
@@ -22087,7 +22087,7 @@ var JSONServerTableRowProperty;
     JSONServerTableRowProperty[JSONServerTableRowProperty["DivId"] = 11] = "DivId";
 })(JSONServerTableRowProperty || (JSONServerTableRowProperty = {}));
 
-;// ./src/common/model/json/exporters/json-table-exporter.ts
+;// ../dev-richedit-common/dist/model/json/exporters/json-table-exporter.js
 
 
 
@@ -22152,7 +22152,7 @@ class JSONTableExporter {
     }
 }
 
-;// ./src/common/model/json/exporters/json-sub-document-exporter.ts
+;// ../dev-richedit-common/dist/model/json/exporters/json-sub-document-exporter.js
 
 
 
@@ -22248,7 +22248,7 @@ class JSONSubDocumentExporter {
     }
 }
 
-;// ./src/common/model/json/importers/json-font-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-font-info-converter.js
 
 
 
@@ -22274,7 +22274,7 @@ class JSONFontInfoConverter {
     }
 }
 
-;// ./src/common/model/json/enums/json-list-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-list-enums.js
 var JSONAbstractNumberingListProperty;
 (function (JSONAbstractNumberingListProperty) {
     JSONAbstractNumberingListProperty[JSONAbstractNumberingListProperty["Deleted"] = 0] = "Deleted";
@@ -22339,7 +22339,7 @@ var JSONListLevelProperty;
     JSONListLevelProperty[JSONListLevelProperty["LegacyIndent"] = 13] = "LegacyIndent";
 })(JSONListLevelProperty || (JSONListLevelProperty = {}));
 
-;// ./src/common/model/json/importers/numbering-list/json-list-level-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/numbering-list/json-list-level-properties-converter.js
 
 
 
@@ -22382,7 +22382,7 @@ class JSONListLevelPropertiesConverter {
     }
 }
 
-;// ./src/common/model/position/linked-interval.ts
+;// ../dev-richedit-common/dist/model/position/linked-interval.js
 
 
 
@@ -22411,7 +22411,7 @@ class LinkedInterval extends (const_namespaceFn().ConstInterval) {
     }
 }
 
-;// ./src/common/model/bookmarks.ts
+;// ../dev-richedit-common/dist/model/bookmarks.js
 
 
 
@@ -22491,7 +22491,7 @@ class BookmarkAndSubDocument {
     }
 }
 
-;// ./src/common/model/changes/enums.ts
+;// ../dev-richedit-common/dist/model/changes/enums.js
 var ModelChangeType;
 (function (ModelChangeType) {
     ModelChangeType[ModelChangeType["PageColor"] = 0] = "PageColor";
@@ -22566,7 +22566,7 @@ var ModelChangeType;
     ModelChangeType[ModelChangeType["ZoomLevelChanged"] = 69] = "ZoomLevelChanged";
 })(ModelChangeType || (ModelChangeType = {}));
 
-;// ./src/common/model/changes/sub-document/field/deleted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/field/deleted.js
 
 class FieldDeletedSubDocumentChange {
     constructor(subDocumentId, endPosition) {
@@ -22576,7 +22576,7 @@ class FieldDeletedSubDocumentChange {
     }
 }
 
-;// ./src/common/utils/utils.ts
+;// ../dev-richedit-common/dist/utils/utils.js
 
 
 function rotatePoint(point, angle, center) {
@@ -22689,7 +22689,7 @@ class UrlUtils {
     }
 }
 
-;// ./src/common/model/fields/field.ts
+;// ../dev-richedit-common/dist/model/fields/field.js
 
 
 
@@ -23046,7 +23046,7 @@ class FieldVisabilityInfo {
     }
 }
 
-;// ./src/common/model/range-permissions.ts
+;// ../dev-richedit-common/dist/model/range-permissions.js
 
 
 
@@ -23121,7 +23121,7 @@ class ConstRangePermission extends (const_namespaceFn().ConstInterval) {
     }
 }
 
-;// ./src/common/model/tables/main-structures/table-cell.ts
+;// ../dev-richedit-common/dist/model/tables/main-structures/table-cell.js
 
 
 
@@ -23217,7 +23217,7 @@ class TableCell {
     }
 }
 
-;// ./src/common/model/tables/main-structures/table-row.ts
+;// ../dev-richedit-common/dist/model/tables/main-structures/table-row.js
 
 
 
@@ -23284,7 +23284,7 @@ class TableRow {
     }
 }
 
-;// ./src/common/model/history/items/tables/create-table-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/create-table-history-item.js
 
 
 class TableBasedHistoryItem extends HistoryItem {
@@ -23318,7 +23318,7 @@ class CreateTableHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/change-table-cell-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/change-table-cell-history-items.js
 
 class ShiftTableStartPositionToTheRightHistoryItem extends TableBasedHistoryItem {
     redo() {
@@ -23360,7 +23360,7 @@ class TableCellConditionalFormattingHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/table-row-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/table-row-properties-history-items.js
 
 
 class TableRowPropertiesHistoryItemBase extends TableBasedHistoryItem {
@@ -23451,7 +23451,7 @@ class TableRowTableRowAlignmentHistoryItem extends TableRowPropertiesUseHistoryI
     }
 }
 
-;// ./src/common/model/history/items/tables/table-cell-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/table-cell-properties-history-items.js
 
 
 class TableCellPropertiesHistoryItemBase extends TableBasedHistoryItem {
@@ -23562,7 +23562,7 @@ class TableCellShadingInfoHistoryItem extends TableCellPropertiesUseHistoryItemB
     }
 }
 
-;// ./src/common/model/tables/table-utils.ts
+;// ../dev-richedit-common/dist/model/tables/table-utils.js
 
 
 
@@ -23857,7 +23857,7 @@ class TableConditionalFormattingCalculator {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-importer.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-importer.js
 
 
 
@@ -23921,16 +23921,16 @@ class JSONTableImporter {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/margins.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/margins.js
 margins_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/metrics.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/metrics.js
 metrics_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygon.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/polygon.js
 polygon_namespaceFn();
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-box.js
 
 
 var LayoutBoxType;
@@ -24043,7 +24043,7 @@ class LayoutBox extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-anchored-object-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-anchored-object-box.js
 
 
 var AnchoredObjectLevelType;
@@ -24129,7 +24129,7 @@ class LayoutAnchoredObjectBox extends LayoutBox {
     }
 }
 
-;// ./src/common/model/floating-objects/enums.ts
+;// ../dev-richedit-common/dist/model/floating-objects/enums.js
 var RelativeWidthType;
 (function (RelativeWidthType) {
     RelativeWidthType[RelativeWidthType["Margin"] = 0] = "Margin";
@@ -24219,7 +24219,7 @@ var DrawingTextAnchoringType;
     DrawingTextAnchoringType[DrawingTextAnchoringType["Top"] = 5] = "Top";
 })(DrawingTextAnchoringType || (DrawingTextAnchoringType = {}));
 
-;// ./src/common/model/floating-objects/anchor-info.ts
+;// ../dev-richedit-common/dist/model/floating-objects/anchor-info.js
 
 
 
@@ -24348,7 +24348,7 @@ class AnchorInfo {
     }
 }
 
-;// ./src/common/model/floating-objects/sizes.ts
+;// ../dev-richedit-common/dist/model/floating-objects/sizes.js
 
 
 
@@ -24492,7 +24492,7 @@ var TextBoxSizeFlags;
     TextBoxSizeFlags[TextBoxSizeFlags["UseRelativeSizeHeight"] = 16] = "UseRelativeSizeHeight";
 })(TextBoxSizeFlags || (TextBoxSizeFlags = {}));
 
-;// ./src/common/model/shapes/shape.ts
+;// ../dev-richedit-common/dist/model/shapes/shape.js
 
 class Shape {
     constructor(fillColor = ColorHelper.NO_COLOR, outlineColor = ColorHelper.NO_COLOR, outlineWidth = 0) {
@@ -24524,7 +24524,7 @@ class Shape {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/non-visual-drawing-object-info.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/non-visual-drawing-object-info.js
 class NonVisualDrawingObjectInfo {
     copyFrom(obj) {
         this.id = obj.id;
@@ -24539,7 +24539,7 @@ class NonVisualDrawingObjectInfo {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/insert-picture-manipulator-params.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/insert-picture-manipulator-params.js
 
 
 
@@ -24585,7 +24585,7 @@ class AnchorPictureInfo extends BasePictureInfo {
     }
 }
 
-;// ./src/common/model/runs/anchored-picture-run.ts
+;// ../dev-richedit-common/dist/model/runs/anchored-picture-run.js
 
 
 
@@ -24609,7 +24609,7 @@ class AnchoredPictureRun extends PictureRun {
     }
 }
 
-;// ./src/common/model/runs/anchored-text-box-run.ts
+;// ../dev-richedit-common/dist/model/runs/anchored-text-box-run.js
 
 
 
@@ -24637,7 +24637,7 @@ class AnchoredTextBoxRun extends TextBoxRun {
     }
 }
 
-;// ./src/common/model/runs/inline-picture-run.ts
+;// ../dev-richedit-common/dist/model/runs/inline-picture-run.js
 
 
 
@@ -24665,7 +24665,7 @@ class InlinePictureRun extends PictureRun {
     }
 }
 
-;// ./src/common/model/runs/inline-text-box-run.ts
+;// ../dev-richedit-common/dist/model/runs/inline-text-box-run.js
 
 
 
@@ -24690,7 +24690,7 @@ class InlineTextBoxRun extends TextBoxRun {
     }
 }
 
-;// ./src/common/model/runs/text-run.ts
+;// ../dev-richedit-common/dist/model/runs/text-run.js
 
 
 
@@ -24723,7 +24723,7 @@ class TextRun extends RunBase {
     }
 }
 
-;// ./src/common/model/json/enums/json-floating-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-floating-enums.js
 var JSONShapeProperty;
 (function (JSONShapeProperty) {
     JSONShapeProperty[JSONShapeProperty["FillColor"] = 0] = "FillColor";
@@ -24832,7 +24832,7 @@ var JSONNonVisualDrawingObjectProperties;
     JSONNonVisualDrawingObjectProperties[JSONNonVisualDrawingObjectProperties["HoverHyperlink"] = 6] = "HoverHyperlink";
 })(JSONNonVisualDrawingObjectProperties || (JSONNonVisualDrawingObjectProperties = {}));
 
-;// ./src/common/model/json/importers/json-shape-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-shape-converter.js
 
 
 class JSONShapeConverter {
@@ -24852,7 +24852,7 @@ class JSONShapeConverter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/json-anchor-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/json-anchor-info-converter.js
 
 
 
@@ -24906,7 +24906,7 @@ class JSONAnchorInfoConverter {
     }
 }
 
-;// ./src/common/model/floating-objects/text-box-properties.ts
+;// ../dev-richedit-common/dist/model/floating-objects/text-box-properties.js
 
 
 class TextBoxProperties {
@@ -24962,7 +24962,7 @@ class TextBoxProperties {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/json-text-box-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/json-text-box-properties-converter.js
 
 
 
@@ -24993,7 +24993,7 @@ class JSONTextBoxPropertiesConverter {
     }
 }
 
-;// ./src/common/model/section/header-footer.ts
+;// ../dev-richedit-common/dist/model/section/header-footer.js
 
 class SectionHeadersFooters {
     static { this.INVALID_INDEX = -1; }
@@ -25068,7 +25068,7 @@ class SectionFooters extends SectionHeadersFooters {
     }
 }
 
-;// ./src/common/model/section/section.ts
+;// ../dev-richedit-common/dist/model/section/section.js
 
 
 
@@ -25101,7 +25101,7 @@ class Section {
     }
 }
 
-;// ./src/common/model/json/enums/json-control-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-control-enums.js
 var JSONRichEditBehaviorOptionsProperty;
 (function (JSONRichEditBehaviorOptionsProperty) {
     JSONRichEditBehaviorOptionsProperty[JSONRichEditBehaviorOptionsProperty["Copy"] = 0] = "Copy";
@@ -25175,7 +25175,7 @@ var JSONControlOptionsProperty;
     JSONControlOptionsProperty[JSONControlOptionsProperty["AllowZoom"] = 35] = "AllowZoom";
 })(JSONControlOptionsProperty || (JSONControlOptionsProperty = {}));
 
-;// ./src/common/model/json/enums/json-section-enums.ts
+;// ../dev-richedit-common/dist/model/json/enums/json-section-enums.js
 var JSONSection;
 (function (JSONSection) {
     JSONSection[JSONSection["StartPos"] = 0] = "StartPos";
@@ -25221,7 +25221,7 @@ var JSONSectionProperty;
     JSONSectionProperty[JSONSectionProperty["ContinueNumbering"] = 17] = "ContinueNumbering";
 })(JSONSectionProperty || (JSONSectionProperty = {}));
 
-;// ./src/common/model/section/section-column-properties.ts
+;// ../dev-richedit-common/dist/model/section/section-column-properties.js
 
 class SectionColumnProperties {
     constructor(width, space) {
@@ -25253,7 +25253,7 @@ class SectionColumnProperties {
     }
 }
 
-;// ./src/common/model/section/paper-kind.ts
+;// ../dev-richedit-common/dist/model/section/paper-kind.js
 
 var PaperKind;
 (function (PaperKind) {
@@ -25512,7 +25512,7 @@ class PaperSizeConverter {
     }
 }
 
-;// ./src/common/model/section/line-numbering-properties.ts
+;// ../dev-richedit-common/dist/model/section/line-numbering-properties.js
 
 class LineNumberDefaults {
     static { this.countBy = 0; }
@@ -25550,7 +25550,7 @@ class LineNumberingProperties {
     }
 }
 
-;// ./src/common/model/section/section-properties.ts
+;// ../dev-richedit-common/dist/model/section/section-properties.js
 
 
 
@@ -25664,7 +25664,7 @@ class SectionProperties {
     }
 }
 
-;// ./src/common/model/json/importers/section/json-columns-section-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/section/json-columns-section-properties-converter.js
 
 
 class JSONColumnsSectionPropertiesConverter {
@@ -25686,7 +25686,7 @@ class JSONColumnsSectionPropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/section/json-section-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/section/json-section-properties-converter.js
 
 
 
@@ -25742,7 +25742,7 @@ class JSONSectionPropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-cell-borders-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-cell-borders-converter.js
 
 
 
@@ -25773,7 +25773,7 @@ class JSONTableCellBordersConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-cell-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-cell-properties-converter.js
 
 
 
@@ -25809,7 +25809,7 @@ class JSONTableCellPropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/table/json-table-row-properties-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/table/json-table-row-properties-converter.js
 
 
 
@@ -25839,7 +25839,7 @@ class JSONTableRowPropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/json-importer.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-importer.js
 /* unused harmony import specifier */ var json_importer_FixedInterval;
 /* unused harmony import specifier */ var json_importer_ListUtils;
 /* unused harmony import specifier */ var json_importer_JSONFixedInterval;
@@ -26015,7 +26015,7 @@ class SizeExporter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/sizes/json-anchor-text-box-size-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/sizes/json-anchor-text-box-size-converter.js
 
 
 
@@ -26038,7 +26038,7 @@ class JSONAnchorTextBoxSizeConverterConverter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/sizes/json-inline-picture-size-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/sizes/json-inline-picture-size-converter.js
 
 
 
@@ -26056,7 +26056,7 @@ class JSONInlinePictureSizeConverterConverter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/sizes/json-inline-text-box-size-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/sizes/json-inline-text-box-size-converter.js
 
 
 
@@ -26074,7 +26074,7 @@ class JSONInlineTextBoxSizeConverterConverter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/json-non-visual-properties.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/json-non-visual-properties.js
 
 
 class JSONNonVisualPropertiesConverter {
@@ -26098,7 +26098,7 @@ class JSONNonVisualPropertiesConverter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/run-importers.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/run-importers.js
 
 
 
@@ -26178,7 +26178,7 @@ class InlineTextBoxRunImporter extends BaseRunImporter {
     }
 }
 
-;// ./src/common/model/json/importers/sub-document/json-sub-document-importer.ts
+;// ../dev-richedit-common/dist/model/json/importers/sub-document/json-sub-document-importer.js
 
 
 
@@ -26306,7 +26306,7 @@ class JSONSubDocumentImporter {
     }
 }
 
-;// ./src/common/model/json/web-caches-exporter.ts
+;// ../dev-richedit-common/dist/model/json/web-caches-exporter.js
 
 
 
@@ -26399,7 +26399,7 @@ class WebCachesExporter {
     }
 }
 
-;// ./src/common/model/tables/styles/table-cell-style.ts
+;// ../dev-richedit-common/dist/model/tables/styles/table-cell-style.js
 
 class TableCellStyle extends StyleBase {
     static { this.DEFAULT_STYLENAME = ""; }
@@ -26413,7 +26413,7 @@ class TableCellStyle extends StyleBase {
     }
 }
 
-;// ./src/common/model/tables/styles/table-style.ts
+;// ../dev-richedit-common/dist/model/tables/styles/table-style.js
 
 
 class TableStyle extends StyleBase {
@@ -26433,7 +26433,7 @@ class TableStyle extends StyleBase {
     }
 }
 
-;// ./src/common/model/styles-manager.ts
+;// ../dev-richedit-common/dist/model/styles-manager.js
 
 
 
@@ -26741,7 +26741,7 @@ class StylesManager {
     }
 }
 
-;// ./src/common/model/full-chunk-and-run-info.ts
+;// ../dev-richedit-common/dist/model/full-chunk-and-run-info.js
 class ChunkAndRunIndexes {
     constructor(chunkIndex, runIndex) {
         this.chunkIndex = chunkIndex;
@@ -26773,7 +26773,7 @@ class FullChunkAndRunInfo {
     }
 }
 
-;// ./src/common/model/model-iterator.ts
+;// ../dev-richedit-common/dist/model/model-iterator.js
 
 
 class ModelIterator extends FullChunkAndRunInfo {
@@ -26879,7 +26879,7 @@ class ModelIterator extends FullChunkAndRunInfo {
     }
 }
 
-;// ./src/common/spelling/helpers.ts
+;// ../dev-richedit-common/dist/spelling/helpers.js
 
 
 
@@ -26934,7 +26934,7 @@ class ModelWordPositionHelper {
     }
 }
 
-;// ./src/common/spelling/intervals.ts
+;// ../dev-richedit-common/dist/spelling/intervals.js
 
 class SpellCheckerInterval extends (fixed_namespaceFn().FixedInterval) {
     setStart(start) {
@@ -26975,7 +26975,7 @@ class IgnoredInterval extends SpellCheckerInterval {
     }
 }
 
-;// ./src/common/spelling/spell-checker.ts
+;// ../dev-richedit-common/dist/spelling/spell-checker.js
 class SpellChecker {
     constructor(misspelledIntervalsChangesListener, settings) {
         this.misspelledIntervalsChangesListener = misspelledIntervalsChangesListener;
@@ -27066,7 +27066,7 @@ class SpellingErrorInfo {
     }
 }
 
-;// ./src/common/spelling/intervals-collections.ts
+;// ../dev-richedit-common/dist/spelling/intervals-collections.js
 
 
 
@@ -27223,7 +27223,7 @@ class IgnoredWordsCollection {
     }
 }
 
-;// ./src/common/spelling/intervals-manager.ts
+;// ../dev-richedit-common/dist/spelling/intervals-manager.js
 
 
 
@@ -27443,7 +27443,7 @@ class SpellCheckerIntervalsManager {
     }
 }
 
-;// ./src/common/model/character/run-iterator.ts
+;// ../dev-richedit-common/dist/model/character/run-iterator.js
 
 class RunIterator {
     constructor(runs, chunks, sections, indexForChunks, indexForSections) {
@@ -27504,7 +27504,7 @@ class RunIterator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/bookmark/created.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/bookmark/created.js
 
 class BookmarkCreatedSubDocumentChange {
     constructor(subDocumentId, bkmTempate, deleted = false) {
@@ -27520,7 +27520,7 @@ class BookmarkCreatedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/bookmark/deleted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/bookmark/deleted.js
 
 class BookmarkDeletedSubDocumentChange {
     constructor(subDocumentId, bkmTempate, deleted = false) {
@@ -27536,7 +27536,7 @@ class BookmarkDeletedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/base-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/base-manipulator.js
 class BaseManipulator {
     get history() { return this.modelManipulator.modelManager.history; }
     get model() { return this.modelManipulator.modelManager.model; }
@@ -27545,7 +27545,7 @@ class BaseManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/bookmarks-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/bookmarks-manipulator.js
 
 
 
@@ -27618,7 +27618,7 @@ class BookmarksManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/position/position.ts
+;// ../dev-richedit-common/dist/model/position/position.js
 class Position {
     constructor(value) {
         this.value = value;
@@ -27635,7 +27635,7 @@ class Position {
     }
 }
 
-;// ./src/common/model/position/position-manager.ts
+;// ../dev-richedit-common/dist/model/position/position-manager.js
 
 
 
@@ -27742,7 +27742,7 @@ class PositionManager {
     }
 }
 
-;// ./src/common/layout-formatter/box/generator/one-dimension-itertors.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/generator/one-dimension-itertors.js
 
 class OneDimensionItertor {
     constructor(objects) {
@@ -27776,7 +27776,7 @@ class SectionIterator extends OneDimensionItertor {
     }
 }
 
-;// ./src/common/layout-formatter/box/box-wrap.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/box-wrap.js
 
 class BoxWrap {
     constructor(box, info) {
@@ -27816,7 +27816,7 @@ class BoxWrapFieldInfo {
     }
 }
 
-;// ./src/common/layout-formatter/box/generator/recursive-objects-iterators.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/generator/recursive-objects-iterators.js
 
 
 
@@ -27938,7 +27938,7 @@ class FieldIterator extends RecursiveObjectsIterator {
     }
 }
 
-;// ./src/common/model/sub-document.ts
+;// ../dev-richedit-common/dist/model/sub-document.js
 
 
 
@@ -28464,7 +28464,7 @@ function internalValidateInterval(subDocument, interval) {
     interval.end = Math.min(interval.end, documentEndPosition);
 }
 
-;// ./src/common/model/web-settings.ts
+;// ../dev-richedit-common/dist/model/web-settings.js
 class WebSettings {
     constructor() {
         this.leftMargin = 0;
@@ -28487,7 +28487,7 @@ class WebSettings {
     }
 }
 
-;// ./src/common/model/tables/grid/table-cell-grid-info.ts
+;// ../dev-richedit-common/dist/model/tables/grid/table-cell-grid-info.js
 
 class CellGridInfo {
     constructor(rowIndex, gridCellIndex, cellIndexes) {
@@ -28537,7 +28537,7 @@ class CellGridInfo {
     }
 }
 
-;// ./src/common/model/tables/grid/grid-maker.ts
+;// ../dev-richedit-common/dist/model/tables/grid/grid-maker.js
 
 
 class GridMaker {
@@ -28564,7 +28564,7 @@ class GridMaker {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/grid.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/grid.js
 
 
 class Grid {
@@ -28579,7 +28579,7 @@ class Grid {
     }
 }
 
-;// ./src/common/model/model-checks/position.ts
+;// ../dev-richedit-common/dist/model/model-checks/position.js
 
 
 
@@ -28680,7 +28680,7 @@ class PositionChecker {
     }
 }
 
-;// ./src/common/model/model-checks/check-all.ts
+;// ../dev-richedit-common/dist/model/model-checks/check-all.js
 
 
 
@@ -28920,7 +28920,7 @@ class ModelChecker {
     }
 }
 
-;// ./src/common/utils/hexadecimal-converter.ts
+;// ../dev-richedit-common/dist/utils/hexadecimal-converter.js
 
 const tableStr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 const table = tableStr.split("");
@@ -28980,7 +28980,7 @@ function hexadecimal_converter_atob(base64) {
     return result.join('');
 }
 
-;// ./src/common/utils/map-creator.ts
+;// ../dev-richedit-common/dist/utils/map-creator.js
 class MapCreator {
     constructor(result = {}) {
         this.result = result;
@@ -29003,7 +29003,7 @@ class MapCreator {
     }
 }
 
-;// ./src/common/formats/utils/extension-helper.ts
+;// ../dev-richedit-common/dist/formats/utils/extension-helper.js
 
 class ExtensionHelper {
     static { this.extToMimeType = new MapCreator()
@@ -29040,7 +29040,7 @@ class ExtensionHelper {
     }
 }
 
-;// ./src/common/document-format.ts
+;// ../dev-richedit-common/dist/document-format.js
 
 var DocumentFormat;
 (function (DocumentFormat) {
@@ -29069,7 +29069,7 @@ const documentFormatIntoMimeType = {
     [DocumentFormat.Html]: (mime_type_namespaceFn().DxMimeType).Html,
 };
 
-;// ./src/common/model/model-checks/comparer.ts
+;// ../dev-richedit-common/dist/model/model-checks/comparer.js
 
 
 
@@ -29332,10 +29332,10 @@ class ModelComparer {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/formatters/date-time-field.js
 date_time_field_namespaceFn();
 
-;// ./src/common/selection/input-position-base.ts
+;// ../dev-richedit-common/dist/selection/input-position-base.js
 
 
 
@@ -29577,7 +29577,7 @@ class InputPositionParagraphProperties {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/cell-grid-info-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/cell-grid-info-manager.js
 
 class CellGridInfoManager {
     constructor(table) {
@@ -29590,7 +29590,7 @@ class CellGridInfoManager {
     }
 }
 
-;// ./src/common/selection/selected-cells-engine.ts
+;// ../dev-richedit-common/dist/selection/selected-cells-engine.js
 
 
 
@@ -29833,7 +29833,7 @@ class TableSelectionExtender {
     }
 }
 
-;// ./src/common/selection/selected-special-run-info.ts
+;// ../dev-richedit-common/dist/selection/selected-special-run-info.js
 
 
 class SelectedSpecialRunInfo {
@@ -29933,7 +29933,7 @@ class SelectedSpecialRunInfo {
     }
 }
 
-;// ./src/common/selection/selection-intervals-info.ts
+;// ../dev-richedit-common/dist/selection/selection-intervals-info.js
 
 
 
@@ -29999,7 +29999,7 @@ class SelectionIntervalsInfo {
     }
 }
 
-;// ./src/common/model/manipulators/utils/manipulator-params-base.ts
+;// ../dev-richedit-common/dist/model/manipulators/utils/manipulator-params-base.js
 
 
 
@@ -30053,7 +30053,7 @@ class ManipulatorParamsCharacterPropertiesBased extends ManipulatorParamsPositio
     }
 }
 
-;// ./src/common/model/manipulators/text-manipulator/insert-text-manipulator-params.ts
+;// ../dev-richedit-common/dist/model/manipulators/text-manipulator/insert-text-manipulator-params.js
 
 
 
@@ -30074,7 +30074,7 @@ class InsertLayoutDependentTextManipulatorParams extends InsertTextManipulatorPa
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser.js
 
 
 
@@ -30524,7 +30524,7 @@ class FieldCodeParser {
     }
 }
 
-;// ./src/common/model/fields/names.ts
+;// ../dev-richedit-common/dist/model/fields/names.js
 var FieldName;
 (function (FieldName) {
     FieldName[FieldName["Unknown"] = 0] = "Unknown";
@@ -30543,7 +30543,7 @@ var FieldName;
     FieldName[FieldName["If"] = 13] = "If";
 })(FieldName || (FieldName = {}));
 
-;// ./src/common/model/history/items/change-field-hyperlink-info-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/change-field-hyperlink-info-history-item.js
 
 class ChangeFieldHyperlinkInfoHistoryItem extends HistoryItem {
     constructor(modelManipulator, boundSubDocument, fieldIndex, newInfo) {
@@ -30560,7 +30560,7 @@ class ChangeFieldHyperlinkInfoHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/changes/sub-document/field/inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/field/inserted.js
 
 class FieldInsertedSubDocumentChange {
     constructor(subDocumentId, startPosition, separatorPosition, endPosition) {
@@ -30572,7 +30572,7 @@ class FieldInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/history/items/field-insert-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/field-insert-history-item.js
 
 
 
@@ -30614,7 +30614,7 @@ class FieldInsertHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-client-updating-base.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-client-updating-base.js
 
 
 
@@ -30646,7 +30646,7 @@ class FieldCodeParserClientUpdatingBase extends FieldCodeParser {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-date.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-date.js
 
 
 
@@ -30681,7 +30681,7 @@ class FieldCodeParserDate extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/json/importers/image-cache-info-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/image-cache-info-converter.js
 
 
 
@@ -30718,7 +30718,7 @@ class JSONCacheImageInfoConverter {
     }
 }
 
-;// ./src/common/model/drawing/transform/color-transform-base.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/color-transform-base.js
 
 
 
@@ -30758,7 +30758,7 @@ class ColorTransformBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/color-transform-value-base.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/color-transform-value-base.js
 
 
 
@@ -30798,7 +30798,7 @@ class ColorTransformValueBase extends ColorTransformBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/alpha-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/alpha-color-transform.js
 
 
 
@@ -30814,7 +30814,7 @@ class AlphaColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/color-transform-collection.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/color-transform-collection.js
 
 class ColorTransformCollection {
     constructor(transforms = []) {
@@ -30840,7 +30840,7 @@ class ColorTransformCollection {
     }
 }
 
-;// ./src/common/model/drawing/drawing-color.ts
+;// ../dev-richedit-common/dist/model/drawing/drawing-color.js
 
 
 
@@ -30932,7 +30932,7 @@ class DrawingColor {
     }
 }
 
-;// ./src/common/model/json/importers/json-drawing-color-converter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-drawing-color-converter.js
 
 
 
@@ -30974,7 +30974,7 @@ class JSONScRGBColorConverter {
     }
 }
 
-;// ./src/common/model/numbering-lists/numbering-list-style.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-list-style.js
 
 class NumberingListStyle extends StyleBase {
     constructor(styleName, localizedName, deleted, hidden, semihidden, isDefault, numberingListIndex, id) {
@@ -30986,7 +30986,7 @@ class NumberingListStyle extends StyleBase {
     }
 }
 
-;// ./src/common/model/json/importers/json-styles-exporter.ts
+;// ../dev-richedit-common/dist/model/json/importers/json-styles-exporter.js
 
 
 
@@ -31161,7 +31161,7 @@ class JSONStylesExporter {
     }
 }
 
-;// ./src/common/model/json/importers/numbering-list/json-numbering-list-importer.ts
+;// ../dev-richedit-common/dist/model/json/importers/numbering-list/json-numbering-list-importer.js
 
 
 
@@ -31225,7 +31225,7 @@ class JSONNumberingListImporter {
     }
 }
 
-;// ./src/common/model/json/importers/server-model-inserter.ts
+;// ../dev-richedit-common/dist/model/json/importers/server-model-inserter.js
 
 
 
@@ -31272,7 +31272,7 @@ class ServerModelInserter {
     }
 }
 
-;// ./src/common/model/fields/field-request-manager.ts
+;// ../dev-richedit-common/dist/model/fields/field-request-manager.js
 
 
 
@@ -31364,7 +31364,7 @@ var ServerUpdateFieldType;
     ServerUpdateFieldType[ServerUpdateFieldType["MergeField"] = 2] = "MergeField";
 })(ServerUpdateFieldType || (ServerUpdateFieldType = {}));
 
-;// ./src/common/model/fields/parsers/field-code-parser-doc-variable.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-doc-variable.js
 
 
 
@@ -31440,7 +31440,7 @@ class FieldCodeParserDocVariable extends FieldCodeParser {
     }
 }
 
-;// ./src/common/model/history/items/apply-style-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/apply-style-history-items.js
 
 
 class ApplyCharacterStyleHistoryItem extends IntervalBasedHistoryItem {
@@ -31484,7 +31484,7 @@ class ApplyTableStyleHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/apply-field-hyperlink-style-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/apply-field-hyperlink-style-history-item.js
 
 
 
@@ -31544,7 +31544,7 @@ class ApplyFieldHyperlinkStyleHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-hyperlink.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-hyperlink.js
 
 
 
@@ -31609,7 +31609,7 @@ class FieldCodeParserHyperlink extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-merge-field.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-merge-field.js
 
 
 
@@ -31654,7 +31654,7 @@ class FieldCodeParserMailMerge extends FieldCodeParserDocVariable {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-num-pages.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-num-pages.js
 
 
 class FieldCodeParserNumPages extends FieldCodeParserClientUpdatingBase {
@@ -31671,7 +31671,7 @@ class FieldCodeParserNumPages extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/layout/document-layout-details-level.ts
+;// ../dev-richedit-common/dist/layout/document-layout-details-level.js
 var DocumentLayoutDetailsLevel;
 (function (DocumentLayoutDetailsLevel) {
     DocumentLayoutDetailsLevel[DocumentLayoutDetailsLevel["None"] = -1] = "None";
@@ -31686,7 +31686,7 @@ var DocumentLayoutDetailsLevel;
     DocumentLayoutDetailsLevel[DocumentLayoutDetailsLevel["Max"] = 255] = "Max";
 })(DocumentLayoutDetailsLevel || (DocumentLayoutDetailsLevel = {}));
 
-;// ./src/common/layout/layout-point.ts
+;// ../dev-richedit-common/dist/layout/layout-point.js
 
 class LayoutPoint extends (point_namespaceFn().Point) {
     constructor(pageIndex, pageX, pageY) {
@@ -31707,7 +31707,7 @@ class LayoutPoint extends (point_namespaceFn().Point) {
     }
 }
 
-;// ./src/common/layout/layout-position.ts
+;// ../dev-richedit-common/dist/layout/layout-position.js
 
 
 
@@ -32079,7 +32079,7 @@ class LayoutPositionDiscardHelper {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/comparers.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/comparers.js
 
 function posAndAncInfoOneSubDocComparer(a, b) {
     const aAncInfo = a.anchorInfo;
@@ -32113,7 +32113,7 @@ function getLayoutAnchoredObjectBoxComparer(anchorObjectsPositionInfo) {
     };
 }
 
-;// ./src/common/layout-formatter/floating/page-anchored-object-holder.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/page-anchored-object-holder.js
 
 
 
@@ -32181,7 +32181,7 @@ class PageAnchoredObjectHolder {
     }
 }
 
-;// ./src/common/layout-formatter/floating/render-level-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/render-level-calculator.js
 
 
 
@@ -32369,7 +32369,7 @@ class UnfoldedObjectInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/utils/table-anchored-objects-holder.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/utils/table-anchored-objects-holder.js
 class TableAnchoredObjectsHolder {
     constructor() {
         this.holder = new Map();
@@ -32399,7 +32399,7 @@ class TableAnchoredObjectsHolder {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-page.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-page.js
 
 
 
@@ -32866,7 +32866,7 @@ class CellIteratorPosition {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/base-logger/log-list-helper.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/log-list-helper.js
 
 class LogListHelper {
     static level_1(handler, list, prefix = "", sep = "\n") {
@@ -32880,7 +32880,7 @@ class LogListHelper {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/base-logger/log-obj-to-str.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/base-logger/log-obj-to-str.js
 
 
 
@@ -33167,7 +33167,7 @@ class LogObjToStr {
     }
 }
 
-;// ./src/common/layout-engine/layout-position-creator.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-position-creator.js
 
 
 
@@ -33449,7 +33449,7 @@ class LayoutPositionOtherSubDocumentCreator extends LayoutPositionCreator {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-page.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-page.js
 
 
 
@@ -33476,7 +33476,7 @@ class FieldCodeParserPage extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-page-ref.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-page-ref.js
 
 
 
@@ -33522,7 +33522,7 @@ class FieldCodeParserPageRef extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-seq.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-seq.js
 
 
 
@@ -33587,7 +33587,7 @@ class FieldCodeParserSeq extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-tc.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-tc.js
 
 
 
@@ -33626,7 +33626,7 @@ class FieldCodeParserTc extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-time.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-time.js
 
 
 class FieldCodeParserTime extends FieldCodeParserDate {
@@ -33636,10 +33636,10 @@ class FieldCodeParserTime extends FieldCodeParserDate {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/encode.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/encode.js
 encode_namespaceFn();
 
-;// ./src/common/measurer/measure-info.ts
+;// ../dev-richedit-common/dist/measurer/measure-info.js
 
 
 class MeasureInfo {
@@ -33663,7 +33663,7 @@ class MeasureInfoNonText extends MeasureInfo {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-tab-space-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-tab-space-box.js
 
 
 
@@ -33790,7 +33790,7 @@ class LayoutTabSpaceBoxJustForBoxIterator extends LayoutTabSpaceBox {
     }
 }
 
-;// ./src/common/model/history/items/bookmark-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/bookmark-history-items.js
 
 class BookmarkHistoryItemBase extends HistoryItem {
     constructor(modelManipulator, boundSubDocument, bkmTemplate) {
@@ -33816,7 +33816,7 @@ class DeleteBookmarkHistoryItem extends BookmarkHistoryItemBase {
     }
 }
 
-;// ./src/common/model/manipulators/paragraph-manipulator/insert-paragraph-manipulator-params.ts
+;// ../dev-richedit-common/dist/model/manipulators/paragraph-manipulator/insert-paragraph-manipulator-params.js
 
 
 
@@ -33874,7 +33874,7 @@ class InsertParagraphManipulatorParams extends ManipulatorParamsCharacterPropert
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-toc.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-toc.js
 
 
 
@@ -34191,7 +34191,7 @@ class RangedArg {
     }
 }
 
-;// ./src/common/model/fields/parsers/fill-in.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/fill-in.js
 
 
 
@@ -34211,7 +34211,7 @@ class FieldCodeParserFillIn extends FieldCodeParserClientUpdatingBase {
     }
 }
 
-;// ./src/common/model/fields/parsers/field-code-parser-if.ts
+;// ../dev-richedit-common/dist/model/fields/parsers/field-code-parser-if.js
 
 
 class FieldCodeParserIf extends FieldCodeParserClientUpdatingBase {
@@ -34353,7 +34353,7 @@ class IfExpressionMissingParametersError extends IfExpressionError {
     }
 }
 
-;// ./src/common/model/fields/tree-creator.ts
+;// ../dev-richedit-common/dist/model/fields/tree-creator.js
 
 
 
@@ -34562,7 +34562,7 @@ class FindFieldNameResult {
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-box-iterator-base.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-box-iterator-base.js
 
 class LayoutBoxIteratorBase {
     constructor(subDocument, layout, intervalStart, intervalEnd) {
@@ -34682,7 +34682,7 @@ class LayoutBoxIteratorBase {
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-position-advance-helpers/base-advance-helper.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-position-advance-helpers/base-advance-helper.js
 
 
 
@@ -34811,7 +34811,7 @@ class LayoutPositionBaseAdvanceHelper {
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-position-advance-helpers/backward-helper.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-position-advance-helpers/backward-helper.js
 
 
 
@@ -34900,7 +34900,7 @@ class LayoutPositionAdvanceBackwardHelper extends LayoutPositionBaseAdvanceHelpe
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-position-advance-helpers/forward-helper.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-position-advance-helpers/forward-helper.js
 
 
 
@@ -34993,7 +34993,7 @@ class LayoutPositionAdvanceForwardHelper extends LayoutPositionBaseAdvanceHelper
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-box-iterator-main-sub-document.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-box-iterator-main-sub-document.js
 
 
 
@@ -35024,7 +35024,7 @@ class LayoutBoxIteratorMainSubDocument extends LayoutBoxIteratorBase {
     }
 }
 
-;// ./src/common/layout-engine/layout-box-iterator/layout-box-iterator-other-sub-document.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-box-iterator/layout-box-iterator-other-sub-document.js
 
 
 
@@ -35045,7 +35045,7 @@ class LayoutBoxIteratorOtherSubDocument extends LayoutBoxIteratorBase {
     }
 }
 
-;// ./src/common/model/history/items/insert-text-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/insert-text-history-item.js
 
 
 class InsertTextHistoryItem extends HistoryItem {
@@ -35064,7 +35064,7 @@ class InsertTextHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/find-replace-helper.ts
+;// ../dev-richedit-common/dist/model/find-replace-helper.js
 
 
 
@@ -35560,7 +35560,7 @@ class BackwardCharacterIterator extends CharacterIteratorBase {
     }
 }
 
-;// ./src/common/model/sub-document-collection.ts
+;// ../dev-richedit-common/dist/model/sub-document-collection.js
 
 class SubDocumentCollection {
     constructor() {
@@ -35603,7 +35603,7 @@ class SubDocumentCollection {
     }
 }
 
-;// ./src/common/model/document-model.ts
+;// ../dev-richedit-common/dist/model/document-model.js
 
 
 
@@ -36025,7 +36025,7 @@ class DocumentVariables {
     }
 }
 
-;// ./src/client/model-api/api-utils/parameter-checker.ts
+;// ./src/model-api/api-utils/parameter-checker.ts
 
 
 
@@ -36123,7 +36123,7 @@ class ApiParametersChecker {
     }
 }
 
-;// ./src/common/model/character/character-properties-helper.ts
+;// ../dev-richedit-common/dist/model/character/character-properties-helper.js
 
 
 class CharacterPropertiesApplier {
@@ -36183,7 +36183,7 @@ class CharacterPropertiesApplier {
     }
 }
 
-;// ./src/client/model-api/api-utils/api-utils.ts
+;// ./src/model-api/api-utils/api-utils.ts
 
 
 
@@ -36305,7 +36305,7 @@ function getRestrictedInterval(interval, minBound = (constants_namespaceFn().Con
     return (fixed_namespaceFn().FixedInterval).fromPositions(start, Math.max(start, end));
 }
 
-;// ./src/client/model-api/api-utils/model-parameter-checker.ts
+;// ./src/model-api/api-utils/model-parameter-checker.ts
 
 
 
@@ -36347,7 +36347,7 @@ class ModelParametersChecker {
     }
 }
 
-;// ./src/client/model-api/character-properties.ts
+;// ./src/model-api/character-properties.ts
 
 
 
@@ -36460,7 +36460,7 @@ function setCharacterProperties(processor, subDocument, coreInterval, characterP
     processor.endUpdate();
 }
 
-;// ./src/common/model/changes/sub-document/field/fields-show-code-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/field/fields-show-code-changed.js
 
 class FieldsShowCodeChangedSubDocumentChange {
     constructor(subDocumentId, fieldInterval) {
@@ -36470,7 +36470,7 @@ class FieldsShowCodeChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/field/hyperlink-info-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/field/hyperlink-info-changed.js
 
 class HyperlinkInfoChangedSubDocumentChange {
     constructor(subDocumentId, fieldResultInterval, fieldCodeInterval, newHyperlinkInfo) {
@@ -36482,7 +36482,7 @@ class HyperlinkInfoChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/column-width-engine/column-interval.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/column-width-engine/column-interval.js
 
 class ColumnInterval {
     constructor(width, colSpan, type) {
@@ -36505,7 +36505,7 @@ class ColumnInterval {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/column-width-engine/iterator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/column-width-engine/iterator.js
 class ColumnIntervalWidthIterator {
     constructor(columnsInfo) {
         this.columnsInfo = columnsInfo;
@@ -36527,7 +36527,7 @@ class ColumnIntervalWidthIterator {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/column-width-engine/calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/column-width-engine/calculator.js
 
 
 
@@ -36623,7 +36623,7 @@ class Calculator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/style/table-style-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/style/table-style-changed.js
 
 class TableStyleChangedSubDocumentChange {
     constructor(subDocumentId, table, newStyle) {
@@ -36634,7 +36634,7 @@ class TableStyleChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/cell-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/cell-inserted.js
 
 class TableCellInsertedSubDocumentChange {
     constructor(subDocumentId, table, rowIndex, cellIndex) {
@@ -36646,7 +36646,7 @@ class TableCellInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/cell-merged-horizontally.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/cell-merged-horizontally.js
 
 class TableCellMergedHorizontallySubDocumentChange {
     constructor(subDocumentId, table, rowIndex, cellIndex, rightDirection) {
@@ -36659,7 +36659,7 @@ class TableCellMergedHorizontallySubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/cell-removed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/cell-removed.js
 
 class TableCellRemovedSubDocumentChange {
     constructor(subDocumentId, table, rowIndex, cellIndex) {
@@ -36671,7 +36671,7 @@ class TableCellRemovedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/cell-splitted-horizontally.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/cell-splitted-horizontally.js
 
 class TableCellSplittedHorizontallySubDocumentChange {
     constructor(subDocumentId, table, rowIndex, cellIndex, rightDirection) {
@@ -36684,7 +36684,7 @@ class TableCellSplittedHorizontallySubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/created.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/created.js
 
 class TableCreatedSubDocumentChange {
     constructor(subDocumentId, table) {
@@ -36694,7 +36694,7 @@ class TableCreatedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/removed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/removed.js
 
 class TableRemovedSubDocumentChange {
     constructor(subDocumentId, startPosition, endPosition, nestedLevel, removedText) {
@@ -36707,7 +36707,7 @@ class TableRemovedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/row-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/row-inserted.js
 
 class TableRowInsertedSubDocumentChange {
     constructor(subDocumentId, table, rowIndex) {
@@ -36718,7 +36718,7 @@ class TableRowInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/row-removed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/row-removed.js
 
 class TableRowRemovedSubDocumentChange {
     constructor(subDocumentId, table, rowIndex) {
@@ -36729,7 +36729,7 @@ class TableRowRemovedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/start-position-shifted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/start-position-shifted.js
 
 class TableStartPositionShiftedSubDocumentChange {
     constructor(subDocumentId, table, oldPosition, newPosition) {
@@ -36741,7 +36741,7 @@ class TableStartPositionShiftedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/history/items/remove-interval-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/remove-interval-history-item.js
 
 class RemoveIntervalHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, setPropertiesSecondParagraph) {
@@ -36756,7 +36756,7 @@ class RemoveIntervalHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/remove-table-cell-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/remove-table-cell-history-item.js
 
 class RemoveTableCellHistoryItem extends TableBasedHistoryItem {
     constructor(modelManipulator, subDocument, tableIndex, rowIndex, cellIndex) {
@@ -36774,7 +36774,7 @@ class RemoveTableCellHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/remove-table-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/remove-table-history-item.js
 
 class RemoveTableHistoryItem extends TableBasedHistoryItem {
     redo() {
@@ -36787,7 +36787,7 @@ class RemoveTableHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/remove-table-row-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/remove-table-row-history-item.js
 
 class RemoveTableRowHistoryItem extends TableBasedHistoryItem {
     constructor(modelManipulator, subDocument, tableIndex, rowIndex) {
@@ -36805,7 +36805,7 @@ class RemoveTableRowHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/table-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/table-properties-history-items.js
 
 
 class TablePropertiesHistoryItemBase extends TableBasedHistoryItem {
@@ -36920,7 +36920,7 @@ class TableIsTableOverlapHistoryItem extends (/* unused pure expression or super
     }
 }
 
-;// ./src/common/model/history/items/tables/split-table-cell-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/split-table-cell-history-item.js
 
 class SplitTableCellToTheLeftHistoryItem extends TableBasedHistoryItem {
     constructor(modelManipulator, boundSubDocument, tableIndex, rowIndex, cellIndex, copyProperties) {
@@ -36951,7 +36951,7 @@ class SplitTableCellToTheRightHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/tables/insert-table-cell-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/insert-table-cell-operation.js
 
 
 
@@ -37016,7 +37016,7 @@ class InsertTableCellToTheRightOperation extends InsertTableCellOperationBase {
     }
 }
 
-;// ./src/common/model/history/items/insert-paragraph-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/insert-paragraph-history-item.js
 
 
 
@@ -37033,7 +37033,7 @@ class InsertParagraphHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/tables/insert-table-row-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/tables/insert-table-row-history-item.js
 
 class InsertTableRowHistoryItem extends TableBasedHistoryItem {
     constructor(modelManipulator, boundSubDocument, tableIndex, patternRow, targetRowIndex, cellIntervals) {
@@ -37050,7 +37050,7 @@ class InsertTableRowHistoryItem extends TableBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/tables/insert-table-row-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/insert-table-row-operation.js
 
 
 
@@ -37158,7 +37158,7 @@ class InsertTableRowBelowOperation extends InsertTableRowOperationBase {
     }
 }
 
-;// ./src/common/model/manipulators/tables/merge-table-cells-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/merge-table-cells-operation.js
 
 
 
@@ -37310,7 +37310,7 @@ class DeleteOneTableCellWithShiftToTheUpOperation extends MergeTwoTableCellsVert
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/cell-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/cell-property-changed.js
 
 class TableCellPropertyChangedSubDocumentChange {
     get subDocumentId() { return this.subDocument.id; }
@@ -37322,7 +37322,7 @@ class TableCellPropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/history/states/history-item-state.ts
+;// ../dev-richedit-common/dist/model/history/states/history-item-state.js
 
 class HistoryItemState {
     constructor(...values) {
@@ -37357,7 +37357,7 @@ class HistoryItemIntervalState extends HistoryItemState {
     }
 }
 
-;// ./src/common/model/history/states/history-item-state-object.ts
+;// ../dev-richedit-common/dist/model/history/states/history-item-state-object.js
 
 
 
@@ -37691,7 +37691,7 @@ class HistoryItemInlineObjectPropertiesStateObject extends HistoryItemIntervalSt
     }
 }
 
-;// ./src/common/model/manipulators/tables/table-cell-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/table-cell-properties-manipulator.js
 
 
 
@@ -37853,7 +37853,7 @@ class TableCellPropertiesWithUseManipulatorCore {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/property-changed.js
 
 class TablePropertyChangedSubDocumentChange {
     get subDocumentId() { return this.subDocument.id; }
@@ -37865,7 +37865,7 @@ class TablePropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/tables/table-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/table-properties-manipulator.js
 
 
 
@@ -37995,7 +37995,7 @@ class TablePropertiesWithUseManipulatorCore {
     }
 }
 
-;// ./src/common/model/changes/sub-document/table/row-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/table/row-property-changed.js
 
 class TableRowPropertyChangedSubDocumentChange {
     get subDocumentId() { return this.subDocument.id; }
@@ -38007,7 +38007,7 @@ class TableRowPropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/tables/table-row-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/table-row-properties-manipulator.js
 
 
 
@@ -38088,7 +38088,7 @@ class TableRowPropertiesWithUseManipulatorCore {
     }
 }
 
-;// ./src/common/model/manipulators/tables/tables-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/tables-manipulator.js
 
 
 
@@ -38887,10 +38887,10 @@ class TablesManipulator extends BaseManipulator {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/initializer.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/initializer.js
 initializer_namespaceFn();
 
-;// ./src/common/model/changes/change-base.ts
+;// ../dev-richedit-common/dist/model/changes/change-base.js
 class ContentInsertedSubDocumentChange {
     constructor(subDocumentId, position, length) {
         this.subDocumentId = subDocumentId;
@@ -38906,7 +38906,7 @@ class ContentInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/anchored-text-box-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/anchored-text-box-inserted.js
 
 
 class AnchoredTextBoxInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -38920,7 +38920,7 @@ class AnchoredTextBoxInsertedSubDocumentChange extends ContentInsertedSubDocumen
     }
 }
 
-;// ./src/common/model/history/base/position-based-history-item.ts
+;// ../dev-richedit-common/dist/model/history/base/position-based-history-item.js
 
 class PositionBasedHistoryItem extends HistoryItem {
     get boundSubDocument() { return this.subDocPos.subDocument; }
@@ -38931,7 +38931,7 @@ class PositionBasedHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/insert-anchored-picture-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/insert-anchored-picture-history-item.js
 
 
 class InsertAnchoredPictureHistoryItem extends PositionBasedHistoryItem {
@@ -38964,7 +38964,7 @@ class InsertAnchoredTextBoxHistoryItem extends PositionBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/runs-base-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/runs-base-manipulator.js
 
 
 
@@ -39057,7 +39057,7 @@ class RunTemplateCreatorHelper {
     }; }
 }
 
-;// ./src/common/model/manipulators/text-box-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/text-box-manipulator.js
 
 
 
@@ -39107,7 +39107,7 @@ class TextBoxManipulator extends RunsBaseManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/document/sub-document-inserter.ts
+;// ../dev-richedit-common/dist/model/manipulators/document/sub-document-inserter.js
 
 
 
@@ -39530,7 +39530,7 @@ class SubDocumentInserter {
     }
 }
 
-;// ./src/common/model/manipulators/range/create-range-copy-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/range/create-range-copy-operation.js
 
 
 
@@ -39992,7 +39992,7 @@ class TableCellInfo {
     }
 }
 
-;// ./src/common/model/history/items/remove-hyperlink-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/remove-hyperlink-history-item.js
 
 
 
@@ -40030,7 +40030,7 @@ class RemoveHyperlinkHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/fields-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/fields-manipulator.js
 
 
 
@@ -40203,7 +40203,7 @@ class FieldsManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/fields/field-context-menu-helper.ts
+;// ../dev-richedit-common/dist/model/fields/field-context-menu-helper.js
 
 
 
@@ -40340,7 +40340,7 @@ class FieldContextMenuHelper {
     }
 }
 
-;// ./src/client/model-api/interval.ts
+;// ./src/model-api/interval.ts
 
 class IntervalApi {
     get end() { return this.start + this.length; }
@@ -40356,7 +40356,7 @@ function convertFromIntervalApi(curr) {
     return new (fixed_namespaceFn().FixedInterval)(curr.start, curr.length);
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/loader/image-loading-options.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/loader/image-loading-options.js
 class ImageLoadingOptions {
     constructor(calculateActualSize = false, actualSize, callback) {
         this.imageLoadedEvent = [];
@@ -40371,7 +40371,7 @@ class ImageLoadingOptions {
     }
 }
 
-;// ./src/common/model/paragraph/paragraph-properties-helper.ts
+;// ../dev-richedit-common/dist/model/paragraph/paragraph-properties-helper.js
 
 
 
@@ -40434,10 +40434,10 @@ class ParagraphPropertiesApplier {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/batch-updatable.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/batch-updatable.js
 batch_updatable_namespaceFn();
 
-;// ./src/common/model/options/control.ts
+;// ../dev-richedit-common/dist/model/options/control.js
 
 class ControlOptions {
     constructor() {
@@ -40539,7 +40539,7 @@ var PageBreakInsertMode;
     PageBreakInsertMode[PageBreakInsertMode["CurrentLine"] = 1] = "CurrentLine";
 })(PageBreakInsertMode || (PageBreakInsertMode = {}));
 
-;// ./src/common/model/history/base/history.ts
+;// ../dev-richedit-common/dist/model/history/base/history.js
 
 
 class History {
@@ -40665,7 +40665,7 @@ class History {
     }
 }
 
-;// ./src/common/utils/event-dispatcher.ts
+;// ../dev-richedit-common/dist/utils/event-dispatcher.js
 
 class EventDispatcher {
     constructor() {
@@ -40693,7 +40693,7 @@ class EventDispatcher {
     }
 }
 
-;// ./src/common/model/changes/sub-document/properties/character-formatting-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/properties/character-formatting-changed.js
 
 class CharacterFormattingChangedSubDocumentChange {
     constructor(subDocumentId, property, newState) {
@@ -40704,7 +40704,7 @@ class CharacterFormattingChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/properties/character-properties-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/properties/character-properties-changed.js
 
 class CharacterPropertiesChangedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -40714,7 +40714,7 @@ class CharacterPropertiesChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/character-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/character-properties-manipulator.js
 
 
 
@@ -40875,7 +40875,7 @@ class MaskedCharacterPropertiesManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/doc-merger/merger.ts
+;// ../dev-richedit-common/dist/model/manipulators/doc-merger/merger.js
 
 
 
@@ -41037,7 +41037,7 @@ class DocumentMerger extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/model/default-tab-width.ts
+;// ../dev-richedit-common/dist/model/changes/model/default-tab-width.js
 
 class DefaultTabWidthModelChange {
     constructor(newDefaultTabWidth) {
@@ -41046,7 +41046,7 @@ class DefaultTabWidthModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/different-odd-and-even-pages.ts
+;// ../dev-richedit-common/dist/model/changes/model/different-odd-and-even-pages.js
 
 class DifferentOddAndEvenPagesModelChange {
     constructor(newValue) {
@@ -41055,7 +41055,7 @@ class DifferentOddAndEvenPagesModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/page-color.ts
+;// ../dev-richedit-common/dist/model/changes/model/page-color.js
 
 class PageColorModelChange {
     constructor(newColor) {
@@ -41064,7 +41064,7 @@ class PageColorModelChange {
     }
 }
 
-;// ./src/common/model/manipulators/document-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/document-properties-manipulator.js
 
 
 
@@ -41090,7 +41090,7 @@ class DocumentPropertiesManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/model/document-protection-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/document-protection-changed.js
 
 class DocumentProtectionChangedModelChange {
     constructor(documentProtectionProperties) {
@@ -41099,7 +41099,7 @@ class DocumentProtectionChangedModelChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/range-permissions-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/range-permissions-changed.js
 
 class RangePermissionsChangedSubDocumentChange {
     constructor(subDocumentId, permission) {
@@ -41114,7 +41114,7 @@ class RangePermissionsPropertiesChange {
     }
 }
 
-;// ./src/common/model/history/items/document-protection-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/document-protection-history-item.js
 
 class DocumentProtectionHistoryItem extends HistoryItem {
     constructor(modelManipulator, newProtectionProperties) {
@@ -41129,7 +41129,7 @@ class DocumentProtectionHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/document-protection-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/document-protection-properties-manipulator.js
 
 
 
@@ -41188,7 +41188,7 @@ class DocumentProtectionPropertiesManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/anchor/anchor-info-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/anchor/anchor-info-property-changed.js
 
 class AnchorInfoPropertyChangedSubDocumentChange {
     constructor(subDocumentId, objectId, property, newState) {
@@ -41200,7 +41200,7 @@ class AnchorInfoPropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/anchor-info-property-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/anchor-info-property-manipulator.js
 
 
 
@@ -41237,7 +41237,7 @@ class AnchorInfoPropertyManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/anchor-info-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/anchor-info-manipulator.js
 
 
 
@@ -41267,7 +41267,7 @@ class AnchorInfoManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/inline-pictures-updated.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/inline-pictures-updated.js
 
 class InlinePicturesUpdatedSubDocumentChange {
     constructor(subDocumentId, updatedImageInfo) {
@@ -41277,7 +41277,7 @@ class InlinePicturesUpdatedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/loader/updated-image-info.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/loader/updated-image-info.js
 class UpdatedImageInfo {
     constructor(position, info, size) {
         this.position = position;
@@ -41286,7 +41286,7 @@ class UpdatedImageInfo {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/image-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/image-manipulator.js
 
 
 
@@ -41321,7 +41321,7 @@ class ImageManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/anchor/shape-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/anchor/shape-changed.js
 
 class ShapeChangedSubDocumentChange {
     constructor(subDocumentId, objectId, newState) {
@@ -41332,7 +41332,7 @@ class ShapeChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/anchor/shape-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/anchor/shape-property-changed.js
 
 class ShapePropertyChangedSubDocumentChange {
     constructor(subDocumentId, objectId, property, newState) {
@@ -41344,7 +41344,7 @@ class ShapePropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/shape-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/shape-manipulator.js
 
 
 
@@ -41408,7 +41408,7 @@ class ShapePropertyManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/anchor/anchored-text-box-size-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/anchor/anchored-text-box-size-changed.js
 
 class AnchoredTextBoxSizeChangedSubDocumentChange {
     constructor(subDocumentId, objectId, position, newState) {
@@ -41420,7 +41420,7 @@ class AnchoredTextBoxSizeChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/anchored-picture-size-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/anchored-picture-size-changed.js
 
 class AnchoredPictureSizeChangedSubDocumentChange {
     constructor(subDocumentId, objectId, position, newState) {
@@ -41435,7 +41435,7 @@ class AnchoredPictureSizeChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/size-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/size-manipulator.js
 
 
 
@@ -41478,7 +41478,7 @@ class AnchorPictureSizeManipulator extends AnchorSizeManipulatorBase {
     }
 }
 
-;// ./src/common/model/changes/sub-document/anchor/anchored-text-box-properties-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/anchor/anchored-text-box-properties-changed.js
 
 class AnchoredTextBoxPropertiesChangedSubDocumentChange {
     constructor(subDocumentId, objectId, position, newState) {
@@ -41490,7 +41490,7 @@ class AnchoredTextBoxPropertiesChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/text-box-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/text-box-properties-manipulator.js
 
 
 
@@ -41514,7 +41514,7 @@ class TextBoxPropertiesManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/anchor-info-property-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/anchor-info-property-history-item.js
 
 class AnchorInfoPropertyHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, newValue, propertyManipulator) {
@@ -41530,7 +41530,7 @@ class AnchorInfoPropertyHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/z-order-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/z-order-manipulator.js
 
 
 
@@ -41631,7 +41631,7 @@ class ZOrderManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/floating-objects/floating-objects-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/floating-objects/floating-objects-manipulator.js
 
 
 
@@ -41652,7 +41652,7 @@ class FloatingObjectsManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/model/load-font.ts
+;// ../dev-richedit-common/dist/model/changes/model/load-font.js
 
 class LoadFontInfoModelChange {
     constructor(fontInfo) {
@@ -41661,7 +41661,7 @@ class LoadFontInfoModelChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/properties/merged-props-reset.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/properties/merged-props-reset.js
 
 class ParagraphAndCharacterMergedPropertiesResetSubDocumentChange {
     constructor(subDocumentId, interval) {
@@ -41671,7 +41671,7 @@ class ParagraphAndCharacterMergedPropertiesResetSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/font-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/font-manipulator.js
 
 
 
@@ -41779,7 +41779,7 @@ class OnLoadingFontInfoItem {
     }
 }
 
-;// ./src/common/model/changes/model/header-created.ts
+;// ../dev-richedit-common/dist/model/changes/model/header-created.js
 
 
 class HeaderFooterCreatedModelChange extends ContentInsertedSubDocumentChange {
@@ -41792,7 +41792,7 @@ class HeaderFooterCreatedModelChange extends ContentInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/model/header-footer-index-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/header-footer-index-changed.js
 
 class HeaderFooterIndexChangedModelChange {
     constructor(sectionIndex, isHeader, headerFooterType, newIndex) {
@@ -41804,7 +41804,7 @@ class HeaderFooterIndexChangedModelChange {
     }
 }
 
-;// ./src/common/model/history/items/header-footer-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/header-footer-history-items.js
 
 class ChangeHeaderFooterIndexHistoryItemBase extends HistoryItem {
     constructor(modelManipulator, sectionIndex, type, newIndex, actionAfterUndo) {
@@ -41833,7 +41833,7 @@ class ChangeFooterIndexHistoryItem extends ChangeHeaderFooterIndexHistoryItemBas
     }
 }
 
-;// ./src/common/model/manipulators/header-footer-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/header-footer-manipulator.js
 
 
 
@@ -41893,7 +41893,7 @@ class FooterManipulator extends HeaderFooterManipulatorBase {
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/inline-object-run-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/inline-object-run-property-changed.js
 
 class InlineObjectRunPropertyChangedSubDocumentChange {
     constructor(subDocumentId, property, position, newState) {
@@ -41905,7 +41905,7 @@ class InlineObjectRunPropertyChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/inline-object-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/inline-object-manipulator.js
 
 
 
@@ -41962,7 +41962,7 @@ class InlineObjectLockAspectRatioManipulator extends InlineObjectPropertyManipul
     }
 }
 
-;// ./src/common/model/changes/model/list/abstract-numbering-list-added.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/abstract-numbering-list-added.js
 
 class AbstractNumberingListAddedModelChange {
     constructor(index) {
@@ -41971,7 +41971,7 @@ class AbstractNumberingListAddedModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/list/abstract-numbering-list-deleted.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/abstract-numbering-list-deleted.js
 
 class AbstractNumberingListDeletedModelChange {
     constructor(index) {
@@ -41980,7 +41980,7 @@ class AbstractNumberingListDeletedModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/list/i-override-list-level-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/i-override-list-level-changed.js
 
 class IOverrideListLevelChangedModelChange {
     constructor(property, newState) {
@@ -41990,7 +41990,7 @@ class IOverrideListLevelChangedModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/list/numbering-list-added.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/numbering-list-added.js
 
 class NumberingListAddedModelChange {
     constructor(index) {
@@ -41999,7 +41999,7 @@ class NumberingListAddedModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/list/numbering-list-deleted.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/numbering-list-deleted.js
 
 class NumberingListDeletedModelChange {
     constructor(index) {
@@ -42008,7 +42008,7 @@ class NumberingListDeletedModelChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/list/paragraph-numbering-list-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/list/paragraph-numbering-list-changed.js
 
 class ParagraphNumberingListChangedSubDocumentChange {
     get subDocumentId() { return this.subDocument.id; }
@@ -42020,7 +42020,7 @@ class ParagraphNumberingListChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/model/list/list-level-character-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/list-level-character-property-changed.js
 
 class ListLevelCharacterPropertyChangedModelChange {
     constructor(property, newState) {
@@ -42030,7 +42030,7 @@ class ListLevelCharacterPropertyChangedModelChange {
     }
 }
 
-;// ./src/common/model/manipulators/numbering-lists/list-level-character-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/numbering-lists/list-level-character-properties-manipulator.js
 
 
 
@@ -42104,7 +42104,7 @@ class list_level_character_properties_manipulator_CharacterPropertiesManipulator
     }
 }
 
-;// ./src/common/model/changes/model/list/list-level-paragraph-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/list-level-paragraph-property-changed.js
 
 class ListLevelParagraphPropertyChangedModelChange {
     constructor(property, newState) {
@@ -42114,7 +42114,7 @@ class ListLevelParagraphPropertyChangedModelChange {
     }
 }
 
-;// ./src/common/model/manipulators/numbering-lists/list-level-paragraph-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/numbering-lists/list-level-paragraph-properties-manipulator.js
 
 
 
@@ -42193,7 +42193,7 @@ class ParagraphPropertiesManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/model/list/list-level-property-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/list/list-level-property-changed.js
 
 class ListLevelPropertyChangedModelChange {
     constructor(property, newState) {
@@ -42203,7 +42203,7 @@ class ListLevelPropertyChangedModelChange {
     }
 }
 
-;// ./src/common/model/manipulators/numbering-lists/list-level-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/numbering-lists/list-level-properties-manipulator.js
 
 
 
@@ -42420,7 +42420,7 @@ class LegacyIndentListLevelPropertiesManipulator extends ListLevelPropertiesMani
     }
 }
 
-;// ./src/common/model/manipulators/numbering-lists/numbering-list-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/numbering-lists/numbering-list-manipulator.js
 
 
 
@@ -42538,7 +42538,7 @@ class NumberingListManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/paragraph-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/paragraph-inserted.js
 
 
 class ParagraphInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -42549,7 +42549,7 @@ class ParagraphInsertedSubDocumentChange extends ContentInsertedSubDocumentChang
     }
 }
 
-;// ./src/common/model/manipulators/paragraph-manipulator/paragraph-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/paragraph-manipulator/paragraph-manipulator.js
 
 
 
@@ -42682,7 +42682,7 @@ class ParagraphManipulator extends RunsBaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/properties/paragraph-formatting-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/properties/paragraph-formatting-changed.js
 
 class ParagraphFormattingChangedSubDocumentChange {
     constructor(subDocumentId, property, newState) {
@@ -42693,7 +42693,7 @@ class ParagraphFormattingChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/properties/paragraph-properties-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/properties/paragraph-properties-changed.js
 
 class ParagraphPropertiesChangedSubDocumentChange {
     constructor(subDocumentId, paragraphIndex, paragraphInterval, properties, style, tabs, listInfo) {
@@ -42708,7 +42708,7 @@ class ParagraphPropertiesChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/paragraph-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/paragraph-properties-manipulator.js
 
 
 
@@ -42848,7 +42848,7 @@ class MaskedParagraphPropertiesManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/anchored-pictureinserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/anchored-pictureinserted.js
 
 
 class AnchoredPictureInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -42863,7 +42863,7 @@ class AnchoredPictureInsertedSubDocumentChange extends ContentInsertedSubDocumen
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/inline-picture-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/inline-picture-inserted.js
 
 
 class InlinePictureInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -42875,7 +42875,7 @@ class InlinePictureInsertedSubDocumentChange extends ContentInsertedSubDocumentC
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/change-anchored-picture-size-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/change-anchored-picture-size-history-item.js
 
 class ChangeAnchoredPictureSizeHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, size) {
@@ -42890,7 +42890,7 @@ class ChangeAnchoredPictureSizeHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/shape-property-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/shape-property-history-item.js
 
 class ShapePropertyHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, newValue, propertyManipulator) {
@@ -42918,7 +42918,7 @@ class ShapeHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/insert-inline-picture-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/insert-inline-picture-history-item.js
 
 
 class InsertInlinePictureHistoryItem extends PositionBasedHistoryItem {
@@ -42937,7 +42937,7 @@ class InsertInlinePictureHistoryItem extends PositionBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/non-visual-drawing-object-info.ts
+;// ../dev-richedit-common/dist/model/history/items/non-visual-drawing-object-info.js
 
 class NonVisualDrawingObjectInfoPropertyHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, newValue, propertyManipulator) {
@@ -42953,7 +42953,7 @@ class NonVisualDrawingObjectInfoPropertyHistoryItem extends IntervalBasedHistory
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/columns-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/columns-calculator.js
 
 
 
@@ -42977,7 +42977,7 @@ class ColumnCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/bounds-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/bounds-calculator.js
 
 
 
@@ -43081,7 +43081,7 @@ class BoundsCalculator {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/loader/picture-loader.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/loader/picture-loader.js
 
 
 
@@ -43279,6 +43279,8 @@ class PictureLoader {
     loadPictureByBase64(data, imageLoaded) {
         const img = new Image();
         img.onload = () => {
+            if (this.modelManipulator.modelManager.disposed)
+                return;
             data.size = new (size_namespaceFn().Size)(img.width, img.height).applyConverter((unit_converter_namespaceFn().Z).pixelsToTwips);
             const contentType = ExtensionHelper.getMimeTypeFromBase64Uri(data.base64);
             if (contentType == 'image/bmp')
@@ -43327,7 +43329,7 @@ class PictureLoader {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/loader/client-picture-loader.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/loader/client-picture-loader.js
 
 
 class ClientPictureLoader extends PictureLoader {
@@ -43348,7 +43350,7 @@ class ClientPictureLoader extends PictureLoader {
     }
 }
 
-;// ./src/common/model/changes/sub-document/picture/load-pictures-info.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/picture/load-pictures-info.js
 
 class LoadPicturesInfoSubDocumentChange {
     constructor(subDocumentId, data) {
@@ -43358,7 +43360,7 @@ class LoadPicturesInfoSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/loader/server-picture-loader.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/loader/server-picture-loader.js
 
 
 
@@ -43385,7 +43387,7 @@ class ServerPictureLoader extends PictureLoader {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/change-image-property-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/change-image-property-history-item.js
 
 class ChangeImagePropertyHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, base64, size) {
@@ -43401,7 +43403,7 @@ class ChangeImagePropertyHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/picture-manipulator/picture-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/picture-manipulator/picture-manipulator.js
 
 
 
@@ -43591,7 +43593,7 @@ class NonVisualDrawingObjectInfoManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/manipulators/range-permission-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/range-permission-manipulator.js
 
 
 
@@ -43627,7 +43629,7 @@ class RangePermissionManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/character/history-runs.ts
+;// ../dev-richedit-common/dist/model/character/history-runs.js
 
 
 class HistoryRun {
@@ -43687,7 +43689,7 @@ class HistoryRunAnchoredTextBox extends HistoryRun {
     }
 }
 
-;// ./src/common/model/changes/model/section-merged.ts
+;// ../dev-richedit-common/dist/model/changes/model/section-merged.js
 
 class SectionMergedSubDocumentChange {
     constructor(sectionIndex, removedInterval, getPropertiesFromNext) {
@@ -43698,7 +43700,7 @@ class SectionMergedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/anchor-object-removed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/anchor-object-removed.js
 
 class AnchorObjectRemovedSubDocumentChange {
     constructor(subDocumentId, objectId, position) {
@@ -43709,7 +43711,7 @@ class AnchorObjectRemovedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/interval-removed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/interval-removed.js
 
 class IntervalRemovedSubDocumentChange {
     constructor(subDocumentId, interval, removedText) {
@@ -43720,7 +43722,7 @@ class IntervalRemovedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/paragraph-merged.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/paragraph-merged.js
 
 class ParagraphMergedSubDocumentChange {
     constructor(subDocumentId, removedInterval, position, getPropertiesFromNext) {
@@ -43732,7 +43734,7 @@ class ParagraphMergedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/range/remove-interval-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/range/remove-interval-operation.js
 
 
 
@@ -44200,7 +44202,7 @@ class RemoveIntervalOperationResultIterator {
     }
 }
 
-;// ./src/common/model/manipulators/range/restore-removed-interval-operation.ts
+;// ../dev-richedit-common/dist/model/manipulators/range/restore-removed-interval-operation.js
 
 
 
@@ -44328,7 +44330,7 @@ class RestoreRemovedIntervalOperation {
     }
 }
 
-;// ./src/common/model/manipulators/range/range-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/range/range-manipulator.js
 
 
 
@@ -44471,7 +44473,7 @@ class RangeManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/section-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/section-inserted.js
 
 
 class SectionInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -44483,7 +44485,7 @@ class SectionInsertedSubDocumentChange extends ContentInsertedSubDocumentChange 
     }
 }
 
-;// ./src/common/model/history/items/insert-section-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/insert-section-history-item.js
 
 
 
@@ -44504,7 +44506,7 @@ class InsertSectionHistoryItem extends PositionBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/section-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/section-manipulator.js
 
 
 
@@ -44592,7 +44594,7 @@ class SectionManipulator extends RunsBaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/model/section-formatting-changed.ts
+;// ../dev-richedit-common/dist/model/changes/model/section-formatting-changed.js
 
 class SectionsFormattingChangedModelChange {
     constructor(startSectionIndex, endSectionIndex, property, newState) {
@@ -44604,7 +44606,7 @@ class SectionsFormattingChangedModelChange {
     }
 }
 
-;// ./src/common/model/history/items/section-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/section-properties-history-items.js
 
 class SectionPropertiesHistoryItemBase extends HistoryItem {
     constructor(modelManipulator, interval, newValue) {
@@ -44700,7 +44702,7 @@ class SectionPaperKindHistoryItem extends SectionPropertiesHistoryItemBase {
     }
 }
 
-;// ./src/common/model/section/section-property-descriptor.ts
+;// ../dev-richedit-common/dist/model/section/section-property-descriptor.js
 
 
 
@@ -45032,7 +45034,7 @@ class SectionPropertyDescriptor {
     ]; }
 }
 
-;// ./src/common/model/manipulators/section-properties-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/section-properties-manipulator.js
 
 
 
@@ -45113,7 +45115,7 @@ class SectionPropertiesLandscapeManipulator extends SectionPropertiesManipulator
     }
 }
 
-;// ./src/common/model/changes/model/create-style-link.ts
+;// ../dev-richedit-common/dist/model/changes/model/create-style-link.js
 
 class CreateStyleLinkModelChange {
     constructor(paragraphStyleName) {
@@ -45122,7 +45124,7 @@ class CreateStyleLinkModelChange {
     }
 }
 
-;// ./src/common/model/changes/model/delete-style-link.ts
+;// ../dev-richedit-common/dist/model/changes/model/delete-style-link.js
 
 class DeleteStyleLinkModelChange {
     constructor(paragraphStyleName) {
@@ -45131,7 +45133,7 @@ class DeleteStyleLinkModelChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/style/character-style-applied.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/style/character-style-applied.js
 
 class CharacterStyleAppliedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -45141,7 +45143,7 @@ class CharacterStyleAppliedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/style/paragraph-style-applied.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/style/paragraph-style-applied.js
 
 class ParagraphStyleAppliedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -45151,7 +45153,7 @@ class ParagraphStyleAppliedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/history/items/create-style-link-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/create-style-link-history-item.js
 
 class CreateStyleLinkHistoryItem extends HistoryItem {
     constructor(modelManipulator, characterStyle, paragraphStyle) {
@@ -45167,7 +45169,7 @@ class CreateStyleLinkHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/styles-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/styles-manipulator.js
 
 
 
@@ -45335,7 +45337,7 @@ class StylesManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/history/items/insert-sub-document-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/insert-sub-document-history-item.js
 
 
 
@@ -45363,7 +45365,7 @@ class InsertSubDocumentHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/manipulators/sub-document-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/sub-document-manipulator.js
 
 
 
@@ -45378,7 +45380,7 @@ class SubDocumentManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/tab/deleted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/tab/deleted.js
 
 class TabDeletedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -45391,7 +45393,7 @@ class TabDeletedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/changes/sub-document/tab/inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/tab/inserted.js
 
 class TabInsertedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -45404,7 +45406,7 @@ class TabInsertedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/manipulators/tabs-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tabs-manipulator.js
 
 
 
@@ -45485,7 +45487,7 @@ class TabsManipulator extends BaseManipulator {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/text-buffer-changed.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/text-buffer-changed.js
 
 class TextBufferChangedSubDocumentChange {
     constructor(subDocumentId, newState) {
@@ -45495,7 +45497,7 @@ class TextBufferChangedSubDocumentChange {
     }
 }
 
-;// ./src/common/model/sentence-model-builder.ts
+;// ../dev-richedit-common/dist/model/sentence-model-builder.js
 
 
 
@@ -45755,8 +45757,10 @@ class SentenceStructureBuilder {
                     if (this.currWord.parts.length > 0)
                         this.addNewWord();
                     this.addNewWordPart(layoutPos.getLogPosition(), " ", layoutPos.box.getType());
-                    if (!this.isSentenceEnd)
+                    if (!this.isSentenceEnd) {
                         this.addNewWord();
+                        this.isWordEnd = false;
+                    }
                     break;
             }
         }
@@ -45827,7 +45831,7 @@ class SentenceStructureBuilder {
     }
 }
 
-;// ./src/common/model/manipulators/text-case-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/text-case-manipulator.js
 
 
 
@@ -45942,7 +45946,7 @@ class SentenceCaseModifier extends TextCaseSimpleModifier {
     }
 }
 
-;// ./src/common/model/changes/sub-document/text/simple-run-inserted.ts
+;// ../dev-richedit-common/dist/model/changes/sub-document/text/simple-run-inserted.js
 
 
 class SimpleRunInsertedSubDocumentChange extends ContentInsertedSubDocumentChange {
@@ -45959,7 +45963,7 @@ class SimpleRunInsertedSubDocumentChange extends ContentInsertedSubDocumentChang
     }
 }
 
-;// ./src/common/model/manipulators/text-manipulator/chunk-size-corrector.ts
+;// ../dev-richedit-common/dist/model/manipulators/text-manipulator/chunk-size-corrector.js
 
 
 
@@ -46103,7 +46107,7 @@ class ChunkSizeCorrector {
     }
 }
 
-;// ./src/common/model/manipulators/text-manipulator/text-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/text-manipulator/text-manipulator.js
 
 
 
@@ -46237,7 +46241,7 @@ class NullHistoryItemNode extends HistoryItemNode {
     }
 }
 
-;// ./src/common/model/manipulators/model-manipulator.ts
+;// ../dev-richedit-common/dist/model/manipulators/model-manipulator.js
 
 
 
@@ -46327,15 +46331,19 @@ class ModelManipulator {
     }
 }
 
-;// ./src/common/model-manager.ts
+;// ../dev-richedit-common/dist/model-manager.js
 
 
 class ModelManager {
     constructor(model, options, batchUpdatableObject) {
+        this.disposed = false;
         this.model = model;
         this.richOptions = options;
         this.modelManipulator = new ModelManipulator(this, batchUpdatableObject);
         this.history = new History(options.control);
+    }
+    dispose() {
+        this.disposed = true;
     }
 }
 class ClientModelManager extends ModelManager {
@@ -46345,7 +46353,7 @@ class ServerModelManager extends (/* unused pure expression or super */ null && 
     get clientMode() { return false; }
 }
 
-;// ./src/common/formats/utils/color/tint-and-shade-calculator.ts
+;// ../dev-richedit-common/dist/formats/utils/color/tint-and-shade-calculator.js
 class TintAndShadeCalculator {
     static { this.maxTintValue = 255; }
     static modifyShadeToTint(shade) {
@@ -46362,7 +46370,7 @@ class TintAndShadeCalculator {
     }
 }
 
-;// ./src/common/formats/rtf/translation-table/rtf-export-sr.ts
+;// ../dev-richedit-common/dist/formats/rtf/translation-table/rtf-export-sr.js
 
 
 
@@ -47141,7 +47149,7 @@ function createThemeColorValuesTable() {
         .get();
 }
 
-;// ./src/common/formats/utils/cross-existing-iterator.ts
+;// ../dev-richedit-common/dist/formats/utils/cross-existing-iterator.js
 
 
 class NextPosition {
@@ -47214,7 +47222,7 @@ class CrossExistingIterator {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/section/general-section-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/section/general-section-info.js
 var VerticalAlignment;
 (function (VerticalAlignment) {
     VerticalAlignment[VerticalAlignment["Top"] = 0] = "Top";
@@ -47233,7 +47241,7 @@ class RtfGeneralSectionInfo {
     }
 }
 
-;// ./src/common/formats/rtf/utils/character-properties-export-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/character-properties-export-helper.js
 
 
 class CharacterPropertiesExportHelper {
@@ -47246,7 +47254,7 @@ class CharacterPropertiesExportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/export/characters.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/characters.js
 class Characters {
     static { this.Dot = '.'; }
     static { this.EnDash = '–'; }
@@ -47291,16 +47299,16 @@ class Characters {
     static { this.CanadianSyllabicsChiSign = '᙭'; }
 }
 
-;// ./src/common/formats/rtf/export/piece-table-numbering-list-counters-manager.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/piece-table-numbering-list-counters-manager.js
 class PieceTableNumberingListCountersManager {
 }
 class piece_table_numbering_list_counters_manager_NumberingListCountersCalculator {
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/chunked-text.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/chunked-text.js
 chunked_text_namespaceFn();
 
-;// ./src/common/formats/rtf/export/rtf-builder.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/rtf-builder.js
 
 
 
@@ -47625,14 +47633,14 @@ function toUTF8Array(str) {
     return utf8;
 }
 
-;// ./src/common/formats/options.ts
+;// ../dev-richedit-common/dist/formats/options.js
 class DocumentExporterOptions {
     constructor() {
         this.ensurePictureLoadedTimeout = 3000;
     }
 }
 
-;// ./src/common/formats/rtf/export/rtf-document-exporter-options.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/rtf-document-exporter-options.js
 
 class RtfDocumentExporterOptions extends DocumentExporterOptions {
     constructor() {
@@ -47689,7 +47697,7 @@ var DocumentPropertyNames;
     DocumentPropertyNames[DocumentPropertyNames["All"] = 1048575] = "All";
 })(DocumentPropertyNames || (DocumentPropertyNames = {}));
 
-;// ./src/common/formats/rtf/translation-table/rtf-drawing-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/translation-table/rtf-drawing-keywords.js
 
 
 class RtfDrawingKeywords {
@@ -47955,7 +47963,7 @@ class RtfDrawingKeywords {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-picture-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-picture-exporter.js
 
 
 
@@ -48031,7 +48039,7 @@ class RtfPictureExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-jpeg-picture-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-jpeg-picture-exporter.js
 
 
 class RtfJpegPictureExporter extends RtfPictureExporter {
@@ -48043,7 +48051,7 @@ class RtfJpegPictureExporter extends RtfPictureExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-png-picture-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-png-picture-exporter.js
 
 
 class RtfPngPictureExporter extends RtfPictureExporter {
@@ -48055,7 +48063,7 @@ class RtfPngPictureExporter extends RtfPictureExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-picture-exporter-factory.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-picture-exporter-factory.js
 
 
 
@@ -48071,7 +48079,7 @@ class RtfPictureExporterFactory {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-picture-export-strategy.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-picture-export-strategy.js
 
 class RtfPictureExportStrategy {
     export(rtfBuilder, run, imageCache, nonVisualDrawingProperties) {
@@ -48082,7 +48090,7 @@ class RtfPictureExportStrategy {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-inline-picture-export-strategy.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-inline-picture-export-strategy.js
 
 
 class RtfInlinePictureExportStrategy extends RtfPictureExportStrategy {
@@ -48095,7 +48103,7 @@ class RtfInlinePictureExportStrategy extends RtfPictureExportStrategy {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/picture/rtf-floating-object-picture-export-strategy.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/picture/rtf-floating-object-picture-export-strategy.js
 
 
 
@@ -48113,7 +48121,7 @@ class RtfFloatingObjectPictureExportStrategy extends RtfPictureExportStrategy {
     }
 }
 
-;// ./src/common/formats/rtf/utils/shape-utils.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/shape-utils.js
 class ShapeUtils {
     static { this.distanceFromText = 114305; }
     static shouldSwapSize(rtfAngle) {
@@ -48124,7 +48132,7 @@ class ShapeUtils {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-anchored-run-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-anchored-run-exporter.js
 
 
 
@@ -48270,7 +48278,7 @@ class RtfAnchoredRunExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-anchored-picture-run-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-anchored-picture-run-exporter.js
 
 
 class RtfAnchoredPictureRunExporter extends RtfAnchoredRunExporter {
@@ -48291,7 +48299,7 @@ class RtfAnchoredPictureRunExporter extends RtfAnchoredRunExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-anchored-text-box-run-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-anchored-text-box-run-exporter.js
 
 
 
@@ -48344,7 +48352,7 @@ class RtfAnchoredTextBoxRunExporter extends RtfAnchoredRunExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/helpers/rtf-shading-info-export-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/helpers/rtf-shading-info-export-helper.js
 
 
 
@@ -48374,7 +48382,7 @@ class RtfShadingInfoExportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-properties-exporter.js
 
 
 
@@ -48480,7 +48488,7 @@ class RtfPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-character-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-character-properties-exporter.js
 
 
 
@@ -48660,7 +48668,7 @@ function createUnderlineTypesTable() {
         .get();
 }
 
-;// ./src/common/formats/rtf/utils/numbering-formats.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/numbering-formats.js
 
 const RtfNumberingFormats = [
     NumberingFormat.Decimal,
@@ -48734,7 +48742,7 @@ const RtfNumberingFormats = [
     NumberingFormat.None,
 ];
 
-;// ./src/common/formats/utils/numbering-list-index-constants.ts
+;// ../dev-richedit-common/dist/formats/utils/numbering-list-index-constants.js
 
 
 class NumberingListIndexConstants {
@@ -48744,7 +48752,7 @@ class NumberingListIndexConstants {
     static { this.maxValue = (constants_namespaceFn().Constants).MAX_SAFE_INTEGER; }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-paragraph-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-paragraph-properties-exporter.js
 
 
 
@@ -49086,7 +49094,7 @@ class RtfParagraphPropertiesExporter extends RtfPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-numbering-list-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-numbering-list-exporter.js
 
 
 
@@ -49323,7 +49331,7 @@ class RtfNumberingListExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-section-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-section-properties-exporter.js
 
 
 
@@ -49421,14 +49429,14 @@ class RtfSectionPropertiesExporter extends RtfPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/rtf/utils/mergers/rtf-table-properties-merger-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/mergers/rtf-table-properties-merger-base.js
 class RtfTablePropertiesMergerBase {
     constructor(model) {
         this.model = model;
     }
 }
 
-;// ./src/common/formats/rtf/utils/mergers/rtf-table-cell-properties-merger.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/mergers/rtf-table-cell-properties-merger.js
 
 
 
@@ -49482,7 +49490,7 @@ class RtfTableCellPropertiesMerger extends RtfTablePropertiesMergerBase {
     }
 }
 
-;// ./src/common/formats/rtf/utils/mergers/rtf-table-properties-merger.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/mergers/rtf-table-properties-merger.js
 
 
 
@@ -49539,7 +49547,7 @@ class RtfTablePropertiesMerger extends RtfTablePropertiesMergerBase {
     }
 }
 
-;// ./src/common/formats/rtf/utils/mergers/rtf-table-row-properties-merger.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/mergers/rtf-table-row-properties-merger.js
 
 
 
@@ -49573,7 +49581,7 @@ class RtfTableRowPropertiesMerger extends RtfTablePropertiesMergerBase {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/rtf-table-cell-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/rtf-table-cell-properties-exporter.js
 
 
 
@@ -49728,7 +49736,7 @@ class RtfTableStyleTableCellPropertiesExporter extends RtfTableCellPropertiesExp
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/rtf-table-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/rtf-table-properties-exporter.js
 
 
 
@@ -49823,7 +49831,7 @@ class RtfTablePropertiesExporter extends RtfPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/rtf-table-row-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/rtf-table-row-properties-exporter.js
 
 
 
@@ -49903,7 +49911,7 @@ class RtfTableRowPropertiesExporter extends RtfPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-style-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-style-exporter.js
 
 
 
@@ -50191,7 +50199,7 @@ class RtfStyleExporter {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/column-interval.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/column-interval.js
 
 
 
@@ -50272,7 +50280,7 @@ class ColumnIntervalAuto extends GridColumnBase {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/columns.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/columns.js
 
 
 class Columns {
@@ -50296,7 +50304,7 @@ class Columns {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/rtf-table-model-grid.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/rtf-table-model-grid.js
 
 
 
@@ -50325,7 +50333,7 @@ function computeColumnWidthsFromModel(table) {
     return widths.map(w => Math.max(Math.round(w), 1));
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/states/rtf-table-exporter-state-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/states/rtf-table-exporter-state-base.js
 
 
 
@@ -50604,7 +50612,7 @@ class RtfTableExporterStateBase {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/states/rtf-nested-table-exporter-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/states/rtf-nested-table-exporter-state.js
 
 
 class RtfNestedTableExporterState extends RtfTableExporterStateBase {
@@ -50634,7 +50642,7 @@ class RtfNestedTableExporterState extends RtfTableExporterStateBase {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/states/rtf-table-exporter-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/states/rtf-table-exporter-state.js
 
 
 class RtfTableExporterState extends RtfTableExporterStateBase {
@@ -50654,7 +50662,7 @@ class RtfTableExporterState extends RtfTableExporterStateBase {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/table/rtf-table-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/table/rtf-table-exporter.js
 
 
 class RtfTableExporter {
@@ -50670,7 +50678,7 @@ class RtfTableExporter {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporters/rtf-content-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporters/rtf-content-exporter.js
 
 
 
@@ -51579,7 +51587,7 @@ function createConditionalStylesTable() {
         .get();
 }
 
-;// ./src/common/formats/rtf/export/helpers/rtf-export-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/helpers/rtf-export-helper.js
 
 
 
@@ -51631,7 +51639,7 @@ class RtfExportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/export/exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/export/exporter.js
 
 
 
@@ -51841,14 +51849,14 @@ class RtfExporter {
     }
 }
 
-;// ./src/common/formats/utils/enums.ts
+;// ../dev-richedit-common/dist/formats/utils/enums.js
 var InvalidDocumentMode;
 (function (InvalidDocumentMode) {
     InvalidDocumentMode[InvalidDocumentMode["OpenAnyway"] = 0] = "OpenAnyway";
     InvalidDocumentMode[InvalidDocumentMode["LoadEmptyDocument"] = 1] = "LoadEmptyDocument";
 })(InvalidDocumentMode || (InvalidDocumentMode = {}));
 
-;// ./src/common/formats/rtf/import/importer-options.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importer-options.js
 
 
 class RtfImporterOptions {
@@ -51859,7 +51867,7 @@ class RtfImporterOptions {
     }
 }
 
-;// ./src/common/formats/document-importer-errors.ts
+;// ../dev-richedit-common/dist/formats/document-importer-errors.js
 var DocumentImporterErrors;
 (function (DocumentImporterErrors) {
     DocumentImporterErrors[DocumentImporterErrors["TxtFileReaderError"] = 0] = "TxtFileReaderError";
@@ -51872,7 +51880,7 @@ var DocumentImporterErrors;
     DocumentImporterErrors[DocumentImporterErrors["AfterImportError"] = 7] = "AfterImportError";
 })(DocumentImporterErrors || (DocumentImporterErrors = {}));
 
-;// ./src/common/model/history/items/numbering-list-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/numbering-list-history-items.js
 
 
 
@@ -51965,7 +51973,7 @@ class ListLevelOverrideStartHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/numbering-lists/numbering-helper.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-helper.js
 
 
 
@@ -52034,7 +52042,7 @@ class NumberingHelper {
     }
 }
 
-;// ./src/common/model/creator/creator.ts
+;// ../dev-richedit-common/dist/model/creator/creator.js
 
 
 
@@ -52373,7 +52381,7 @@ class ModelCreator {
     }
 }
 
-;// ./src/common/model/creator/options.ts
+;// ../dev-richedit-common/dist/model/creator/options.js
 class ModelCreatorOptions {
     constructor() {
         this.fillCharStyles = true;
@@ -52386,7 +52394,7 @@ class ModelCreatorOptions {
     }
 }
 
-;// ./src/common/formats/utils/images-import.ts
+;// ../dev-richedit-common/dist/formats/utils/images-import.js
 class FormatImagesImporterData {
     constructor(subDocPos, options, run) {
         this.subDocPos = subDocPos;
@@ -52434,10 +52442,10 @@ class FormatImagesImporter {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/stack.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/stack.js
 stack_namespaceFn();
 
-;// ./src/common/formats/rtf/import/encoding/code-pages.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/code-pages.js
 var CodePages;
 (function (CodePages) {
     CodePages[CodePages["default"] = 1250] = "default";
@@ -52457,7 +52465,7 @@ var CodePages;
     CodePages[CodePages["MacRussian"] = 10007] = "MacRussian";
 })(CodePages || (CodePages = {}));
 
-;// ./src/common/formats/rtf/import/dx-decoding/specified-symbols-949.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/specified-symbols-949.js
 
 const specified_949 = new MapCreator()
     .add(0, "갂갃갅갆갋갌갍갎갏갘갞갟갡갢갣갥갦갧갨갩갪갫갮갲갳갴")
@@ -52731,7 +52739,7 @@ const specified_949 = new MapCreator()
     .add(31584, "禍禾花華話譁貨靴廓擴攫確碻穫丸喚奐宦幻患換歡晥桓渙煥環紈還驩鰥活滑猾豁闊凰幌徨恍惶愰慌晃晄榥況湟滉潢煌璜皇篁簧荒蝗遑隍黃匯回廻徊恢悔懷晦會檜淮澮灰獪繪膾茴蛔誨賄劃獲宖橫鐄哮嚆孝效斅曉梟涍淆")
     .get();
 
-;// ./src/common/formats/rtf/import/dx-decoding/hangul949-decoder-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/hangul949-decoder-helper.js
 
 
 
@@ -52769,7 +52777,7 @@ class HangulDecoderHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/dx-decoding/decoder-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/decoder-base.js
 class DecoderBase {
     static decode(str, specifiedSymbols) {
         if (str == null)
@@ -52795,7 +52803,7 @@ class DecoderBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/dx-decoding/specified-symbols.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/specified-symbols.js
 
 const windows1250specifiedSymbols = new MapCreator()
     .add(0x0080, 0x20AC)
@@ -53407,7 +53415,7 @@ const gb2312date = "a1e800A4a1ec00A7a1a700A8a1e300B0a1c000B1a1c100D7a8a400E0a8a2
     "8E44e5bf8E47b5b88E48f5e38E49f5e88E4Acca38E4Bf5e68E51f5e78E52f5be8E59b1c48E66f5bf8E69b5c58E6Cb2e48E6Df5ec8E6Ff5e98E70b6d78E72f5ed8E74f5ea8E76f5eb8E7Cb4da8E7Fd4ea8E81f5ee8E85b3f98E87f5ef8E8Ff5f18E90f5f08E94f5f28E9Cf5f38E9Ec9ed8EABb9aa8EACc7fb8EAFb6e38EB2ccc98EBAeaa68ECEb3b58F66d4fe8F67b9ec8F68d0f98F69e9ed8F6Bd7aa8F6Ce9ee8F6Dc2d68F6Ec8ed8F6Fbae48F70e9ef8F71e9f08F72e9f18F73d6e18F74e9f28F75e9f38F76e9f58F77e9f48F78e9f68F79e9f78F7Ac7e18F7Be9f88F7Cd4d88F7De9f98F7Ebdce8F7Fe9fa8F81e9fb8F82bdcf8F83e9fc8F84b8a88F85c1be8F86e9fd8F87b1b28F88bbd48F89b9f58F8Ae9fe8F8Beaa18F8Deaa28F8Eeaa38F8Fb7f88F90bcad8F91cae48F93e0ce8F94d4af8F95cfbd8F96d5b78F97eaa48F98d5de8F99eaa58F9Ad0c18F9Bb9bc8F9Cb4c78F9Eb1d98F9Fc0b18FA3b1e68FA8b1e78FA9b1e88FABb3bd8FB0c8e88FB1e5c18FB6b1df8FB9c1c98FBDb4ef8FBEc7a88FC1d3d88FC2c6f98FC4d1b88FC5b9fd8FC7c2f58FC8d3ad8FCEd4cb8FD0bdfc8FD1e5c28FD3b7b58FD4e5c38FD5bbb98FD8d5e28FD9bdf88FDBd4b68FDCcea58FDDc1ac8FDEb3d98FDFccf68FE2e5c68FE4e5c48FE5e5c88FE6e5ca8FE8e5c78FE9b5cf8FEAc6c88FEBb5fc8FEDe5c58FEEcaf68FF0e5c98FF3c3d48FF7b1c58FF8bca38FF9d7b78FFDcdcb9000cbcd9001caca9002ccd39003e5cc9004e5cb9005c4e69006d1a19009d1b7900Ae5cd900Be5d0900Dcdb8900Fd6f09010e5cf9011b5dd9012cdbe9014e5d19016b6ba9017cda8901Ab9e4901Bcac5901Db3d1901Ecbd9901Fd4ec9020e5d29021b7ea9022e5ce9026e5d5902Db4fe902Ee5d6902Fe5d39035e5d49036d2dd9038c2df903Bb1c6903Cd3e2903Eb6dd9041cbec9042e5d79044d3f69047b1e9904Db6f4904Fe5da9050e5d89051e5d99052b5c09053d2c59057e5dc9058e5de905Be5dd9062c7b29063d2a39065e5db9068d4e2906Dd5da906Ee5e09074d7f19075e5e1907Db1dc907Fd1fb9080e5e29082e5e49083e5e39088e5e5908Bd2d89091b5cb9093e7df9095daf59097daf89099daf6909Bdaf7909Ddafa90A1d0cf90A2c4c790A3b0ee90A6d0b090AAdaf990ACd3ca90AEbaaa90AFdba290B0c7f190B1dafc90B3dafb90B4c9db90B5dafd90B6dba190B8d7de90B9dafe90BAc1da90BBdba590BEd3f490C1dba790C4dba490C5dba890C7bdbc90CAc0c990CEdba390CFdba690D0d6a390D1dba990D3dbad90D7dbae90DBdbac90DCbac290DDbfa490E1dbab90E2dbaa90E6d4c790E7b2bf90E8dbaf90EBb9f990EDdbb090EFb3bb90F4b5a690F8b6bc90FDdbb190FEb6f59102dbb29104b1c99119dbb4911Edbb39122dbb59123dbb7912Fdbb69131dbb89139dbb99143dbba9146d3cf9149f4fa914Ac7f5914Bd7c3914Cc5e4914Df4fc914Ef4fd914Ff4fb9150bec69152d0ef9157b7d3915Ad4cd915Dccaa915Ef5a29161f5a19162baa89163f4fe9164cbd69165f5a49169c0d2916Ab3ea916Ccdaa916Ef5a5916Ff5a39170bdb49171f5a89172f5a99174bdcd9175c3b89176bfe19177cbe19178f5aa9179f5a6917Df5a7917Ec4f0917Ff5ac9185b4bc9187d7ed9189b4d7918Bf5ab918Cf5ae918Df5ad9190f5af9191d0d19192c3d1919Ac8a9919Bf5b091A2f5b191A3f5b291AAf5b391ADf5b491AEf5b591AFf5b791B4f5b691B5f5b891BAb2c991C7d3d491C9cacd91CAc0ef91CCd6d891CDd2b091CEc1bf91CFbdf091D1b8aa91DCbcf89274f6c6928Ef6c792AEf6c892C8f6c9933Ef6ca936Af6cc938Ff6cb93CAf7e993D6f6cd943Ef6ce946Beec49485eec59486eec69487d5eb9488b6a49489eec8948Aeec7948Beec9948Ceeca948Dc7a5948Eeecb948Feecc9490b7b09492b5f69493eecd9494eecf9495eece9497b8c69499eed0949Aeed1949Beed2949Cb6db949Db3ae949Ed6d3949Fc4c694A0b1b594A1b8d694A2eed394A3eed494A4d4bf94A5c7d594A6befb94A7ced994A8b9b394A9eed694AAeed594ABeed894ACeed794ADc5a594AEeed994AFeeda94B0c7ae94B1eedb94B2c7af94B3eedc94B4b2a794B5eedd94B6eede94B7eedf94B8eee094B9eee194BAd7ea94BBeee294BCeee394BDbcd894BEeee494BFd3cb94C0ccfa94C1b2ac94C2c1e594C3eee594C4c7a694C5c3ad94C6eee694C8eee794C9eee894CAeee994CBeeea94CCeeeb94CDeeec94CEeeed94D0eeee94D1eeef94D2eef094D5eef194D6eef294D7eef494D8eef394D9eef594DBcdad94DCc2c194DDeef694DEeef794DFeef894E0d5a194E1eef994E2cfb394E3eefa94E4eefb94E5eefc94E7eefd94E8efa194E9eefe94EAefa294EBb8f594ECc3fa94EDefa394EEefa494EFbdc294F0d2bf94F1b2f994F2efa594F3efa694F4efa794F5d2f894F6efa894F7d6fd94F8efa994F9c6cc94FAefaa94FCefab94FDc1b494FEefac94FFcffa9500cbf89501efae9502efad9503b3fa9504b9f89505efaf9506efb09507d0e29508efb19509efb2950Ab7e6950Bd0bf950Cefb3950Defb4950Eefb5950Fc8f19510cce09511efb69512efb79513efb89514efb99515efba9516d5e09517efbb9518b4ed9519c3aa951Aefbc951Befbd951Defbe951Eefbf951Fcefd9521efc09522c2e09523b4b89524d7b69525bdf59526cfc79528efc39529efc1952Aefc2952Befc4952Cb6a7952Dbcfc952Ebee2952Fc3cc9530efc59531efc69532efc79534efcf9535efc89536efc99537efca9538c7c29539eff1953Ab6cd953Befcb953Cefcc953Eefcd953Fb6c69540c3be9541efce9542efd09544efd19545efd29546d5f29547efd39549c4f7954Aefd4954Cc4f8954Defd5954Eefd6954Fb8e49550b0f79551efd79552efd89553efd99554efda9556efdb9557efdc9558efdd9559efde955Bbeb5955Cefe1955Defdf955Eefe0955Fefe29561efe39562c1cd9563efe49564efe59565efe69566efe79567efe89568efe99569efea956Aefeb956Befec956Cc0d8956Defed956Fc1ad9570efee9571efef9572eff09573cfe29576b3a4957Fc3c595E8e3c595E9c9c195EAe3c695EBb1d595EDceca95EEb4b395EFc8f295F0e3c795F1cfd095F2e3c895F3bce495F4e3c995F5e3ca95F6c3c695F7d5a295F8c4d695F9b9eb95FAcec595FBe3cb95FCc3f695FDe3cc95FEb7a79600b8f39601bad29602e3cd9603e3ce9604d4c49605e3cf9606e3d09608d1cb9609e3d1960Ae3d2960Be3d3960Ce3d4960Dd1d6960Ee3d5960Fb2fb9610c0bb9611e3d69612c0ab9614e3d79615e3d89616e3d99617e3da9619e3db961Ab8b7961Cdae2961Db6d3961Fdae49621dae39622dae6962Ac8ee962Edae59631b7c09632d1f49633d2f59634d5f39635bdd79636d7e8963Bdae8963Cdae7963Db0a2963Fcdd39640dae99642b8bd9644bcca9645c2bd9646c2a49647b3c29648daea9649c2aa964Bc4b0964Cbdb5964Dcfde9650daeb9654c9c29655b1dd965Bdaec965Fb6b89661d4ba9662b3fd9664daed9667d4c99668cfd59669c5e3966Adaee966Cdaef9672daf09674c1ea9675ccd59676cfdd9677d3e79685c2a19686daf19688cbe5968Bdaf2968Dcbe6968Fd2fe9690b8f49694daf39697b0af9698cfb69699d5cf969Ccbed96A7daf496B0e3c496B3c1a596B6f6bf96B9f6c096BCf6c196BDc4d196BEc8b896C0d1e396C1d0db96C4d1c596C5bcaf96C6b9cd96C7eff496C9b4c696CCd3ba96CDf6c296CEb3fb96CFf6c396D2b5f196D5f6c596E0d3ea96E8f6a796E9d1a996EAf6a996EFf6a896F3c1e396F6c0d796F7b1a296F9ceed96FEd0e89700f6ab9701cff69704f6aa9706d5f09707f6ac9708c3b99709bbf4970Df6ae970Ef6ad970Fc4de9713c1d89716cbaa971Ccfbc971Ef6af972Af6b0972Df6b19730c2b69732b0d49738c5f99739f6b2973Ec7e09752f6a69753beb89756beb29759b5e5975Bb7c7975Ebfbf9760c3d29761c3e69762d8cc9765b8ef9769bdf99773d1a59774b0d09776f7b0977Cf7b19785d0ac978Bb0b0978Df7b29791f7b39792f7b49794c7ca9798becf97A0f7b797A3f7b697ABb1de97ADf7b597AFf7b897B2f7b997B4cea497E6c8cd97E7baab97E9e8b897EAe8b997EBe8ba97ECbec297EDd2f497F3d4cf97F5c9d897F6d2b39875b6a59876c7ea9877f1fc9878cfee9879cbb3987Ad0eb987Be7ef987Ccde7987Db9cb987Eb6d9987Ff1fd9880b0e49881cbcc9882f1fe9883d4a49884c2ad9885c1ec9886c6c49887beb19888f2a19889bcd5988Af2a2988Cf2a3988Df2a4988Fd2c39890c6b59891cdc79893f2a59894d3b19896bfc59897cce29898f2a6989Af2a7989Bd1d5989Cb6ee989Df2a8989Ef2a9989Fb5df98A0f2aa98A1f2ab98A2b2fc98A4f2ac98A5f2ad98A6c8a798A7b7e798CEeca998D1ecaa98D2ecab98D3ecac98D5c6ae98D8ecad98D9ecae98DAb7c998DEcab398DFe2b898E7f7cf98E8f7d0990Db2cd9910f7d1992Ef7d39954f7d29955e2bb9963bca29965e2bc9967e2bd9968e2be9969e2bf996Ae2c0996Be2c1996Cb7b9996Dd2fb996Ebda4996Fcace9970b1a59971cbc79972e2c29974b6fc9975c8c49976e2c39977bdc8997Ab1fd997Ce2c4997Db6f6997Fe2c59980c4d99981e2c69984cfda9985b9dd9986e2c79987c0a19988e2c8998Ab2f6998Be2c9998Dc1f3998Fe2ca9990e2cb9991c2f89992e2cc9993e2cd9994e2ce9995cad79996d8b89997d9e59998cfe39999f0a599A5dcb099A8c2ed9A6Cd4a69A6Dcdd49A6Ed1b19A6Fb3db9A70c7fd9A71b2b59A73c2bf9A74e6e09A75cabb9A76e6e19A77e6e29A78bed49A79e6e39A7Ad7a49A7Bcdd59A7Ce6e59A7Dbcdd9A7Ee6e49A7Fe6e69A80e6e79A81c2ee9A82bdbe9A84e6e89A85c2e69A86baa79A87e6e99A88e6ea9A8Ab3d29A8Bd1e99A8Cbfa59A8Fe6eb9A90c6ef9A91e6ec9A92e6ed9A93e6ee9A96c6ad9A97e6ef9A98c9a79A9Ae6f09A9Be6f19A9Ce6f29A9De5b99A9Ee6f39A9Fe6f49AA0c2e29AA1e6f59AA2e6f69AA3d6e89AA4e6f79AA5e6f89AA7b9c79AA8f7bb9AB0f7ba9AB1f7be9AB6f7bc9AB7baa19AB8f7bf9ABAf7c09ABCf7c29AC0f7c19AC1f7c49AC2f7c39AC5f7c59ACBf7c69ACCf7c79AD1cbe89AD3b8df9AD8f7d49ADFf7d59AE1f7d69AE6f7d89AEBf7da9AEDf7d79AEFf7db9AF9f7d99AFBd7d79B03f7dc9B08f7dd9B0Ff7de9B13f7df9B1Ff7e09B23dbcb9B2Fd8aa9B32e5f79B3Bb9ed9B3Cbffd9B41bbea9B42f7c99B43c6c79B44f7c89B45f7ca9B47f7cc9B48f7cb9B49f7cd9B4Dceba9B4Ff7ce9B51c4a79B54d3e39C7Cf6cf9C7Fc2b39C81f6d09C82f6d19C85f6d29C86f6d39C87f6d49C88f6d69C8Bb1ab9C8Df6d79C8Ef6d89C90f6d99C91f6da9C92f6db9C94f6dc9C95f6dd9C9Af6de9C9Bcfca9C9Cf6df9C9Ef6e09C9Ff6e19CA0f6e29CA1f6e39CA2f6e49CA3c0f09CA4f6e59CA5f6e69CA6f6e79CA7f6e89CA8f6e99CA9f6ea9CABf6eb9CADf6ec9CAEf6ed9CB0f6ee9CB1f6ef9CB2f6f09CB3f6f19CB4f6f29CB5f6f39CB6f6f49CB7bea89CB8f6f59CBAf6f69CBBf6f79CBCf6f89CBDc8fa9CC3f6f99CC4f6fa9CC5f6fb9CC6f6fc9CC7f6fd9CCAf6fe9CCBf7a19CCCf7a29CCDf7a39CCEf7a49CCFf7a59CD0f7a69CD3f7a79CD4f7a89CD5b1ee9CD6f7a99CD7f7aa9CD8f7ab9CD9f7ac9CDCf7ad9CDDc1db9CDEf7ae9CDFf7af9CE2c4f19E1Ff0af9E20bca69E21f0b09E22c3f99E23c5b89E25d1bb9E26f0b19E28f0b29E29f0b39E2Af0b49E2Bf0b59E2Cd1bc9E2Dd1ec9E2Ff0b79E31f0b69E32d4a79E33cdd29E35f0b89E36f0ba9E37f0b99E38f0bb9E39f0bc9E3Ab8eb9E3Df0bd9E3Ebae89E3Ff0be9E41f0bf9E42bee99E43f0c09E44b6ec9E45f0c19E46f0c29E47f0c39E48f0c49E49c8b59E4Af0c59E4Bf0c69E4Cf0c79E4Ec5f49E4Ff0c89E51f0c99E55f0ca9E57f7bd9E58f0cb9E5Af0cc9E5Bf0cd9E5Cf0ce9E5Ef0cf9E63bad79E64f0d09E66f0d19E67f0d29E68f0d39E69f0d49E6Af0d59E6Bf0d69E6Cf0d89E6Dd3a59E70f0d79E71f0d99E73f5ba9E7Ec2b99E7Ff7e49E82f7e59E87f7e69E88f7e79E8Bf7e89E92c2b49E93f7ea9E9Df7eb9E9Fc2f39EA6f4f09EB4f4ef9EB8c2e99EBBf7e19EBDf7e29EBEbbc69EC4d9e49EC9caf29ECDc0e89ECEf0a49ECFbada9ED1c7ad9ED4c4ac9ED8f7ec9EDBf7ed9EDCf7ee9EDDf7f09EDFf7ef9EE0f7f19EE2f7f49EE5f7f39EE7f7f29EE9f7f59EEAf7f69EEFede99EF9edea9EFBedeb9EFCf6bc9EFEf6bd9F0Bf6be9F0Db6a69F0Ed8be9F10b9c49F13d8bb9F17dcb19F19caf39F20f7f79F22f7f89F2Cf7f99F2Ff7fb9F37f7fa9F39b1c79F3Bf7fc9F3Df7fd9F3Ef7fe9F44c6eb9F50ecb49F51b3dd9F7Ff6b39F80f6b49F83c1e49F84f6b59F85f6b69F86f6b79F87f6b89F88f6b99F89f6ba9F8Ac8a39F8Bf6bb9F8Cc1fa9F99b9a89F9Aede89F9Bb9ea9F9Fd9df9FA0a3a1FF01a3a2FF02a3a3FF03a1e7FF04a3a5FF05a3a6FF06a3a7FF07a3a8FF08a3a9FF09a3aaFF0Aa3abFF0Ba3acFF0Ca3adFF0Da3aeFF0Ea3afFF0Fa3b0FF10a3b1FF11a3b2FF12a3b3FF13a3b4FF14a3b5FF15a3b6FF16a3b7FF17a3b8FF18a3b9FF19a3baFF1Aa3bbFF1Ba3bcFF1Ca3bdFF1Da3beFF1Ea3bfFF1Fa3c0FF20a3c1FF21a3c2FF22a3c3FF23a3c4FF24a3c5FF25a3c6FF26a3c7FF27a3c8FF28a3c9FF29a3caFF2Aa3cbFF2Ba3ccFF2Ca3cdFF2Da3ceFF2Ea3cfFF2Fa3d0FF30a3d1FF31a3d2FF32a3d3FF33a3d4FF34a3d5FF35a3d6FF36a3d7FF37a3d8FF38a3d9FF39a3daFF3Aa3dbFF3Ba3dcFF3Ca3ddFF3Da3deFF3Ea3dfFF3Fa3e0FF40a3e1FF41a3e2FF42a3e3FF43a3e4FF44a3e5FF45a3e6FF46a3e7FF47a3e8FF48a3e9FF49a3eaFF4Aa3ebFF4Ba3ecFF4Ca3edFF4Da3eeFF4E" +
     "a3efFF4Fa3f0FF50a3f1FF51a3f2FF52a3f3FF53a3f4FF54a3f5FF55a3f6FF56a3f7FF57a3f8FF58a3f9FF59a3faFF5Aa3fbFF5Ba3fcFF5Ca3fdFF5Da1abFF5Ea1e9FFE0a1eaFFE1a3feFFE3a3a4FFE5";
 
-;// ./src/common/formats/rtf/import/dx-decoding/gb2315-decoder-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/gb2315-decoder-helper.js
 
 
 
@@ -53452,7 +53460,7 @@ class GB2315DecoderHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/dx-decoding/russian-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/russian-decoder.js
 class RussianDecoder {
     static { this.map = {
         128: 1026,
@@ -53600,7 +53608,7 @@ class RussianDecoder {
     }
 }
 
-;// ./src/common/formats/rtf/import/dx-decoding/decoder-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/dx-decoding/decoder-helper.js
 
 
 
@@ -53641,11 +53649,11 @@ class DecoderHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/encoding/character-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/character-decoder.js
 class CharacterDecoder {
 }
 
-;// ./src/common/formats/rtf/import/encoding/code-page-character-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/code-page-character-decoder.js
 
 
 class CodePageCharacterDecoder extends CharacterDecoder {
@@ -53682,7 +53690,7 @@ class CodePageCharacterDecoder extends CharacterDecoder {
     }
 }
 
-;// ./src/common/formats/rtf/import/encoding/skip-character-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/skip-character-decoder.js
 
 
 class SkipCharacterDecoder extends CodePageCharacterDecoder {
@@ -53695,7 +53703,7 @@ class SkipCharacterDecoder extends CodePageCharacterDecoder {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/utils/destination-type.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/utils/destination-type.js
 var DestinationType;
 (function (DestinationType) {
     DestinationType[DestinationType["ShapePictureDestination"] = 0] = "ShapePictureDestination";
@@ -53775,7 +53783,7 @@ var DestinationType;
     DestinationType[DestinationType["HyperlinkLocationValueDestination"] = 74] = "HyperlinkLocationValueDestination";
 })(DestinationType || (DestinationType = {}));
 
-;// ./src/common/formats/rtf/import/model/character/rtf-font-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/character/rtf-font-info.js
 
 class RtfFontInfo {
     constructor() {
@@ -53807,7 +53815,7 @@ class RtfFontInfo {
     }
 }
 
-;// ./src/common/formats/rtf/utils/unicode-char-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/unicode-char-helper.js
 
 
 
@@ -53899,7 +53907,7 @@ var CharType;
     CharType[CharType["ComplexScriptCharacter"] = 3] = "ComplexScriptCharacter";
 })(CharType || (CharType = {}));
 
-;// ./src/common/formats/rtf/import/encoding/unicode-character-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/unicode-character-decoder.js
 
 
 class UnicodeCharacterDecoder extends CharacterDecoder {
@@ -53950,7 +53958,7 @@ class UnicodeCharacterDecoder extends CharacterDecoder {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/character/rtf-formatting-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/character/rtf-formatting-info.js
 
 
 
@@ -53994,7 +54002,7 @@ class RtfFormattingInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/enums.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/enums.js
 var RtfParsingState;
 (function (RtfParsingState) {
     RtfParsingState[RtfParsingState["Normal"] = 0] = "Normal";
@@ -54013,7 +54021,7 @@ var Win32MapMode;
     Win32MapMode[Win32MapMode["Anisotropic"] = 8] = "Anisotropic";
 })(Win32MapMode || (Win32MapMode = {}));
 
-;// ./src/common/formats/rtf/import/destination/base/destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/destination.js
 
 
 
@@ -54175,7 +54183,7 @@ class EmptyDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/skip-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/skip-destination.js
 
 
 
@@ -54209,7 +54217,7 @@ class SkipDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-numbering-list.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-numbering-list.js
 var RtfNumberingListType;
 (function (RtfNumberingListType) {
     RtfNumberingListType[RtfNumberingListType["Unknown"] = 0] = "Unknown";
@@ -54223,7 +54231,7 @@ class RtfNumberingList {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-list-converter.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-list-converter.js
 
 
 
@@ -54363,7 +54371,7 @@ class RtfListConverter {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/custom-properties-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/custom-properties-destination.js
 
 
 class CustomPropertiesDestination extends DestinationBase {
@@ -54384,7 +54392,7 @@ class CustomPropertiesDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/hex-content-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/hex-content-destination.js
 
 
 class HexContentDestination extends DestinationBase {
@@ -54400,7 +54408,7 @@ class HexContentDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/hex-stream-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/hex-stream-destination.js
 
 class HexStreamDestination extends HexContentDestination {
     constructor(importer, dataStream) {
@@ -54431,7 +54439,7 @@ class HexStreamDestination extends HexContentDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/protection/legacy-password-hash-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/protection/legacy-password-hash-destination.js
 
 class LegacyPasswordHashDestination extends HexStreamDestination {
     constructor(importer, dataStream = []) {
@@ -54449,7 +54457,7 @@ class LegacyPasswordHashDestination extends HexStreamDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/protection/password-hash-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/protection/password-hash-destination.js
 
 
 class PasswordHashDestination extends HexStreamDestination {
@@ -54475,7 +54483,7 @@ class PasswordHashDestination extends HexStreamDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/info/info-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/info/info-destination.js
 
 
 
@@ -54521,14 +54529,14 @@ class InfoDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-numbering-list-override.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-numbering-list-override.js
 class RtfNumberingListOverride {
     constructor() {
         this.levels = [];
     }
 }
 
-;// ./src/common/formats/utils/string-helper.ts
+;// ../dev-richedit-common/dist/formats/utils/string-helper.js
 
 class StringHelper {
     static { this.lastLowSpecial = 0x1f; }
@@ -54606,7 +54614,7 @@ class StringHelper {
     }
 }
 
-;// ./src/common/formats/rtf/utils/list-level-display-text-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/list-level-display-text-helper.js
 class ListLevelDisplayTextHelper {
     static createDisplayFormatStringCore(placeholderIndices, text) {
         var sb = [];
@@ -54633,7 +54641,7 @@ class ListLevelDisplayTextHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-list-level.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-list-level.js
 
 
 
@@ -54677,7 +54685,7 @@ class RtfListLevel {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-list-override-level.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-list-override-level.js
 
 
 class RtfListOverrideLevel {
@@ -54687,7 +54695,7 @@ class RtfListOverrideLevel {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/string-value-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/string-value-destination-base.js
 
 
 
@@ -54700,7 +54708,7 @@ class StringValueDestinationBase extends DestinationBase {
         .get(); }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/string-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/string-value-destination.js
 
 
 
@@ -54721,7 +54729,7 @@ class StringValueDestination extends StringValueDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-level-numbers-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-level-numbers-destination.js
 
 
 class ListLevelNumbersDestination extends StringValueDestination {
@@ -54731,7 +54739,7 @@ class ListLevelNumbersDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-level-text-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-level-text-destination.js
 
 
 class ListLevelTextDestination extends StringValueDestination {
@@ -54762,7 +54770,7 @@ class ListLevelTextDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-level-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-level-destination.js
 
 
 
@@ -54908,7 +54916,7 @@ class ListLevelDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-override-level-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-override-level-destination.js
 
 
 
@@ -54950,7 +54958,7 @@ class ListOverrideLevelDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-override-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-override-table-destination.js
 
 
 
@@ -54989,7 +54997,7 @@ class ListOverrideTableDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-name-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-name-destination.js
 
 
 class ListNameDestination extends StringValueDestination {
@@ -54999,7 +55007,7 @@ class ListNameDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-style-name-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-style-name-destination.js
 
 
 class ListStyleNameDestination extends StringValueDestination {
@@ -55009,7 +55017,7 @@ class ListStyleNameDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/list-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/list-table-destination.js
 
 
 
@@ -55093,7 +55101,7 @@ class ListTableDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/drawing-effects-import-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/drawing-effects-import-helper.js
 
 class DrawingEffectsImportHelper {
     static getColorProperty(colorValue) {
@@ -55101,7 +55109,7 @@ class DrawingEffectsImportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/shape-properties-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/shape-properties-info.js
 
 class RtfShapePropertiesInfo {
     constructor() {
@@ -55141,7 +55149,7 @@ class RtfShapePropertiesInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/enums.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/enums.js
 var DrawingObjectVerticalPositionType;
 (function (DrawingObjectVerticalPositionType) {
     DrawingObjectVerticalPositionType[DrawingObjectVerticalPositionType["Page"] = 0] = "Page";
@@ -55165,7 +55173,7 @@ var DrawingObjectHorizontalPositionType;
     DrawingObjectHorizontalPositionType[DrawingObjectHorizontalPositionType["OutsideMargin"] = 7] = "OutsideMargin";
 })(DrawingObjectHorizontalPositionType || (DrawingObjectHorizontalPositionType = {}));
 
-;// ./src/common/formats/rtf/import/model/color-collections.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/color-collections.js
 
 class RtfColorIndexCollection {
     constructor() {
@@ -55180,7 +55188,7 @@ class RtfColorIndexCollection {
 class HsvInfo {
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-property-hsv-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-property-hsv-value-destination.js
 
 
 
@@ -55226,7 +55234,7 @@ class ShapePropertyHsvValueDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-property-name-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-property-name-destination.js
 
 
 class ShapePropertyNameDestination extends StringValueDestination {
@@ -55236,7 +55244,7 @@ class ShapePropertyNameDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/utils/rtf-math-utils.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/rtf-math-utils.js
 class RtfMathUtils {
     static getShortValue(value) {
         return value & 0x7FFF;
@@ -55249,7 +55257,7 @@ class RtfMathUtils {
     }
 }
 
-;// ./src/common/formats/rtf/import/encoding/empty-character-decoder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/empty-character-decoder.js
 
 class EmptyCharacterDecoder extends CharacterDecoder {
     constructor() {
@@ -55262,7 +55270,7 @@ class EmptyCharacterDecoder extends CharacterDecoder {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/utils/enums.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/utils/enums.js
 var ParagraphFrameVerticalPositionType;
 (function (ParagraphFrameVerticalPositionType) {
     ParagraphFrameVerticalPositionType[ParagraphFrameVerticalPositionType["Page"] = 0] = "Page";
@@ -55310,7 +55318,7 @@ var PictureSourceType;
     PictureSourceType[PictureSourceType["WindowsBmp"] = 7] = "WindowsBmp";
 })(PictureSourceType || (PictureSourceType = {}));
 
-;// ./src/common/formats/rtf/import/model/image/picture-destination-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/image/picture-destination-info.js
 
 
 
@@ -55337,13 +55345,13 @@ class PictureDestinationInfo {
     get dataCrc32() { return 0; }
 }
 
-;// ./src/common/formats/rtf/import/model/image/rtf-image-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/image/rtf-image-info.js
 class RtfImageInfo {
 }
 class RelativeRect {
 }
 
-;// ./src/common/formats/rtf/import/destination/picture/picture-units-converter.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/picture/picture-units-converter.js
 
 class RtfPictureUnitsConverter {
 }
@@ -55368,7 +55376,7 @@ class RtfHundredthsOfMillimeterConverter extends RtfPictureUnitsConverter {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/picture/picture-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/picture/picture-destination.js
 
 
 
@@ -55619,7 +55627,7 @@ class PictureDestination extends HexContentDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/hyperlink-property-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/hyperlink-property-value-destination.js
 
 
 
@@ -55640,7 +55648,7 @@ class HyperlinkPropertyValueDestination extends StringValueDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/hyperlink-location-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/hyperlink-location-value-destination.js
 
 
 class HyperlinkLocationValueDestination extends HyperlinkPropertyValueDestination {
@@ -55650,7 +55658,7 @@ class HyperlinkLocationValueDestination extends HyperlinkPropertyValueDestinatio
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/hyperlink-source-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/hyperlink-source-value-destination.js
 
 
 class HyperlinkSourceValueDestination extends HyperlinkPropertyValueDestination {
@@ -55660,7 +55668,7 @@ class HyperlinkSourceValueDestination extends HyperlinkPropertyValueDestination 
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-property-hyperlink-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-property-hyperlink-destination.js
 
 
 
@@ -55686,7 +55694,7 @@ class ShapePropertyHyperlinkDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-property-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-property-value-destination.js
 
 
 
@@ -55725,7 +55733,7 @@ class ShapePropertyValueDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-property-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-property-destination.js
 
 
 
@@ -55781,7 +55789,7 @@ class ShapePropertyDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/model/tables/properties/table-row-descriptors.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-row-descriptors.js
 
 class TableRowPropertiesCantSplitDescriptor {
     setProp(props, newValue) {
@@ -55850,7 +55858,7 @@ class TableRowPropertiesRowAlignmentDescriptor {
     }
 }
 
-;// ./src/common/model/tables/properties/table-row-property-descriptor.ts
+;// ../dev-richedit-common/dist/model/tables/properties/table-row-property-descriptor.js
 
 class TableRowPropertyDescriptor {
     static { this.cantSplit = new TableRowPropertiesCantSplitDescriptor(); }
@@ -55869,7 +55877,7 @@ class TableRowPropertyDescriptor {
     ]; }
 }
 
-;// ./src/common/formats/rtf/utils/rtf-art-border-converter.ts
+;// ../dev-richedit-common/dist/formats/rtf/utils/rtf-art-border-converter.js
 
 
 class RtfArtBorderConverter {
@@ -56059,7 +56067,7 @@ class RtfArtBorderConverter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/character/enums.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/character/enums.js
 var RtfFontType;
 (function (RtfFontType) {
     RtfFontType[RtfFontType["Undefined"] = 0] = "Undefined";
@@ -56086,7 +56094,7 @@ var RtfCharset;
     RtfCharset[RtfCharset["Pca"] = 3] = "Pca";
 })(RtfCharset || (RtfCharset = {}));
 
-;// ./src/common/formats/rtf/import/model/paragraph/paragraph-frame-formatting-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/paragraph/paragraph-frame-formatting-info.js
 class ParagraphFrameFormattingInfo {
     static createDefaultInfo() {
         return new ParagraphFrameFormattingInfo();
@@ -56127,7 +56135,7 @@ var paragraph_frame_formatting_info_ParagraphFrameHorizontalPositionType;
     ParagraphFrameHorizontalPositionType[ParagraphFrameHorizontalPositionType["Margin"] = 2] = "Margin";
 })(paragraph_frame_formatting_info_ParagraphFrameHorizontalPositionType || (paragraph_frame_formatting_info_ParagraphFrameHorizontalPositionType = {}));
 
-;// ./src/common/formats/rtf/import/model/paragraph/paragraph-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/paragraph/paragraph-properties.js
 
 
 
@@ -56227,7 +56235,7 @@ class RtfParagraphProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/text-after-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/text-after-destination.js
 
 
 class TextAfterDestination extends StringValueDestination {
@@ -56237,7 +56245,7 @@ class TextAfterDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/text-before-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/text-before-destination.js
 
 
 class TextBeforeDestination extends StringValueDestination {
@@ -56247,7 +56255,7 @@ class TextBeforeDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/shape-type-code.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/shape-type-code.js
 class ShapeTypeCode {
     static { this.NotPrimitive = 0x00000000; }
     static { this.Rectangle = 0x00000001; }
@@ -56454,7 +56462,7 @@ class ShapeTypeCode {
     static { this.Textbox = 0x000000CA; }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/pic/shape-picture-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/pic/shape-picture-destination.js
 
 
 
@@ -56493,7 +56501,7 @@ class ShapePictureDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/sub-document/destination-sub-document.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/sub-document/destination-sub-document.js
 
 
 
@@ -58330,7 +58338,7 @@ class DestinationSubDocument extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-text-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-text-destination.js
 
 
 class ShapeTextDestination extends DestinationSubDocument {
@@ -58340,7 +58348,7 @@ class ShapeTextDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-properties-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-properties-destination-base.js
 
 
 
@@ -58501,7 +58509,7 @@ class ShapePropertiesDestinationBase extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-instance-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-instance-destination.js
 
 
 class ShapeInstanceDestination extends ShapePropertiesDestinationBase {
@@ -58513,7 +58521,7 @@ class ShapeInstanceDestination extends ShapePropertiesDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/page-background-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/page-background-destination.js
 
 
 
@@ -58531,7 +58539,7 @@ class PageBackgroundDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/properties/default-character-properties-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/properties/default-character-properties-destination.js
 
 
 
@@ -58559,7 +58567,7 @@ class DefaultCharacterPropertiesDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/properties/default-paragraph-properties-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/properties/default-paragraph-properties-destination.js
 
 
 class DefaultParagraphPropertiesDestination extends DestinationSubDocument {
@@ -58580,7 +58588,7 @@ class DefaultParagraphPropertiesDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/utils/document-formats-helper.ts
+;// ../dev-richedit-common/dist/formats/utils/document-formats-helper.js
 class DocumentFormatsHelper {
     static shouldInsertNumbering(_model) {
         return true;
@@ -58590,7 +58598,7 @@ class DocumentFormatsHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/importer-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/importer-base.js
 class RtfBaseImporter {
     constructor(data) {
         this.data = data;
@@ -58603,7 +58611,7 @@ class RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/paragraph-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/paragraph-importer.js
 
 
 
@@ -58706,7 +58714,7 @@ class RtfParagraphImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/character/character-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/character/character-properties.js
 
 
 
@@ -58768,7 +58776,7 @@ class RtfCharacterProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/character-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/character-importer.js
 
 
 
@@ -58902,7 +58910,7 @@ class RtfCharacterImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/styles/character-style-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/styles/character-style-destination.js
 
 
 
@@ -58955,7 +58963,7 @@ class CharacterStyleDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/styles/table-style-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/styles/table-style-destination.js
 
 
 
@@ -59111,7 +59119,7 @@ class TableStyleDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/styles/style-sheet-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/styles/style-sheet-destination.js
 
 
 
@@ -59206,7 +59214,7 @@ class StyleSheetDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/sub-document/default-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/sub-document/default-destination.js
 
 
 
@@ -59788,7 +59796,7 @@ class DefaultDestination extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/field-sub-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/field-sub-destination.js
 
 
 class FieldSubDestination extends DefaultDestination {
@@ -59816,7 +59824,7 @@ class FieldSubDestination extends DefaultDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/code-field-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/code-field-destination.js
 
 
 class CodeFieldDestination extends FieldSubDestination {
@@ -59849,7 +59857,7 @@ class CodeFieldDestination extends FieldSubDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/result-field-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/result-field-destination.js
 
 
 class ResultFieldDestination extends FieldSubDestination {
@@ -59862,7 +59870,7 @@ class ResultFieldDestination extends FieldSubDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/field-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/field-destination.js
 
 
 
@@ -59908,7 +59916,7 @@ class FieldDestination extends FieldSubDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/enums.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/enums.js
 var TCFieldState;
 (function (TCFieldState) {
     TCFieldState[TCFieldState["None"] = 0] = "None";
@@ -59916,7 +59924,7 @@ var TCFieldState;
     TCFieldState[TCFieldState["QuotesClosed"] = 4] = "QuotesClosed";
 })(TCFieldState || (TCFieldState = {}));
 
-;// ./src/common/formats/rtf/import/destination/fields/table-content-field-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/table-content-field-destination.js
 
 
 
@@ -59973,7 +59981,7 @@ class TableContentFieldDestination extends FieldSubDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-destination-base.js
 
 
 
@@ -59993,7 +60001,7 @@ class ShapeDestinationBase extends ShapePropertiesDestinationBase {
     processCharCore(_ch) { }
 }
 
-;// ./src/common/formats/rtf/import/destination/shape/shape-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/shape/shape-destination.js
 
 
 
@@ -60018,7 +60026,7 @@ class ShapeDestination extends ShapeDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/bookmark/import-bookmark-info-core.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/bookmark/import-bookmark-info-core.js
 class ImportBookmarkInfoCore {
     constructor() {
         this.start = -1;
@@ -60041,7 +60049,7 @@ class ImportBookmarkInfoCore {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/bookmark/import-bookmark-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/bookmark/import-bookmark-info.js
 
 
 
@@ -60058,7 +60066,7 @@ class ImportBookmarkInfo extends ImportBookmarkInfoCore {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/bookmark-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/bookmark-importer.js
 
 
 
@@ -60096,7 +60104,7 @@ class RtfBookmarkImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/comments-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/comments-importer.js
 
 class RtfCommentsImporter extends RtfBaseImporter {
     constructor(data) {
@@ -60115,7 +60123,7 @@ class RtfCommentsImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/fields/rtf-field-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/fields/rtf-field-info.js
 class RtfFieldInfo {
     constructor() {
         this.startPos = -1;
@@ -60130,7 +60138,7 @@ class RtfFieldInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/field-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/field-importer.js
 
 
 
@@ -60223,7 +60231,7 @@ class RtfFieldImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/encoding/dx-encoding.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/encoding/dx-encoding.js
 
 
 class DXEncoding {
@@ -60251,7 +60259,7 @@ class DXEncoding {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/character/font-info-collection.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/character/font-info-collection.js
 
 
 class RtfFontInfoCollection {
@@ -60265,7 +60273,7 @@ class RtfFontInfoCollection {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/font-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/font-importer.js
 
 
 
@@ -60303,7 +60311,7 @@ class RtfFontImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/calculators/rtf-bounds-calculator-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/calculators/rtf-bounds-calculator-base.js
 
 
 
@@ -60336,7 +60344,7 @@ class RtfBoundsCalculatorBase {
             return;
         const currentCx = size.width;
         const currentCy = size.height;
-        const deltaEmu = ((unit_converter_namespaceFn().Z).twipsToEmu(currentCy) - (unit_converter_namespaceFn().Z).twipsToEmu(currentCx)) / 2;
+        const deltaEmu = ((unit_converter_namespaceFn().Z).twipsToEmu(currentCx) - (unit_converter_namespaceFn().Z).twipsToEmu(currentCy)) / 2;
         const delta = (unit_converter_namespaceFn().Z).emuToTwips(deltaEmu);
         anchorInfo.offset.x += delta;
         anchorInfo.offset.y -= delta;
@@ -60351,7 +60359,7 @@ class RtfBoundsCalculatorBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/calculators/rtf-topmost-shape-bounds-calculator.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/calculators/rtf-topmost-shape-bounds-calculator.js
 
 
 class RtfTopmostShapeBoundsCalculator extends RtfBoundsCalculatorBase {
@@ -60381,7 +60389,7 @@ class RtfTopmostShapeBoundsCalculator extends RtfBoundsCalculatorBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-container-properties-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-container-properties-helper.js
 
 
 
@@ -60528,7 +60536,7 @@ class RtfContainerPropertiesHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-drawing-object-run-properties-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-drawing-object-run-properties-helper.js
 
 class RtfDrawingObjectRunPropertiesHelper {
     constructor(shapeProperties) {
@@ -60543,7 +60551,7 @@ class RtfDrawingObjectRunPropertiesHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-drawing-text-body-properties-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-drawing-text-body-properties-helper.js
 
 
 
@@ -60583,7 +60591,7 @@ class RtfDrawingTextBodyPropertiesHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-outline-properties-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-outline-properties-helper.js
 
 
 
@@ -60610,7 +60618,7 @@ class RtfOutlinePropertiesHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-shape-import-helper.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/shape/rtf-shape-helpers/rtf-shape-import-helper.js
 
 
 
@@ -60676,7 +60684,7 @@ class RtfShapeImportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/image-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/image-importer.js
 
 
 
@@ -60751,7 +60759,7 @@ class RtfImageImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-old-list-level-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-old-list-level-info.js
 
 
 
@@ -60782,7 +60790,7 @@ class RtfOldListLevelInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/numbering-lists/rtf-old-list-level-info-collection.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/numbering-lists/rtf-old-list-level-info-collection.js
 
 class RtfOldListLevelInfoCollection {
     constructor() {
@@ -60801,7 +60809,7 @@ class RtfOldListLevelInfoCollection {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/numbering-lists-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/numbering-lists-importer.js
 
 
 
@@ -60844,7 +60852,7 @@ class NumberingListsImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/rtf-revision-authors.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/rtf-revision-authors.js
 class RtfRevisionAuthors {
     constructor() {
         this.authors = [];
@@ -60857,7 +60865,7 @@ class RtfRevisionAuthors {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/range-permission-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/range-permission-importer.js
 
 
 
@@ -60892,7 +60900,7 @@ class RtfRangePermissionImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/model-restorer/section-restorer.ts
+;// ../dev-richedit-common/dist/formats/model-restorer/section-restorer.js
 
 
 
@@ -60917,7 +60925,7 @@ class SectionRestorer {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/sub-document/section-header-footer-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/sub-document/section-header-footer-destination-base.js
 
 
 class SectionHeaderFooterDestinationBase extends DestinationSubDocument {
@@ -60928,7 +60936,7 @@ class SectionHeaderFooterDestinationBase extends DestinationSubDocument {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/sub-document/section-page-footer-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/sub-document/section-page-footer-destination.js
 
 
 class SectionPageFooterDestination extends SectionHeaderFooterDestinationBase {
@@ -60938,7 +60946,7 @@ class SectionPageFooterDestination extends SectionHeaderFooterDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/sub-document/section-page-header-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/sub-document/section-page-header-destination.js
 
 
 class SectionPageHeaderDestination extends SectionHeaderFooterDestinationBase {
@@ -60948,7 +60956,7 @@ class SectionPageHeaderDestination extends SectionHeaderFooterDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/section/margins-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/section/margins-info.js
 var SectionGutterAlignment;
 (function (SectionGutterAlignment) {
     SectionGutterAlignment[SectionGutterAlignment["Left"] = 0] = "Left";
@@ -60963,7 +60971,7 @@ class RtfMarginsInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/section/page-numbering-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/section/page-numbering-info.js
 
 class PageNumberingInfo {
     constructor() {
@@ -60981,7 +60989,7 @@ class PageNumberingInfo {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/section/rtf-section-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/section/rtf-section-properties.js
 
 
 
@@ -61032,7 +61040,7 @@ class RtfSectionProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/section-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/section-importer.js
 
 
 
@@ -61136,7 +61144,7 @@ class RtfSectionImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/shape-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/shape-importer.js
 
 
 
@@ -61180,7 +61188,7 @@ class RtfShapeImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles/rtf-style-importer-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles/rtf-style-importer-state.js
 class RtfStyleImporterState {
     constructor(rtfStyleIndex, rtfParentStyleIndex) {
         this.rtfStyleIndex = rtfStyleIndex;
@@ -61190,7 +61198,7 @@ class RtfStyleImporterState {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles/base-style-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles/base-style-importer.js
 
 
 
@@ -61253,7 +61261,7 @@ class RtfBaseStyleImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles/character-style-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles/character-style-importer.js
 
 
 
@@ -61274,7 +61282,7 @@ class RtfCharacterStyleImporter extends RtfBaseStyleImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles/paragraph-style-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles/paragraph-style-importer.js
 
 
 
@@ -61302,7 +61310,7 @@ class RtfParagraphStyleImporter extends RtfBaseStyleImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles/table-style-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles/table-style-importer.js
 
 
 
@@ -61324,7 +61332,7 @@ class RtfTableStyleImporter extends RtfBaseStyleImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/styles-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/styles-importer.js
 
 
 
@@ -61379,7 +61387,7 @@ class RtfStylesImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/model-restorer/table-restorer.ts
+;// ../dev-richedit-common/dist/formats/model-restorer/table-restorer.js
 
 
 
@@ -61584,7 +61592,7 @@ class TableRestorer {
     }
 }
 
-;// ./src/common/model/tables/secondary-structures/table-border-calculator.ts
+;// ../dev-richedit-common/dist/model/tables/secondary-structures/table-border-calculator.js
 
 
 class TableBorderInfo {
@@ -61692,7 +61700,7 @@ class TableBorderCalculator {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/table-grid.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/table-grid.js
 
 class RtfTableGrid {
     constructor() {
@@ -61724,7 +61732,7 @@ class RtfTableGrid {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/rtf-table-columns-calculator.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/rtf-table-columns-calculator.js
 
 class RtfTableColumnsCalculator {
     calculate(table, tableIndent) {
@@ -61781,7 +61789,7 @@ class RtfTableColumnsCalculator {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/normalization/apply-use-values.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/normalization/apply-use-values.js
 
 
 
@@ -61873,7 +61881,7 @@ function applyTableCellPropertiesUseValues(props, styleProps) {
         props.setUseValue(TableCellPropertiesMask.UseShadingInfoIndex, true);
 }
 
-;// ./src/common/formats/rtf/import/table/table-converter.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/table-converter.js
 
 
 
@@ -62130,7 +62138,7 @@ class RtfTableConverter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/table-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/table-importer.js
 
 
 
@@ -62162,7 +62170,7 @@ class RtfTableImporter extends RtfBaseImporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/importers/importers-collection.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/importers/importers-collection.js
 
 
 
@@ -62226,7 +62234,7 @@ class ImportersCollection {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/unicode-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/unicode-destination.js
 
 
 class UnicodeDestination extends DestinationBase {
@@ -62245,7 +62253,7 @@ class UnicodeDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/string-property-base-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/string-property-base-destination.js
 
 
 
@@ -62273,7 +62281,7 @@ class StringPropertyBaseDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/field-map-data-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/field-map-data-destination.js
 
 
 
@@ -62349,7 +62357,7 @@ class FieldMapDataDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/model/fields/check-box-properties.ts
+;// ../dev-richedit-common/dist/model/fields/check-box-properties.js
 
 var CheckBoxState;
 (function (CheckBoxState) {
@@ -62434,7 +62442,7 @@ class MaskedCheckBoxProperties extends CheckBoxProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/base/unicode-string-value-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/base/unicode-string-value-destination.js
 
 
 
@@ -62460,7 +62468,7 @@ class UnicodeStringValueDestination extends StringValueDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/field-status-bar-text-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/field-status-bar-text-destination.js
 
 
 
@@ -62474,7 +62482,7 @@ class FieldStatusBarTextDestination extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/form-field-entry-macro-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/form-field-entry-macro-destination.js
 
 
 
@@ -62488,7 +62496,7 @@ class FormFieldEntryMacroDestination extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/form-field-exit-macro-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/form-field-exit-macro-destination.js
 
 
 
@@ -62502,7 +62510,7 @@ class FormFieldExitMacroDestination extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/form-field-help-text-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/form-field-help-text-destination.js
 
 
 
@@ -62516,7 +62524,7 @@ class FormFieldHelpTextDestination extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/form-field-name-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/form-field-name-destination.js
 
 
 
@@ -62530,7 +62538,7 @@ class FormFieldNameDestination extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/form-field-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/form-field-destination.js
 
 
 
@@ -62603,7 +62611,7 @@ class FormFieldDestination extends FieldSubDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/fields/mail-merge-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/fields/mail-merge-destination.js
 
 
 
@@ -62643,7 +62651,7 @@ class MailMergeDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/table/skip-nested-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/table/skip-nested-table-destination.js
 
 
 class SkipNestedTableDestination extends SkipDestination {
@@ -62656,7 +62664,7 @@ class SkipNestedTableDestination extends SkipDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/keyword-tables/character-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/character-properties.js
 
 
 const characterPropertiesKeywords = new MapCreator()
@@ -62722,7 +62730,7 @@ const characterPropertiesKeywords = new MapCreator()
     .add("ltrch", DestinationSubDocument.onLTRRunKeyword)
     .get();
 
-;// ./src/common/formats/utils/color/theme-color-index-calculator.ts
+;// ../dev-richedit-common/dist/formats/utils/color/theme-color-index-calculator.js
 
 
 
@@ -62775,7 +62783,7 @@ class ThemeColorIndexCalculator {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/color-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/color-table-destination.js
 
 
 
@@ -62947,7 +62955,7 @@ class RtfColorImportHelper {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/destination-revision-author-table.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/destination-revision-author-table.js
 
 
 class DestinationRevisionAuthorTable extends DestinationBase {
@@ -62971,7 +62979,7 @@ class DestinationRevisionAuthorTable extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/font-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/font-table-destination.js
 
 
 
@@ -63044,7 +63052,7 @@ class FontTableDestination extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/user-table-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/user-table-destination.js
 
 
 
@@ -63062,7 +63070,7 @@ class UserTableDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/keyword-tables/default-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/default-keywords.js
 
 
 
@@ -63087,7 +63095,7 @@ const keywordHtDefault = new MapCreator()
     .add("u", DestinationBase.onUnicodeKeyword)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/document-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/document-properties.js
 
 
 const documentPropertiesKeywords = new MapCreator()
@@ -63104,7 +63112,7 @@ const documentPropertiesKeywords = new MapCreator()
     .add("title", InfoDestination.onTitleKeyword)
     .get();
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/destination-old-paragraph-numbering-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/destination-old-paragraph-numbering-base.js
 
 
 
@@ -63277,7 +63285,7 @@ class DestinationOldParagraphNumberingBase extends DestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/destination-old-paragraph-numbering.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/destination-old-paragraph-numbering.js
 
 
 
@@ -63562,7 +63570,7 @@ class DestinationOldParagraphNumbering extends DestinationOldParagraphNumberingB
     }
 }
 
-;// ./src/common/formats/rtf/import/keyword-tables/paragraph-numbering-desc-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/paragraph-numbering-desc-keywords.js
 
 
 
@@ -63611,7 +63619,7 @@ const paragraphNumberingDescKeywords = new MapCreator()
     .add("pnlvlblt", DestinationOldParagraphNumbering.onBulletedParagraphKeyword)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/paragraph-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/paragraph-properties.js
 
 
 const addParagraphPropertiesKeywords = new MapCreator()
@@ -63696,7 +63704,7 @@ const addParagraphPropertiesKeywords = new MapCreator()
     .add("cbpat", DestinationSubDocument.onParagraphBackgroundKeyword)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/shape-properties-destination-base-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/shape-properties-destination-base-keywords.js
 
 
 
@@ -63726,7 +63734,7 @@ const shapePropertiesDestinationBaseKeywords = new MapCreator()
     .add("bin", DestinationBase.onBinKeyword)
     .get();
 
-;// ./src/common/model/fields/form-field-properties.ts
+;// ../dev-richedit-common/dist/model/fields/form-field-properties.js
 
 
 class FormFieldProperties {
@@ -63811,7 +63819,7 @@ class MaskedFormFieldProperties extends FormFieldProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/bookmark/bookmark-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/bookmark/bookmark-destination-base.js
 
 
 
@@ -63824,7 +63832,7 @@ class BookmarkDestinationBase extends UnicodeStringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/bookmark/bookmark-end-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/bookmark/bookmark-end-destination.js
 
 
 class BookmarkEndDestination extends BookmarkDestinationBase {
@@ -63837,7 +63845,7 @@ class BookmarkEndDestination extends BookmarkDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/bookmark/bookmark-start-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/bookmark/bookmark-start-destination.js
 
 
 class BookmarkStartDestination extends BookmarkDestinationBase {
@@ -63850,7 +63858,7 @@ class BookmarkStartDestination extends BookmarkDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/document-variable-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/document-variable-destination.js
 
 
 
@@ -63882,7 +63890,7 @@ class DocumentVariableDestination extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/numbering-list/destination-old-section-numbering-level.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/numbering-list/destination-old-section-numbering-level.js
 
 
 
@@ -63907,7 +63915,7 @@ class DestinationOldSectionNumberingLevel extends DestinationOldParagraphNumberi
     }
 }
 
-;// ./src/common/formats/rtf/translation-table/rtf-content-exporter.ts
+;// ../dev-richedit-common/dist/formats/rtf/translation-table/rtf-content-exporter.js
 
 
 class rtf_content_exporter_RtfContentExporter {
@@ -63924,7 +63932,7 @@ class rtf_content_exporter_RtfContentExporter {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/range-permission/import-range-permission-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/range-permission/import-range-permission-info.js
 
 
 
@@ -63946,7 +63954,7 @@ class ImportRangePermissionInfo extends ImportBookmarkInfoCore {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/range-permission/range-permission-destination-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/range-permission/range-permission-destination-base.js
 
 
 
@@ -63988,7 +63996,7 @@ class RangePermissionDestinationBase extends StringValueDestination {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/range-permission/range-permission-end-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/range-permission/range-permission-end-destination.js
 
 
 class RangePermissionEndDestination extends RangePermissionDestinationBase {
@@ -64001,7 +64009,7 @@ class RangePermissionEndDestination extends RangePermissionDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/destination/range-permission/range-permission-start-destination.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/destination/range-permission/range-permission-start-destination.js
 
 
 class RangePermissionStartDestination extends RangePermissionDestinationBase {
@@ -64014,7 +64022,7 @@ class RangePermissionStartDestination extends RangePermissionDestinationBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/keyword-tables/sub-document/table-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/sub-document/table-keywords.js
 
 
 
@@ -64259,7 +64267,7 @@ const appendTableKeywords = new MapCreator()
     .append(appendTablePropertiesKeywords)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/sub-document/sub-document-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/sub-document/sub-document-keywords.js
 
 
 
@@ -64366,7 +64374,7 @@ const subDocumentKeyword = new MapCreator()
     .append(appendTableKeywords)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/sub-document/default-destination-keywords.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/sub-document/default-destination-keywords.js
 
 
 
@@ -64595,7 +64603,7 @@ const defaultDestinationKeywordHT = new MapCreator()
     .append(addCommonSymbolsAndObjectsKeywords)
     .get();
 
-;// ./src/common/formats/rtf/import/keyword-tables/keyword-table-holder.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/keyword-tables/keyword-table-holder.js
 
 
 
@@ -64893,7 +64901,7 @@ class KeywordTableHolder {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/rtf-document-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/rtf-document-properties.js
 
 
 
@@ -64907,7 +64915,7 @@ class RtfDocumentProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/properties/rtf-table-cell-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/properties/rtf-table-cell-properties.js
 
 
 
@@ -64940,7 +64948,7 @@ class RtfTableCellProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/properties/rtf-table-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/properties/rtf-table-properties.js
 
 
 
@@ -64992,11 +65000,11 @@ class RtfTableProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/properties/table-floating-position-info.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/properties/table-floating-position-info.js
 class TableFloatingPositionInfo {
 }
 
-;// ./src/common/formats/rtf/import/model/table/properties/table-row-properties.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/properties/table-row-properties.js
 
 
 
@@ -65037,7 +65045,7 @@ class RtfTableRowProperties {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/rtf-table.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/rtf-table.js
 
 
 class RtfTable {
@@ -65068,7 +65076,7 @@ class RtfTable {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/rtf-table-row.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/rtf-table-row.js
 
 
 
@@ -65091,7 +65099,7 @@ class RtfTableRow {
     }
 }
 
-;// ./src/common/formats/rtf/import/model/table/rtf-table-cell.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/model/table/rtf-table-cell.js
 
 
 class RtfTableCell {
@@ -65123,7 +65131,7 @@ class RtfTableCell {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/rtf-table-cell-controller.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/rtf-table-cell-controller.js
 
 
 class RtfTableCellController {
@@ -65168,7 +65176,7 @@ class RtfTableCellController {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/rtf-table-row-controller.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/rtf-table-row-controller.js
 
 
 
@@ -65249,7 +65257,7 @@ class RtfTableRowController {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/rtf-table-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/rtf-table-state.js
 class RtfTableState {
     constructor(table, reader) {
         this.table = table;
@@ -65259,7 +65267,7 @@ class RtfTableState {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/rtf-table-controller.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/rtf-table-controller.js
 
 
 
@@ -65328,7 +65336,7 @@ class RtfTableController {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/states/state-base.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/states/state-base.js
 class RtfTableReaderStateBase {
     constructor(reader) {
         this.reader = reader;
@@ -65338,7 +65346,7 @@ class RtfTableReaderStateBase {
     get tableController() { return this.reader.tableController; }
 }
 
-;// ./src/common/formats/rtf/import/table/states/manager-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/states/manager-state.js
 
 
 
@@ -65426,7 +65434,7 @@ class TableRtfTableManagerState extends RtfTableReaderStateBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/states/no-table-state.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/states/no-table-state.js
 
 
 
@@ -65467,7 +65475,7 @@ class NoTableRtfTableReaderState extends RtfTableReaderStateBase {
     }
 }
 
-;// ./src/common/formats/rtf/import/table/table-reader.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/table/table-reader.js
 
 
 
@@ -65566,7 +65574,7 @@ class RtfTableReader {
     }
 }
 
-;// ./src/common/formats/rtf/import/rtf-import-data.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/rtf-import-data.js
 
 
 
@@ -65996,7 +66004,7 @@ var RtfDocumentModelType;
     RtfDocumentModelType[RtfDocumentModelType["WithStyle"] = 2] = "WithStyle";
 })(RtfDocumentModelType || (RtfDocumentModelType = {}));
 
-;// ./src/common/formats/rtf/import/rtf-importer.ts
+;// ../dev-richedit-common/dist/formats/rtf/import/rtf-importer.js
 
 
 
@@ -66054,7 +66062,7 @@ class RtfImporter {
     }
 }
 
-;// ./src/common/formats/callback-helpers.ts
+;// ../dev-richedit-common/dist/formats/callback-helpers.js
 
 
 
@@ -66077,7 +66085,7 @@ function getAfterInsertReject(callback) {
     };
 }
 
-;// ./src/common/formats/rtf/importer-in-subdocument.ts
+;// ../dev-richedit-common/dist/formats/rtf/importer-in-subdocument.js
 
 
 
@@ -66098,7 +66106,7 @@ function insertRtfInSubDocumentPublic(processor, subDocument, position, rtf, cal
     new RtfImporter(options).importFromString(rtf, processor.modelManager.richOptions, getAfterInsertCallback(processor, subDocument, position, callback), getAfterInsertReject(callback));
 }
 
-;// ./src/common/measurer/measurer.ts
+;// ../dev-richedit-common/dist/measurer/measurer.js
 
 
 
@@ -66189,7 +66197,7 @@ class Measurer {
     }
 }
 
-;// ./src/common/formats/html/import/containers/runs.ts
+;// ../dev-richedit-common/dist/formats/html/import/containers/runs.js
 
 
 
@@ -66277,7 +66285,7 @@ class ImportedFieldResultEndRunInfo extends RunInfo {
     }
 }
 
-;// ./src/common/model/manipulators/tables/table-normalizator.ts
+;// ../dev-richedit-common/dist/model/manipulators/tables/table-normalizator.js
 
 
 
@@ -66360,7 +66368,7 @@ class TableNormalizator {
     }
 }
 
-;// ./src/common/formats/html/model/history/paste-html-data-history-item.ts
+;// ../dev-richedit-common/dist/formats/html/model/history/paste-html-data-history-item.js
 
 
 
@@ -66470,7 +66478,7 @@ class PasteHtmlDataHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/formats/html/import/html-model-inserter.ts
+;// ../dev-richedit-common/dist/formats/html/import/html-model-inserter.js
 
 
 
@@ -66629,7 +66637,7 @@ class HtmlModelInserter {
     }
 }
 
-;// ./src/common/formats/html/import/importers/base.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/base.js
 
 class HtmlTagImporterBase {
     get colorProvider() { return this.importer.modelManager.model.colorProvider; }
@@ -66655,7 +66663,7 @@ class HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/a.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/a.js
 
 
 
@@ -66696,7 +66704,7 @@ class HtmlATagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/b.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/b.js
 
 class HtmlBTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66711,7 +66719,7 @@ class HtmlBTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/br.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/br.js
 
 
 
@@ -66733,7 +66741,7 @@ class HtmlBrTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/center.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/center.js
 
 class HtmlCenterTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66748,7 +66756,7 @@ class HtmlCenterTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/cite.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/cite.js
 
 class HtmlCiteTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66763,7 +66771,7 @@ class HtmlCiteTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/div.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/div.js
 
 class HtmlDivTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66782,7 +66790,7 @@ class HtmlDivTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/em.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/em.js
 
 class HtmlEmTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66797,7 +66805,7 @@ class HtmlEmTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/i.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/i.js
 
 class HtmlITagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -66812,7 +66820,7 @@ class HtmlITagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/img.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/img.js
 
 
 
@@ -66841,7 +66849,7 @@ class HtmlImgTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/li.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/li.js
 
 
 
@@ -66869,7 +66877,7 @@ class HtmlLiTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/utils/utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/utils.js
 
 
 
@@ -67006,7 +67014,7 @@ class HtmlImportUtils {
     }
 }
 
-;// ./src/common/formats/html/import/utils/paragraph-list-properties-utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/paragraph-list-properties-utils.js
 
 
 
@@ -67174,7 +67182,7 @@ class ParagraphListPropertiesUtils {
         .get(); }
 }
 
-;// ./src/common/formats/html/import/importers/list-base.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/list-base.js
 
 
 
@@ -67213,7 +67221,7 @@ class HtmlListTagImporterBase extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/ol.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/ol.js
 
 class HtmlOlTagImporter extends HtmlListTagImporterBase {
     elementTag() {
@@ -67221,7 +67229,7 @@ class HtmlOlTagImporter extends HtmlListTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/p.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/p.js
 
 
 
@@ -67291,7 +67299,7 @@ class HtmlH6TagImporter extends HtmlPTagImporter {
     }
 }
 
-;// ./src/common/formats/html/import/importers/pre.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/pre.js
 
 class HtmlPreTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -67309,7 +67317,7 @@ class HtmlPreTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/span.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/span.js
 
 
 
@@ -67338,10 +67346,10 @@ class HtmlSpanTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/attr.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/attr.js
 attr_namespaceFn();
 
-;// ./src/common/formats/html/import/containers/tables.ts
+;// ../dev-richedit-common/dist/formats/html/import/containers/tables.js
 
 
 
@@ -67413,7 +67421,7 @@ class ImportedTableCellInfo {
     }
 }
 
-;// ./src/common/formats/html/import/importers/table.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/table.js
 
 
 
@@ -67499,7 +67507,7 @@ class HtmlTableTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/tbody.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/tbody.js
 
 class HtmlTbodyTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -67514,7 +67522,7 @@ class HtmlTbodyTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/tr.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/tr.js
 
 
 
@@ -67573,7 +67581,7 @@ class HtmlTrTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/td.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/td.js
 
 
 
@@ -67688,7 +67696,7 @@ class HtmlThTagImporter extends HtmlTdTagImporter {
     }
 }
 
-;// ./src/common/formats/html/import/importers/text-node.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/text-node.js
 
 
 
@@ -67732,7 +67740,7 @@ class HtmlTextNodeImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/tt.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/tt.js
 
 class HtmlTtTagImporter extends HtmlTagImporterBase {
     elementTag() {
@@ -67747,7 +67755,7 @@ class HtmlTtTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/ul.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/ul.js
 
 class HtmlUlTagImporter extends HtmlListTagImporterBase {
     elementTag() {
@@ -67755,7 +67763,7 @@ class HtmlUlTagImporter extends HtmlListTagImporterBase {
     }
 }
 
-;// ./src/common/formats/html/import/importers/undefined.ts
+;// ../dev-richedit-common/dist/formats/html/import/importers/undefined.js
 
 
 
@@ -67773,7 +67781,7 @@ class HtmlUndefinedTagImporter extends HtmlTagImporterBase {
     }
 }
 
-;// ./src/common/model/fonts/font-chooser.ts
+;// ../dev-richedit-common/dist/model/fonts/font-chooser.js
 
 
 class FontChooser {
@@ -67830,7 +67838,7 @@ class FontChooser {
     }
 }
 
-;// ./src/common/formats/html/import/load-font-info.ts
+;// ../dev-richedit-common/dist/formats/html/import/load-font-info.js
 class LoadFontInfo {
     constructor(fontInfo, subDocument, applyNewFontOnIntervalsAfterLoad) {
         this.fontInfo = fontInfo;
@@ -67839,7 +67847,7 @@ class LoadFontInfo {
     }
 }
 
-;// ./src/common/formats/html/import/utils/font-utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/font-utils.js
 
 class HtmlImporterFontUtils {
     static getFontSize(font, parentFont) {
@@ -67865,7 +67873,7 @@ class HtmlImporterFontUtils {
     }
 }
 
-;// ./src/common/formats/html/import/utils/character-properties-utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/character-properties-utils.js
 
 
 
@@ -68020,7 +68028,7 @@ class HtmlImporterMaskedCharacterProperties {
     }
 }
 
-;// ./src/common/formats/html/import/utils/paragraph-properties-utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/paragraph-properties-utils.js
 
 
 
@@ -68152,7 +68160,7 @@ class HtmlImporterMaskedParagraphProperties {
         .get(); }
 }
 
-;// ./src/common/formats/html/import/utils/tab-stops-utils.ts
+;// ../dev-richedit-common/dist/formats/html/import/utils/tab-stops-utils.js
 
 
 
@@ -68224,7 +68232,7 @@ class HtmlImporterTabStops {
     }
 }
 
-;// ./src/common/formats/html/import/html-importer.ts
+;// ../dev-richedit-common/dist/formats/html/import/html-importer.js
 
 
 
@@ -68621,7 +68629,7 @@ class HtmlImporter {
         .get(); }
 }
 
-;// ./src/common/formats/html/import/html-document-importer.ts
+;// ../dev-richedit-common/dist/formats/html/import/html-document-importer.js
 
 
 
@@ -68707,14 +68715,14 @@ class HtmlDocumentImporter {
     }
 }
 
-;// ./src/common/formats/html/import/insert-html.ts
+;// ../dev-richedit-common/dist/formats/html/import/insert-html.js
 
 
 function insertHtmlInSubDocument(processor, subDocument, position, htmlText, callback) {
     new HtmlDocumentImporter().importFromString(htmlText, processor.modelManager.richOptions, getAfterInsertCallback(processor, subDocument, position, callback), getAfterInsertReject(callback));
 }
 
-;// ./src/common/utils/unit-converter.ts
+;// ../dev-richedit-common/dist/utils/unit-converter.js
 
 
 var RichEditUnit;
@@ -68752,7 +68760,7 @@ class UIUnitConverterInch extends (unit_converter_namespaceFn().Z) {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-picture-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-picture-box.js
 
 class LayoutPictureBox extends LayoutBox {
     constructor(characterProperties, colorInfo, cacheInfo, size, description) {
@@ -68799,7 +68807,7 @@ class LayoutPictureBox extends LayoutBox {
     }
 }
 
-;// ./src/common/formats/html/export/html-builder.ts
+;// ../dev-richedit-common/dist/formats/html/export/html-builder.js
 class HtmlBuilder {
     constructor() {
         this.childElements = [];
@@ -68903,7 +68911,7 @@ class HtmlBuilder {
     }
 }
 
-;// ./src/common/formats/html/export/html-export.ts
+;// ../dev-richedit-common/dist/formats/html/export/html-export.js
 
 
 
@@ -69748,7 +69756,7 @@ class HtmlExporter {
     }
 }
 
-;// ./src/common/formats/html/export/html-document-exporter.ts
+;// ../dev-richedit-common/dist/formats/html/export/html-document-exporter.js
 
 
 
@@ -69781,7 +69789,7 @@ class HtmlDocumentExporter {
     }
 }
 
-;// ./src/common/formats/html/export/get-html.ts
+;// ../dev-richedit-common/dist/formats/html/export/get-html.js
 
 
 
@@ -69795,7 +69803,7 @@ function getHtmlFromSubDocument(processor, subDocument, coreInterval) {
     return new HtmlDocumentExporter(exportModelOptions, new DocumentExporterOptions()).exportAsString();
 }
 
-;// ./src/common/utils/bookmark-finder.ts
+;// ../dev-richedit-common/dist/utils/bookmark-finder.js
 
 
 function findBookmarkByName(documentModel, check) {
@@ -69809,7 +69817,7 @@ function findBookmarkByName(documentModel, check) {
     return bkms;
 }
 
-;// ./src/client/model-api/bookmark.ts
+;// ./src/model-api/bookmark.ts
 
 
 
@@ -69835,7 +69843,7 @@ class BookmarkApi {
     }
 }
 
-;// ./src/client/model-api/collections/collection.ts
+;// ./src/model-api/collections/collection.ts
 class Collection {
     constructor(processor) {
         this._processor = processor;
@@ -69849,7 +69857,7 @@ class Collection {
     }
 }
 
-;// ./src/client/model-api/collections/bookmark-collection.ts
+;// ./src/model-api/collections/bookmark-collection.ts
 
 
 
@@ -69903,7 +69911,7 @@ class BookmarkCollection extends Collection {
     }
 }
 
-;// ./src/client/model-api/collections/hyperlink-collection.ts
+;// ./src/model-api/collections/hyperlink-collection.ts
 
 
 
@@ -69988,7 +69996,7 @@ class HyperlinkCollection extends Collection {
     }
 }
 
-;// ./src/common/model/history/items/list-level-character-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/list-level-character-properties-history-items.js
 
 
 class ListLevelCharacterPropertiesHistoryItemBase extends HistoryItem {
@@ -70096,7 +70104,7 @@ class ListLevelFontNoProofHistoryItem extends (/* unused pure expression or supe
     }
 }
 
-;// ./src/common/model/history/items/list-level-paragraph-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/list-level-paragraph-properties-history-items.js
 
 
 class ListLevelParagraphPropertiesHistoryItemBase extends HistoryItem {
@@ -70214,7 +70222,7 @@ class ListLevelParagraphWidowOrphanControlHistoryItem extends (/* unused pure ex
     }
 }
 
-;// ./src/common/model/history/items/list-level-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/list-level-properties-history-items.js
 
 
 class ListLevelPropertiesHistoryItemBase extends HistoryItem {
@@ -70306,7 +70314,7 @@ class ListLevelTemplateCodeHistoryItem extends (/* unused pure expression or sup
     }
 }
 
-;// ./src/client/model-api/lists/enums.ts
+;// ./src/model-api/lists/enums.ts
 
 
 var ListTypeApi;
@@ -70398,11 +70406,11 @@ var ListLevelFormatApi;
     ListLevelFormatApi[ListLevelFormatApi["VietnameseDescriptive"] = 59] = "VietnameseDescriptive";
 })(ListLevelFormatApi || (ListLevelFormatApi = {}));
 
-;// ./src/client/model-api/lists/list-level-settings.ts
+;// ./src/model-api/lists/list-level-settings.ts
 class ListLevelSettingsApi {
 }
 
-;// ./src/client/model-api/lists/lists.ts
+;// ./src/model-api/lists/lists.ts
 
 
 
@@ -70518,7 +70526,7 @@ class ListApi {
     }
 }
 
-;// ./src/client/model-api/paragraph.ts
+;// ./src/model-api/paragraph.ts
 
 
 
@@ -70681,7 +70689,7 @@ function convertFromParagraphPropertiesApi(properties, parameterIndex = 1) {
     return props;
 }
 
-;// ./src/client/model-api/collections/paragraph-collection.ts
+;// ./src/model-api/collections/paragraph-collection.ts
 
 
 
@@ -70717,7 +70725,7 @@ class ParagraphCollection extends Collection {
     }
 }
 
-;// ./src/common/model/history/items/range-permission-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/range-permission-history-item.js
 
 class RangePermissionHistoryItemBase extends HistoryItem {
     constructor(modelManipulator, boundSubDocument, bkmTemplate) {
@@ -70743,7 +70751,7 @@ class DeleteRangePermissionHistoryItem extends RangePermissionHistoryItemBase {
     }
 }
 
-;// ./src/client/model-api/api-utils/range-permission-finder.ts
+;// ./src/model-api/api-utils/range-permission-finder.ts
 
 
 
@@ -70770,7 +70778,7 @@ function findRangePermission(sourceCollection, coreInterval, userName, group) {
         (comparers_namespaceFn().Comparers).stringIgnoreCase(permission.group, group) == 0);
 }
 
-;// ./src/client/model-api/range-permission.ts
+;// ./src/model-api/range-permission.ts
 
 
 
@@ -70797,7 +70805,7 @@ class RangePermissionApi {
     }
 }
 
-;// ./src/client/model-api/collections/range-permission-collection.ts
+;// ./src/model-api/collections/range-permission-collection.ts
 
 
 
@@ -70893,7 +70901,7 @@ function findByGroup(value, permissions) {
     ]), (b) => b);
 }
 
-;// ./src/common/layout/main-structures/layout-column.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-column.js
 
 
 class LayoutColumn extends (rectangle_namespaceFn().Rectangle) {
@@ -70942,7 +70950,7 @@ class ParagraphFrame extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/scroll/model-scroll-manager.ts
+;// ../dev-richedit-common/dist/scroll/model-scroll-manager.js
 
 class ModelScrollManager {
     constructor() {
@@ -70962,7 +70970,7 @@ class ModelScrollManager {
     static { this.DontChangeScrollPosition = -2; }
 }
 
-;// ./src/common/scroll/canvas-states.ts
+;// ../dev-richedit-common/dist/scroll/canvas-states.js
 class CanvasState {
     constructor(lp, relativePosition, getVerticalOffset) {
         this.lp = lp;
@@ -70971,7 +70979,7 @@ class CanvasState {
     }
 }
 
-;// ./src/common/scroll/model-states.ts
+;// ../dev-richedit-common/dist/scroll/model-states.js
 
 
 
@@ -71050,7 +71058,7 @@ class ModelStateEmpty {
     }
 }
 
-;// ./src/common/selection/table-nav-direction.ts
+;// ../dev-richedit-common/dist/selection/table-nav-direction.js
 var TableNavDirection;
 (function (TableNavDirection) {
     TableNavDirection[TableNavDirection["Left"] = -1] = "Left";
@@ -71060,7 +71068,7 @@ var TableNavDirection;
     TableNavDirection[TableNavDirection["Down"] = 2] = "Down";
 })(TableNavDirection || (TableNavDirection = {}));
 
-;// ./src/common/selection/selection-state.ts
+;// ../dev-richedit-common/dist/selection/selection-state.js
 
 
 
@@ -71226,7 +71234,7 @@ class SelectionFloatingState {
     }
 }
 
-;// ./src/common/selection/selection.ts
+;// ../dev-richedit-common/dist/selection/selection.js
 
 
 
@@ -71532,7 +71540,7 @@ var SelectionBatchUpdateEvents;
     SelectionBatchUpdateEvents[SelectionBatchUpdateEvents["MisspelledSelectionChanged"] = 8] = "MisspelledSelectionChanged";
 })(SelectionBatchUpdateEvents || (SelectionBatchUpdateEvents = {}));
 
-;// ./src/common/layout/document-layout.ts
+;// ../dev-richedit-common/dist/layout/document-layout.js
 
 
 
@@ -71607,7 +71615,7 @@ class DocumentLayout {
     }
 }
 
-;// ./src/client/model-api/table/enums.ts
+;// ./src/model-api/table/enums.ts
 
 
 
@@ -71808,6 +71816,7 @@ var BorderLineStyleApi;
 })(BorderLineStyleApi || (BorderLineStyleApi = {}));
 var TableWidthTypeApi;
 (function (TableWidthTypeApi) {
+    TableWidthTypeApi[TableWidthTypeApi["None"] = 0] = "None";
     TableWidthTypeApi[TableWidthTypeApi["Auto"] = 1] = "Auto";
     TableWidthTypeApi[TableWidthTypeApi["Percent"] = 2] = "Percent";
     TableWidthTypeApi[TableWidthTypeApi["Twips"] = 3] = "Twips";
@@ -71831,7 +71840,7 @@ var TableContentVerticalAlignmentApi;
     TableContentVerticalAlignmentApi[TableContentVerticalAlignmentApi["Bottom"] = 3] = "Bottom";
 })(TableContentVerticalAlignmentApi || (TableContentVerticalAlignmentApi = {}));
 
-;// ./src/client/model-api/table/table-borders.ts
+;// ./src/model-api/table/table-borders.ts
 class TableBordersBaseApi {
     constructor(top, right, bottom, left) {
         Object.assign(this, { top, right, bottom, left });
@@ -71854,7 +71863,7 @@ class TableBorderApi {
     }
 }
 
-;// ./src/client/model-api/size.ts
+;// ./src/model-api/size.ts
 class SizeApi {
     constructor(width, height) {
         this.width = Math.max(0, width);
@@ -71870,7 +71879,7 @@ class MarginsApi {
     }
 }
 
-;// ./src/client/model-api/table/table-element-base.ts
+;// ./src/model-api/table/table-element-base.ts
 
 
 
@@ -71891,10 +71900,10 @@ class TableElementBase {
         this._history = processor.modelManager.history;
         this._modelManipulator = processor.modelManager.modelManipulator;
     }
-    _validateWidth(width) {
-        const widthDescriptor = ApiParametersChecker.objectDescriptor('width', 'TableWidth', (val) => val);
-        const widthTypeDescriptor = ApiParametersChecker.enumDescriptor('width.type', (val) => val, TableWidthTypeApi, 'TableWidthType');
-        const widthValueDescriptor = ApiParametersChecker.numberDescriptor('width.value', (val) => val, 0);
+    _validateWidth(width, propertyName = 'width') {
+        const widthDescriptor = ApiParametersChecker.objectDescriptor(propertyName, 'TableWidth', (val) => val);
+        const widthTypeDescriptor = ApiParametersChecker.enumDescriptor(`${propertyName}.type`, (val) => val, TableWidthTypeApi, 'TableWidthType');
+        const widthValueDescriptor = ApiParametersChecker.numberDescriptor(`${propertyName}.value`, (val) => val, 0);
         ApiParametersChecker.check(width, 1, false, [widthDescriptor]);
         ApiParametersChecker.check(width.type, 1, false, [widthTypeDescriptor]);
         ApiParametersChecker.check(width.value, 1, false, [widthValueDescriptor]);
@@ -71987,7 +71996,7 @@ class TableElementBase {
     }
 }
 
-;// ./src/client/model-api/table/table-cell.ts
+;// ./src/model-api/table/table-cell.ts
 
 
 
@@ -72110,7 +72119,7 @@ class TableCellApi extends TableElementBase {
     }
 }
 
-;// ./src/client/model-api/collections/table/table-base-collection.ts
+;// ./src/model-api/collections/table/table-base-collection.ts
 
 
 class TableBaseCollection extends Collection {
@@ -72165,7 +72174,7 @@ class TableBaseCollection extends Collection {
     }
 }
 
-;// ./src/client/model-api/collections/table/table-cell-collection.ts
+;// ./src/model-api/collections/table/table-cell-collection.ts
 
 
 
@@ -72222,7 +72231,7 @@ class TableCellCollection extends TableBaseCollection {
     }
 }
 
-;// ./src/client/model-api/table/table-row.ts
+;// ./src/model-api/table/table-row.ts
 
 
 
@@ -72268,7 +72277,7 @@ class TableRowApi extends TableElementBase {
     }
 }
 
-;// ./src/client/model-api/collections/table/table-row-collection.ts
+;// ./src/model-api/collections/table/table-row-collection.ts
 
 
 
@@ -72316,7 +72325,7 @@ class TableRowCollection extends TableBaseCollection {
     }
 }
 
-;// ./src/client/model-api/table/table-style-options.ts
+;// ./src/model-api/table/table-style-options.ts
 class TableStyleOptionsApi {
     constructor(headerRow, totalRow, bandedRows, firstColumn, lastColumn, bandedColumns) {
         Object.assign(this, { headerRow, totalRow, bandedRows, firstColumn, lastColumn, bandedColumns });
@@ -72324,7 +72333,7 @@ class TableStyleOptionsApi {
 }
 const TABLE_STYLE_OPTIONS_KEYS = ['headerRow', 'totalRow', 'bandedRows', 'firstColumn', 'lastColumn', 'bandedColumns'];
 
-;// ./src/client/model-api/table/table.ts
+;// ./src/model-api/table/table.ts
 
 
 
@@ -72505,6 +72514,16 @@ class TableApi extends TableElementBase {
         const historyItem = new TableCellMarginsHistoryItem(this._modelManipulator, this._subDocument, this._table.index, marginsList, newUsesList);
         this._history.addAndRedo(historyItem);
     }
+    get indent() {
+        const indent = this._table.properties.indent;
+        return this._getWidth(indent);
+    }
+    set indent(value) {
+        this._validateWidth(value, 'indent');
+        const indentValue = this._getModelWidth(value);
+        const historyItem = new TableIndentHistoryItem(this._modelManipulator, this._subDocument, this._table.index, indentValue, true);
+        this._history.addAndRedo(historyItem);
+    }
     mergeCells(startPosition, endPosition) {
         this._validatePosition(startPosition, 'startPosition', 1);
         this._validatePosition(endPosition, 'endPosition', 2);
@@ -72552,7 +72571,7 @@ class TableApi extends TableElementBase {
     }
 }
 
-;// ./src/client/model-api/collections/table/table-collection.ts
+;// ./src/model-api/collections/table/table-collection.ts
 
 
 
@@ -72618,7 +72637,7 @@ class TableCollection extends TableBaseCollection {
     }
 }
 
-;// ./src/client/formats/docx/utils/path-helper.ts
+;// ./src/formats/docx/utils/path-helper.ts
 
 class PathHelper {
     static getDir(filePath) {
@@ -72641,7 +72660,7 @@ class PathHelper {
 ;// external "JSZip"
 var external_JSZip_namespaceObject = JSZip;
 var external_JSZip_default = /*#__PURE__*/__webpack_require__.n(external_JSZip_namespaceObject);
-;// ./src/client/formats/docx/utils/constants.ts
+;// ./src/formats/docx/utils/constants.ts
 
 
 var DocxNsType;
@@ -72838,7 +72857,7 @@ class ContentType {
     static { this.endnotes = 'application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml'; }
 }
 
-;// ./src/client/formats/docx/zip/xml-reader.ts
+;// ./src/formats/docx/zip/xml-reader.ts
 
 
 
@@ -72991,7 +73010,7 @@ class XmlReader {
     }
 }
 
-;// ./src/client/formats/docx/zip/zip-reader.ts
+;// ./src/formats/docx/zip/zip-reader.ts
 
 
 const JSZip2 = (external_JSZip_default()) ?? external_JSZip_namespaceObject;
@@ -73037,7 +73056,7 @@ class ArchiveData {
     }
 }
 
-;// ./src/client/formats/docx/utils/progress-indication.ts
+;// ./src/formats/docx/utils/progress-indication.ts
 var ProgressIndicationState;
 (function (ProgressIndicationState) {
     ProgressIndicationState[ProgressIndicationState["Unknown"] = 0] = "Unknown";
@@ -73105,7 +73124,7 @@ class ProgressIndication {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/alt-chunk-importer.ts
+;// ./src/formats/docx/import/importers/alt-chunk-importer.ts
 
 class AltChunkImporter {
     constructor(data) {
@@ -73120,7 +73139,7 @@ class AltChunkImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/core-properties-importer.ts
+;// ./src/formats/docx/import/importers/core-properties-importer.ts
 class CorePropertiesImporter {
     constructor(data) {
         this.data = data;
@@ -73129,14 +73148,14 @@ class CorePropertiesImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/custom-properties-importer.ts
+;// ./src/formats/docx/import/importers/custom-properties-importer.ts
 class CustomPropertiesImporter {
     constructor(data) {
         this.data = data;
     }
 }
 
-;// ./src/client/formats/docx/import/importers/notes-importer.ts
+;// ./src/formats/docx/import/importers/notes-importer.ts
 class NotesImporter {
     constructor(data) {
         this.notes = {};
@@ -73145,7 +73164,7 @@ class NotesImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/end-notes-importer.ts
+;// ./src/formats/docx/import/importers/end-notes-importer.ts
 
 
 
@@ -73157,7 +73176,7 @@ class EndNotesImporter extends NotesImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/foot-notes-importer.ts
+;// ./src/formats/docx/import/importers/foot-notes-importer.ts
 
 
 
@@ -73169,14 +73188,14 @@ class FootNotesImporter extends NotesImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/header-footer-importer.ts
+;// ./src/formats/docx/import/importers/header-footer-importer.ts
 class HeaderFooterImporter {
     constructor(data) {
         this.data = data;
     }
 }
 
-;// ./src/client/formats/docx/import/importers/numbering-list-importer.ts
+;// ./src/formats/docx/import/importers/numbering-list-importer.ts
 class NumberingListImporter {
     constructor(data) {
         this.data = data;
@@ -73187,7 +73206,7 @@ class NumberingListImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/section-importer.ts
+;// ./src/formats/docx/import/importers/section-importer.ts
 
 
 class SectionImporter {
@@ -73219,7 +73238,7 @@ class SectionImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/settings-importer.ts
+;// ./src/formats/docx/import/importers/settings-importer.ts
 class SettingsImporter {
     constructor(data) {
         this.data = data;
@@ -73230,7 +73249,7 @@ class SettingsImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/styles-importer.ts
+;// ./src/formats/docx/import/importers/styles-importer.ts
 
 
 
@@ -73579,14 +73598,14 @@ class StylesImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/themes-importer.ts
+;// ./src/formats/docx/import/importers/themes-importer.ts
 class ThemesImporter {
     constructor(data) {
         this.data = data;
     }
 }
 
-;// ./src/client/formats/docx/import/importers/web-settings-importer.ts
+;// ./src/formats/docx/import/importers/web-settings-importer.ts
 class WebSettingsImporter {
     constructor(data) {
         this.data = data;
@@ -73597,7 +73616,7 @@ class WebSettingsImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/bookmark-importer.ts
+;// ./src/formats/docx/import/importers/bookmark-importer.ts
 
 
 
@@ -73614,7 +73633,7 @@ class BookmarkImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/character-importer.ts
+;// ./src/formats/docx/import/importers/character-importer.ts
 
 
 
@@ -73685,7 +73704,7 @@ class CharacterImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/comments-importer.ts
+;// ./src/formats/docx/import/importers/comments-importer.ts
 class CommentsImporter {
     get comments() { return this.data.subDocumentInfo.comments; }
     constructor(data) {
@@ -73693,7 +73712,7 @@ class CommentsImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/field-importer.ts
+;// ./src/formats/docx/import/importers/field-importer.ts
 
 
 
@@ -73773,7 +73792,7 @@ class FieldImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/paragraph-importer.ts
+;// ./src/formats/docx/import/importers/paragraph-importer.ts
 
 
 
@@ -73835,7 +73854,7 @@ class ParagraphImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/position-importer.ts
+;// ./src/formats/docx/import/importers/position-importer.ts
 class PositionImporter {
     constructor(data) {
         this.data = data;
@@ -73843,7 +73862,7 @@ class PositionImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/range-permission-importer.ts
+;// ./src/formats/docx/import/importers/range-permission-importer.ts
 
 
 
@@ -73881,7 +73900,7 @@ class RangePermissionImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/importers/table-importer.ts
+;// ./src/formats/docx/import/importers/table-importer.ts
 
 
 
@@ -73906,7 +73925,7 @@ class TableImporter {
     }
 }
 
-;// ./src/client/formats/docx/import/model/import-sub-document-info.ts
+;// ./src/formats/docx/import/model/import-sub-document-info.ts
 
 
 
@@ -73945,14 +73964,14 @@ class ImportSubDocumentInfo {
     }
 }
 
-;// ./src/common/model/themes/culture-info.ts
+;// ../dev-richedit-common/dist/model/themes/culture-info.js
 class CultureInfo {
     constructor(name) {
         this.name = name;
     }
 }
 
-;// ./src/client/formats/docx/utils/value-info.ts
+;// ./src/formats/docx/utils/value-info.ts
 class ValueInfo {
     static { this.empty = new ValueInfo(); }
     constructor(unit = '', value) {
@@ -73970,7 +73989,7 @@ class ValueInfo {
     }
 }
 
-;// ./src/client/formats/docx/utils/string-value-parser.ts
+;// ./src/formats/docx/utils/string-value-parser.ts
 
 
 class StringValueParser {
@@ -74000,7 +74019,7 @@ class StringValueParser {
     }
 }
 
-;// ./src/client/formats/docx/utils/units-converter.ts
+;// ./src/formats/docx/utils/units-converter.ts
 
 
 class UnitsConverter {
@@ -74045,7 +74064,7 @@ class UnitsConverter {
     }
 }
 
-;// ./src/client/formats/docx/utils/xml-chars-decoder.ts
+;// ./src/formats/docx/utils/xml-chars-decoder.ts
 
 class XmlCharsDecoder {
     static { this.xmlCharDecodingRegex = new RegExp('_x([\\da-fA-F]{4})_'); }
@@ -74061,7 +74080,7 @@ class XmlCharsDecoder {
     }
 }
 
-;// ./src/client/formats/docx/import/utils/culture-info-helper.ts
+;// ./src/formats/docx/import/utils/culture-info-helper.ts
 
 
 class CultureInfoHelper {
@@ -74449,7 +74468,7 @@ class CultureInfoHelper {
     }
 }
 
-;// ./src/client/formats/docx/import/utils/markup-language-color-parser.ts
+;// ./src/formats/docx/import/utils/markup-language-color-parser.ts
 
 
 
@@ -74530,7 +74549,7 @@ class MarkupLanguageColorParser {
     }
 }
 
-;// ./src/client/formats/docx/import/utils/reader-helper.ts
+;// ./src/formats/docx/import/utils/reader-helper.ts
 
 
 
@@ -74720,7 +74739,7 @@ class ReaderHelper {
     }
 }
 
-;// ./src/client/formats/docx/utils/string-extensions.ts
+;// ./src/formats/docx/utils/string-extensions.ts
 
 class StringExtensions {
     static compareInvariantCultureIgnoreCase(str1, str2) {
@@ -74728,7 +74747,7 @@ class StringExtensions {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/destination.ts
+;// ./src/formats/docx/import/destination/destination.ts
 
 
 
@@ -74863,7 +74882,7 @@ class TransparentDestination extends ElementDestination {
 class CustomXmlDestination extends TransparentDestination {
 }
 
-;// ./src/client/formats/docx/utils/open-xml-relation.ts
+;// ./src/formats/docx/utils/open-xml-relation.ts
 
 class OpenXmlRelation {
     constructor(id, target, type, targetMode) {
@@ -74879,7 +74898,7 @@ class OpenXmlRelation {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/relationships/relation-destination.ts
+;// ./src/formats/docx/import/destination/relationships/relation-destination.ts
 
 
 class RelationDestination extends ElementDestination {
@@ -74897,7 +74916,7 @@ class RelationDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/relationships/relationships-destination.ts
+;// ./src/formats/docx/import/destination/relationships/relationships-destination.ts
 
 
 
@@ -74917,7 +74936,7 @@ class RelationshipsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/utils/relations-collection.ts
+;// ./src/formats/docx/import/utils/relations-collection.ts
 
 
 
@@ -75003,7 +75022,7 @@ class RelationsCollection {
     }
 }
 
-;// ./src/client/formats/docx/import/data.ts
+;// ./src/formats/docx/import/data.ts
 
 
 
@@ -75100,7 +75119,7 @@ class Data {
     }
 }
 
-;// ./src/client/formats/docx/translation-table/ml-table-data.ts
+;// ./src/formats/docx/translation-table/ml-table-data.ts
 class MLTableData {
     constructor(modelValue, mlValue) {
         this.modelValue = modelValue;
@@ -75108,7 +75127,7 @@ class MLTableData {
     }
 }
 
-;// ./src/client/formats/docx/translation-table/translation-tables-data.ts
+;// ./src/formats/docx/translation-table/translation-tables-data.ts
 class TranslationTablesData {
     constructor() {
         this.importMap = {};
@@ -75120,7 +75139,7 @@ class TranslationTablesData {
     }
 }
 
-;// ./src/client/formats/docx/translation-table/word-processing-mlvalue.ts
+;// ./src/formats/docx/translation-table/word-processing-mlvalue.ts
 
 class WordProcessingMLValue {
     constructor(openXmlValue, wordMLValue) {
@@ -75143,7 +75162,7 @@ class WordProcessingMLValue {
     }
 }
 
-;// ./src/client/formats/docx/translation-table/translation-tables.ts
+;// ./src/formats/docx/translation-table/translation-tables.ts
 
 
 
@@ -76082,7 +76101,7 @@ class TranslationTables {
     }
 }
 
-;// ./src/client/formats/docx/import/color/open-xml-color-import-helper.ts
+;// ./src/formats/docx/import/color/open-xml-color-import-helper.ts
 
 
 
@@ -76142,7 +76161,7 @@ class OpenXmlColorImportHelper {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/document/background-destination.ts
+;// ./src/formats/docx/import/destination/document/background-destination.ts
 
 
 class BackgroundDestination extends LeafElementDestination {
@@ -76152,7 +76171,7 @@ class BackgroundDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/common/formats/utils/import-bookmark-info-core.ts
+;// ../dev-richedit-common/dist/formats/utils/import-bookmark-info-core.js
 class import_bookmark_info_core_ImportBookmarkInfoCore {
     constructor() {
         this.start = -1;
@@ -76170,7 +76189,7 @@ class import_bookmark_info_core_ImportBookmarkInfoCore {
     }
 }
 
-;// ./src/client/formats/docx/import/model/import-bookmark-info.ts
+;// ./src/formats/docx/import/model/import-bookmark-info.ts
 
 
 
@@ -76187,7 +76206,7 @@ class import_bookmark_info_ImportBookmarkInfo extends import_bookmark_info_core_
     }
 }
 
-;// ./src/client/formats/docx/import/destination/bookmark/bookmark-element-destination.ts
+;// ./src/formats/docx/import/destination/bookmark/bookmark-element-destination.ts
 
 
 
@@ -76211,7 +76230,7 @@ class BookmarkElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/bookmark/bookmark-end-element-destination.ts
+;// ./src/formats/docx/import/destination/bookmark/bookmark-end-element-destination.ts
 
 class BookmarkEndElementDestination extends BookmarkElementDestination {
     assignBookmarkPosition(bookmark) {
@@ -76219,7 +76238,7 @@ class BookmarkEndElementDestination extends BookmarkElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/bookmark/bookmark-start-element-destination.ts
+;// ./src/formats/docx/import/destination/bookmark/bookmark-start-element-destination.ts
 
 class BookmarkStartElementDestination extends BookmarkElementDestination {
     assignBookmarkPosition(bookmark) {
@@ -76227,7 +76246,7 @@ class BookmarkStartElementDestination extends BookmarkElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/comments/comment-element-destination.ts
+;// ./src/formats/docx/import/destination/comments/comment-element-destination.ts
 
 
 class CommentElementDestination extends LeafElementDestination {
@@ -76241,7 +76260,7 @@ class CommentElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/comments/comment-end-element-destination.ts
+;// ./src/formats/docx/import/destination/comments/comment-end-element-destination.ts
 
 class CommentEndElementDestination extends CommentElementDestination {
     assignCommentPosition(comment) {
@@ -76251,7 +76270,7 @@ class CommentEndElementDestination extends CommentElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/comments/comment-start-element-destination.ts
+;// ./src/formats/docx/import/destination/comments/comment-start-element-destination.ts
 
 class CommentStartElementDestination extends CommentElementDestination {
     assignCommentPosition(comment) {
@@ -76260,7 +76279,7 @@ class CommentStartElementDestination extends CommentElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/model/alt-chunk-info.ts
+;// ./src/formats/docx/import/model/alt-chunk-info.ts
 class AltChunkInfo {
     constructor(relationId, position, subDocument) {
         this.relationId = relationId;
@@ -76269,7 +76288,7 @@ class AltChunkInfo {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/document/alt-chunk-properties-destination.ts
+;// ./src/formats/docx/import/destination/document/alt-chunk-properties-destination.ts
 
 class AltChunkPropertiesDestination extends ElementDestination {
     get elementHandlerTable() {
@@ -76279,7 +76298,7 @@ class AltChunkPropertiesDestination extends ElementDestination {
     processElementClose(_reader) { }
 }
 
-;// ./src/client/formats/docx/import/destination/document/alt-chunk-destination.ts
+;// ./src/formats/docx/import/destination/document/alt-chunk-destination.ts
 
 
 
@@ -76305,7 +76324,7 @@ class AltChunkDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/character-formatting-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/character-formatting-leaf-element-destination.ts
 
 class CharacterFormattingLeafElementDestination extends LeafElementDestination {
     constructor(data, characterProperties) {
@@ -76317,7 +76336,7 @@ class CharacterFormattingLeafElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/all-caps-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/all-caps-destination.ts
 
 
 class AllCapsDestination extends CharacterFormattingLeafElementDestination {
@@ -76329,7 +76348,7 @@ class AllCapsDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/bold-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/bold-destination.ts
 
 
 class BoldDestination extends CharacterFormattingLeafElementDestination {
@@ -76341,7 +76360,7 @@ class BoldDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/shading/shading-helper.ts
+;// ./src/formats/docx/import/destination/shading/shading-helper.ts
 
 
 
@@ -76356,7 +76375,7 @@ class shading_helper_ShadingHelper {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/character-shading-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/character-shading-destination.ts
 
 
 
@@ -76369,7 +76388,7 @@ class CharacterShadingDestination extends CharacterFormattingLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/double-strike-through-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/double-strike-through-destination.ts
 
 
 
@@ -76384,7 +76403,7 @@ class DoubleStrikeThroughDestination extends CharacterFormattingLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/font-name-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/font-name-destination.ts
 
 
 
@@ -76411,7 +76430,7 @@ class FontNameDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/font-script-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/font-script-destination.ts
 
 
 
@@ -76436,7 +76455,7 @@ class FontScriptDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/font-size-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/font-size-destination.ts
 
 
 class FontSizeDestination extends CharacterFormattingLeafElementDestination {
@@ -76450,7 +76469,7 @@ class FontSizeDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/fore-color-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/fore-color-destination.ts
 
 
 
@@ -76465,7 +76484,7 @@ class ForeColorDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/hidden-text-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/hidden-text-destination.ts
 
 
 class HiddenTextDestination extends CharacterFormattingLeafElementDestination {
@@ -76477,7 +76496,7 @@ class HiddenTextDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/highlight-color-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/highlight-color-destination.ts
 
 
 
@@ -76491,7 +76510,7 @@ class HighlightColorDestination extends CharacterFormattingLeafElementDestinatio
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/italic-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/italic-destination.ts
 
 
 class ItalicDestination extends CharacterFormattingLeafElementDestination {
@@ -76503,7 +76522,7 @@ class ItalicDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/language-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/language-destination.ts
 
 
 class LanguageDestination extends CharacterFormattingLeafElementDestination {
@@ -76515,7 +76534,7 @@ class LanguageDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/no-proof-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/no-proof-destination.ts
 
 
 class NoProofDestination extends CharacterFormattingLeafElementDestination {
@@ -76527,7 +76546,7 @@ class NoProofDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/single-strike-through-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/single-strike-through-destination.ts
 
 
 
@@ -76541,7 +76560,7 @@ class SingleStrikeThroughDestination extends CharacterFormattingLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/small-caps-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/small-caps-destination.ts
 
 
 class SmallCapsDestination extends CharacterFormattingLeafElementDestination {
@@ -76553,7 +76572,7 @@ class SmallCapsDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/properties/underline-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/properties/underline-destination.ts
 
 
 
@@ -76590,7 +76609,7 @@ class UnderlineDestination extends CharacterFormattingLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/run-properties-base-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/run-properties-base-destination.ts
 
 
 
@@ -76638,7 +76657,7 @@ class RunPropertiesBaseDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/run-style-reference-base-destination.ts
+;// ./src/formats/docx/import/destination/style/run-style-reference-base-destination.ts
 
 
 class RunStyleReferenceBaseDestination extends LeafElementDestination {
@@ -76652,7 +76671,7 @@ class RunStyleReferenceBaseDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/run-style-reference-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/run-style-reference-destination.ts
 
 class RunStyleReferenceDestination extends RunStyleReferenceBaseDestination {
     assignCharacterStyle(style) {
@@ -76660,7 +76679,7 @@ class RunStyleReferenceDestination extends RunStyleReferenceBaseDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/character-properties/run-properties-destination.ts
+;// ./src/formats/docx/import/destination/character-properties/run-properties-destination.ts
 
 
 
@@ -76678,7 +76697,7 @@ class RunPropertiesDestination extends RunPropertiesBaseDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/model/floating-object-import-info.ts
+;// ./src/formats/docx/import/model/floating-object-import-info.ts
 
 
 
@@ -76747,7 +76766,7 @@ class FloatingObjectImportInfo {
     }
 }
 
-;// ./src/client/formats/docx/import/model/import-range-permission-info.ts
+;// ./src/formats/docx/import/model/import-range-permission-info.ts
 
 class import_range_permission_info_ImportRangePermissionInfo extends import_bookmark_info_core_ImportBookmarkInfoCore {
     constructor() {
@@ -76759,7 +76778,7 @@ class import_range_permission_info_ImportRangePermissionInfo extends import_book
     }
 }
 
-;// ./src/client/formats/docx/import/destination/range-permission/range-permission-element-destination.ts
+;// ./src/formats/docx/import/destination/range-permission/range-permission-element-destination.ts
 
 
 
@@ -76810,7 +76829,7 @@ class RangePermissionElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/range-permission/range-permission-end-element-destination.ts
+;// ./src/formats/docx/import/destination/range-permission/range-permission-end-element-destination.ts
 
 class RangePermissionEndElementDestination extends RangePermissionElementDestination {
     assignRangePermissionProperties(range, _reader) {
@@ -76826,7 +76845,7 @@ class RangePermissionEndElementDestination extends RangePermissionElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/range-permission/range-permission-start-element-destination.ts
+;// ./src/formats/docx/import/destination/range-permission/range-permission-start-element-destination.ts
 
 
 class RangePermissionStartElementDestination extends RangePermissionElementDestination {
@@ -76841,7 +76860,7 @@ class RangePermissionStartElementDestination extends RangePermissionElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/revision-destination-base.ts
+;// ./src/formats/docx/import/destination/runs/revision-destination-base.ts
 
 class RevisionDestinationBase extends ElementDestination {
     get elementHandlerTable() {
@@ -76849,17 +76868,17 @@ class RevisionDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/deleted-run-content-destination.ts
+;// ./src/formats/docx/import/destination/runs/deleted-run-content-destination.ts
 
 class DeletedRunContentDestination extends RevisionDestinationBase {
 }
 
-;// ./src/client/formats/docx/import/destination/runs/inserted-run-content-destination.ts
+;// ./src/formats/docx/import/destination/runs/inserted-run-content-destination.ts
 
 class InsertedRunContentDestination extends RevisionDestinationBase {
 }
 
-;// ./src/client/formats/docx/import/destination/structured-document-content-destination.ts
+;// ./src/formats/docx/import/destination/structured-document-content-destination.ts
 
 
 class StructuredDocumentContentDestination extends TransparentDestination {
@@ -76868,7 +76887,7 @@ class StructuredDocumentContentDestination extends TransparentDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/structured-document-destination.ts
+;// ./src/formats/docx/import/destination/structured-document-destination.ts
 
 
 class StructuredDocumentDestination extends TransparentDestination {
@@ -76877,7 +76896,7 @@ class StructuredDocumentDestination extends TransparentDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/document/body-destination-base.ts
+;// ./src/formats/docx/import/destination/document/body-destination-base.ts
 
 
 
@@ -76921,7 +76940,7 @@ class BodyDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-properties-element-base-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-properties-element-base-destination.ts
 
 class TableCellPropertiesElementBaseDestination extends ElementDestination {
     constructor(data, cell) {
@@ -76930,7 +76949,7 @@ class TableCellPropertiesElementBaseDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/borders/table-border-element-destination-base.ts
+;// ./src/formats/docx/import/destination/borders/table-border-element-destination-base.ts
 
 
 
@@ -76953,7 +76972,7 @@ class TableBorderElementDestinationBase extends LeafSetMaskedPropertyDestination
     }
 }
 
-;// ./src/client/formats/docx/import/destination/borders/table-cell-border-element-destination.ts
+;// ./src/formats/docx/import/destination/borders/table-cell-border-element-destination.ts
 
 
 
@@ -76982,7 +77001,7 @@ class TableCellBorderElementDestination extends TableBorderElementDestinationBas
     }
 }
 
-;// ./src/client/formats/docx/import/destination/borders/table-cell-borders-destination.ts
+;// ./src/formats/docx/import/destination/borders/table-cell-borders-destination.ts
 
 
 
@@ -77008,7 +77027,7 @@ class TableCellBordersDestination extends TableCellPropertiesElementBaseDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/width-unit-destination.ts
+;// ./src/formats/docx/import/destination/table/width-unit-destination.ts
 
 
 
@@ -77040,7 +77059,7 @@ class WidthUnitNonNegativeDestination extends WidthUnitDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-cell-margins-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-cell-margins-destination.ts
 
 
 
@@ -77066,7 +77085,7 @@ class TableCellMarginsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-properties-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-properties-leaf-element-destination.ts
 
 class TableCellPropertiesLeafElementDestination extends TableCellPropertiesElementBaseDestination {
     get elementHandlerTable() {
@@ -77074,7 +77093,7 @@ class TableCellPropertiesLeafElementDestination extends TableCellPropertiesEleme
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-column-span-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-column-span-destination.ts
 
 
 class TableCellColumnSpanDestination extends TableCellPropertiesLeafElementDestination {
@@ -77085,7 +77104,7 @@ class TableCellColumnSpanDestination extends TableCellPropertiesLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-conditional-formatting-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-conditional-formatting-destination.ts
 
 
 class TableCellConditionalFormattingDestination extends TableCellPropertiesLeafElementDestination {
@@ -77096,7 +77115,7 @@ class TableCellConditionalFormattingDestination extends TableCellPropertiesLeafE
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-fit-text-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-fit-text-destination.ts
 
 
 class TableCellFitTextDestination extends TableCellPropertiesLeafElementDestination {
@@ -77105,7 +77124,7 @@ class TableCellFitTextDestination extends TableCellPropertiesLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-hide-mark-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-hide-mark-destination.ts
 
 
 class TableCellHideMarkDestination extends TableCellPropertiesLeafElementDestination {
@@ -77114,7 +77133,7 @@ class TableCellHideMarkDestination extends TableCellPropertiesLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-no-wrap-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-no-wrap-destination.ts
 
 
 class TableCellNoWrapDestination extends TableCellPropertiesLeafElementDestination {
@@ -77123,7 +77142,7 @@ class TableCellNoWrapDestination extends TableCellPropertiesLeafElementDestinati
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-shading-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-shading-destination.ts
 
 
 
@@ -77133,7 +77152,7 @@ class TableCellShadingDestination extends TableCellPropertiesLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-text-direction-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-text-direction-destination.ts
 
 
 
@@ -77144,7 +77163,7 @@ class TableCellTextDirectionDestination extends TableCellPropertiesLeafElementDe
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-vertical-alignment-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-vertical-alignment-destination.ts
 
 
 
@@ -77155,7 +77174,7 @@ class TableCellVerticalAlignmentDestination extends TableCellPropertiesLeafEleme
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-vertical-merging-state-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-vertical-merging-state-destination.ts
 
 
 
@@ -77165,7 +77184,7 @@ class TableCellVerticalMergingStateDestination extends TableCellPropertiesLeafEl
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-properties-destination-core.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-properties-destination-core.ts
 
 
 
@@ -77213,7 +77232,7 @@ class TableCellPropertiesDestinationCore extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-style-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-style-destination.ts
 
 class TableCellStyleDestination extends LeafElementDestination {
     constructor(data, cell) {
@@ -77228,7 +77247,7 @@ class TableCellStyleDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/properties/table-cell-properties-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/properties/table-cell-properties-destination.ts
 
 
 
@@ -77241,7 +77260,7 @@ class TableCellPropertiesDestination extends TableCellPropertiesDestinationCore 
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/cell/table-cell-destination.ts
+;// ./src/formats/docx/import/destination/table/cell/table-cell-destination.ts
 
 
 
@@ -77311,7 +77330,7 @@ class TableCellDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-properties-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-properties-leaf-element-destination.ts
 
 class TablePropertiesLeafElementDestination extends ElementDestination {
     get elementHandlerTable() {
@@ -77327,7 +77346,8 @@ class TablePropertiesLeafElementDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/borders/table-border-element-destination.ts
+;// ./src/formats/docx/import/destination/borders/table-border-element-destination.ts
+
 
 
 
@@ -77337,30 +77357,30 @@ class TableBorderElementDestination extends TableBorderElementDestinationBase {
         if (borderLineStyle != null)
             this.setBorderLineStyle(borderLineStyle);
         const color = this.data.readerHelper.getWpSTColorOrNullValue(reader, 'color');
-        if (color != null) {
+        if (color != null && borderLineStyle != BorderLineStyle.Nil) {
             this.border.color = this.getColor(reader);
             this.properties.setValue(this.desc, this.border);
         }
         const frame = this.data.readerHelper.getWpSTOnOffNullValue(reader, 'frame');
-        if (frame != null) {
+        if (frame != null && borderLineStyle != BorderLineStyle.Nil) {
             this.border.frame = frame;
             this.properties.setValue(this.desc, this.border);
         }
         const shadow = this.data.readerHelper.getWpSTOnOffNullValue(reader, 'shadow');
-        if (shadow != null) {
+        if (shadow != null && borderLineStyle != BorderLineStyle.Nil) {
             this.border.shadow = shadow;
             this.properties.setValue(this.desc, this.border);
         }
         const space = this.data.readerHelper.getWpSTIntegerValue(reader, 'space', (constants_namespaceFn().Constants).MIN_SAFE_INTEGER);
-        if (space != (constants_namespaceFn().Constants).MIN_SAFE_INTEGER)
+        if (space != (constants_namespaceFn().Constants).MIN_SAFE_INTEGER && borderLineStyle != BorderLineStyle.Nil)
             this.setBorderOffset(space);
         const size = this.data.readerHelper.getWpSTIntegerValue(reader, 'sz', (constants_namespaceFn().Constants).MIN_SAFE_INTEGER);
-        if (size != (constants_namespaceFn().Constants).MIN_SAFE_INTEGER)
+        if (size != (constants_namespaceFn().Constants).MIN_SAFE_INTEGER && borderLineStyle != BorderLineStyle.Nil)
             this.setBorderWidth(size);
     }
 }
 
-;// ./src/client/formats/docx/import/destination/borders/table-borders-destination.ts
+;// ./src/formats/docx/import/destination/borders/table-borders-destination.ts
 
 
 
@@ -77384,7 +77404,7 @@ class TableBordersDestination extends TablePropertiesLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-alignment-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-alignment-destination.ts
 
 
 
@@ -77395,7 +77415,7 @@ class TableAlignmentDestination extends TablePropertiesLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-avoid-double-borders-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-avoid-double-borders-destination.ts
 
 
 class TableAvoidDoubleBordersDestination extends TablePropertiesLeafElementDestination {
@@ -77404,7 +77424,7 @@ class TableAvoidDoubleBordersDestination extends TablePropertiesLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-layout-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-layout-destination.ts
 
 
 
@@ -77415,7 +77435,7 @@ class TableLayoutDestination extends TablePropertiesLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-look-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-look-destination.ts
 
 
 class TableLookDestination extends TablePropertiesLeafElementDestination {
@@ -77426,14 +77446,14 @@ class TableLookDestination extends TablePropertiesLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-overlap-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-overlap-destination.ts
 
 class TableOverlapDestination extends TablePropertiesLeafElementDestination {
     async processElementOpen(_reader) {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-properties-base-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-properties-base-destination.ts
 
 class TablePropertiesBaseDestination extends ElementDestination {
     constructor(data, properties) {
@@ -77442,14 +77462,14 @@ class TablePropertiesBaseDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-right-to-left-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-right-to-left-destination.ts
 
 class TableRightToLeftDestination extends TablePropertiesLeafElementDestination {
     async processElementOpen(_reader) {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-style-col-band-size-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-style-col-band-size-destination.ts
 
 
 
@@ -77461,7 +77481,7 @@ class TableStyleColBandSizeDestination extends TablePropertiesLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-style-row-band-size-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-style-row-band-size-destination.ts
 
 
 
@@ -77473,7 +77493,7 @@ class TableStyleRowBandSizeDestination extends TablePropertiesLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-style-shading-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-style-shading-destination.ts
 
 
 
@@ -77483,7 +77503,7 @@ class TableStyleShadingDestination extends TablePropertiesLeafElementDestination
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-properties-destination-core.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-properties-destination-core.ts
 
 
 
@@ -77546,7 +77566,7 @@ class TablePropertiesDestinationCore extends TablePropertiesBaseDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/property-destination.ts
+;// ./src/formats/docx/import/destination/property-destination.ts
 
 
 class PropertyDestination extends LeafElementDestination {
@@ -77564,7 +77584,7 @@ class PropertyDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/height-unit-destination.ts
+;// ./src/formats/docx/import/destination/table/height-unit-destination.ts
 
 
 
@@ -77583,7 +77603,7 @@ class HeightUnitDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-properties-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-properties-leaf-element-destination.ts
 
 class TableRowPropertiesLeafElementDestination extends ElementDestination {
     constructor(data, row) {
@@ -77595,7 +77615,7 @@ class TableRowPropertiesLeafElementDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-alignment-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-alignment-destination.ts
 
 
 
@@ -77608,7 +77628,7 @@ class TableRowAlignmentDestination extends TableRowPropertiesLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-cant-split-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-cant-split-destination.ts
 
 
 class TableRowCantSplitDestination extends TableRowPropertiesLeafElementDestination {
@@ -77617,12 +77637,12 @@ class TableRowCantSplitDestination extends TableRowPropertiesLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-conditional-formatting-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-conditional-formatting-destination.ts
 
 class TableRowConditionalFormattingDestination extends TableRowPropertiesLeafElementDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-grid-after-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-grid-after-destination.ts
 
 
 class TableRowGridAfterDestination extends TableRowPropertiesLeafElementDestination {
@@ -77633,7 +77653,7 @@ class TableRowGridAfterDestination extends TableRowPropertiesLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-grid-before-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-grid-before-destination.ts
 
 
 class TableRowGridBeforeDestination extends TableRowPropertiesLeafElementDestination {
@@ -77644,7 +77664,7 @@ class TableRowGridBeforeDestination extends TableRowPropertiesLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-header-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-header-destination.ts
 
 
 class TableRowHeaderDestination extends TableRowPropertiesLeafElementDestination {
@@ -77653,7 +77673,7 @@ class TableRowHeaderDestination extends TableRowPropertiesLeafElementDestination
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-hide-cell-mark-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-hide-cell-mark-destination.ts
 
 
 class TableRowHideCellMarkDestination extends TableRowPropertiesLeafElementDestination {
@@ -77662,7 +77682,7 @@ class TableRowHideCellMarkDestination extends TableRowPropertiesLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/properties/table-row-properties-destination.ts
+;// ./src/formats/docx/import/destination/table/row/properties/table-row-properties-destination.ts
 
 
 
@@ -77712,7 +77732,7 @@ class TableRowPropertiesDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/row/table-row-destination.ts
+;// ./src/formats/docx/import/destination/table/row/table-row-destination.ts
 
 
 
@@ -77755,7 +77775,7 @@ class TableRowDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table-style-destination.ts
+;// ./src/formats/docx/import/destination/table/table-style-destination.ts
 
 class table_style_destination_TableStyleDestination extends LeafElementDestination {
     constructor(data, table) {
@@ -77770,7 +77790,7 @@ class table_style_destination_TableStyleDestination extends LeafElementDestinati
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/properties/table-properties-destination.ts
+;// ./src/formats/docx/import/destination/table/table/properties/table-properties-destination.ts
 
 
 
@@ -77789,7 +77809,7 @@ class TablePropertiesDestination extends TablePropertiesDestinationCore {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/grid-column-destination.ts
+;// ./src/formats/docx/import/destination/table/table/grid-column-destination.ts
 
 class GridColumnDestination extends ElementDestination {
     constructor(data, tableGrid) {
@@ -77804,7 +77824,7 @@ class GridColumnDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/table-grid-destination.ts
+;// ./src/formats/docx/import/destination/table/table/table-grid-destination.ts
 
 
 
@@ -77821,7 +77841,7 @@ class TableGridDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/table/table/table-destination.ts
+;// ./src/formats/docx/import/destination/table/table/table-destination.ts
 
 
 
@@ -77898,7 +77918,7 @@ class TableDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/drawing-anchor-position-destination.ts
+;// ./src/formats/docx/import/destination/drawing/drawing-anchor-position-destination.ts
 
 
 
@@ -78053,7 +78073,7 @@ class DrawingAnchorPositionVerticalAlignmentDestination extends LeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/drawing-anchor-relative-size-destination.ts
+;// ./src/formats/docx/import/destination/drawing/drawing-anchor-relative-size-destination.ts
 
 
 
@@ -78142,7 +78162,7 @@ class DrawingAnchorRelativeSizeValueDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/drawing-anchor-wrap-destination.ts
+;// ./src/formats/docx/import/destination/drawing/drawing-anchor-wrap-destination.ts
 
 
 
@@ -78205,7 +78225,7 @@ class DrawingAnchorWrapTightDestination extends DrawingAnchorPolygonDestinationB
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/non-visual-pucture-properties-destination.ts
+;// ./src/formats/docx/import/destination/drawing/non-visual-pucture-properties-destination.ts
 
 
 
@@ -78229,7 +78249,7 @@ class NonVisualPicturePropertiesDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-base.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-base.ts
 
 
 class ColorTransformDestinationBase extends LeafElementDestination {
@@ -78242,7 +78262,7 @@ class ColorTransformDestinationBase extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha.ts
 
 
 class ColorTransformDestinationAlpha extends ColorTransformDestinationBase {
@@ -78251,7 +78271,7 @@ class ColorTransformDestinationAlpha extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/alpha-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/alpha-modulation-color-transform.js
 
 
 
@@ -78266,7 +78286,7 @@ class AlphaModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha-modulation.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha-modulation.ts
 
 
 class ColorTransformDestinationAlphaModulation extends ColorTransformDestinationBase {
@@ -78275,7 +78295,7 @@ class ColorTransformDestinationAlphaModulation extends ColorTransformDestination
     }
 }
 
-;// ./src/common/model/drawing/transform/alpha-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/alpha-offset-color-transform.js
 
 
 
@@ -78290,7 +78310,7 @@ class AlphaOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-alpha-offset.ts
 
 
 class ColorTransformDestinationAlphaOffset extends ColorTransformDestinationBase {
@@ -78299,7 +78319,7 @@ class ColorTransformDestinationAlphaOffset extends ColorTransformDestinationBase
     }
 }
 
-;// ./src/common/model/drawing/transform/blue-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/blue-color-transform.js
 
 
 
@@ -78312,7 +78332,7 @@ class BlueColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-blue.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-blue.ts
 
 
 class ColorTransformDestinationBlue extends ColorTransformDestinationBase {
@@ -78321,7 +78341,7 @@ class ColorTransformDestinationBlue extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/blue-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/blue-modulation-color-transform.js
 
 
 
@@ -78334,7 +78354,7 @@ class BlueModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-blue-modification.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-blue-modification.ts
 
 
 class ColorTransformDestinationBlueModification extends ColorTransformDestinationBase {
@@ -78343,7 +78363,7 @@ class ColorTransformDestinationBlueModification extends ColorTransformDestinatio
     }
 }
 
-;// ./src/common/model/drawing/transform/blue-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/blue-offset-color-transform.js
 
 
 
@@ -78356,7 +78376,7 @@ class BlueOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-blue-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-blue-offset.ts
 
 
 class ColorTransformDestinationBlueOffset extends ColorTransformDestinationBase {
@@ -78365,7 +78385,7 @@ class ColorTransformDestinationBlueOffset extends ColorTransformDestinationBase 
     }
 }
 
-;// ./src/common/model/drawing/transform/complement-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/complement-color-transform.js
 
 
 class ComplementColorTransform extends ColorTransformBase {
@@ -78381,7 +78401,7 @@ class ComplementColorTransform extends ColorTransformBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-complement.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-complement.ts
 
 
 class ColorTransformDestinationComplement extends ColorTransformDestinationBase {
@@ -78390,7 +78410,7 @@ class ColorTransformDestinationComplement extends ColorTransformDestinationBase 
     }
 }
 
-;// ./src/common/model/drawing/transform/gamma-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/gamma-color-transform.js
 
 class GammaColorTransform extends ColorTransformBase {
     clone() {
@@ -78405,7 +78425,7 @@ class GammaColorTransform extends ColorTransformBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-gamma.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-gamma.ts
 
 
 class ColorTransformDestinationGamma extends ColorTransformDestinationBase {
@@ -78414,7 +78434,7 @@ class ColorTransformDestinationGamma extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/grayscale-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/grayscale-color-transform.js
 
 
 
@@ -78432,7 +78452,7 @@ class GrayscaleColorTransform extends ColorTransformBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-gray.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-gray.ts
 
 
 class ColorTransformDestinationGray extends ColorTransformDestinationBase {
@@ -78441,7 +78461,7 @@ class ColorTransformDestinationGray extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/green-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/green-color-transform.js
 
 
 
@@ -78454,7 +78474,7 @@ class GreenColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-green.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-green.ts
 
 
 class ColorTransformDestinationGreen extends ColorTransformDestinationBase {
@@ -78463,7 +78483,7 @@ class ColorTransformDestinationGreen extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/green-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/green-modulation-color-transform.js
 
 
 
@@ -78476,7 +78496,7 @@ class GreenModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-green-modification.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-green-modification.ts
 
 
 class ColorTransformDestinationGreenModification extends ColorTransformDestinationBase {
@@ -78485,7 +78505,7 @@ class ColorTransformDestinationGreenModification extends ColorTransformDestinati
     }
 }
 
-;// ./src/common/model/drawing/transform/green-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/green-offset-color-transform.js
 
 
 
@@ -78498,7 +78518,7 @@ class GreenOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-green-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-green-offset.ts
 
 
 class ColorTransformDestinationGreenOffset extends ColorTransformDestinationBase {
@@ -78507,7 +78527,7 @@ class ColorTransformDestinationGreenOffset extends ColorTransformDestinationBase
     }
 }
 
-;// ./src/common/model/drawing/transform/hue-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/hue-color-transform.js
 
 
 class HueColorTransform extends ColorTransformValueBase {
@@ -78519,7 +78539,7 @@ class HueColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-hue.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-hue.ts
 
 
 class ColorTransformDestinationHue extends ColorTransformDestinationBase {
@@ -78528,7 +78548,7 @@ class ColorTransformDestinationHue extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/hue-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/hue-modulation-color-transform.js
 
 
 class HueModulationColorTransform extends ColorTransformValueBase {
@@ -78540,7 +78560,7 @@ class HueModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-hue-modulate.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-hue-modulate.ts
 
 
 class ColorTransformDestinationHueModulate extends ColorTransformDestinationBase {
@@ -78549,7 +78569,7 @@ class ColorTransformDestinationHueModulate extends ColorTransformDestinationBase
     }
 }
 
-;// ./src/common/model/drawing/transform/hue-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/hue-offset-color-transform.js
 
 
 class HueOffsetColorTransform extends ColorTransformValueBase {
@@ -78561,7 +78581,7 @@ class HueOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-hue-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-hue-offset.ts
 
 
 class ColorTransformDestinationHueOffset extends ColorTransformDestinationBase {
@@ -78570,7 +78590,7 @@ class ColorTransformDestinationHueOffset extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/inverse-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/inverse-color-transform.js
 
 
 
@@ -78590,7 +78610,7 @@ class InverseColorTransform extends ColorTransformBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-inverse.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-inverse.ts
 
 
 class ColorTransformDestinationInverse extends ColorTransformDestinationBase {
@@ -78599,7 +78619,7 @@ class ColorTransformDestinationInverse extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/inverse-gamma-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/inverse-gamma-color-transform.js
 
 class InverseGammaColorTransform extends ColorTransformBase {
     clone() {
@@ -78614,7 +78634,7 @@ class InverseGammaColorTransform extends ColorTransformBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-inverse-gamma.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-inverse-gamma.ts
 
 
 class ColorTransformDestinationInverseGamma extends ColorTransformDestinationBase {
@@ -78623,7 +78643,7 @@ class ColorTransformDestinationInverseGamma extends ColorTransformDestinationBas
     }
 }
 
-;// ./src/common/model/drawing/transform/luminance-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/luminance-color-transform.js
 
 
 class LuminanceColorTransform extends ColorTransformValueBase {
@@ -78635,7 +78655,7 @@ class LuminanceColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance.ts
 
 
 class ColorTransformDestinationLuminance extends ColorTransformDestinationBase {
@@ -78644,7 +78664,7 @@ class ColorTransformDestinationLuminance extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/luminance-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/luminance-modulation-color-transform.js
 
 
 class LuminanceModulationColorTransform extends ColorTransformValueBase {
@@ -78656,7 +78676,7 @@ class LuminanceModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance-modulation.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance-modulation.ts
 
 
 class ColorTransformDestinationLuminanceModulation extends ColorTransformDestinationBase {
@@ -78665,7 +78685,7 @@ class ColorTransformDestinationLuminanceModulation extends ColorTransformDestina
     }
 }
 
-;// ./src/common/model/drawing/transform/luminance-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/luminance-offset-color-transform.js
 
 
 class LuminanceOffsetColorTransform extends ColorTransformValueBase {
@@ -78677,7 +78697,7 @@ class LuminanceOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-luminance-offset.ts
 
 
 class ColorTransformDestinationLuminanceOffset extends ColorTransformDestinationBase {
@@ -78686,7 +78706,7 @@ class ColorTransformDestinationLuminanceOffset extends ColorTransformDestination
     }
 }
 
-;// ./src/common/model/drawing/transform/red-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/red-color-transform.js
 
 
 
@@ -78699,7 +78719,7 @@ class RedColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-red.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-red.ts
 
 
 class ColorTransformDestinationRed extends ColorTransformDestinationBase {
@@ -78708,7 +78728,7 @@ class ColorTransformDestinationRed extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/red-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/red-modulation-color-transform.js
 
 
 
@@ -78721,7 +78741,7 @@ class RedModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-red-modulation.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-red-modulation.ts
 
 
 class ColorTransformDestinationRedModulation extends ColorTransformDestinationBase {
@@ -78730,7 +78750,7 @@ class ColorTransformDestinationRedModulation extends ColorTransformDestinationBa
     }
 }
 
-;// ./src/common/model/drawing/transform/red-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/red-offset-color-transform.js
 
 
 
@@ -78743,7 +78763,7 @@ class RedOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-red-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-red-offset.ts
 
 
 class ColorTransformDestinationRedOffset extends ColorTransformDestinationBase {
@@ -78752,7 +78772,7 @@ class ColorTransformDestinationRedOffset extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/saturation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/saturation-color-transform.js
 
 
 class SaturationColorTransform extends ColorTransformValueBase {
@@ -78764,7 +78784,7 @@ class SaturationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation.ts
 
 
 class ColorTransformDestinationSaturation extends ColorTransformDestinationBase {
@@ -78773,7 +78793,7 @@ class ColorTransformDestinationSaturation extends ColorTransformDestinationBase 
     }
 }
 
-;// ./src/common/model/drawing/transform/saturation-modulation-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/saturation-modulation-color-transform.js
 
 
 class SaturationModulationColorTransform extends ColorTransformValueBase {
@@ -78785,7 +78805,7 @@ class SaturationModulationColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation-modulation.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation-modulation.ts
 
 
 class ColorTransformDestinationSaturationModulation extends ColorTransformDestinationBase {
@@ -78794,7 +78814,7 @@ class ColorTransformDestinationSaturationModulation extends ColorTransformDestin
     }
 }
 
-;// ./src/common/model/drawing/transform/saturation-offset-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/saturation-offset-color-transform.js
 
 
 class SaturationOffsetColorTransform extends ColorTransformValueBase {
@@ -78806,7 +78826,7 @@ class SaturationOffsetColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation-offset.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-saturation-offset.ts
 
 
 class ColorTransformDestinationSaturationOffset extends ColorTransformDestinationBase {
@@ -78815,7 +78835,7 @@ class ColorTransformDestinationSaturationOffset extends ColorTransformDestinatio
     }
 }
 
-;// ./src/common/model/drawing/transform/shade-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/shade-color-transform.js
 
 
 
@@ -78833,7 +78853,7 @@ class ShadeColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-shade.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-shade.ts
 
 
 class ColorTransformDestinationShade extends ColorTransformDestinationBase {
@@ -78842,7 +78862,7 @@ class ColorTransformDestinationShade extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/common/model/drawing/transform/tint-color-transform.ts
+;// ../dev-richedit-common/dist/model/drawing/transform/tint-color-transform.js
 
 
 
@@ -78863,7 +78883,7 @@ class TintColorTransform extends ColorTransformValueBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/props/color-transform-destination-tint.ts
+;// ./src/formats/docx/import/destination/themes/color/props/color-transform-destination-tint.ts
 
 
 class ColorTransformDestinationTint extends ColorTransformDestinationBase {
@@ -78872,7 +78892,7 @@ class ColorTransformDestinationTint extends ColorTransformDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/drawing-color-properties-destination-base.ts
+;// ./src/formats/docx/import/destination/themes/color/drawing-color-properties-destination-base.ts
 
 
 
@@ -78954,7 +78974,7 @@ class DrawingColorPropertiesDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/hex-rgbcolor-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/hex-rgbcolor-destination.ts
 
 
 class HexRGBColorDestination extends DrawingColorPropertiesDestinationBase {
@@ -78963,7 +78983,7 @@ class HexRGBColorDestination extends DrawingColorPropertiesDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/preset-color-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/preset-color-destination.ts
 
 class PresetColorDestination extends DrawingColorPropertiesDestinationBase {
     setColorPropertyValue(reader) {
@@ -78971,7 +78991,7 @@ class PresetColorDestination extends DrawingColorPropertiesDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/scheme-color-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/scheme-color-destination.ts
 
 
 
@@ -78984,7 +79004,7 @@ class SchemeColorDestination extends DrawingColorPropertiesDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/shape-properties-destination.ts
+;// ./src/formats/docx/import/destination/drawing/shape-properties-destination.ts
 
 
 
@@ -79110,7 +79130,7 @@ class OutlineDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/drawing/drawing-destination.ts
+;// ./src/formats/docx/import/destination/drawing/drawing-destination.ts
 
 
 
@@ -79802,7 +79822,7 @@ class GraphicFrameDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/model/import-field-info.ts
+;// ./src/formats/docx/import/model/import-field-info.ts
 class ImportFieldInfo {
     constructor() {
         this.index = -1;
@@ -79813,7 +79833,7 @@ class ImportFieldInfo {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/field/field-destination-base.ts
+;// ./src/formats/docx/import/destination/field/field-destination-base.ts
 
 
 class FieldDestinationBase extends ElementDestination {
@@ -79840,7 +79860,7 @@ class FieldDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/field/field-char-destination.ts
+;// ./src/formats/docx/import/destination/field/field-char-destination.ts
 
 
 
@@ -79881,7 +79901,7 @@ class FieldCharDestination extends FieldDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/carriage-return-destination.ts
+;// ./src/formats/docx/import/destination/runs/carriage-return-destination.ts
 
 
 class CarriageReturnDestination extends LeafElementDestination {
@@ -79890,7 +79910,7 @@ class CarriageReturnDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/custom-run-destination.ts
+;// ./src/formats/docx/import/destination/runs/custom-run-destination.ts
 
 class CustomRunDestination extends ElementDestination {
     get elementHandlerTable() {
@@ -79898,7 +79918,7 @@ class CustomRunDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/data-container-run-destination.ts
+;// ./src/formats/docx/import/destination/runs/data-container-run-destination.ts
 
 class DataContainerRunDestination extends ElementDestination {
     get elementHandlerTable() {
@@ -79906,7 +79926,7 @@ class DataContainerRunDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/text-destination.ts
+;// ./src/formats/docx/import/destination/runs/text-destination.ts
 
 
 
@@ -79929,7 +79949,7 @@ class TextDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/deleted-text-destination.ts
+;// ./src/formats/docx/import/destination/runs/deleted-text-destination.ts
 
 class DeletedTextDestination extends TextDestination {
     constructor(data) {
@@ -79940,7 +79960,7 @@ class DeletedTextDestination extends TextDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/css-engine/inline-picture-css-parser.ts
+;// ./src/formats/docx/import/css-engine/inline-picture-css-parser.ts
 
 
 
@@ -80135,7 +80155,7 @@ class InlinePictureCssParser {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/vml/v-mlshape-destination.ts
+;// ./src/formats/docx/import/destination/vml/v-mlshape-destination.ts
 
 
 
@@ -80418,7 +80438,7 @@ class VmlShapeImageDataDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/inline-object-destination.ts
+;// ./src/formats/docx/import/destination/runs/inline-object-destination.ts
 
 
 
@@ -80530,12 +80550,12 @@ class InlineObjectDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/inline-picture-destination.ts
+;// ./src/formats/docx/import/destination/runs/inline-picture-destination.ts
 
 class InlinePictureDestination extends InlineObjectDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/runs/run-break-destination.ts
+;// ./src/formats/docx/import/destination/runs/run-break-destination.ts
 
 
 
@@ -80546,7 +80566,7 @@ class RunBreakDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/run-tab-destination.ts
+;// ./src/formats/docx/import/destination/runs/run-tab-destination.ts
 
 
 class RunTabDestination extends LeafElementDestination {
@@ -80555,7 +80575,7 @@ class RunTabDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/separator-destination.ts
+;// ./src/formats/docx/import/destination/runs/separator-destination.ts
 
 
 class SeparatorDestination extends ElementDestination {
@@ -80567,7 +80587,7 @@ class SeparatorDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/symbol-destination.ts
+;// ./src/formats/docx/import/destination/runs/symbol-destination.ts
 
 
 
@@ -80594,7 +80614,7 @@ class SymbolDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/note-reference-destination.ts
+;// ./src/formats/docx/import/destination/notes/note-reference-destination.ts
 
 
 class NoteReferenceDestination extends LeafElementDestination {
@@ -80614,7 +80634,7 @@ class NoteReferenceDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/footnotes/footnote-reference-destination.ts
+;// ./src/formats/docx/import/destination/notes/footnotes/footnote-reference-destination.ts
 
 class FootNoteReferenceDestination extends NoteReferenceDestination {
     get notes() {
@@ -80625,7 +80645,7 @@ class FootNoteReferenceDestination extends NoteReferenceDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/note-self-reference-destination.ts
+;// ./src/formats/docx/import/destination/notes/note-self-reference-destination.ts
 
 class NoteSelfReferenceDestination extends LeafElementDestination {
     async processElementOpen(_reader) {
@@ -80636,7 +80656,7 @@ class NoteSelfReferenceDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/endnotes/endnote-reference-destination.ts
+;// ./src/formats/docx/import/destination/notes/endnotes/endnote-reference-destination.ts
 
 class EndNoteReferenceDestination extends NoteReferenceDestination {
     get notes() {
@@ -80647,7 +80667,7 @@ class EndNoteReferenceDestination extends NoteReferenceDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/note-separator-destination.ts
+;// ./src/formats/docx/import/destination/notes/note-separator-destination.ts
 
 
 
@@ -80664,7 +80684,7 @@ class NoteContinuationSeparatorDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/runs/run-destination.ts
+;// ./src/formats/docx/import/destination/runs/run-destination.ts
 
 
 
@@ -80747,7 +80767,7 @@ class NestedRunDestination extends RunDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/document/smart-tag-destination.ts
+;// ./src/formats/docx/import/destination/document/smart-tag-destination.ts
 
 
 
@@ -80761,7 +80781,7 @@ class SmartTagDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/field/hyperlink-destination.ts
+;// ./src/formats/docx/import/destination/field/hyperlink-destination.ts
 
 
 
@@ -80838,7 +80858,7 @@ class HyperlinkDestination extends FieldDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/field/field-simple-destination.ts
+;// ./src/formats/docx/import/destination/field/field-simple-destination.ts
 
 
 
@@ -80880,7 +80900,7 @@ class FieldSimpleDestination extends FieldDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/column-destination.ts
+;// ./src/formats/docx/import/destination/section/column-destination.ts
 
 
 
@@ -80896,7 +80916,7 @@ class ColumnDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/columns-destination.ts
+;// ./src/formats/docx/import/destination/section/columns-destination.ts
 
 
 
@@ -80940,7 +80960,7 @@ class ColumnsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/header-footer/header-footer-destination.ts
+;// ./src/formats/docx/import/destination/section/header-footer/header-footer-destination.ts
 
 
 
@@ -80963,7 +80983,7 @@ class HeaderFooterDestination extends BodyDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/header-footer/header-footer-reference-destination-base.ts
+;// ./src/formats/docx/import/destination/section/header-footer/header-footer-reference-destination-base.ts
 
 
 
@@ -81026,7 +81046,7 @@ class HeaderReferenceDestination extends HeaderFooterReferenceDestinationBase {
     isHeader() { return true; }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-different-first-page-destination.ts
+;// ./src/formats/docx/import/destination/section/section-different-first-page-destination.ts
 
 class SectionDifferentFirstPageDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -81034,7 +81054,7 @@ class SectionDifferentFirstPageDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-margins-destination.ts
+;// ./src/formats/docx/import/destination/section/section-margins-destination.ts
 
 class SectionMarginsDestination extends LeafElementDestination {
     get secProps() {
@@ -81050,7 +81070,7 @@ class SectionMarginsDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-page-numbering-destination.ts
+;// ./src/formats/docx/import/destination/section/section-page-numbering-destination.ts
 
 
 class SectionPageNumberingDestination extends LeafElementDestination {
@@ -81063,7 +81083,7 @@ class SectionPageNumberingDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-page-size-destination.ts
+;// ./src/formats/docx/import/destination/section/section-page-size-destination.ts
 
 
 
@@ -81093,7 +81113,7 @@ class SectionPageSizeDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-start-type-destination.ts
+;// ./src/formats/docx/import/destination/section/section-start-type-destination.ts
 
 
 
@@ -81103,7 +81123,7 @@ class SectionStartTypeDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-line-numbering-destination.ts
+;// ./src/formats/docx/import/destination/section/section-line-numbering-destination.ts
 
 
 
@@ -81125,7 +81145,7 @@ class SectionLineNumberingDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/note-properties-destination.ts
+;// ./src/formats/docx/import/destination/notes/note-properties-destination.ts
 
 
 
@@ -81195,7 +81215,7 @@ class NoteNumberingFormatDestination extends NotePropertiesLeafElementDestinatio
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/footnotes/footnote-properties-destination.ts
+;// ./src/formats/docx/import/destination/notes/footnotes/footnote-properties-destination.ts
 
 
 
@@ -81240,7 +81260,7 @@ class SectionFootNoteColumnsCountDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/endnotes/endnote-properties-destination.ts
+;// ./src/formats/docx/import/destination/notes/endnotes/endnote-properties-destination.ts
 
 
 
@@ -81282,7 +81302,7 @@ class EndNoteSeparatorDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/section-destination.ts
+;// ./src/formats/docx/import/destination/section/section-destination.ts
 
 
 
@@ -81320,12 +81340,12 @@ class SectionDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/inner-section-destination.ts
+;// ./src/formats/docx/import/destination/section/inner-section-destination.ts
 
 class InnerSectionDestination extends SectionDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/style/paragraph/paragraph-style-reference-base-destination.ts
+;// ./src/formats/docx/import/destination/style/paragraph/paragraph-style-reference-base-destination.ts
 
 
 class ParagraphStyleReferenceBaseDestination extends LeafElementDestination {
@@ -81339,7 +81359,7 @@ class ParagraphStyleReferenceBaseDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/paragraph/paragraph-style-reference-destination.ts
+;// ./src/formats/docx/import/destination/style/paragraph/paragraph-style-reference-destination.ts
 
 class ParagraphStyleReferenceDestination extends ParagraphStyleReferenceBaseDestination {
     assignParagraphStyle(style) {
@@ -81347,7 +81367,7 @@ class ParagraphStyleReferenceDestination extends ParagraphStyleReferenceBaseDest
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-level-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-level-destination.ts
 
 class ParagraphNumberingReferenceLevelDestination extends LeafElementDestination {
     constructor(data, parentDestination) {
@@ -81359,7 +81379,7 @@ class ParagraphNumberingReferenceLevelDestination extends LeafElementDestination
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-numbering-id-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-numbering-id-destination.ts
 
 
 
@@ -81376,7 +81396,7 @@ class ParagraphNumberingReferenceNumberingIdDestination extends LeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-numbering-reference-destination.ts
 
 
 
@@ -81403,7 +81423,7 @@ class ParagraphNumberingReferenceDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/tabs/tabs-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/tabs/tabs-leaf-element-destination.ts
 
 class TabsLeafElementDestination extends LeafElementDestination {
     constructor(data, tabs) {
@@ -81412,7 +81432,7 @@ class TabsLeafElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/tabs/tab-destination.ts
+;// ./src/formats/docx/import/destination/tabs/tab-destination.ts
 
 
 
@@ -81433,7 +81453,7 @@ class TabDestination extends TabsLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/tabs/tabs-destination.ts
+;// ./src/formats/docx/import/destination/tabs/tabs-destination.ts
 
 
 
@@ -81446,7 +81466,7 @@ class TabsDestination extends TabsLeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-mark-run-style-reference-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-mark-run-style-reference-destination.ts
 
 class ParagraphMarkRunStyleReferenceDestination extends RunStyleReferenceBaseDestination {
     assignCharacterStyle(style) {
@@ -81454,7 +81474,7 @@ class ParagraphMarkRunStyleReferenceDestination extends RunStyleReferenceBaseDes
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-formatting-leaf-element-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-formatting-leaf-element-destination.ts
 
 class ParagraphFormattingLeafElementDestination extends LeafElementDestination {
     constructor(data, paragraphProperties) {
@@ -81466,7 +81486,7 @@ class ParagraphFormattingLeafElementDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/border-destination.ts
 
 
 
@@ -81500,7 +81520,7 @@ class ParagraphBorderDestination extends ParagraphFormattingLeafElementDestinati
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/between-border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/between-border-destination.ts
 
 
 class ParagraphBetweenBorderDestination extends ParagraphBorderDestination {
@@ -81509,7 +81529,7 @@ class ParagraphBetweenBorderDestination extends ParagraphBorderDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/bottom-border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/bottom-border-destination.ts
 
 
 class ParagraphBottomBorderDestination extends ParagraphBorderDestination {
@@ -81518,7 +81538,7 @@ class ParagraphBottomBorderDestination extends ParagraphBorderDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/left-border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/left-border-destination.ts
 
 
 class ParagraphLeftBorderDestination extends ParagraphBorderDestination {
@@ -81527,7 +81547,7 @@ class ParagraphLeftBorderDestination extends ParagraphBorderDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/right-border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/right-border-destination.ts
 
 
 class ParagraphRightBorderDestination extends ParagraphBorderDestination {
@@ -81536,7 +81556,7 @@ class ParagraphRightBorderDestination extends ParagraphBorderDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/top-border-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/top-border-destination.ts
 
 
 class ParagraphTopBorderDestination extends ParagraphBorderDestination {
@@ -81545,7 +81565,7 @@ class ParagraphTopBorderDestination extends ParagraphBorderDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/borders/borders-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/borders/borders-destination.ts
 
 
 
@@ -81573,7 +81593,7 @@ class ParagraphBordersDestination extends ParagraphFormattingLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/contextual-spacing-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/contextual-spacing-destination.ts
 
 
 class ContextualSpacingDestination extends ParagraphFormattingLeafElementDestination {
@@ -81585,7 +81605,7 @@ class ContextualSpacingDestination extends ParagraphFormattingLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/keep-lines-together-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/keep-lines-together-destination.ts
 
 
 class KeepLinesTogetherDestination extends ParagraphFormattingLeafElementDestination {
@@ -81597,7 +81617,7 @@ class KeepLinesTogetherDestination extends ParagraphFormattingLeafElementDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/keep-with-next-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/keep-with-next-destination.ts
 
 
 class KeepWithNextDestination extends ParagraphFormattingLeafElementDestination {
@@ -81609,7 +81629,7 @@ class KeepWithNextDestination extends ParagraphFormattingLeafElementDestination 
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/outline-level-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/outline-level-destination.ts
 
 
 class OutlineLevelDestination extends ParagraphFormattingLeafElementDestination {
@@ -81622,7 +81642,7 @@ class OutlineLevelDestination extends ParagraphFormattingLeafElementDestination 
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/page-break-before-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/page-break-before-destination.ts
 
 
 class PageBreakBeforeDestination extends ParagraphFormattingLeafElementDestination {
@@ -81634,7 +81654,7 @@ class PageBreakBeforeDestination extends ParagraphFormattingLeafElementDestinati
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/paragraph-alignment-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/paragraph-alignment-destination.ts
 
 
 
@@ -81650,7 +81670,7 @@ class ParagraphAlignmentDestination extends ParagraphFormattingLeafElementDestin
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/paragraph-indents-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/paragraph-indents-destination.ts
 
 
 
@@ -81694,7 +81714,7 @@ class ParagraphIndentsDestination extends ParagraphFormattingLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/paragraph-right-to-left-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/paragraph-right-to-left-destination.ts
 
 
 class ParagraphRightToLeftDestination extends ParagraphFormattingLeafElementDestination {
@@ -81706,7 +81726,7 @@ class ParagraphRightToLeftDestination extends ParagraphFormattingLeafElementDest
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/paragraph-shading-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/paragraph-shading-destination.ts
 
 
 
@@ -81719,7 +81739,7 @@ class ParagraphShadingDestination extends ParagraphFormattingLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/paragraph-spacing-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/paragraph-spacing-destination.ts
 
 
 
@@ -81777,7 +81797,7 @@ class ParagraphSpacingDestination extends ParagraphFormattingLeafElementDestinat
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/suppress-hyphenation-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/suppress-hyphenation-destination.ts
 
 
 class SuppressHyphenationDestination extends ParagraphFormattingLeafElementDestination {
@@ -81789,7 +81809,7 @@ class SuppressHyphenationDestination extends ParagraphFormattingLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/suppress-line-numbers-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/suppress-line-numbers-destination.ts
 
 
 class SuppressLineNumbersDestination extends ParagraphFormattingLeafElementDestination {
@@ -81801,7 +81821,7 @@ class SuppressLineNumbersDestination extends ParagraphFormattingLeafElementDesti
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/properties/widow-orphan-control-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/properties/widow-orphan-control-destination.ts
 
 
 class WidowOrphanControlDestination extends ParagraphFormattingLeafElementDestination {
@@ -81813,7 +81833,7 @@ class WidowOrphanControlDestination extends ParagraphFormattingLeafElementDestin
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-properties-base-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-properties-base-destination.ts
 
 
 
@@ -81881,7 +81901,7 @@ class ParagraphMarkRunPropertiesDestination extends RunPropertiesBaseDestination
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph-properties/paragraph-properties-destination.ts
+;// ./src/formats/docx/import/destination/paragraph-properties/paragraph-properties-destination.ts
 
 
 
@@ -81926,7 +81946,7 @@ class ParagraphPropertiesDestination extends ParagraphPropertiesBaseDestination 
     }
 }
 
-;// ./src/client/formats/docx/import/destination/paragraph/paragraph-destination.ts
+;// ./src/formats/docx/import/destination/paragraph/paragraph-destination.ts
 
 
 
@@ -82042,12 +82062,12 @@ class ParagraphDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/section/last-section-destination.ts
+;// ./src/formats/docx/import/destination/section/last-section-destination.ts
 
 class LastSectionDestination extends SectionDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/document/body-destination.ts
+;// ./src/formats/docx/import/destination/document/body-destination.ts
 
 
 
@@ -82076,12 +82096,12 @@ class BodyDestination extends BodyDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/document/document-version-destination.ts
+;// ./src/formats/docx/import/destination/document/document-version-destination.ts
 
 class DocumentVersionDestination extends LeafElementDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/document/document-destination.ts
+;// ./src/formats/docx/import/destination/document/document-destination.ts
 
 
 
@@ -82098,11 +82118,11 @@ class DocumentDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/list/open-xml-abstract-numbering-info.ts
+;// ./src/formats/docx/import/list/open-xml-abstract-numbering-info.ts
 class OpenXmlAbstractNumberingInfo {
 }
 
-;// ./src/client/formats/docx/import/list/open-xml-list-level-override.ts
+;// ./src/formats/docx/import/list/open-xml-list-level-override.ts
 
 
 
@@ -82142,14 +82162,14 @@ class OpenXmlListLevelOverride {
     }
 }
 
-;// ./src/client/formats/docx/import/list/open-xml-numbering-list-info.ts
+;// ./src/formats/docx/import/list/open-xml-numbering-list-info.ts
 class OpenXmlNumberingListInfo {
     constructor() {
         this.levelOverrides = [];
     }
 }
 
-;// ./src/client/formats/docx/import/destination/numbering/numberings-destination.ts
+;// ./src/formats/docx/import/destination/numbering/numberings-destination.ts
 
 
 
@@ -82646,7 +82666,7 @@ class ListLevelParagraphPropertiesDestination extends ParagraphPropertiesBaseDes
     }
 }
 
-;// ./src/common/model/compat-settings.ts
+;// ../dev-richedit-common/dist/model/compat-settings.js
 class CompatSettings {
     clone() {
         const result = new CompatSettings();
@@ -82657,7 +82677,7 @@ class CompatSettings {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/compat-settings-destination.ts
+;// ./src/formats/docx/import/destination/settings/compat-settings-destination.ts
 
 
 
@@ -82685,7 +82705,7 @@ class DocumentSettingsCompatSettingDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/default-tab-stop-destination.ts
+;// ./src/formats/docx/import/destination/settings/default-tab-stop-destination.ts
 
 
 class DocumentSettingsDefaultTabStopDestination extends LeafElementDestination {
@@ -82696,7 +82716,7 @@ class DocumentSettingsDefaultTabStopDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/different-odd-and-even-pages-destination.ts
+;// ./src/formats/docx/import/destination/settings/different-odd-and-even-pages-destination.ts
 
 class DocumentSettingsDifferentOddAndEvenPagesDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82704,7 +82724,7 @@ class DocumentSettingsDifferentOddAndEvenPagesDestination extends LeafElementDes
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/document-protection.ts
+;// ./src/formats/docx/import/destination/settings/document-protection.ts
 
 
 
@@ -82784,7 +82804,7 @@ class DocumentProtectionDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/document-variables-destination.ts
+;// ./src/formats/docx/import/destination/settings/document-variables-destination.ts
 
 
 
@@ -82805,7 +82825,7 @@ class DocumentSettingsDocVarDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/mirror-margins-destination.ts
+;// ./src/formats/docx/import/destination/settings/mirror-margins-destination.ts
 
 class DocumentSettingsMirrorMarginsDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82814,7 +82834,7 @@ class DocumentSettingsMirrorMarginsDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/settings/settings.ts
+;// ./src/formats/docx/import/destination/settings/settings.ts
 
 
 
@@ -82841,7 +82861,7 @@ class DocumentSettingsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/char/default-font-name-destination.ts
+;// ./src/formats/docx/import/destination/style/default/char/default-font-name-destination.ts
 
 
 
@@ -82864,7 +82884,7 @@ class DefaultFontNameDestination extends FontNameDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/char/inner-default-run-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/default/char/inner-default-run-properties-destination.ts
 
 
 
@@ -82878,7 +82898,7 @@ class InnerDefaultRunPropertiesDestination extends RunPropertiesBaseDestination 
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/char/default-run-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/default/char/default-run-properties-destination.ts
 
 
 
@@ -82899,7 +82919,7 @@ class DefaultRunPropertiesDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/par/inner-default-paragraph-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/default/par/inner-default-paragraph-properties-destination.ts
 
 
 class InnerDefaultParagraphPropertiesDestination extends ParagraphPropertiesBaseDestination {
@@ -82918,7 +82938,7 @@ class InnerDefaultParagraphPropertiesDestination extends ParagraphPropertiesBase
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/par/default-paragraph-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/default/par/default-paragraph-properties-destination.ts
 
 
 
@@ -82932,7 +82952,7 @@ class default_paragraph_properties_destination_DefaultParagraphPropertiesDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/default/document-defaults-destination.ts
+;// ./src/formats/docx/import/destination/style/default/document-defaults-destination.ts
 
 
 
@@ -82947,7 +82967,7 @@ class DocumentDefaultsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/linked-style-id-destination.ts
+;// ./src/formats/docx/import/destination/style/base/linked-style-id-destination.ts
 
 class LinkedStyleIdDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82955,7 +82975,7 @@ class LinkedStyleIdDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/next-style-destination.ts
+;// ./src/formats/docx/import/destination/style/base/next-style-destination.ts
 
 class NextStyleDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82963,7 +82983,7 @@ class NextStyleDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/style-hidden-destination.ts
+;// ./src/formats/docx/import/destination/style/base/style-hidden-destination.ts
 
 class StyleHiddenDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82971,7 +82991,7 @@ class StyleHiddenDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/style-name-destination.ts
+;// ./src/formats/docx/import/destination/style/base/style-name-destination.ts
 
 class StyleNameDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82979,7 +82999,7 @@ class StyleNameDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/style-parent-id-destination.ts
+;// ./src/formats/docx/import/destination/style/base/style-parent-id-destination.ts
 
 class StyleParentIdDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82987,7 +83007,7 @@ class StyleParentIdDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/style-qformat-destination.ts
+;// ./src/formats/docx/import/destination/style/base/style-qformat-destination.ts
 
 class StyleQFormatDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -82995,7 +83015,7 @@ class StyleQFormatDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/base/style-semi-hidden-destination.ts
+;// ./src/formats/docx/import/destination/style/base/style-semi-hidden-destination.ts
 
 class StyleSemiHiddenDestination extends LeafElementDestination {
     async processElementOpen(reader) {
@@ -83003,11 +83023,11 @@ class StyleSemiHiddenDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/model/open-xml-style-conditional-table-formatting-info.ts
+;// ./src/formats/docx/import/model/open-xml-style-conditional-table-formatting-info.ts
 class OpenXmlStyleConditionalTableFormattingInfo {
 }
 
-;// ./src/client/formats/docx/import/destination/style/destinations/style-paragraph-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/destinations/style-paragraph-properties-destination.ts
 
 
 
@@ -83040,27 +83060,27 @@ class StyleParagraphPropertiesDestination extends ParagraphPropertiesBaseDestina
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/destinations/style-run-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/destinations/style-run-properties-destination.ts
 
 class StyleRunPropertiesDestination extends RunPropertiesBaseDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/style/destinations/style-table-cell-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/destinations/style-table-cell-properties-destination.ts
 
 class StyleTableCellPropertiesDestination extends TableCellPropertiesDestinationCore {
 }
 
-;// ./src/client/formats/docx/import/destination/style/destinations/style-table-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/destinations/style-table-properties-destination.ts
 
 class StyleTablePropertiesDestination extends TablePropertiesDestinationCore {
 }
 
-;// ./src/client/formats/docx/import/destination/style/destinations/style-table-row-properties-destination.ts
+;// ./src/formats/docx/import/destination/style/destinations/style-table-row-properties-destination.ts
 
 class StyleTableRowPropertiesDestination extends TableRowPropertiesDestination {
 }
 
-;// ./src/client/formats/docx/import/destination/style/style-destination-base.ts
+;// ./src/formats/docx/import/destination/style/style-destination-base.ts
 
 
 
@@ -83127,7 +83147,7 @@ class StyleDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/style-conditional-table-formatting.ts
+;// ./src/formats/docx/import/destination/style/style-conditional-table-formatting.ts
 
 
 
@@ -83178,7 +83198,7 @@ class StyleConditionalTableFormatting extends StyleDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/style-destination.ts
+;// ./src/formats/docx/import/destination/style/style-destination.ts
 
 
 
@@ -83234,7 +83254,7 @@ class StyleDestination extends StyleDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/style/styles-destination.ts
+;// ./src/formats/docx/import/destination/style/styles-destination.ts
 
 
 
@@ -83249,7 +83269,7 @@ class StylesDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/h-slcolor-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/h-slcolor-destination.ts
 
 
 
@@ -83264,7 +83284,7 @@ class HSLColorDestination extends DrawingColorPropertiesDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/percentage-rgbcolor-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/percentage-rgbcolor-destination.ts
 
 
 
@@ -83279,7 +83299,7 @@ class PercentageRGBColorDestination extends DrawingColorPropertiesDestinationBas
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/system-color-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/system-color-destination.ts
 
 
 
@@ -83292,7 +83312,7 @@ class SystemColorDestination extends DrawingColorPropertiesDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/drawing-color-destination-base.ts
+;// ./src/formats/docx/import/destination/themes/color/drawing-color-destination-base.ts
 
 
 
@@ -83322,7 +83342,7 @@ class DrawingColorDestinationBase extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/drawing-color-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/drawing-color-destination.ts
 
 
 class DrawingColorDestination extends DrawingColorDestinationBase {
@@ -83332,7 +83352,7 @@ class DrawingColorDestination extends DrawingColorDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/office-theme-color-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/office-theme-color-destination.ts
 
 
 
@@ -83346,7 +83366,7 @@ class OfficeThemeColorDestination extends DrawingColorDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/color/office-theme-color-scheme-destination.ts
+;// ./src/formats/docx/import/destination/themes/color/office-theme-color-scheme-destination.ts
 
 
 
@@ -83374,7 +83394,7 @@ class OfficeThemeColorSchemeDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/font/drawing-text-font-destination.ts
+;// ./src/formats/docx/import/destination/themes/font/drawing-text-font-destination.ts
 
 
 
@@ -83404,7 +83424,7 @@ class DrawingTextFontDestination extends LeafElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/font/office-theme-supplemental-font-scheme-destination.ts
+;// ./src/formats/docx/import/destination/themes/font/office-theme-supplemental-font-scheme-destination.ts
 
 
 class OfficeThemeSupplementalFontSchemeDestination extends LeafElementDestination {
@@ -83421,7 +83441,7 @@ class OfficeThemeSupplementalFontSchemeDestination extends LeafElementDestinatio
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/font/office-theme-font-collection-scheme-destination.ts
+;// ./src/formats/docx/import/destination/themes/font/office-theme-font-collection-scheme-destination.ts
 
 
 
@@ -83477,7 +83497,7 @@ class OfficeThemeFontCollectionSchemeDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/font/office-theme-font-scheme-destination.ts
+;// ./src/formats/docx/import/destination/themes/font/office-theme-font-scheme-destination.ts
 
 
 
@@ -83499,7 +83519,7 @@ class OfficeThemeFontSchemeDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/format/office-theme-format-scheme-destination.ts
+;// ./src/formats/docx/import/destination/themes/format/office-theme-format-scheme-destination.ts
 
 
 class OfficeThemeFormatSchemeDestination extends ElementDestination {
@@ -83513,7 +83533,7 @@ class OfficeThemeFormatSchemeDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/office-theme-elements-destination.ts
+;// ./src/formats/docx/import/destination/themes/office-theme-elements-destination.ts
 
 
 
@@ -83530,7 +83550,7 @@ class OfficeThemeElementsDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/themes/office-theme-destination.ts
+;// ./src/formats/docx/import/destination/themes/office-theme-destination.ts
 
 
 
@@ -83549,7 +83569,7 @@ class OfficeThemeDestination extends ElementDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/note-destination.ts
+;// ./src/formats/docx/import/destination/notes/note-destination.ts
 
 
 
@@ -83591,7 +83611,7 @@ class NoteDestination extends BodyDestinationBase {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/footnotes/footnotes-destination.ts
+;// ./src/formats/docx/import/destination/notes/footnotes/footnotes-destination.ts
 
 
 
@@ -83632,7 +83652,7 @@ class FootNoteDestination extends NoteDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/destination/notes/endnotes/endnotes-destination.ts
+;// ./src/formats/docx/import/destination/notes/endnotes/endnotes-destination.ts
 
 
 
@@ -83673,7 +83693,7 @@ class EndNoteDestination extends NoteDestination {
     }
 }
 
-;// ./src/client/formats/docx/import/importer.ts
+;// ./src/formats/docx/import/importer.ts
 
 
 
@@ -83818,7 +83838,7 @@ class Importer {
     }
 }
 
-;// ./src/client/formats/docx/import/importer-options.ts
+;// ./src/formats/docx/import/importer-options.ts
 
 
 class ImporterOptions {
@@ -83834,7 +83854,7 @@ class ImporterOptions {
     }
 }
 
-;// ./src/common/formats/txt/txt-importer.ts
+;// ../dev-richedit-common/dist/formats/txt/txt-importer.js
 
 
 
@@ -83919,7 +83939,7 @@ class TxtImporter {
     }
 }
 
-;// ./src/client/model-api/formats/importer.ts
+;// ./src/model-api/formats/importer.ts
 
 
 
@@ -83957,7 +83977,7 @@ function insertContentInSubDocumentPublic(processor, subDocument, position, cont
     importer.importFromFile(content, processor.modelManager.richOptions, getAfterInsertCallback(processor, subDocument, position, callback), getAfterInsertReject(callback));
 }
 
-;// ./src/common/model/history/items/change-rectangular-object-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/change-rectangular-object-history-item.js
 
 class ChangeRectangularObjectScaleHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, scale) {
@@ -83984,7 +84004,7 @@ class ChangeRectangularObjectLockAspectRatioHistoryItem extends IntervalBasedHis
     }
 }
 
-;// ./src/client/model-api/images/image-enums.ts
+;// ./src/model-api/images/image-enums.ts
 
 var FloatingObjectHorizontalPositionTypeApi;
 (function (FloatingObjectHorizontalPositionTypeApi) {
@@ -84055,7 +84075,7 @@ var FloatingObjectVerticalAnchorElementApi;
     FloatingObjectVerticalAnchorElementApi[FloatingObjectVerticalAnchorElementApi["OutsideMargin"] = 7] = "OutsideMargin";
 })(FloatingObjectVerticalAnchorElementApi || (FloatingObjectVerticalAnchorElementApi = {}));
 
-;// ./src/client/model-api/images/image.ts
+;// ./src/model-api/images/image.ts
 
 
 
@@ -84165,7 +84185,7 @@ class ImageApi {
     }
 }
 
-;// ./src/client/model-api/images/image-interfaces.ts
+;// ./src/model-api/images/image-interfaces.ts
 
 class HorizontalAlignedPositionApi {
     constructor(relativeTo, alignment) {
@@ -84210,7 +84230,7 @@ class VerticalRelativePositionApi {
     }
 }
 
-;// ./src/client/model-api/images/floating-image.ts
+;// ./src/model-api/images/floating-image.ts
 
 
 
@@ -84381,7 +84401,7 @@ class FloatingImageApi extends ImageApi {
     ;
 }
 
-;// ./src/client/model-api/images/image-iterator.ts
+;// ./src/model-api/images/image-iterator.ts
 
 
 class ImageIteratorApi {
@@ -84406,7 +84426,7 @@ class ImageIteratorApi {
     }
 }
 
-;// ./src/client/model-api/images/inline-image.ts
+;// ./src/model-api/images/inline-image.ts
 
 
 class InlineImageApi extends ImageApi {
@@ -84419,7 +84439,7 @@ class InlineImageApi extends ImageApi {
     ;
 }
 
-;// ./src/client/model-api/images/images.ts
+;// ./src/model-api/images/images.ts
 
 
 
@@ -84642,7 +84662,7 @@ class ImagesApi {
     }
 }
 
-;// ./src/client/model-api/section.ts
+;// ./src/model-api/section.ts
 
 
 
@@ -84929,7 +84949,7 @@ var PaperSizeApi;
     PaperSizeApi[PaperSizeApi["PrcEnvelopeNumber10Rotated"] = 118] = "PrcEnvelopeNumber10Rotated";
 })(PaperSizeApi || (PaperSizeApi = {}));
 
-;// ./src/client/model-api/api-utils/insert-text.ts
+;// ./src/model-api/api-utils/insert-text.ts
 
 
 
@@ -84957,7 +84977,7 @@ function insertTextThroughApi(position, text, subDocument, processor, options) {
     return new (boundary_namespaceFn().m)(mergedIntervals[0].start, (list_namespaceFn().ListUtils).last(mergedIntervals).end);
 }
 
-;// ./src/client/model-api/sub-document.ts
+;// ./src/model-api/sub-document.ts
 
 
 
@@ -85245,7 +85265,7 @@ function insertSpecialCharacter(position, text, processor, subDocument) {
     return convertToIntervalApi(result.insertedInterval);
 }
 
-;// ./src/client/model-api/field.ts
+;// ./src/model-api/field.ts
 
 
 
@@ -85356,7 +85376,7 @@ class HyperlinkInfoApi {
     }
 }
 
-;// ./src/client/model-api/collections/field-collection.ts
+;// ./src/model-api/collections/field-collection.ts
 
 
 
@@ -85483,7 +85503,7 @@ function findFields(fields, interval) {
     return resultFields;
 }
 
-;// ./src/client/model-api/fonts/model-font.ts
+;// ./src/model-api/fonts/model-font.ts
 class ModelFontApi {
     constructor(processor, internalItem) {
         this._internalItem = internalItem;
@@ -85500,7 +85520,7 @@ class ModelFontApi {
     }
 }
 
-;// ./src/client/model-api/collections/fonts-collection.ts
+;// ./src/model-api/collections/fonts-collection.ts
 
 
 class FontCollection extends Collection {
@@ -85526,7 +85546,7 @@ class FontCollection extends Collection {
     }
 }
 
-;// ./src/client/model-api/collections/numbered-list-collection.ts
+;// ./src/model-api/collections/numbered-list-collection.ts
 
 
 
@@ -85575,7 +85595,7 @@ class ListCollection extends Collection {
     }
 }
 
-;// ./src/client/model-api/collections/section-collection.ts
+;// ./src/model-api/collections/section-collection.ts
 
 
 
@@ -85597,7 +85617,7 @@ class SectionCollection extends Collection {
     }
 }
 
-;// ./src/client/model-api/collections/sub-documents-collection.ts
+;// ./src/model-api/collections/sub-documents-collection.ts
 
 
 
@@ -85623,7 +85643,7 @@ class sub_documents_collection_SubDocumentCollection extends Collection {
     }
 }
 
-;// ./src/common/model/fonts/google-fonts.ts
+;// ../dev-richedit-common/dist/model/fonts/google-fonts.js
 
 
 
@@ -85700,7 +85720,7 @@ class GoogleFontsApi {
     }
 }
 
-;// ./src/common/model/creator/cache.ts
+;// ../dev-richedit-common/dist/model/creator/cache.js
 
 
 class ModelCacheFiller {
@@ -85744,7 +85764,7 @@ class ModelCacheFiller {
     }
 }
 
-;// ./src/common/model/creator/font-corrector.ts
+;// ../dev-richedit-common/dist/model/creator/font-corrector.js
 
 
 
@@ -85808,7 +85828,7 @@ class FontCorrector {
     }
 }
 
-;// ./src/client/model-api/document.ts
+;// ./src/model-api/document.ts
 
 
 
@@ -85923,7 +85943,7 @@ class RichEditDocumentApi {
     }
 }
 
-;// ./src/common/commands/client-command.ts
+;// ../dev-richedit-common/dist/commands/client-command.js
 var RichEditClientCommand;
 (function (RichEditClientCommand) {
     RichEditClientCommand[RichEditClientCommand["None"] = 0] = "None";
@@ -86350,7 +86370,7 @@ var RichEditClientCommand;
     RichEditClientCommand[RichEditClientCommand["ChangeZoomLevel"] = 460] = "ChangeZoomLevel";
 })(RichEditClientCommand || (RichEditClientCommand = {}));
 
-;// ./src/common/interfaces/i-rich-edit-core.ts
+;// ../dev-richedit-common/dist/interfaces/i-rich-edit-core.js
 var ReadOnlyMode;
 (function (ReadOnlyMode) {
     ReadOnlyMode[ReadOnlyMode["None"] = 0] = "None";
@@ -86358,7 +86378,7 @@ var ReadOnlyMode;
     ReadOnlyMode[ReadOnlyMode["Temporary"] = 2] = "Temporary";
 })(ReadOnlyMode || (ReadOnlyMode = {}));
 
-;// ./src/common/model/history/selection/history-item-direction.ts
+;// ../dev-richedit-common/dist/model/history/selection/history-item-direction.js
 var HistoryItemDirection;
 (function (HistoryItemDirection) {
     HistoryItemDirection[HistoryItemDirection["OnRedo"] = 1] = "OnRedo";
@@ -86366,7 +86386,7 @@ var HistoryItemDirection;
     HistoryItemDirection[HistoryItemDirection["OnRedoAndUndo"] = 3] = "OnRedoAndUndo";
 })(HistoryItemDirection || (HistoryItemDirection = {}));
 
-;// ./src/common/model/history/selection/scroll-history-item.ts
+;// ../dev-richedit-common/dist/model/history/selection/scroll-history-item.js
 
 
 
@@ -86391,7 +86411,7 @@ class ScrollHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/model/history/selection/selection-history-item.ts
+;// ../dev-richedit-common/dist/model/history/selection/selection-history-item.js
 
 
 
@@ -86416,7 +86436,7 @@ class SelectionHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/commands/command-base.ts
+;// ../dev-richedit-common/dist/commands/command-base.js
 
 
 
@@ -86625,7 +86645,7 @@ class CommandBase {
     }
 }
 
-;// ./src/client/api/bookmark.ts
+;// ./src/api/bookmark.ts
 
 
 
@@ -86641,7 +86661,7 @@ class BookmarkClientApi extends BookmarkApi {
     }
 }
 
-;// ./src/client/api/collections/bookmark-collection.ts
+;// ./src/api/collections/bookmark-collection.ts
 
 
 class BookmarkCollectionClientApi extends BookmarkCollection {
@@ -86654,7 +86674,7 @@ class BookmarkCollectionClientApi extends BookmarkCollection {
     }
 }
 
-;// ./src/client/api/sub-document.ts
+;// ./src/api/sub-document.ts
 
 
 class SubDocumentClientApi extends SubDocumentApi {
@@ -86667,7 +86687,7 @@ class SubDocumentClientApi extends SubDocumentApi {
     }
 }
 
-;// ./src/client/api/collections/sub-documents-collection.ts
+;// ./src/api/collections/sub-documents-collection.ts
 
 
 class SubDocumentCollectionClientApi extends sub_documents_collection_SubDocumentCollection {
@@ -86683,7 +86703,7 @@ class SubDocumentCollectionClientApi extends sub_documents_collection_SubDocumen
     }
 }
 
-;// ./src/client/api/document.ts
+;// ./src/api/document.ts
 
 
 
@@ -86711,7 +86731,7 @@ class RichEditDocumentClientApi extends RichEditDocumentApi {
     }
 }
 
-;// ./src/client/api/history.ts
+;// ./src/api/history.ts
 class HistoryApi {
     constructor(core) {
         this._core = core;
@@ -86734,7 +86754,7 @@ class HistoryApi {
     }
 }
 
-;// ./src/client/api/key-code.ts
+;// ./src/api/key-code.ts
 
 class ShortcutOptions {
     constructor(keyCode, ctrl = false, alt = false, shift = false, meta = false) {
@@ -86846,7 +86866,7 @@ var key_code_KeyCode;
     KeyCode[KeyCode["Quotes"] = 222] = "Quotes";
 })(key_code_KeyCode || (key_code_KeyCode = {}));
 
-;// ./src/client/api/layout-api.ts
+;// ./src/api/layout-api.ts
 
 class RichEditLayoutApi {
     constructor(core) {
@@ -86868,7 +86888,7 @@ class RichEditLayoutApi {
     }
 }
 
-;// ./src/client/api/loading-panel.ts
+;// ./src/api/loading-panel.ts
 class LoadingPanelApi {
     get enabled() { return this._core.loadingPanelManager.loadingPanel.enabled; }
     set enabled(value) { this._core.loadingPanelManager.loadingPanel.enabled = value; }
@@ -86885,7 +86905,7 @@ class LoadingPanelApi {
     }
 }
 
-;// ./src/client/api/selection-api.ts
+;// ./src/api/selection-api.ts
 
 
 
@@ -87077,7 +87097,7 @@ class RichEditSelectionApi {
     }
 }
 
-;// ./src/common/commands/command-states.ts
+;// ../dev-richedit-common/dist/commands/command-states.js
 class SimpleCommandState {
     constructor(enabled, value) {
         this.visible = true;
@@ -87120,7 +87140,7 @@ class RulerSectionColumnsSettingsState extends IntervalCommandState {
     }
 }
 
-;// ./src/common/commands/shortcuts/assign-shortcut-command.ts
+;// ../dev-richedit-common/dist/commands/shortcuts/assign-shortcut-command.js
 
 
 class AssignShortcutCommandOptions extends CommandOptions {
@@ -87146,10 +87166,10 @@ class AssignShortcutCommand extends CommandBase {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/key.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/key.js
 key_namespaceFn();
 
-;// ./src/client/document-processor/docvar-args.ts
+;// ./src/document-processor/docvar-args.ts
 class EventArgs {
 }
 class CalculateDocumentVariableEventArgs extends EventArgs {
@@ -87177,7 +87197,7 @@ class CalculateDocumentVariableAsyncEventArgs extends EventArgs {
     }
 }
 
-;// ./src/common/formats/file-name-helper.ts
+;// ../dev-richedit-common/dist/formats/file-name-helper.js
 
 
 class FileNameHelper {
@@ -87279,7 +87299,7 @@ class FileNameHelper {
     }
 }
 
-;// ./src/client/model-api/unit-converter.ts
+;// ./src/model-api/unit-converter.ts
 
 class UnitConverterApi {
     pixelsToTwips(value) {
@@ -87317,7 +87337,7 @@ class UnitConverterApi {
     }
 }
 
-;// ./src/common/model/fonts/grabber.ts
+;// ../dev-richedit-common/dist/model/fonts/grabber.js
 
 
 
@@ -87463,7 +87483,7 @@ class LayoutFontsCollector {
     }
 }
 
-;// ./src/common/model/fonts/loader.ts
+;// ../dev-richedit-common/dist/model/fonts/loader.js
 
 
 
@@ -87550,7 +87570,7 @@ class FontToLoad {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-anchored-picture-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-anchored-picture-box.js
 
 
 class LayoutAnchoredPictureBox extends LayoutAnchoredObjectBox {
@@ -87576,10 +87596,10 @@ class LayoutAnchoredPictureBox extends LayoutAnchoredObjectBox {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/map-collector.js
 map_collector_namespaceFn();
 
-;// ./src/common/formats/pdf/character-properties-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/character-properties-exporter.js
 
 
 class PdfCharacterPropertiesExporter {
@@ -87600,7 +87620,7 @@ class PdfCharacterPropertiesExporter {
     }
 }
 
-;// ./src/common/formats/pdf/box-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/box-exporter.js
 
 
 
@@ -87691,7 +87711,7 @@ class PdfBoxExporter {
     }
 }
 
-;// ./src/common/formats/pdf/row-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/row-exporter.js
 
 
 class PdfLayoutRowExporter {
@@ -87723,7 +87743,7 @@ class PdfLayoutRowExporter {
     }
 }
 
-;// ./src/common/formats/pdf/table-column-info-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/table-column-info-exporter.js
 
 
 
@@ -87778,7 +87798,7 @@ class PdfLayoutTableColumnInfoExporter {
     }
 }
 
-;// ./src/common/formats/pdf/page-area-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/page-area-exporter.js
 
 
 
@@ -87823,7 +87843,7 @@ class PdfLayoutPageAreaExporter {
     }
 }
 
-;// ./src/common/formats/pdf/page-exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/page-exporter.js
 
 
 
@@ -87917,7 +87937,7 @@ class PdfLayoutPageExporter {
     }
 }
 
-;// ./src/common/formats/pdf/exporter.ts
+;// ../dev-richedit-common/dist/formats/pdf/exporter.js
 
 
 
@@ -88036,7 +88056,7 @@ class PdfExporter {
     }
 }
 
-;// ./src/common/formats/pdf/api/pdf.ts
+;// ../dev-richedit-common/dist/formats/pdf/api/pdf.js
 
 
 function pdfExport(docProcessor, callback, options) {
@@ -88048,7 +88068,7 @@ function downloadPdf(docProcessor, fileName, options) {
     }, options);
 }
 
-;// ./src/client/document-processor/public/processor.ts
+;// ./src/document-processor/public/processor.ts
 
 
 
@@ -88100,7 +88120,7 @@ class DocumentProcessorBaseApi {
     }
 }
 
-;// ./src/client/model-api/formats/enum.ts
+;// ./src/model-api/formats/enum.ts
 var DocumentFormatApi;
 (function (DocumentFormatApi) {
     DocumentFormatApi[DocumentFormatApi["PlainText"] = 1] = "PlainText";
@@ -88109,7 +88129,7 @@ var DocumentFormatApi;
     DocumentFormatApi[DocumentFormatApi["OpenXml"] = 4] = "OpenXml";
 })(DocumentFormatApi || (DocumentFormatApi = {}));
 
-;// ./src/client/formats/docx/export/docx-export-options.ts
+;// ./src/formats/docx/export/docx-export-options.ts
 
 class DocxExportOptions extends DocumentExporterOptions {
     constructor() {
@@ -88122,7 +88142,7 @@ class DocxExportOptions extends DocumentExporterOptions {
     }
 }
 
-;// ./src/client/formats/docx/zip/zip-builder.ts
+;// ./src/formats/docx/zip/zip-builder.ts
 
 
 const zip_builder_JSZip2 = (external_JSZip_default()) ?? external_JSZip_namespaceObject;
@@ -88162,7 +88182,7 @@ class ZipBuilder {
     }
 }
 
-;// ./src/client/formats/docx/export/utils/writer-helper.ts
+;// ./src/formats/docx/export/utils/writer-helper.ts
 class WriterHelper {
     static convertToHexString(value) {
         return value.toString(16);
@@ -88181,7 +88201,7 @@ class WriterHelper {
     }
 }
 
-;// ./src/client/formats/docx/zip/xml-writer.ts
+;// ./src/formats/docx/zip/xml-writer.ts
 
 
 
@@ -88332,7 +88352,7 @@ class XmlWriter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base.ts
+;// ./src/formats/docx/export/exporters/base.ts
 
 
 class BaseExporter {
@@ -88358,7 +88378,7 @@ class ExporterBaseWithRootElement extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/character-properties.ts
+;// ./src/formats/docx/export/exporters/base/character-properties.ts
 
 
 
@@ -88438,6 +88458,7 @@ class CharacterPropertiesExporter extends BaseExporter {
         const fontName = props.fontInfo.name;
         this.writer.writeWpStringAttr('ascii', fontName);
         this.writer.writeWpStringAttr(new WordProcessingMLValue('hAnsi').openXmlValue, fontName);
+        this.writer.writeWpStringAttr('eastAsia', fontName);
         this.writer.endElement();
     }
     bold(props) {
@@ -88541,7 +88562,7 @@ class CharacterPropertiesExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/color.ts
+;// ./src/formats/docx/export/exporters/base/color.ts
 
 
 
@@ -88619,7 +88640,7 @@ class ColorExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/note-properties.ts
+;// ./src/formats/docx/export/exporters/note-properties.ts
 
 
 
@@ -88704,7 +88725,7 @@ class NotePropertiesExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/sections.ts
+;// ./src/formats/docx/export/exporters/base/sections.ts
 
 
 
@@ -88870,7 +88891,7 @@ class SectionExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/paragraph-properties.ts
+;// ./src/formats/docx/export/exporters/base/paragraph-properties.ts
 
 
 
@@ -89129,7 +89150,7 @@ class ParagraphPropertiesExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/styles/style-base.ts
+;// ./src/formats/docx/export/exporters/base/styles/style-base.ts
 
 class StyleBaseExporter extends BaseExporter {
     export(style, styleIndex) {
@@ -89159,7 +89180,7 @@ class StyleBaseExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/styles/character-style.ts
+;// ./src/formats/docx/export/exporters/base/styles/character-style.ts
 
 class CharacterStyleExporter extends StyleBaseExporter {
     getStyleId(styleIndex) {
@@ -89176,7 +89197,7 @@ class CharacterStyleExporter extends StyleBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/styles/numbering-style.ts
+;// ./src/formats/docx/export/exporters/base/styles/numbering-style.ts
 
 class NumberingStyleExporter extends StyleBaseExporter {
     getStyleId(styleIndex) {
@@ -89190,7 +89211,7 @@ class NumberingStyleExporter extends StyleBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/styles/paragraph-style.ts
+;// ./src/formats/docx/export/exporters/base/styles/paragraph-style.ts
 
 class ParagraphStyleExporter extends StyleBaseExporter {
     getStyleId(styleIndex) {
@@ -89212,7 +89233,7 @@ class ParagraphStyleExporter extends StyleBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/table/table-row-properties.ts
+;// ./src/formats/docx/export/exporters/base/table/table-row-properties.ts
 
 
 
@@ -89269,7 +89290,7 @@ class TableRowPropertiesExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/table/table-properties.ts
+;// ./src/formats/docx/export/exporters/base/table/table-properties.ts
 
 
 
@@ -89391,24 +89412,25 @@ class TablePropertiesExporter extends BaseExporter {
         }
     }
     shouldExportTableBorders(props) {
-        const shouldUse = (mask, border) => props.getUseValue(mask) && border.style != BorderLineStyle.Nil;
-        return shouldUse(TablePropertiesMask.UseTopBorder, props.borders.top) ||
-            shouldUse(TablePropertiesMask.UseRightBorder, props.borders.right) ||
-            shouldUse(TablePropertiesMask.UseBottomBorder, props.borders.bottom) ||
-            shouldUse(TablePropertiesMask.UseLeftBorder, props.borders.left) ||
-            shouldUse(TablePropertiesMask.UseInsideHorizontalBorder, props.borders.insideHorizontal) ||
-            shouldUse(TablePropertiesMask.UseInsideVerticalBorder, props.borders.insideVertical);
+        return props.getUseValue(TablePropertiesMask.UseTopBorder) ||
+            props.getUseValue(TablePropertiesMask.UseRightBorder) ||
+            props.getUseValue(TablePropertiesMask.UseBottomBorder) ||
+            props.getUseValue(TablePropertiesMask.UseLeftBorder) ||
+            props.getUseValue(TablePropertiesMask.UseInsideHorizontalBorder) ||
+            props.getUseValue(TablePropertiesMask.UseInsideVerticalBorder);
     }
     exportTableBorder(tag, border) {
-        if (border.style == BorderLineStyle.Nil)
-            return;
         this.writer.writeWpStartElement(tag);
-        TablePropertiesExporter.exportTableBorderCore(this.data, border, true);
+        if (border.style == BorderLineStyle.Nil)
+            this.writer.writeWpStringAttr('val', TranslationTables.borderLineStyleTable.exportMap[BorderLineStyle.Nil].mlValue.openXmlValue);
+        else {
+            TablePropertiesExporter.exportTableBorderCore(this.data, border, true);
+        }
         this.writer.endElement();
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/table/table-cell-properties.ts
+;// ./src/formats/docx/export/exporters/base/table/table-cell-properties.ts
 
 
 
@@ -89514,7 +89536,7 @@ class TableCellPropertiesExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/styles/table-style.ts
+;// ./src/formats/docx/export/exporters/base/styles/table-style.ts
 
 
 
@@ -89557,7 +89579,7 @@ class TableStyleExporter extends StyleBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/table/width-exporter.ts
+;// ./src/formats/docx/export/exporters/base/table/width-exporter.ts
 
 
 
@@ -89578,7 +89600,7 @@ class TableWidthExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/text.ts
+;// ./src/formats/docx/export/exporters/base/text.ts
 
 
 
@@ -89659,7 +89681,7 @@ class TextExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/numberings.ts
+;// ./src/formats/docx/export/exporters/numberings.ts
 
 
 
@@ -89783,7 +89805,7 @@ class NumberingsExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/content-types.ts
+;// ./src/formats/docx/export/exporters/content-types.ts
 
 
 
@@ -89828,7 +89850,7 @@ class ContentTypesExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/styles.ts
+;// ./src/formats/docx/export/exporters/styles.ts
 
 
 
@@ -89895,7 +89917,7 @@ class StylesExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/common/utils/relative-rect.ts
+;// ../dev-richedit-common/dist/utils/relative-rect.js
 
 class relative_rect_RelativeRect extends (margins_namespaceFn().e) {
     constructor(top = 0, right = 0, bottom = 0, left = 0) {
@@ -89903,7 +89925,7 @@ class relative_rect_RelativeRect extends (margins_namespaceFn().e) {
     }
 }
 
-;// ./src/client/formats/docx/export/utils/inline-drawing-object.ts
+;// ./src/formats/docx/export/utils/inline-drawing-object.ts
 
 
 
@@ -90022,7 +90044,7 @@ class AnchoredDrawingTextObject extends AnchoredDrawingObject {
     get isTextBox() { return true; }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/image-exporter.ts
+;// ./src/formats/docx/export/exporters/base/image-exporter.ts
 
 
 class ImageExporter extends BaseExporter {
@@ -90046,7 +90068,7 @@ class ImageExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/drawing.ts
+;// ./src/formats/docx/export/exporters/base/drawing.ts
 
 
 
@@ -90574,7 +90596,7 @@ class EffectExtent {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/base/table/table.ts
+;// ./src/formats/docx/export/exporters/base/table/table.ts
 
 
 
@@ -90705,7 +90727,7 @@ class TableExporter extends BaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/sub-document/base-sub-document.ts
+;// ./src/formats/docx/export/exporters/sub-document/base-sub-document.ts
 
 
 
@@ -91050,7 +91072,7 @@ class SingleSubDocumentExoprter extends BaseSubDocumentExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/sub-document/text-box-content-exporter.ts
+;// ./src/formats/docx/export/exporters/sub-document/text-box-content-exporter.ts
 
 
 
@@ -91072,7 +91094,7 @@ class TextBoxSubDocumentExporter extends SingleSubDocumentExoprter {
     }
 }
 
-;// ./src/client/formats/docx/export/utils/id-generator.ts
+;// ./src/formats/docx/export/utils/id-generator.ts
 class IdGenerator {
     constructor() {
         this.id = 0;
@@ -91098,7 +91120,7 @@ class IdGenerator {
     }
 }
 
-;// ./src/client/formats/docx/export/data.ts
+;// ./src/formats/docx/export/data.ts
 
 
 
@@ -91176,7 +91198,7 @@ class data_Data {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/core-properties.ts
+;// ./src/formats/docx/export/exporters/core-properties.ts
 
 
 class CorePropertiesExporter extends ExporterBaseWithRootElement {
@@ -91222,7 +91244,7 @@ class CorePropertiesExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/relations/base.ts
+;// ./src/formats/docx/export/exporters/relations/base.ts
 
 
 class RelationsBaseExporter extends ExporterBaseWithRootElement {
@@ -91254,7 +91276,7 @@ class RelationsBaseExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/relations/core-relations.ts
+;// ./src/formats/docx/export/exporters/relations/core-relations.ts
 
 class CoreRelationsExporter extends RelationsBaseExporter {
     get filePath() { return '_rels/.rels'; }
@@ -91264,7 +91286,7 @@ class CoreRelationsExporter extends RelationsBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/settings.ts
+;// ./src/formats/docx/export/exporters/settings.ts
 
 
 
@@ -91395,7 +91417,7 @@ class SettingsExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/relations/relation-collection.ts
+;// ./src/formats/docx/export/exporters/relations/relation-collection.ts
 
 
 
@@ -91425,7 +91447,7 @@ class RelationCollectionExporter extends RelationsBaseExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/sub-document/header-footer-sub-document-exporter.ts
+;// ./src/formats/docx/export/exporters/sub-document/header-footer-sub-document-exporter.ts
 
 
 
@@ -91442,7 +91464,7 @@ class HeaderFooterSubDocumentExporter extends SingleSubDocumentExoprter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/relations/document-relations.ts
+;// ./src/formats/docx/export/exporters/relations/document-relations.ts
 
 
 class DocumentRelationsExporter extends RelationCollectionExporter {
@@ -91473,7 +91495,7 @@ class DocumentRelationsExporter extends RelationCollectionExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/sub-document/main-sub-document.ts
+;// ./src/formats/docx/export/exporters/sub-document/main-sub-document.ts
 
 
 
@@ -91504,7 +91526,7 @@ class MainSubDocumentExporter extends SingleSubDocumentExoprter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/theme.ts
+;// ./src/formats/docx/export/exporters/theme.ts
 
 
 
@@ -91828,7 +91850,7 @@ class ThemeExporter extends ExporterBaseWithRootElement {
     }
 }
 
-;// ./src/client/formats/docx/export/exporters/sub-document/note-sub-document-exporter.ts
+;// ./src/formats/docx/export/exporters/sub-document/note-sub-document-exporter.ts
 
 
 
@@ -91901,7 +91923,7 @@ class EndNoteExporter extends NoteExporter {
     }
 }
 
-;// ./src/client/formats/docx/export/exporter.ts
+;// ./src/formats/docx/export/exporter.ts
 
 
 
@@ -91973,7 +91995,7 @@ class DocxExporter {
     }
 }
 
-;// ./src/common/formats/txt/txt-exporter.ts
+;// ../dev-richedit-common/dist/formats/txt/txt-exporter.js
 
 
 
@@ -92005,7 +92027,7 @@ class TxtExporter {
     }
 }
 
-;// ./src/client/model-api/formats/exporter.ts
+;// ./src/model-api/formats/exporter.ts
 
 
 
@@ -92036,7 +92058,7 @@ function getExporter(exportModelOptions) {
 
 ;// external "DevExpress.viz"
 var external_DevExpress_viz_namespaceObject = DevExpress.viz;
-;// ./src/common/layout-formatter/changes/changes/layout-change-base.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/layout-change-base.js
 var LayoutChangeType;
 (function (LayoutChangeType) {
     LayoutChangeType[LayoutChangeType["Deleted"] = 0] = "Deleted";
@@ -92107,7 +92129,7 @@ class ParagraphFrameChangeSV extends ParagraphFrameChange {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/layout-logger/log-obj-to-str-layout.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/layout-logger/log-obj-to-str-layout.js
 
 
 
@@ -92228,7 +92250,7 @@ class LogObjToStrLayout {
     }
 }
 
-;// ./src/common/layout-formatter/changes/changes/column-change.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/column-change.js
 
 
 class ColumnChange extends LayoutChangeBase {
@@ -92253,7 +92275,7 @@ class ColumnChange extends LayoutChangeBase {
     }
 }
 
-;// ./src/common/layout-formatter/changes/changes/page-area-change.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/page-area-change.js
 
 
 class PageAreaChange extends LayoutChangeBase {
@@ -92270,7 +92292,7 @@ class PageAreaChange extends LayoutChangeBase {
     }
 }
 
-;// ./src/common/layout-formatter/changes/changes/page-change.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/page-change.js
 
 
 class PageChange extends LayoutChangeBase {
@@ -92307,7 +92329,7 @@ class PageChange extends LayoutChangeBase {
     }
 }
 
-;// ./src/common/layout-formatter/changes/engine/changes-merger.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/engine/changes-merger.js
 
 
 
@@ -92433,7 +92455,7 @@ var ChangesMergerInfoType;
     ChangesMergerInfoType[ChangesMergerInfoType["None"] = 3] = "None";
 })(ChangesMergerInfoType || (ChangesMergerInfoType = {}));
 
-;// ./src/common/layout-formatter/changes/engine/changes-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/engine/changes-manager.js
 
 
 
@@ -92462,7 +92484,7 @@ class ChangesManager {
     }
 }
 
-;// ./src/common/utils/min-max.ts
+;// ../dev-richedit-common/dist/utils/min-max.js
 function updateMinMaxBounds(objA, objB) {
     if (!objB)
         return objA;
@@ -92473,7 +92495,7 @@ function updateMinMaxBounds(objA, objB) {
     return objA;
 }
 
-;// ./src/common/layout-formatter/floating/position-calculators/base-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/position-calculators/base-calculator.js
 class AnchorObjectPositionCalculatorBase {
     constructor(manager) {
         this.manager = manager;
@@ -92490,7 +92512,7 @@ class AnchorObjectPositionCalculatorBase {
     }
 }
 
-;// ./src/common/layout-formatter/floating/position-calculators/horizontal.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/position-calculators/horizontal.js
 
 
 
@@ -92651,7 +92673,7 @@ class AnchorObjectHorizontalPositionCalculator extends AnchorObjectPositionCalcu
     }
 }
 
-;// ./src/common/layout-formatter/floating/position-calculators/vertical.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/position-calculators/vertical.js
 
 
 
@@ -92796,7 +92818,7 @@ class AnchorObjectVerticalPositionCalculator extends AnchorObjectPositionCalcula
     }
 }
 
-;// ./src/common/layout-formatter/floating/anchored-objects-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/anchored-objects-manager.js
 
 
 
@@ -92835,7 +92857,7 @@ class AnchoredTextBoxContextSizeCalculator {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-page-area.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-page-area.js
 
 
 class LayoutPageArea extends (rectangle_namespaceFn().Rectangle) {
@@ -92865,7 +92887,7 @@ class LayoutPageArea extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-row.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-row.js
 
 
 
@@ -93002,7 +93024,7 @@ class LayoutRow extends (rectangle_namespaceFn().Rectangle) {
 class LayoutRowWithIndex extends (/* unused pure expression or super */ null && (LayoutRow)) {
 }
 
-;// ./src/common/layout-formatter/changes/engine/paragraph-frame-changes-collector.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/engine/paragraph-frame-changes-collector.js
 
 
 
@@ -93117,7 +93139,7 @@ class ParagraphFrameChangesCollector {
     }
 }
 
-;// ./src/common/layout-formatter/floating/layout-row-bounds-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/floating/layout-row-bounds-manager.js
 /* unused harmony import specifier */ var layout_row_bounds_manager_Rectangle;
 
 
@@ -93223,7 +93245,7 @@ class LayoutRowBoundsCalculator {
     }
 }
 
-;// ./src/common/model/numbering-lists/piece-table-numbering-list-counters-manager.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/piece-table-numbering-list-counters-manager.js
 
 class SubDocumentNumberingListCountersManager {
     constructor(subDocument) {
@@ -93251,7 +93273,7 @@ class SubDocumentNumberingListCountersManager {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-anchored-text-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-anchored-text-box.js
 
 
 
@@ -93274,7 +93296,7 @@ class LayoutAnchoredTextBox extends LayoutAnchoredObjectBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-page-break-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-page-break-box.js
 
 
 
@@ -93336,7 +93358,7 @@ class LayoutPageBreakBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-column-break-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-column-break-box.js
 
 
 class LayoutColumnBreakBox extends LayoutPageBreakBox {
@@ -93356,7 +93378,7 @@ class LayoutColumnBreakBox extends LayoutPageBreakBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-dash-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-dash-box.js
 
 
 class LayoutDashBox extends LayoutBox {
@@ -93407,7 +93429,7 @@ class LayoutDashBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-text-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-text-box.js
 
 
 
@@ -93521,7 +93543,7 @@ class LayoutTextBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-dependent-text-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-dependent-text-box.js
 
 
 var LayoutDependentBoxType;
@@ -93562,7 +93584,7 @@ class LayoutDependentTextBox extends LayoutTextBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-field-code-start-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-field-code-start-box.js
 
 
 
@@ -93604,7 +93626,7 @@ class LayoutFieldCodeStartBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-field-code-end-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-field-code-end-box.js
 
 
 class LayoutFieldCodeEndBox extends LayoutFieldCodeStartBox {
@@ -93621,7 +93643,7 @@ class LayoutFieldCodeEndBox extends LayoutFieldCodeStartBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-field-result-end-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-field-result-end-box.js
 
 
 class LayoutFieldResultEndBox extends LayoutBox {
@@ -93644,7 +93666,7 @@ class LayoutFieldResultEndBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-line-break-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-line-break-box.js
 
 
 
@@ -93704,7 +93726,7 @@ class LayoutLineBreakBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-non-breaking-space-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-non-breaking-space-box.js
 
 
 
@@ -93761,7 +93783,7 @@ class LayoutNonBreakingSpaceBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-paragraph-mark-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-paragraph-mark-box.js
 
 
 
@@ -93819,7 +93841,7 @@ class LayoutParagraphMarkBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-section-mark-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-section-mark-box.js
 
 
 class LayoutSectionMarkBox extends LayoutPageBreakBox {
@@ -93837,7 +93859,7 @@ class LayoutSectionMarkBox extends LayoutPageBreakBox {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-space-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-space-box.js
 
 
 
@@ -93891,7 +93913,7 @@ class LayoutSpaceBox extends LayoutBox {
     }
 }
 
-;// ./src/common/model/options/bookmarks.ts
+;// ../dev-richedit-common/dist/model/options/bookmarks.js
 class BookmarksSettings {
     constructor() {
         this.conflictNameResolution = ConflictNameAction.Rename;
@@ -93922,7 +93944,7 @@ var BookmarksVisibility;
     BookmarksVisibility[BookmarksVisibility["Hidden"] = 2] = "Hidden";
 })(BookmarksVisibility || (BookmarksVisibility = {}));
 
-;// ./src/common/layout/main-structures/layout-boxes/bookmark-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/bookmark-box.js
 
 var LayoutBookmarkBoxType;
 (function (LayoutBookmarkBoxType) {
@@ -93945,7 +93967,7 @@ class BookmarkBox extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/layout-formatter/row/utils/box-aligner.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/utils/box-aligner.js
 
 
 
@@ -94056,7 +94078,7 @@ class BoxAligner {
     }
 }
 
-;// ./src/common/layout-formatter/row/result.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/result.js
 
 
 
@@ -94197,7 +94219,7 @@ class RowFormatterResult {
     }
 }
 
-;// ./src/common/layout-formatter/box/generator/box-infos-generator.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/generator/box-infos-generator.js
 
 
 
@@ -94672,7 +94694,7 @@ class BoxGenerator {
     }
 }
 
-;// ./src/common/layout-formatter/box/box-wraps-holder.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/box-wraps-holder.js
 
 
 
@@ -94823,7 +94845,7 @@ class BoxWrapsHolder {
     }
 }
 
-;// ./src/common/layout-formatter/box/box-iterator.ts
+;// ../dev-richedit-common/dist/layout-formatter/box/box-iterator.js
 
 
 
@@ -94894,7 +94916,7 @@ class BracketInfo {
     }
 }
 
-;// ./src/common/layout/main-structures/layout-boxes/layout-numbering-list-box.ts
+;// ../dev-richedit-common/dist/layout/main-structures/layout-boxes/layout-numbering-list-box.js
 
 
 
@@ -94989,7 +95011,7 @@ class LayoutNumberingListBox extends LayoutBox {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/number-utils.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/number-utils.js
 class NumberUtils {
     static { this.epsilon = 0.00000153; }
     static areClose(num1, num2) {
@@ -95004,7 +95026,7 @@ class NumberUtils {
     }
 }
 
-;// ./src/common/layout-formatter/row/utils/rectangle-utils.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/utils/rectangle-utils.js
 
 
 class RectangleUtils {
@@ -95017,7 +95039,8 @@ class RectangleUtils {
     }
 }
 
-;// ./src/common/layout-formatter/row/size-engine/row-formatting-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/size-engine/row-formatting-info.js
+
 
 
 
@@ -95043,6 +95066,9 @@ class RowIntervalInfo extends (fixed_namespaceFn().FixedInterval) {
     isConsiderBoxes() {
         return this.avaliableWidth != this.length;
     }
+    canFit(width) {
+        return this.avaliableWidth >= width || NumberUtils.areClose(this.avaliableWidth, width);
+    }
 }
 class RowFormattingInfo {
     get isFloatingIntersectRow() { return !!this.intersectsObjects.length; }
@@ -95062,7 +95088,7 @@ class RowFormattingInfo {
         return this.intervals[this.currIndex];
     }
     indexOfFreeInterval(width) {
-        return (list_namespaceFn().ListUtils).indexBy(this.intervals, (curr) => curr.avaliableWidth >= width, this.currIndex);
+        return (list_namespaceFn().ListUtils).indexBy(this.intervals, (curr) => curr.canFit(width), this.currIndex);
     }
     indexOfIntervalContainsPositon(pos) {
         const ind = (list_namespaceFn().ListUtils).indexBy(this.intervals, (curr) => curr.start > pos || pos < curr.end, this.currIndex + 1);
@@ -95122,7 +95148,7 @@ class RowFormattingInfo {
         this.resetMinY((list_namespaceFn().ListUtils).min);
     }
     findNextYPosWhatHasNeededSpace(requiredWidth) {
-        while (this.isFloatingIntersectRow && !(list_namespaceFn().ListUtils).anyOf(this.intervals, i => i.avaliableWidth >= requiredWidth))
+        while (this.isFloatingIntersectRow && !(list_namespaceFn().ListUtils).anyOf(this.intervals, i => i.canFit(requiredWidth)))
             this.resetMinY((list_namespaceFn().ListUtils).min);
         this.currIndex = 0;
     }
@@ -95154,7 +95180,7 @@ class RowFormattingInfo {
     }
 }
 
-;// ./src/common/layout-formatter/row/utils/line-spacing-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/utils/line-spacing-calculator.js
 
 
 
@@ -95262,7 +95288,7 @@ function argumentException(argument, value) {
     return argument + ' is not a valid value for ' + (value ? value.toString() : typeof (value));
 }
 
-;// ./src/common/layout-formatter/row/size-engine/row-height-state.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/size-engine/row-height-state.js
 
 class RowHeightState {
     constructor(maxBoxHeight, maxAscent, maxDescent, maxPictureBoxHeight, containsText) {
@@ -95297,7 +95323,7 @@ class RowHeightState {
     }
 }
 
-;// ./src/common/layout-formatter/row/size-engine/row-height-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/size-engine/row-height-calculator.js
 
 
 
@@ -95422,7 +95448,7 @@ class RowHeightCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/row/size-engine/row-sizes-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/size-engine/row-sizes-manager.js
 
 
 
@@ -95511,7 +95537,7 @@ class RowSizesManager {
         let isAddAtLeastOneChar = true;
         const viewsSettings = this.rowFormatter.manager.innerClientProperties.viewsSettings;
         for (let box of boxes) {
-            if (this.rowFormattingInfo.currInterval.avaliableWidth >= box.width) {
+            if (this.rowFormattingInfo.currInterval.canFit(box.width)) {
                 box.x = this.rowFormattingInfo.currInterval.startOfFreeSpace;
                 this.rowFormattingInfo.currInterval.avaliableWidth -= box.width;
                 this.row.boxes.push(box);
@@ -95695,7 +95721,7 @@ class AddFullWordResult {
     }
 }
 
-;// ./src/common/layout-formatter/row/states.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/states.js
 
 
 
@@ -95808,7 +95834,7 @@ class RowEndedWithPageBreakState extends RowEndedWithParagraphMarkFormatterState
     }
 }
 
-;// ./src/common/layout-formatter/row/tab-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/tab-info.js
 
 
 
@@ -95988,7 +96014,7 @@ class RowTabInfo {
     }
 }
 
-;// ./src/common/layout-formatter/row/word-holder.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/word-holder.js
 class WordHolderInfo {
     constructor(rowFormatter) {
         this.rowFormatter = rowFormatter;
@@ -96033,7 +96059,7 @@ class WordHolderInfo {
     }
 }
 
-;// ./src/common/layout-formatter/row/formatter.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/formatter.js
 
 
 
@@ -96201,7 +96227,7 @@ class RowFormatter {
     }
 }
 
-;// ./src/common/layout-formatter/row/utils/row-spacing-before-applier.ts
+;// ../dev-richedit-common/dist/layout-formatter/row/utils/row-spacing-before-applier.js
 
 
 class TableRowSpacingBeforeApplier {
@@ -96253,7 +96279,7 @@ class RowSpacingBeforeApplier {
     }
 }
 
-;// ./src/common/layout/table/layout-table-row-info.ts
+;// ../dev-richedit-common/dist/layout/table/layout-table-row-info.js
 
 
 
@@ -96284,7 +96310,7 @@ class LayoutTableRowInfo extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/layout-formatter/table/background-info-creator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/background-info-creator.js
 
 
 
@@ -96341,7 +96367,7 @@ class TableBackgroundInfoCreator {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/border-merger.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/border-merger.js
 class BorderMerger {
     static getFinalReducedVerticalBorders(vertBorders) {
         const resultBorders = [];
@@ -96392,7 +96418,7 @@ class BorderMerger {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/borders-creator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/borders-creator.js
 class BorderCreator {
     static setColumnHorizontalBorders(currTableColumnInfo, rowInfo, currColumnHorizontalBorders, isThisColumnFirstInTable) {
         const tblRows = currTableColumnInfo.tableRows;
@@ -96491,7 +96517,7 @@ class BorderCreator {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/layout-table-border.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/layout-table-border.js
 class LayoutTableBorder {
     constructor(xPos, yPos, length, borderInfo) {
         this.xPos = xPos;
@@ -96539,7 +96565,7 @@ class LayoutCursorVerticalTableBorder extends LayoutTableBorder {
     }
 }
 
-;// ./src/common/layout-formatter/table/horizontal-cursor-borders-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/horizontal-cursor-borders-helper.js
 
 
 
@@ -96573,7 +96599,7 @@ class TableHorizontalCursorBordersHelper {
     }
 }
 
-;// ./src/common/layout/table/layout-table-info.ts
+;// ../dev-richedit-common/dist/layout/table/layout-table-info.js
 
 
 
@@ -96642,7 +96668,7 @@ class LayoutTableColumnInfo extends (rectangle_namespaceFn().Rectangle) {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/horizontal-line-borders-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/horizontal-line-borders-info.js
 class HorizontalLineBordersInfo {
     constructor(isOffsetFromTop) {
         this.borders = [];
@@ -96668,7 +96694,7 @@ class HorizontalLineBordersInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/layout-table-horizontal-border.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/layout-table-horizontal-border.js
 
 class LayoutTableHorizontalBorder {
     clone() {
@@ -96686,7 +96712,7 @@ class LayoutTableHorizontalBorder {
     }
 }
 
-;// ./src/common/layout-formatter/table/borders/border-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/borders/border-helper.js
 
 
 
@@ -96957,7 +96983,7 @@ class BorderHelper {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/grid-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/grid-calculator.js
 
 
 
@@ -97193,7 +97219,7 @@ class GridCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/table-width-calculators/table-width-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/table-width-calculators/table-width-calculator.js
 
 
 
@@ -97269,7 +97295,7 @@ class CellHorizontalBoundsInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/table-width-calculators/table-cell-width-calculator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/table-width-calculators/table-cell-width-calculator.js
 
 
 
@@ -97356,7 +97382,7 @@ class TableCellWidthCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/grid-calculator-auto.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/grid-calculator-auto.js
 
 
 
@@ -97366,6 +97392,7 @@ class TableCellWidthCalculator {
 
 
 class GridCalculatorAuto extends GridCalculator {
+    static { this.minMaxOrPreferredWidthGap = (unit_converter_namespaceFn().Z).twipsToPixelsF(5); }
     makeInterval(interval) {
         return new ColumnIntervalAuto(interval);
     }
@@ -97547,7 +97574,6 @@ class GridCalculatorAuto extends GridCalculator {
         }
     }
     enlargeColumnsMinWidth(columns, startColumnIndex, endColumnIndex, newWidth) {
-        const hasColumnsWithoutPreferredWidth = ColumnIntervalAuto.hasColumnsWithoutPreferredWidth(columns, startColumnIndex, endColumnIndex);
         let zeroMinWidthCount = 0;
         let existingMinWidth = 0;
         (list_namespaceFn().ListUtils).forEach(columns, (column) => {
@@ -97556,24 +97582,31 @@ class GridCalculatorAuto extends GridCalculator {
             else
                 existingMinWidth += column.bounds.minElement;
         }, startColumnIndex, endColumnIndex);
-        let rest = ColumnIntervalAuto.totalMaxWidth(columns, startColumnIndex, endColumnIndex) +
-            ColumnIntervalAuto.totalMinWidth(columns, startColumnIndex, endColumnIndex);
+        let rest = ColumnIntervalAuto.totalPreferredWidth(columns, startColumnIndex, endColumnIndex);
+        const enlargeByMinMaxSum = newWidth >= rest + GridCalculatorAuto.minMaxOrPreferredWidthGap;
+        if (enlargeByMinMaxSum)
+            rest = ColumnIntervalAuto.totalMaxWidth(columns, startColumnIndex, endColumnIndex) +
+                ColumnIntervalAuto.totalMinWidth(columns, startColumnIndex, endColumnIndex);
         const equalSpace = rest == 0;
         if (equalSpace || zeroMinWidthCount > 0) {
             rest = endColumnIndex - startColumnIndex;
             newWidth -= existingMinWidth;
         }
         ;(list_namespaceFn().ListUtils).reverseForEach(columns, (column) => {
-            if (!hasColumnsWithoutPreferredWidth || column.preferredWidth == 0) {
-                if (zeroMinWidthCount > 0 && (column.bounds.minElement > 0 || column.bounds.maxElement > 0))
-                    return;
-                const factor = (equalSpace || zeroMinWidthCount > 0) ? 1 : (column.bounds.minElement + column.bounds.maxElement);
-                const newMinWidth = factor * newWidth / rest;
-                rest -= factor;
-                newWidth -= newMinWidth;
-                column.updateMinBound(newMinWidth);
-                column.updateMaxBound(column.bounds.minElement);
-            }
+            if (zeroMinWidthCount > 0 && (column.bounds.minElement > 0 || column.bounds.maxElement > 0))
+                return;
+            if (!enlargeByMinMaxSum && column.preferredWidth == 0)
+                return;
+            let factor;
+            if (equalSpace || zeroMinWidthCount > 0)
+                factor = 1;
+            else
+                factor = enlargeByMinMaxSum ? column.bounds.minElement + column.bounds.maxElement : column.preferredWidth;
+            const newMinWidth = factor * newWidth / rest;
+            rest -= factor;
+            newWidth -= newMinWidth;
+            column.updateMinBound(newMinWidth);
+            column.updateMaxBound(column.bounds.minElement);
         }, endColumnIndex - 1, startColumnIndex);
     }
     enlargeColumnsMaxWidth(columns, startColumnIndex, endColumnIndex, oldWidth, newWidth) {
@@ -97594,7 +97627,7 @@ class GridCalculatorAuto extends GridCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/grid-calculator-fixed.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/grid-calculator-fixed.js
 
 
 
@@ -97670,7 +97703,7 @@ class GridCalculatorFixed extends GridCalculator {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/calculators/table-properties-cache.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/calculators/table-properties-cache.js
 
 
 
@@ -97738,7 +97771,7 @@ class table_properties_cache_TableCellPropertiesCache {
     }
 }
 
-;// ./src/common/layout-formatter/table/grid-engine/creator.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/grid-engine/creator.js
 
 
 
@@ -97757,7 +97790,7 @@ function createGrid(table, boxIterator, avaliableSpacing, innerClientProperties)
     return grid;
 }
 
-;// ./src/common/layout-formatter/table/info/cell-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/info/cell-info.js
 
 
 
@@ -97912,7 +97945,7 @@ class CellInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/info/cell-order-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/info/cell-order-helper.js
 
 
 class CellOrderHelper {
@@ -98006,7 +98039,7 @@ class CellOrderHelper {
     }
 }
 
-;// ./src/common/layout-formatter/table/other.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/other.js
 
 class TopAndBottomMarginsForRow {
     constructor() {
@@ -98035,7 +98068,7 @@ class TableRowHeightInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/info/row-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/info/row-info.js
 
 
 
@@ -98086,7 +98119,7 @@ class RowInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/info/table-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/info/table-info.js
 
 
 
@@ -98238,7 +98271,7 @@ class table_info_TableInfo {
     }
 }
 
-;// ./src/common/layout-formatter/table/size-compressor.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/size-compressor.js
 
 
 
@@ -98354,7 +98387,7 @@ class LayoutTableSizeCompressor {
     }
 }
 
-;// ./src/common/layout-formatter/table/formatter.ts
+;// ../dev-richedit-common/dist/layout-formatter/table/formatter.js
 
 
 
@@ -98867,7 +98900,7 @@ class Formatter {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/enums.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/enums.js
 var LayoutFormatterState;
 (function (LayoutFormatterState) {
     LayoutFormatterState[LayoutFormatterState["DocumentStart"] = 0] = "DocumentStart";
@@ -98882,7 +98915,7 @@ var LayoutFormatterState;
     LayoutFormatterState[LayoutFormatterState["End"] = 9] = "End";
 })(LayoutFormatterState || (LayoutFormatterState = {}));
 
-;// ./src/common/layout-formatter/formatter/utils/last-row-info.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/last-row-info.js
 
 
 class LastRowInfo {
@@ -98939,7 +98972,7 @@ class LastRowInfo {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/restart-preparer.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/restart-preparer.js
 
 
 
@@ -99126,7 +99159,7 @@ class RestartPreparer {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/base-formatter.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/base-formatter.js
 
 
 
@@ -99567,7 +99600,7 @@ class BaseFormatter {
     }
 }
 
-;// ./src/common/layout-formatter/changes/engine/table-cells-comparer.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/engine/table-cells-comparer.js
 class TableCellsComparer {
     constructor() {
         this.cache = {};
@@ -99618,7 +99651,7 @@ class TableCellsComparer {
     }
 }
 
-;// ./src/common/layout-formatter/changes/engine/page-changes-collector.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/engine/page-changes-collector.js
 
 
 
@@ -99707,7 +99740,7 @@ class PageChangesCollector {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/main-formatter.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/main-formatter.js
 
 
 
@@ -99924,6 +99957,7 @@ class MainFormatter extends BaseFormatter {
             const oldFlags = oldPage.flags.clone();
             oldFlags.set(LayoutPageFlags.IsFirstPageOfSection, createdPage.flags.get(LayoutPageFlags.IsFirstPageOfSection));
             oldFlags.set(LayoutPageFlags.IsIntervalsCorrect, createdPage.flags.get(LayoutPageFlags.IsIntervalsCorrect));
+            oldFlags.set(LayoutPageFlags.IsReused, createdPage.flags.get(LayoutPageFlags.IsReused));
             createdPage.flags = oldFlags;
         }
     }
@@ -100014,7 +100048,7 @@ class MainFormatter extends BaseFormatter {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/model-changes-listener.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/model-changes-listener.js
 
 
 
@@ -100374,7 +100408,7 @@ class ModelChangesListener {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/other-page-area-formatter.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/other-page-area-formatter.js
 
 
 
@@ -100478,7 +100512,7 @@ class OtherPageAreaFormatter {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/floating-restart-info-holder.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/floating-restart-info-holder.js
 
 class FloatingRestartInfoHolder {
     constructor() {
@@ -100513,7 +100547,7 @@ class FloatingRestartInfoHolder {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/layout-dependent-cache.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/layout-dependent-cache.js
 
 
 
@@ -100555,7 +100589,7 @@ class LayoutDependentRunCache {
     }
 }
 
-;// ./src/common/layout-formatter/formatter/utils/remove-redundant-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/formatter/utils/remove-redundant-helper.js
 
 
 
@@ -100589,7 +100623,7 @@ class RemoveRedundantHelper {
     }
 }
 
-;// ./src/common/layout-formatter/invalidator/header-footer-invalidator-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/invalidator/header-footer-invalidator-helper.js
 
 
 
@@ -100654,7 +100688,7 @@ class HeaderFooterInvalidatorHelper {
     }
 }
 
-;// ./src/common/layout-formatter/invalidator/remove-content-helper.ts
+;// ../dev-richedit-common/dist/layout-formatter/invalidator/remove-content-helper.js
 
 
 
@@ -100968,7 +101002,7 @@ class RemoveRowContent extends RemoveExistanceContent {
     }
 }
 
-;// ./src/common/layout-formatter/invalidator/layout-invalidator.ts
+;// ../dev-richedit-common/dist/layout-formatter/invalidator/layout-invalidator.js
 
 
 
@@ -101246,7 +101280,7 @@ class LayoutInvalidator {
     }
 }
 
-;// ./src/common/layout-formatter/invalidator/position-savers.ts
+;// ../dev-richedit-common/dist/layout-formatter/invalidator/position-savers.js
 
 
 
@@ -101372,7 +101406,7 @@ class RestartFromPositionSaver_MainSubDocumentFromRow extends RestartFromPositio
     }
 }
 
-;// ./src/common/layout-formatter/managers/restart-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/managers/restart-manager.js
 
 
 
@@ -101429,7 +101463,7 @@ class RestartManager {
     }
 }
 
-;// ./src/common/layout-formatter/managers/formatter-manager.ts
+;// ../dev-richedit-common/dist/layout-formatter/managers/formatter-manager.js
 
 
 
@@ -101596,7 +101630,7 @@ class FormatterManager extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/common/layout-formatter/changes/changes/selection/layout-area-selection-change.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/selection/layout-area-selection-change.js
 
 
 class LayoutAreaSelectionChange extends LayoutChangeBase {
@@ -101609,7 +101643,7 @@ class LayoutAreaSelectionChange extends LayoutChangeBase {
     }
 }
 
-;// ./src/common/layout-formatter/changes/changes/selection/layout-page-selection-change.ts
+;// ../dev-richedit-common/dist/layout-formatter/changes/changes/selection/layout-page-selection-change.js
 
 
 class LayoutPageSelectionChange extends LayoutChangeBase {
@@ -101622,7 +101656,7 @@ class LayoutPageSelectionChange extends LayoutChangeBase {
     }
 }
 
-;// ./src/common/layout/selection/layout-selection-page-info.ts
+;// ../dev-richedit-common/dist/layout/selection/layout-selection-page-info.js
 class LayoutSelectionPageInfo {
     constructor() {
         this.oldItems = [];
@@ -101642,7 +101676,7 @@ class LayoutSelectionPageInfo {
     }
 }
 
-;// ./src/common/layout/selection/layout-selection-info.ts
+;// ../dev-richedit-common/dist/layout/selection/layout-selection-info.js
 
 
 
@@ -101716,7 +101750,7 @@ class LayoutSelectionInfo {
     }
 }
 
-;// ./src/common/layout/selection/layout-selection.ts
+;// ../dev-richedit-common/dist/layout/selection/layout-selection.js
 
 
 class LayoutSelection {
@@ -101745,7 +101779,7 @@ class LayoutSelection {
     }
 }
 
-;// ./src/common/view-settings/views-settings.ts
+;// ../dev-richedit-common/dist/view-settings/views-settings.js
 
 
 var ViewType;
@@ -101819,7 +101853,7 @@ class ViewSettings {
     }
 }
 
-;// ./src/common/rich-utils/inner-client-properties.ts
+;// ../dev-richedit-common/dist/rich-utils/inner-client-properties.js
 
 class InnerClientProperties {
     constructor(viewsSettings) {
@@ -101830,7 +101864,7 @@ class InnerClientProperties {
     }
 }
 
-;// ./src/common/spelling/listeners.ts
+;// ../dev-richedit-common/dist/spelling/listeners.js
 
 
 class SpellCheckerModelChangesListener {
@@ -101875,10 +101909,10 @@ class SpellCheckerLayoutChangesListener {
     ;
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/pdf/helper-frame.js
 helper_frame_namespaceFn();
 
-;// ./src/common/auto-correct/auto-correct-providers.ts
+;// ../dev-richedit-common/dist/auto-correct/auto-correct-providers.js
 
 
 
@@ -102183,7 +102217,7 @@ class TableBasedImmediateAutoCorrectProvider extends TableBasedCompositeAutoCorr
     }
 }
 
-;// ./src/common/auto-correct/auto-correct-service.ts
+;// ../dev-richedit-common/dist/auto-correct/auto-correct-service.js
 
 class AutoCorrectService {
     constructor(control, settings) {
@@ -102217,7 +102251,7 @@ class AutoCorrectService {
     }
 }
 
-;// ./src/common/canvas/renderer-class-names.ts
+;// ../dev-richedit-common/dist/canvas/renderer-class-names.js
 const RendererClassNames = {
     TOP_LEVEL_SERVICE_CONTAINER: "dxre-servicecontainer",
     SERVICE_CONTAINER: "dxrePageService",
@@ -102288,19 +102322,19 @@ const RendererClassNames = {
     CURSOR_NO_BLINK_CLASS_NAME: "dxreSelNoblink",
 };
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/touch.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/touch.js
 touch_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/evt.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/evt.js
 evt_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/event-handlers-holder.js
 event_handlers_holder_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/popup.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/popup.js
 popup_namespaceFn();
 
-;// ./src/common/mouse-handler/base/manipulator-handler-base.ts
+;// ../dev-richedit-common/dist/mouse-handler/base/manipulator-handler-base.js
 
 
 
@@ -102337,7 +102371,7 @@ class ManipulatorHandlerBase {
     }
 }
 
-;// ./src/common/word-bounds-engine/layout-word-bounds-group-separator.ts
+;// ../dev-richedit-common/dist/word-bounds-engine/layout-word-bounds-group-separator.js
 
 
 class LayoutWordBoundsGroupSeparator {
@@ -102391,7 +102425,7 @@ class LayoutWordBoundsPrevGroupSeparator extends LayoutWordBoundsGroupSeparator 
     }
 }
 
-;// ./src/common/word-bounds-engine/word-bounds-iterators/layout/layout-word-bounds-iterator.ts
+;// ../dev-richedit-common/dist/word-bounds-engine/word-bounds-iterators/layout/layout-word-bounds-iterator.js
 
 
 
@@ -102512,7 +102546,7 @@ class LayoutWordBoundsIterator {
     }
 }
 
-;// ./src/common/word-bounds-engine/word-bounds-iterators/layout/layout-word-end-bounds-iterator.ts
+;// ../dev-richedit-common/dist/word-bounds-engine/word-bounds-iterators/layout/layout-word-end-bounds-iterator.js
 
 
 class LayoutWordEndBoundsIterator extends LayoutWordBoundsIterator {
@@ -102541,7 +102575,7 @@ class LayoutWordEndBoundsIterator extends LayoutWordBoundsIterator {
     }
 }
 
-;// ./src/common/word-bounds-engine/word-bounds-iterators/layout/layout-word-start-bounds-iterator.ts
+;// ../dev-richedit-common/dist/word-bounds-engine/word-bounds-iterators/layout/layout-word-start-bounds-iterator.js
 
 
 class LayoutWordStartBoundsIterator extends LayoutWordBoundsIterator {
@@ -102576,7 +102610,7 @@ class LayoutWordStartBoundsIterator extends LayoutWordBoundsIterator {
     }
 }
 
-;// ./src/common/word-bounds-engine/layout-word-bounds.ts
+;// ../dev-richedit-common/dist/word-bounds-engine/layout-word-bounds.js
 
 
 
@@ -102633,7 +102667,7 @@ class LayoutStartWordBound extends LayoutWordBounds {
     }
 }
 
-;// ./src/common/commands/selection/select-table-command.ts
+;// ../dev-richedit-common/dist/commands/selection/select-table-command.js
 
 
 
@@ -102860,7 +102894,7 @@ class SelectTableCellsRangeCommand extends SelectTableCommandBase {
     }
 }
 
-;// ./src/common/commands/header-footer/header-footer-command-base.ts
+;// ../dev-richedit-common/dist/commands/header-footer/header-footer-command-base.js
 
 
 
@@ -102893,7 +102927,7 @@ class HeaderFooterCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/sub-document/change-active-sub-document-command.ts
+;// ../dev-richedit-common/dist/commands/sub-document/change-active-sub-document-command.js
 
 
 
@@ -103119,7 +103153,7 @@ class ChangeActiveSubDocumentToTextBoxCommand extends ChangeActiveSubDocumentToH
     }
 }
 
-;// ./src/common/layout-engine/hit-test-manager/hit-test-result.ts
+;// ../dev-richedit-common/dist/layout-engine/hit-test-manager/hit-test-result.js
 
 
 class HitTestResult extends LayoutPosition {
@@ -103157,7 +103191,7 @@ class HitTestResult extends LayoutPosition {
     }
 }
 
-;// ./src/common/layout-engine/hit-test-manager/hit-test-manager.ts
+;// ../dev-richedit-common/dist/layout-engine/hit-test-manager/hit-test-manager.js
 
 
 
@@ -103458,7 +103492,7 @@ class HitTestOfRectanglesResult {
     }
 }
 
-;// ./src/common/layout-engine/layout-anchor-object-finder.ts
+;// ../dev-richedit-common/dist/layout-engine/layout-anchor-object-finder.js
 
 class LayoutAnchorObjectFinder {
     constructor(layout, pos, subDocId, findOnlyOnPage) {
@@ -103483,7 +103517,7 @@ class LayoutAnchorObjectFinder {
     }
 }
 
-;// ./src/common/canvas/renderes/z-index-helper.ts
+;// ../dev-richedit-common/dist/canvas/renderes/z-index-helper.js
 var zIndexCssClassType;
 (function (zIndexCssClassType) {
     zIndexCssClassType[zIndexCssClassType["TextBoxBg"] = 0] = "TextBoxBg";
@@ -103533,7 +103567,7 @@ class ZIndexHelper {
     }
 }
 
-;// ./src/common/canvas/utils.ts
+;// ../dev-richedit-common/dist/canvas/utils.js
 class CanvasUtils {
     static buildHyperlinkTipString(hyperlinkTip, clickText, settings) {
         if (!hyperlinkTip)
@@ -103542,7 +103576,7 @@ class CanvasUtils {
     }
 }
 
-;// ./src/common/canvas/renderes/common/document-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/common/document-renderer.js
 
 
 
@@ -104659,7 +104693,7 @@ class SelectionSegmentBoxesCache {
     }
 }
 
-;// ./src/common/canvas/listeners/frame-base-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/frame-base-listener.js
 
 
 
@@ -104706,7 +104740,7 @@ class FrameBaseListener {
     }; }
 }
 
-;// ./src/common/mouse-handler/mouse-event-source.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-event-source.js
 var MouseEventSource;
 (function (MouseEventSource) {
     MouseEventSource[MouseEventSource["Undefined"] = 0] = "Undefined";
@@ -104720,7 +104754,7 @@ var MouseEventSource;
     MouseEventSource[MouseEventSource["ResizeBox_W"] = 8] = "ResizeBox_W";
 })(MouseEventSource || (MouseEventSource = {}));
 
-;// ./src/common/layout-engine/visualizers/base-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/base-visualizer.js
 
 class BaseVisualizer {
     constructor(control) {
@@ -104749,7 +104783,7 @@ class BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/resize-box-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/resize-box-visualizer.js
 
 
 
@@ -104888,7 +104922,7 @@ class ResizeBoxVisualizer extends BaseVisualizer {
     }; }
 }
 
-;// ./src/common/selection/set-selection-params.ts
+;// ../dev-richedit-common/dist/selection/set-selection-params.js
 
 class SetSelectionParamsBase {
     constructor() {
@@ -104939,7 +104973,7 @@ class SetSelectionParamsFull extends (/* unused pure expression or super */ null
     get intervals() { return this._intervals; }
 }
 
-;// ./src/common/utils/direction-adaptor/x-direction-adaptor.ts
+;// ../dev-richedit-common/dist/utils/direction-adaptor/x-direction-adaptor.js
 class XDirectionAdaptor {
     isXDirection() {
         return true;
@@ -105000,7 +105034,7 @@ class RectangleDirectionAdaptorX extends PointDirectionAdaptorX {
     }
 }
 
-;// ./src/common/utils/direction-adaptor/y-direction-adaptor.ts
+;// ../dev-richedit-common/dist/utils/direction-adaptor/y-direction-adaptor.js
 class YDirectionAdaptor {
     isXDirection() {
         return false;
@@ -105061,7 +105095,7 @@ class RectangleDirectionAdaptorY extends PointDirectionAdaptorY {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-table-commands.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-table-commands.js
 
 
 
@@ -105196,7 +105230,7 @@ class NewTableSizes {
     }
 }
 
-;// ./src/common/mouse-handler/resize-table-helper.ts
+;// ../dev-richedit-common/dist/mouse-handler/resize-table-helper.js
 
 
 
@@ -105346,7 +105380,7 @@ class PageAreaPlusColumn {
     }
 }
 
-;// ./src/common/canvas/listeners/auto-scroll-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/auto-scroll-listener.js
 
 
 
@@ -105383,7 +105417,7 @@ class AutoScrollListener {
     }
 }
 
-;// ./src/common/mouse-handler/base/manipulator-handler-state-base.ts
+;// ../dev-richedit-common/dist/mouse-handler/base/manipulator-handler-state-base.js
 
 class ManipulatorHandlerStateBase {
     start() { }
@@ -105410,7 +105444,7 @@ class ManipulatorHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-state-base.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-state-base.js
 
 class MouseHandlerStateBase extends ManipulatorHandlerStateBase {
     onMouseDoubleClick(_evt) { }
@@ -105421,7 +105455,7 @@ class MouseHandlerStateBase extends ManipulatorHandlerStateBase {
     onShortcut(_shortcutCode) { }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-auto-scroll-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-auto-scroll-state.js
 
 
 
@@ -105482,7 +105516,7 @@ class MouseHandlerAutoScrollState extends MouseHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-begin-drag-helper-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-begin-drag-helper-state.js
 
 
 class MouseHandlerBeginDragHelperState extends MouseHandlerStateBase {
@@ -105524,7 +105558,7 @@ class MouseHandlerBeginDragHelperState extends MouseHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-drag-column-or-row-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-drag-column-or-row-state.js
 
 
 
@@ -105554,7 +105588,7 @@ class MouseHandlerDragTableColumnState extends MouseHandlerDragResizeTableBase {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-drag-content-states.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-drag-content-states.js
 
 
 
@@ -105640,7 +105674,7 @@ class MouseHandlerDragContentState extends MouseHandlerCancellableDragStateBase 
     }
 }
 
-;// ./src/common/model/history/items/switch-text-box-sub-documents-state-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/switch-text-box-sub-documents-state-history-item.js
 
 class SwitchTextBoxSubDocumentsStateHistoryItem extends HistoryItem {
     constructor(modelManipulator, oldSubDocument, textBoxParentSubDocument, position) {
@@ -105665,7 +105699,7 @@ class SwitchTextBoxSubDocumentsStateHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/commands/floating-objects/floating-object-drag-drop-change-position-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/floating-object-drag-drop-change-position-command.js
 
 
 
@@ -105919,7 +105953,7 @@ class FloatingObjectDragDropChangePositionCommandParameters extends CommandOptio
     }
 }
 
-;// ./src/common/mouse-handler/drag-floating-objects-helper.ts
+;// ../dev-richedit-common/dist/mouse-handler/drag-floating-objects-helper.js
 
 
 
@@ -105981,7 +106015,7 @@ class DragFloatingObjectsHelper {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-drag-floating-object-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-drag-floating-object-state.js
 
 
 
@@ -106004,7 +106038,7 @@ class MouseHandlerDragFloatingObjectState extends MouseHandlerCancellableDragSta
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-paragraph-select-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-paragraph-select-state.js
 
 
 class MouseHandlerParagraphSelectState extends MouseHandlerStateBase {
@@ -106059,7 +106093,7 @@ class MouseHandlerParagraphSelectState extends MouseHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/resize-box-helper.ts
+;// ../dev-richedit-common/dist/mouse-handler/resize-box-helper.js
 
 
 
@@ -106166,7 +106200,7 @@ class ResizeBoxHelper {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-resize-box-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-resize-box-state.js
 
 
 
@@ -106204,7 +106238,7 @@ class MouseHandlerResizeBoxState extends MouseHandlerCancellableDragStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/rotate-box-helper.ts
+;// ../dev-richedit-common/dist/mouse-handler/rotate-box-helper.js
 
 
 
@@ -106246,7 +106280,7 @@ class RotateBoxHelper {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-rotate-box-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-rotate-box-state.js
 
 
 class MouseHandlerRotateBoxState extends MouseHandlerCancellableDragStateBase {
@@ -106263,7 +106297,7 @@ class MouseHandlerRotateBoxState extends MouseHandlerCancellableDragStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-text-selection-states.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-text-selection-states.js
 
 
 
@@ -106580,7 +106614,7 @@ class MouseHandlerContinueSelectionByTableCellsState extends MouseHandlerContinu
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler-default-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler-default-state.js
 
 
 
@@ -107033,7 +107067,7 @@ class MouseHandlerHelper {
     }
 }
 
-;// ./src/common/mouse-handler/mouse-handler/mouse-handler.ts
+;// ../dev-richedit-common/dist/mouse-handler/mouse-handler/mouse-handler.js
 
 
 class MouseHandler extends ManipulatorHandlerBase {
@@ -107086,7 +107120,7 @@ var CursorPointer;
     CursorPointer[CursorPointer["Auto"] = 14] = "Auto";
 })(CursorPointer || (CursorPointer = {}));
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-state-base.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-state-base.js
 
 
 
@@ -107189,7 +107223,7 @@ class TouchHandlerBeginDragHelperState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-drag-floating-object-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-drag-floating-object-state.js
 
 
 class TouchHandlerDragFloatingObjectState extends TouchHandlerStateBase {
@@ -107207,7 +107241,7 @@ class TouchHandlerDragFloatingObjectState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-selection-states.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-selection-states.js
 
 
 
@@ -107387,7 +107421,7 @@ class TouchHandlerContinueSelectionOnOneSideState extends TouchHandlerContinueSe
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-drag-content-states.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-drag-content-states.js
 
 
 
@@ -107431,7 +107465,7 @@ class TouchHandlerDragContentState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-waiting-states.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-waiting-states.js
 
 
 
@@ -107566,7 +107600,7 @@ class TouchHandlerPopupMenuShownState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-popup-menu-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-popup-menu-state.js
 
 
 
@@ -107638,7 +107672,7 @@ class TouchHandlerPopupMenuState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-resize-box-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-resize-box-state.js
 
 
 class TouchHandlerResizeBoxState extends TouchHandlerStateBase {
@@ -107658,7 +107692,7 @@ class TouchHandlerResizeBoxState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-rotate-box-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-rotate-box-state.js
 
 
 class TouchHandlerRotateBoxState extends TouchHandlerStateBase {
@@ -107676,7 +107710,7 @@ class TouchHandlerRotateBoxState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler-default-state.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler-default-state.js
 
 
 
@@ -107802,7 +107836,7 @@ class TouchHandlerDefaultState extends TouchHandlerStateBase {
     }
 }
 
-;// ./src/common/mouse-handler/touch-handler/touch-handler.ts
+;// ../dev-richedit-common/dist/mouse-handler/touch-handler/touch-handler.js
 
 
 class TouchHandler extends ManipulatorHandlerBase {
@@ -107829,7 +107863,7 @@ class TouchHandler extends ManipulatorHandlerBase {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/canvas-logger/log-obj-to-str-canvas.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/canvas-logger/log-obj-to-str-canvas.js
 
 
 
@@ -107851,7 +107885,7 @@ class LogObjToStrCanvas {
     }
 }
 
-;// ./src/common/rich-utils/layout/rich-layout-utils.ts
+;// ../dev-richedit-common/dist/rich-utils/layout/rich-layout-utils.js
 
 
 
@@ -107882,7 +107916,7 @@ class RichLayoutUtils {
     }
 }
 
-;// ./src/common/utils/unicode-string.ts
+;// ../dev-richedit-common/dist/utils/unicode-string.js
 
 class UnicodeString {
     constructor(value) {
@@ -107918,7 +107952,7 @@ class UnicodeString {
     }
 }
 
-;// ./src/common/event-manager.ts
+;// ../dev-richedit-common/dist/event-manager.js
 
 
 
@@ -108191,7 +108225,7 @@ class RichMouseEvent {
     }
 }
 
-;// ./src/common/canvas/double-tap-detector.ts
+;// ../dev-richedit-common/dist/canvas/double-tap-detector.js
 class DoubleTapDetector {
     constructor(maxDistance, maxInterval) {
         this.maxDistance = maxDistance;
@@ -108221,7 +108255,7 @@ class DoubleTapDetector {
     }
 }
 
-;// ./src/common/canvas/listeners/resize-box-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/resize-box-listener.js
 
 
 
@@ -108297,7 +108331,7 @@ class ResizeBoxListener extends FrameBaseListener {
     }; }
 }
 
-;// ./src/common/utils/size-utils.ts
+;// ../dev-richedit-common/dist/utils/size-utils.js
 
 class SizeUtils {
     static getScrollbarsWidth() {
@@ -108373,7 +108407,7 @@ class DimensionInfo {
     }
 }
 
-;// ./src/common/utils/mixed-size.ts
+;// ../dev-richedit-common/dist/utils/mixed-size.js
 
 class MixedSize {
     constructor() {
@@ -108488,7 +108522,7 @@ class MixedSize {
     }
 }
 
-;// ./src/common/canvas/canvas-manager.ts
+;// ../dev-richedit-common/dist/canvas/canvas-manager.js
 
 
 
@@ -108932,7 +108966,7 @@ class ScrollTopInfo {
     }
 }
 
-;// ./src/common/canvas/canvas-scroll-info.ts
+;// ../dev-richedit-common/dist/canvas/canvas-scroll-info.js
 
 
 
@@ -109002,7 +109036,7 @@ class CanvasScrollInfo {
     }
 }
 
-;// ./src/common/canvas/canvas-scroll-manager.ts
+;// ../dev-richedit-common/dist/canvas/canvas-scroll-manager.js
 
 
 
@@ -109108,7 +109142,7 @@ class CanvasScrollManager {
     }
 }
 
-;// ./src/common/canvas/canvas-size-info.ts
+;// ../dev-richedit-common/dist/canvas/canvas-size-info.js
 
 
 
@@ -109165,7 +109199,7 @@ class CanvasSizeInfo {
     }
 }
 
-;// ./src/common/rich-utils/debug/logger/layout-logger/visualizers/debug-visualizer-type.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/layout-logger/visualizers/debug-visualizer-type.js
 var DebugVisualizerType;
 (function (DebugVisualizerType) {
     DebugVisualizerType[DebugVisualizerType["None"] = 0] = "None";
@@ -109173,7 +109207,7 @@ var DebugVisualizerType;
     DebugVisualizerType[DebugVisualizerType["LayoutBounds"] = 2] = "LayoutBounds";
 })(DebugVisualizerType || (DebugVisualizerType = {}));
 
-;// ./src/common/rich-utils/debug/logger/layout-logger/visualizers/page-visible-info-helper.ts
+;// ../dev-richedit-common/dist/rich-utils/debug/logger/layout-logger/visualizers/page-visible-info-helper.js
 
 
 class PageVisibleInfoHelper {
@@ -109207,7 +109241,7 @@ class PageVisibleInfoHelper {
     }
 }
 
-;// ./src/common/canvas/renderes/canvas-listener/canvas-listener.ts
+;// ../dev-richedit-common/dist/canvas/renderes/canvas-listener/canvas-listener.js
 
 class CanvasListener {
     get layout() { return this.viewManager.layout; }
@@ -109230,7 +109264,7 @@ class CanvasListener {
     }
 }
 
-;// ./src/common/canvas/renderes/canvas-listener/print-layout-view-canvas-listener.ts
+;// ../dev-richedit-common/dist/canvas/renderes/canvas-listener/print-layout-view-canvas-listener.js
 
 
 
@@ -109390,7 +109424,7 @@ class PrintLayoutViewCanvasListener extends CanvasListener {
     }
 }
 
-;// ./src/common/canvas/renderes/canvas-listener/simple-view-canvas-listener.ts
+;// ../dev-richedit-common/dist/canvas/renderes/canvas-listener/simple-view-canvas-listener.js
 
 
 
@@ -109526,7 +109560,7 @@ class SimpleViewCanvasListener extends CanvasListener {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/base-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/base-renderer.js
 
 
 class BaseRenderer {
@@ -109584,7 +109618,7 @@ class BaseRenderer {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/floating-picture-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/floating-picture-renderer.js
 
 
 
@@ -109611,7 +109645,7 @@ class FloatingPictureRenderer extends BaseRenderer {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/header-footer-labels-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/header-footer-labels-renderer.js
 
 
 
@@ -109735,7 +109769,7 @@ class HeaderFooterElements {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/main-header-footer-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/main-header-footer-renderer.js
 
 
 
@@ -109794,7 +109828,7 @@ class MainRenderer extends MainHeaderFooterRenderer {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/text-box-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/text-box-renderer.js
 
 
 
@@ -109841,7 +109875,7 @@ class TextBoxRenderer extends BaseRenderer {
     }
 }
 
-;// ./src/common/canvas/renderes/change-active-sub-document/renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/change-active-sub-document/renderer.js
 
 
 
@@ -109885,7 +109919,7 @@ class RendererManager {
     }
 }
 
-;// ./src/common/canvas/renderes/common/print-layout-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/common/print-layout-renderer.js
 
 class PrintLayoutRenderer extends DocumentRenderer {
     renderPageContentGetFloatingObjects(page) {
@@ -109893,7 +109927,7 @@ class PrintLayoutRenderer extends DocumentRenderer {
     }
 }
 
-;// ./src/common/canvas/renderes/common/simple-view-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/common/simple-view-renderer.js
 
 
 
@@ -110094,7 +110128,7 @@ class SimpleViewRenderer extends DocumentRenderer {
     }
 }
 
-;// ./src/common/layout/selection/layout-selection-items.ts
+;// ../dev-richedit-common/dist/layout/selection/layout-selection-items.js
 
 
 
@@ -110176,7 +110210,7 @@ class LayoutSelectionPictureItem extends LayoutSelectionItem {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/selection-renderer-base.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/selection-renderer-base.js
 
 
 
@@ -110232,7 +110266,7 @@ class SelectionRendererBase {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/misspelled-selection-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/misspelled-selection-renderer.js
 
 
 
@@ -110258,7 +110292,7 @@ class MisspelledSelectionRenderer extends SelectionRendererBase {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/range-permission-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/range-permission-renderer.js
 
 
 
@@ -110289,7 +110323,7 @@ class RangePermissionRenderer extends SelectionRendererBase {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/search-selection-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/search-selection-renderer.js
 
 
 
@@ -110315,7 +110349,7 @@ class SearchSelectionRenderer extends SelectionRendererBase {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/touch-selection-circle-elements-manager.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/touch-selection-circle-elements-manager.js
 
 
 
@@ -110369,7 +110403,7 @@ class TouchSelectionCircleElementsManager {
     }
 }
 
-;// ./src/common/canvas/renderes/selection-renderers/selection-renderer.ts
+;// ../dev-richedit-common/dist/canvas/renderes/selection-renderers/selection-renderer.js
 
 
 
@@ -110436,7 +110470,7 @@ class SelectionRenderer extends SelectionRendererBase {
     }
 }
 
-;// ./src/common/model/changes/model/zoom-level.ts
+;// ../dev-richedit-common/dist/model/changes/model/zoom-level.js
 
 class ZoomLevelChange {
     constructor(zoomLevel, prevZoomLevel) {
@@ -110446,7 +110480,7 @@ class ZoomLevelChange {
     }
 }
 
-;// ./src/common/canvas/renderes/view-manager.ts
+;// ../dev-richedit-common/dist/canvas/renderes/view-manager.js
 
 
 
@@ -110667,7 +110701,7 @@ class ViewManager {
     }
 }
 
-;// ./src/common/client-side-events.ts
+;// ../dev-richedit-common/dist/client-side-events.js
 class ClientSideEvents {
     constructor(owner) {
         this.owner = owner;
@@ -110734,7 +110768,7 @@ class ClientSideEvents {
     }
 }
 
-;// ./src/common/commands/fields/field-command-helper.ts
+;// ../dev-richedit-common/dist/commands/fields/field-command-helper.js
 
 
 
@@ -110775,7 +110809,7 @@ class FieldCommandHelper {
     }
 }
 
-;// ./src/common/commands/fields/update-field-command-base.ts
+;// ../dev-richedit-common/dist/commands/fields/update-field-command-base.js
 
 
 class UpdateFieldCommandBase extends CommandBase {
@@ -110794,7 +110828,7 @@ class UpdateFieldCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/update-field-command.ts
+;// ../dev-richedit-common/dist/commands/fields/update-field-command.js
 
 
 
@@ -110845,7 +110879,7 @@ class UpdateFieldCommand extends UpdateFieldCommandBase {
     }
 }
 
-;// ./src/common/focus-manager.ts
+;// ../dev-richedit-common/dist/focus-manager.js
 class FocusManager {
     constructor(canvasManager, owner, inputController, eventManager) {
         this.canvasManager = canvasManager;
@@ -110871,7 +110905,7 @@ class FocusManager {
     }
 }
 
-;// ./src/common/global-event-dispatcher.ts
+;// ../dev-richedit-common/dist/global-event-dispatcher.js
 
 
 
@@ -111121,10 +111155,10 @@ class GlobalEventDispatcher extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/data-transfer.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/data-transfer.js
 data_transfer_namespaceFn();
 
-;// ./src/common/clipboard-content-inserter.ts
+;// ../dev-richedit-common/dist/clipboard-content-inserter.js
 
 
 
@@ -111245,7 +111279,7 @@ class ClipboardContentInserter {
     }
 }
 
-;// ./src/common/input-controller.ts
+;// ../dev-richedit-common/dist/input-controller.js
 
 
 
@@ -111350,7 +111384,7 @@ class InputEditorBase {
     }
     onInput(evt) {
         if (!this.processTextOnKeyPress) {
-            if (evt.inputType === "insertText") {
+            if (evt.inputType === "insertText" || evt.inputType === "insertReplacementText") {
                 const text = this.getEditableTextOwner().innerText;
                 if ((utils_string_namespaceFn().StringUtils).isNullOrEmpty(text))
                     return;
@@ -111360,8 +111394,12 @@ class InputEditorBase {
                 }
                 else
                     queueMicrotask(() => {
-                        if (!this.disposed)
-                            this.onTextInput(evt.data);
+                        if (!this.disposed) {
+                            if (evt.inputType === "insertReplacementText")
+                                this.onTextReplace(text);
+                            else
+                                this.onTextInput(evt.data);
+                        }
                     });
             }
             else if (this.eventManager.onInput(evt.inputType))
@@ -111837,8 +111875,10 @@ class IFrameInputEditor extends InputEditorBase {
         body.style.overflow = "hidden";
     }
     initializeEditableStateCore() {
-        if ((browser_namespaceFn().Browser).WebKitFamily)
+        if ((browser_namespaceFn().Browser).WebKitFamily) {
             this.editableDocument.body.setAttribute("contenteditable", String(!this.control.isReadOnlyPersistent));
+            this.editableDocument.body.setAttribute("writingsuggestions", "false");
+        }
         else
             this.editableDocument.designMode = this.control.isReadOnlyPersistent ? "off" : "on";
     }
@@ -112061,7 +112101,8 @@ class IFrameInputEditor extends InputEditorBase {
         }
     }
     endInputIME() {
-        this.inputElement.style.width = "0px";
+        if (!(browser_namespaceFn().Browser).Safari)
+            this.inputElement.style.width = "0px";
         this.inputElement.style.height = "0px";
     }
 }
@@ -112160,7 +112201,7 @@ class InputController {
     }
 }
 
-;// ./src/common/layout-engine/selection/selection-formatter.ts
+;// ../dev-richedit-common/dist/layout-engine/selection/selection-formatter.js
 
 
 
@@ -112637,7 +112678,7 @@ class SelectedCellsCollector {
     }
 }
 
-;// ./src/common/canvas/listeners/anchor-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/anchor-listener.js
 
 
 class AnchorListener extends FrameBaseListener {
@@ -112656,7 +112697,7 @@ class AnchorListener extends FrameBaseListener {
     }
 }
 
-;// ./src/common/canvas/listeners/drag-caret-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/drag-caret-listener.js
 
 
 class DragCaretListener extends FrameBaseListener {
@@ -112666,7 +112707,7 @@ class DragCaretListener extends FrameBaseListener {
     }
 }
 
-;// ./src/common/canvas/listeners/full-table-selector-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/full-table-selector-listener.js
 
 
 class FullTableSelectorListener extends FrameBaseListener {
@@ -112675,7 +112716,7 @@ class FullTableSelectorListener extends FrameBaseListener {
     }
 }
 
-;// ./src/common/canvas/listeners/resize-table-listener.ts
+;// ../dev-richedit-common/dist/canvas/listeners/resize-table-listener.js
 
 
 class ResizeTableListener extends FrameBaseListener {
@@ -112684,7 +112725,7 @@ class ResizeTableListener extends FrameBaseListener {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/anchor-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/anchor-visualizer.js
 
 
 
@@ -112724,7 +112765,7 @@ class AnchorVisualizer extends BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/auto-scroll-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/auto-scroll-visualizer.js
 
 class AutoScrollVisualizer extends BaseVisualizer {
     show(absBounds) {
@@ -112738,7 +112779,7 @@ class AutoScrollVisualizer extends BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/drag-caret-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/drag-caret-visualizer.js
 
 
 
@@ -112755,7 +112796,7 @@ class DragCaretVisualizer extends BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/full-table-selector-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/full-table-selector-visualizer.js
 
 
 
@@ -112812,7 +112853,7 @@ class FullTableSelectorVisualizer extends BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/resize-table-visualizer.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/resize-table-visualizer.js
 
 
 class ResizeTableVisualizer extends BaseVisualizer {
@@ -112827,7 +112868,7 @@ class ResizeTableVisualizer extends BaseVisualizer {
     }
 }
 
-;// ./src/common/layout-engine/visualizers/box-visualizer-manager.ts
+;// ../dev-richedit-common/dist/layout-engine/visualizers/box-visualizer-manager.js
 
 
 
@@ -112868,7 +112909,7 @@ class BoxVisualizerManager {
     }
 }
 
-;// ./src/common/popup-menu-manager.ts
+;// ../dev-richedit-common/dist/popup-menu-manager.js
 
 
 
@@ -112935,7 +112976,7 @@ class PopupMenuManager {
     }
 }
 
-;// ./src/common/scroll/scroll-formatter.ts
+;// ../dev-richedit-common/dist/scroll/scroll-formatter.js
 
 
 class ScrollFormatter extends (batch_updatable_namespaceFn().Sy) {
@@ -112977,7 +113018,7 @@ class ScrollFormatter extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/common/selection/input-position.ts
+;// ../dev-richedit-common/dist/selection/input-position.js
 
 
 
@@ -113034,7 +113075,7 @@ class InputPosition extends InputPositionBase {
     }
 }
 
-;// ./src/common/selection/input-position-model-changes-listener.ts
+;// ../dev-richedit-common/dist/selection/input-position-model-changes-listener.js
 
 
 
@@ -113175,7 +113216,7 @@ class InputPositionModelChangesListener extends (batch_updatable_namespaceFn().S
     }
 }
 
-;// ./src/common/selection/selection-model-changes-listener.ts
+;// ../dev-richedit-common/dist/selection/selection-model-changes-listener.js
 
 
 
@@ -113226,7 +113267,7 @@ class SelectionModelChangesListener extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/common/spelling/spell-checker-selection-changes-listener.ts
+;// ../dev-richedit-common/dist/spelling/spell-checker-selection-changes-listener.js
 
 class SpellCheckerSelectionChangesListener {
     constructor(spellChecker) {
@@ -113259,7 +113300,7 @@ class SpellCheckerSelectionChangesListener {
     }
 }
 
-;// ./src/common/ui/ruler/settings.ts
+;// ../dev-richedit-common/dist/ui/ruler/settings.js
 const RICH_EDIT_CLASS_NAME_PREFIX = "dxre-";
 const RULER_CLASS_NAME = RICH_EDIT_CLASS_NAME_PREFIX + "ruler";
 const RULLER_NUMBER_CORRECTION = 5;
@@ -113282,7 +113323,7 @@ class RulerStyleInfo {
 class RulerSpriteInfo {
 }
 
-;// ./src/common/ui/ruler/controls/owner.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/owner.js
 class RulerMultiControl {
     get activeSubControl() { return this.subControls[this.handleControlIndex]; }
     constructor(modelData, controls) {
@@ -113337,7 +113378,7 @@ class RulerMultiControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/vertical-line.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/vertical-line.js
 
 
 
@@ -113393,7 +113434,7 @@ class RulerVerticalLineControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/zoomable-value.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/zoomable-value.js
 class RulerValue {
     set value(value) {
         this.originalValue = value / this.zoomLevelHolder.zoomLevel;
@@ -113410,7 +113451,7 @@ class RulerValue {
     }
 }
 
-;// ./src/common/ui/ruler/controls/column.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/column.js
 
 
 
@@ -113679,7 +113720,7 @@ class RulerColumnState {
     }
 }
 
-;// ./src/common/ui/ruler/controls/base.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/base.js
 
 
 
@@ -113719,7 +113760,7 @@ class RulerBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/divisions.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/divisions.js
 
 
 
@@ -113866,7 +113907,7 @@ class DivisionInfo {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-paragraph-indents-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-paragraph-indents-command.js
 
 
 
@@ -113950,7 +113991,7 @@ class RulerParagraphRightIndentCommand extends CommandBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/template-manager.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/template-manager.js
 class RulerTemplateManager {
     static getLeftIndentTopElementTemplate() { return null; }
     static getLeftIndentBodyElementTemplate() { return null; }
@@ -113963,7 +114004,7 @@ class RulerTemplateManager {
     static getTableColumnDragElementTemplate() { return null; }
 }
 
-;// ./src/common/ui/ruler/controls/shadow.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/shadow.js
 
 class RulerShadow {
     constructor(templateElement) {
@@ -113977,7 +114018,7 @@ class RulerShadow {
     }
 }
 
-;// ./src/common/ui/ruler/controls/indent/base.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/indent/base.js
 
 
 
@@ -114017,7 +114058,7 @@ class RulerBaseIndentControl extends RulerBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/indent/first-line.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/indent/first-line.js
 
 
 
@@ -114085,7 +114126,7 @@ class RulerFirstLineIndentDragHandle extends RulerBaseIndentControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/indent/left.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/indent/left.js
 
 
 
@@ -114191,7 +114232,7 @@ class RulerLeftIndentDragHandle extends RulerBaseIndentControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/indent/right.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/indent/right.js
 
 
 
@@ -114264,7 +114305,7 @@ class RulerRightIndentDragHandle extends RulerBaseIndentControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/margin/base.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/margin/base.js
 
 
 const RulerMinDistanceBetweenMargins = 50;
@@ -114319,7 +114360,7 @@ class RulerBaseMarginControl extends RulerBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/margin/left.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/margin/left.js
 
 
 
@@ -114362,7 +114403,7 @@ class RulerLeftMarginDragHandle extends RulerBaseMarginControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/margin/right.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/margin/right.js
 
 
 
@@ -114410,7 +114451,7 @@ class RulerRightMarginDragHandle extends RulerBaseMarginControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/ruler.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/ruler.js
 
 
 
@@ -114470,7 +114511,7 @@ class RulerControl extends RulerBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/tab/utils.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/tab/utils.js
 
 
 class RulerTabUtils {
@@ -114519,7 +114560,7 @@ class RulerTabUtils {
     }
 }
 
-;// ./src/common/ui/ruler/controls/tab/tab-info.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/tab/tab-info.js
 
 
 class RulerTabInfo extends TabInfoBase {
@@ -114540,7 +114581,7 @@ class RulerTabInfo extends TabInfoBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/tab/tab.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/tab/tab.js
 
 
 
@@ -114810,7 +114851,7 @@ class RulerTabControl {
     }
 }
 
-;// ./src/common/ui/ruler/controls/tab/tab-type.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/tab/tab-type.js
 
 
 
@@ -114879,7 +114920,7 @@ class RulerTabTypeControl extends RulerBase {
     }
 }
 
-;// ./src/common/layout/table/table-cell-iterator.ts
+;// ../dev-richedit-common/dist/layout/table/table-cell-iterator.js
 
 
 
@@ -115304,7 +115345,7 @@ class TableCellIterator {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-table-column-separators-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-table-column-separators-command.js
 
 
 
@@ -115471,7 +115512,7 @@ class RulerTableColumnSeparatorsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/ui/ruler/controls/table.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/table.js
 
 
 
@@ -115613,7 +115654,7 @@ class RulerTableColumnState {
     }
 }
 
-;// ./src/common/ui/ruler/controls/wrapper.ts
+;// ../dev-richedit-common/dist/ui/ruler/controls/wrapper.js
 
 class RulerWrapper extends RulerBase {
     getRootClassName() { return this.modelData.styles.wrapper.className; }
@@ -115624,7 +115665,7 @@ class RulerWrapper extends RulerBase {
     }
 }
 
-;// ./src/common/ui/ruler/events/mouse.ts
+;// ../dev-richedit-common/dist/ui/ruler/events/mouse.js
 
 
 
@@ -115714,7 +115755,7 @@ class RulerMouseEventsManager {
     }
 }
 
-;// ./src/common/ui/ruler/events/scroll.ts
+;// ../dev-richedit-common/dist/ui/ruler/events/scroll.js
 
 
 class RulerViewElementScrollManager {
@@ -115758,7 +115799,7 @@ class ListenerScrollStruct {
     }
 }
 
-;// ./src/common/ui/ruler/mouse-handler.ts
+;// ../dev-richedit-common/dist/ui/ruler/mouse-handler.js
 
 
 
@@ -115841,7 +115882,7 @@ class RulerMouseHandler {
     }
 }
 
-;// ./src/common/ui/ruler/layout-recalculation-guard.ts
+;// ../dev-richedit-common/dist/ui/ruler/layout-recalculation-guard.js
 const DEFAULT_SVG_SIZE = 300;
 function installLayoutRecalculationGuard(options) {
     const { divisions, leftIndent, divisionsHeight, leftIndentWidth, onHealthy } = options;
@@ -115866,7 +115907,7 @@ function installLayoutRecalculationGuard(options) {
     return observer;
 }
 
-;// ./src/common/ui/ruler/manager.ts
+;// ../dev-richedit-common/dist/ui/ruler/manager.js
 
 
 
@@ -116035,7 +116076,7 @@ class RulerControls {
     }
 }
 
-;// ./src/common/ui/ruler/model-data.ts
+;// ../dev-richedit-common/dist/ui/ruler/model-data.js
 
 
 class RulerModelData {
@@ -116081,7 +116122,7 @@ class RulerModelData {
     }
 }
 
-;// ./src/common/ui/ruler/ruler.ts
+;// ../dev-richedit-common/dist/ui/ruler/ruler.js
 
 
 
@@ -116293,7 +116334,7 @@ class HorizontalRulerControl extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/common/commands/find-replace/find-all-command.ts
+;// ../dev-richedit-common/dist/commands/find-replace/find-all-command.js
 
 
 
@@ -116331,7 +116372,7 @@ class FindAllCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/find-replace/replace-all-command.ts
+;// ../dev-richedit-common/dist/commands/find-replace/replace-all-command.js
 
 
 
@@ -116359,7 +116400,7 @@ class ReplaceAllCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/find-replace/replace-next-command.ts
+;// ../dev-richedit-common/dist/commands/find-replace/replace-next-command.js
 
 
 
@@ -116385,7 +116426,7 @@ class ReplaceNextCommand extends CommandBase {
     }
 }
 
-;// ./src/common/ui/search-manager.ts
+;// ../dev-richedit-common/dist/ui/search-manager.js
 
 
 
@@ -116464,7 +116505,7 @@ class SearchManager {
     }
 }
 
-;// ./src/common/utils/interval-utils.ts
+;// ../dev-richedit-common/dist/utils/interval-utils.js
 
 class IntervalUtils {
     static subtractIntervals(a, b) {
@@ -116491,7 +116532,7 @@ class IntervalUtils {
     }
 }
 
-;// ./src/common/screen-reader-manager.ts
+;// ../dev-richedit-common/dist/screen-reader-manager.js
 
 
 
@@ -116833,7 +116874,7 @@ function screen_reader_manager_formatString(template, ...args) {
     return formatter(args);
 }
 
-;// ./src/common/rich-edit-core.ts
+;// ../dev-richedit-common/dist/rich-edit-core.js
 
 
 
@@ -117031,6 +117072,7 @@ class RichEditCore {
         this.selection.dispose();
         this.barHolder.dispose?.();
         this.screenReaderManager.dispose?.();
+        this.modelManager.dispose();
         this.modelManager = null;
         this.commandManager = null;
         this.shortcutManager = null;
@@ -117299,7 +117341,7 @@ class DocumentInfo {
     }
 }
 
-;// ./src/common/model/options/auto-correct.ts
+;// ../dev-richedit-common/dist/model/options/auto-correct.js
 
 class AutoCorrectSettings {
     constructor() {
@@ -117334,7 +117376,7 @@ class AutoCorrectReplaceInfo {
     }
 }
 
-;// ./src/common/model/options/fields.ts
+;// ../dev-richedit-common/dist/model/options/fields.js
 
 
 class FieldsSettings {
@@ -117378,7 +117420,7 @@ class FieldsSettings {
     }
 }
 
-;// ./src/common/model/options/fonts.ts
+;// ../dev-richedit-common/dist/model/options/fonts.js
 
 
 class FontMappings {
@@ -117465,7 +117507,7 @@ class FontsSettings {
     }
 }
 
-;// ./src/common/model/options/mail-merge.ts
+;// ../dev-richedit-common/dist/model/options/mail-merge.js
 class MailMergeOptions {
     constructor() {
         this.isEnabled = false;
@@ -117488,7 +117530,7 @@ class MailMergeOptions {
     }
 }
 
-;// ./src/common/model/options/pdf.ts
+;// ../dev-richedit-common/dist/model/options/pdf.js
 class PdfSettings {
     constructor() {
         this._pdfDocument = window.PDFDocument;
@@ -117516,7 +117558,7 @@ class PdfSettings {
     }
 }
 
-;// ./src/common/model/options/printing.ts
+;// ../dev-richedit-common/dist/model/options/printing.js
 class PrintingSettings {
     constructor() {
         this.mode = PrintMode.ServerPdf;
@@ -117539,7 +117581,7 @@ var PrintMode;
     PrintMode[PrintMode["ClientPdf"] = 2] = "ClientPdf";
 })(PrintMode || (PrintMode = {}));
 
-;// ./src/common/model/options/search.ts
+;// ../dev-richedit-common/dist/model/options/search.js
 class search_SearchSettings {
     copyFrom(obj) {
         this.filterInterval = obj.filterInterval;
@@ -117551,7 +117593,7 @@ class search_SearchSettings {
     }
 }
 
-;// ./src/common/model/options/spell-checker.ts
+;// ../dev-richedit-common/dist/model/options/spell-checker.js
 class SpellCheckerError {
 }
 class SpellCheckerSettings {
@@ -117577,7 +117619,7 @@ class SpellCheckerSettings {
     }
 }
 
-;// ./src/common/model/options/rich-options.ts
+;// ../dev-richedit-common/dist/model/options/rich-options.js
 
 
 
@@ -117626,7 +117668,7 @@ class RichOptions {
     }
 }
 
-;// ./src/client/utils/devextreme/dxt-theme-css-classes.ts
+;// ./src/utils/devextreme/dxt-theme-css-classes.ts
 var DxtThemeCssClasses;
 (function (DxtThemeCssClasses) {
     DxtThemeCssClasses["AccentAsBackgroundColor"] = "dx-theme-accent-as-background-color";
@@ -117645,7 +117687,7 @@ var DxtThemeCssClasses;
 
 ;// external "DevExpress.localization"
 var external_DevExpress_localization_namespaceObject = DevExpress.localization;
-;// ./src/client/model/styles/known-style-names.ts
+;// ./src/model/styles/known-style-names.ts
 
 
 
@@ -118001,7 +118043,7 @@ class KnownStyleNames {
     }
 }
 
-;// ./src/client/_constants.ts
+;// ./src/_constants.ts
 
 
 
@@ -118046,7 +118088,7 @@ class _constants_Constants {
     }
 }
 
-;// ./src/client/public/ribbon/items/base.ts
+;// ./src/public/ribbon/items/base.ts
 var RibbonItemType;
 (function (RibbonItemType) {
     RibbonItemType[RibbonItemType["Button"] = 0] = "Button";
@@ -118064,7 +118106,7 @@ class RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/tab.ts
+;// ./src/public/ribbon/tab.ts
 
 
 var RibbonTabType;
@@ -118179,7 +118221,7 @@ function insertItemBeforeOrAfter(tab, item, target, before) {
     return item;
 }
 
-;// ./src/client/bars/active-context-tab-manager.ts
+;// ./src/bars/active-context-tab-manager.ts
 
 
 
@@ -118317,7 +118359,7 @@ class ActiveContextTabManager {
     }
 }
 
-;// ./src/client/public/commands/ui-changes-listener.ts
+;// ./src/public/commands/ui-changes-listener.ts
 
 
 
@@ -118489,7 +118531,7 @@ class ClientPublicUiChangesListener extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/client/bars/bar-holder.ts
+;// ./src/bars/bar-holder.ts
 
 class ClientBarHolder {
     constructor(ribbon, contextMenu, raiseUpdatePublicUi) {
@@ -118533,7 +118575,7 @@ class ClientBarHolder {
 ;// external "DevExpress.ui.dxContextMenu"
 var external_DevExpress_ui_dxContextMenu_namespaceObject = DevExpress.ui.dxContextMenu;
 var external_DevExpress_ui_dxContextMenu_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxContextMenu_namespaceObject);
-;// ./src/common/bars/base.ts
+;// ../dev-richedit-common/dist/bars/base.js
 
 
 
@@ -118611,7 +118653,7 @@ class BarBase extends (batch_updatable_namespaceFn().Sy) {
     }
 }
 
-;// ./src/common/bars/context-menu.ts
+;// ../dev-richedit-common/dist/bars/context-menu.js
 
 
 
@@ -118747,7 +118789,7 @@ class ContextMenuBarBase extends BarBase {
     }
 }
 
-;// ./src/client/utils/devextreme/dxt-utils.ts
+;// ./src/utils/devextreme/dxt-utils.ts
 class DxtUtils {
     static correctIconName(icon) {
         return icon.indexOf('dx') == 0 ? ` ${icon}` : icon;
@@ -118762,7 +118804,7 @@ class DxtUtils {
     }
 }
 
-;// ./src/client/public/commands/enum.ts
+;// ./src/public/commands/enum.ts
 
 var FileTabCommandId;
 (function (FileTabCommandId) {
@@ -119083,7 +119125,7 @@ var ContextMenuCommandId;
     ContextMenuCommandId[ContextMenuCommandId["SelectAll"] = 106] = "SelectAll";
 })(ContextMenuCommandId || (ContextMenuCommandId = {}));
 
-;// ./src/client/public/context-menu/item.ts
+;// ./src/public/context-menu/item.ts
 
 class ContextMenuItem {
     constructor(id, options) {
@@ -119109,7 +119151,7 @@ function cloneContextMenuItem(item) {
     });
 }
 
-;// ./src/client/public/context-menu/helpers.ts
+;// ./src/public/context-menu/helpers.ts
 
 
 function findContextMenuItemInfoById(items, id) {
@@ -119140,7 +119182,7 @@ function insertItemAfter(items, item, targetAfter) {
         items.push(item);
 }
 
-;// ./src/client/public/context-menu/menu.ts
+;// ./src/public/context-menu/menu.ts
 
 
 class ContextMenuRuntime {
@@ -119197,7 +119239,7 @@ class SimpleContextMenu {
     }
 }
 
-;// ./src/client/public/events.ts
+;// ./src/public/events.ts
 
 class Event {
     constructor() {
@@ -119429,7 +119471,7 @@ var DocumentLinkType;
 
 
 
-;// ./src/client/bars/context-menu.ts
+;// ./src/bars/context-menu.ts
 
 
 
@@ -119624,7 +119666,7 @@ function getInitialContextMenuItems() {
     ];
 }
 
-;// ./src/common/bars/ribbon.ts
+;// ../dev-richedit-common/dist/bars/ribbon.js
 
 
 
@@ -119790,7 +119832,7 @@ var external_DevExpress_ui_dxTabPanel_default = /*#__PURE__*/__webpack_require__
 ;// external "DevExpress.ui.dxToolbar"
 var external_DevExpress_ui_dxToolbar_namespaceObject = DevExpress.ui.dxToolbar;
 var external_DevExpress_ui_dxToolbar_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxToolbar_namespaceObject);
-;// ./src/client/ribbon/toolbar-items/toolbar-item-base.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-base.ts
 class ToolbarItemBase {
     get toolbarItemTemplateCreator() {
         if (!this._toolbarItemTemplateCreator)
@@ -119802,7 +119844,7 @@ class ToolbarItemBase {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-interactive-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-interactive-item.ts
 
 class ToolbarInteractiveItem extends ToolbarItemBase {
     constructor(options, onCommandExecuted) {
@@ -119825,7 +119867,7 @@ class ToolbarInteractiveItem extends ToolbarItemBase {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/base-types.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/base-types.ts
 class ToolbarItemTemplateCreator {
     createTemplate() {
         return {
@@ -119869,7 +119911,7 @@ class ToolbarDropDownItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/button-group-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/button-group-toolbar-item-template-creator.ts
 
 
 class ButtonGroupToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -119899,7 +119941,7 @@ class ButtonGroupToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-button-group-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-button-group-item.ts
 
 
 class ToolbarButtonGroupItem extends ToolbarInteractiveItem {
@@ -119924,7 +119966,7 @@ class ToolbarButtonGroupItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/button-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/button-toolbar-item-template-creator.ts
 
 
 class ButtonToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -119952,7 +119994,7 @@ class ButtonToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-button-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-button-item.ts
 
 
 class ToolbarButtonItem extends ToolbarInteractiveItem {
@@ -120008,7 +120050,7 @@ class ToolbarButtonItem extends ToolbarInteractiveItem {
 ;// external "DevExpress.ui.dxColorBox"
 var external_DevExpress_ui_dxColorBox_namespaceObject = DevExpress.ui.dxColorBox;
 var external_DevExpress_ui_dxColorBox_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxColorBox_namespaceObject);
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/color-box-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/color-box-toolbar-item-template-creator.ts
 
 
 class ColorBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -120056,7 +120098,7 @@ class ColorBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-color-box-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-color-box-item.ts
 
 
 class ToolbarColorBoxItem extends ToolbarInteractiveItem {
@@ -120101,7 +120143,7 @@ class ToolbarColorBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
 
 
 
@@ -120210,7 +120252,7 @@ const setHeight = function (content, value) {
         element.style.height = '';
 };
 
-;// ./src/client/ribbon/toolbar-items/toolbar-sub-menu-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-sub-menu-item.ts
 class ToolbarSubMenuItem {
     static { this.SelectedItemClassName = 'dx-menu-item-selected'; }
     constructor(name, menuItem) {
@@ -120270,7 +120312,7 @@ class ToolbarSubMenuItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-menu-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-menu-item.ts
 
 
 
@@ -120337,7 +120379,7 @@ class ToolbarMenuItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/number-box-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/number-box-toolbar-item-template-creator.ts
 
 class NumberBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     constructor(options) {
@@ -120372,7 +120414,7 @@ class NumberBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-number-box-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-number-box-item.ts
 
 
 class ToolbarNumberBoxItem extends ToolbarInteractiveItem {
@@ -120401,7 +120443,7 @@ class ToolbarNumberBoxItem extends ToolbarInteractiveItem {
 ;// external "DevExpress.ui.dxSelectBox"
 var external_DevExpress_ui_dxSelectBox_namespaceObject = DevExpress.ui.dxSelectBox;
 var external_DevExpress_ui_dxSelectBox_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxSelectBox_namespaceObject);
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/select-box-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/select-box-toolbar-item-template-creator.ts
 
 
 class SelectBoxToolbarItemTemplateCreator extends ToolbarDropDownItemTemplateCreator {
@@ -120448,7 +120490,7 @@ class SelectBoxToolbarItemTemplateCreator extends ToolbarDropDownItemTemplateCre
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-select-box-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-select-box-item.ts
 
 
 class ToolbarSelectBoxItem extends ToolbarInteractiveItem {
@@ -120474,7 +120516,7 @@ class ToolbarSelectBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/separator-toolbar-item-template-creator.ts
+;// ./src/ribbon/toolbar-items/toolbar-item-template-creators/separator-toolbar-item-template-creator.ts
 
 
 class SeparatorToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -120493,7 +120535,7 @@ class SeparatorToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-separator-item.ts
+;// ./src/ribbon/toolbar-items/toolbar-separator-item.ts
 
 
 class ToolbarSeparatorItem extends ToolbarItemBase {
@@ -120511,7 +120553,7 @@ class ToolbarSeparatorItem extends ToolbarItemBase {
     }
 }
 
-;// ./src/client/public/utils.ts
+;// ./src/public/utils.ts
 
 
 
@@ -120611,7 +120653,7 @@ class TypeConverterFactory {
     }
 }
 
-;// ./src/client/ribbon/ribbon.ts
+;// ./src/ribbon/ribbon.ts
 
 
 
@@ -120880,7 +120922,7 @@ class Ribbon {
     }
 }
 
-;// ./src/client/default-localization.ts
+;// ./src/default-localization.ts
 
 let loaded = false;
 function loadDefaultMessages() {
@@ -123127,7 +123169,7 @@ function loadDefaultMessages() {
     });
 }
 
-;// ./src/client/bars/rich-edit-ribbon/ribbon-items-data.ts
+;// ./src/bars/rich-edit-ribbon/ribbon-items-data.ts
 
 
 
@@ -123677,7 +123719,7 @@ class RibbonItemsData {
     }
 }
 
-;// ./src/client/public/ribbon/items/button.ts
+;// ./src/public/ribbon/items/button.ts
 
 class RibbonButtonItem extends RibbonItemBase {
     constructor(id, text, options = {}) {
@@ -123692,7 +123734,7 @@ class RibbonButtonItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/items/color-box.ts
+;// ./src/public/ribbon/items/color-box.ts
 
 class RibbonColorBoxItem extends RibbonItemBase {
     constructor(id, text, value, options = {}) {
@@ -123705,7 +123747,7 @@ class RibbonColorBoxItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/items/menu.ts
+;// ./src/public/ribbon/items/menu.ts
 
 class RibbonMenuItem extends RibbonItemBase {
     constructor(id, text, items, options = {}) {
@@ -123720,7 +123762,7 @@ class RibbonMenuItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/items/number-box.ts
+;// ./src/public/ribbon/items/number-box.ts
 
 class RibbonNumberBoxItem extends RibbonItemBase {
     constructor(id, text, options = {}) {
@@ -123737,7 +123779,7 @@ class RibbonNumberBoxItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/items/select-box.ts
+;// ./src/public/ribbon/items/select-box.ts
 
 
 
@@ -123766,7 +123808,7 @@ class RibbonSelectBoxItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/items/sub-menu.ts
+;// ./src/public/ribbon/items/sub-menu.ts
 
 
 class RibbonSubMenuItem extends RibbonItemBase {
@@ -123789,7 +123831,7 @@ class RibbonSubMenuItem extends RibbonItemBase {
     }
 }
 
-;// ./src/client/public/ribbon/ribbon.ts
+;// ./src/public/ribbon/ribbon.ts
 
 
 
@@ -123834,7 +123876,7 @@ function findTabIndex(tabs, target) {
         (list_namespaceFn().ListUtils).indexBy(tabs, tab => tab === target);
 }
 
-;// ./src/client/public/ribbon/creator.ts
+;// ./src/public/ribbon/creator.ts
 
 
 
@@ -124031,7 +124073,7 @@ function createInnerItems(items) {
     }
 }
 
-;// ./src/client/utils/focus-helper.ts
+;// ./src/utils/focus-helper.ts
 class FocusHelper {
     static preventFocusOnClick(element) {
         return new FocusBlocker(element);
@@ -124084,7 +124126,7 @@ class FocusBlocker {
     }
 }
 
-;// ./src/client/bars/ribbon.ts
+;// ./src/bars/ribbon.ts
 
 
 
@@ -124270,7 +124312,7 @@ class ClientRibbonBar extends RibbonBarBase {
 
 ;// external "DevExpress.events"
 var external_DevExpress_events_namespaceObject = DevExpress.events;
-;// ./src/common/commands/bookmark-command.ts
+;// ../dev-richedit-common/dist/commands/bookmark-command.js
 
 
 
@@ -124360,7 +124402,7 @@ class GoToBookmarkCommand extends BookmarkCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/change-character-properties-command-base.ts
+;// ../dev-richedit-common/dist/commands/character-properties/change-character-properties-command-base.js
 
 
 
@@ -124445,7 +124487,7 @@ class ChangeCharacterPropertiesCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/change-font-back-color-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/change-font-back-color-command.js
 
 
 
@@ -124480,7 +124522,7 @@ class ChangeFontShadingInfoCommand extends ChangeCharacterPropertiesCommandBase 
     }
 }
 
-;// ./src/common/commands/character-properties/change-font-color-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/change-font-color-command.js
 
 
 
@@ -124500,7 +124542,7 @@ class ChangeFontColorCommand extends ChangeCharacterPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/change-font-name-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/change-font-name-command.js
 
 
 
@@ -124533,7 +124575,7 @@ class ChangeFontNameCommand extends ChangeCharacterPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/change-font-size-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/change-font-size-command.js
 
 
 
@@ -124610,7 +124652,7 @@ class IncreaseFontSizeCommand extends StepFontSizeCommand {
     }
 }
 
-;// ./src/common/commands/character-properties/toggle-font-bold-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/toggle-font-bold-command.js
 
 
 class ToggleFontBoldCommand extends ChangeCharacterPropertiesCommandBase {
@@ -124622,7 +124664,7 @@ class ToggleFontBoldCommand extends ChangeCharacterPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/toggle-font-italic-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/toggle-font-italic-command.js
 
 
 class ToggleFontItalicCommand extends ChangeCharacterPropertiesCommandBase {
@@ -124634,7 +124676,7 @@ class ToggleFontItalicCommand extends ChangeCharacterPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/toggle-font-script-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/toggle-font-script-command.js
 /* unused harmony import specifier */ var toggle_font_script_command_CharacterPropertyDescriptor;
 /* unused harmony import specifier */ var toggle_font_script_command_ChangeCharacterPropertiesCommandBase;
 
@@ -124668,7 +124710,7 @@ class ToggleFontSuperscriptCommand extends ChangeCharacterPropertiesCommandBase 
     }
 }
 
-;// ./src/common/commands/character-properties/toggle-font-strikeout-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/toggle-font-strikeout-command.js
 
 
 
@@ -124681,7 +124723,7 @@ class ToggleFontStrikeoutCommand extends ChangeCharacterPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/character-properties/toggle-font-underline-command.ts
+;// ../dev-richedit-common/dist/commands/character-properties/toggle-font-underline-command.js
 
 
 
@@ -124713,7 +124755,7 @@ class ToggleFontDoubleUnderlineCommand extends ChangeFontUnderlineCommand {
     }
 }
 
-;// ./src/common/commands/dialogs/show-dialog-command-base.ts
+;// ../dev-richedit-common/dist/commands/dialogs/show-dialog-command-base.js
 
 
 
@@ -124765,7 +124807,7 @@ var DialogTitleText;
     DialogTitleText[DialogTitleText["Error"] = 7] = "Error";
 })(DialogTitleText || (DialogTitleText = {}));
 
-;// ./src/common/commands/dialogs/dialog-alert-message-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-alert-message-command.js
 
 
 
@@ -124916,7 +124958,7 @@ var AlertMessageText;
     AlertMessageText[AlertMessageText["DocumentImportError"] = 16] = "DocumentImportError";
 })(AlertMessageText || (AlertMessageText = {}));
 
-;// ./src/common/commands/dialogs/dialog-bookmarks-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-bookmarks-command.js
 
 
 
@@ -124982,7 +125024,7 @@ class BookmarksDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/border-command-options.ts
+;// ../dev-richedit-common/dist/commands/border-command-options.js
 
 class BorderCommandOptions extends CommandSimpleOptions {
     constructor(control, parameter, forceApply) {
@@ -124992,7 +125034,7 @@ class BorderCommandOptions extends CommandSimpleOptions {
     }
 }
 
-;// ./src/common/commands/tables/toggle-table-cells-border-command.ts
+;// ../dev-richedit-common/dist/commands/tables/toggle-table-cells-border-command.js
 
 
 
@@ -125656,7 +125698,7 @@ var TableBorderGridCellInfo;
     TableBorderGridCellInfo[TableBorderGridCellInfo["All"] = -1] = "All";
 })(TableBorderGridCellInfo || (TableBorderGridCellInfo = {}));
 
-;// ./src/common/commands/dialogs/dialog-border-shading-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-border-shading-command.js
 
 
 
@@ -125944,7 +125986,7 @@ var SetModeButtons;
     SetModeButtons[SetModeButtons["Custom"] = 4] = "Custom";
 })(SetModeButtons || (SetModeButtons = {}));
 
-;// ./src/common/commands/section-properties/section-properties-command-base.ts
+;// ../dev-richedit-common/dist/commands/section-properties/section-properties-command-base.js
 
 
 
@@ -126012,7 +126054,7 @@ class SectionPropertiesCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/model/history/items/document-properties-history-items.ts
+;// ../dev-richedit-common/dist/model/history/items/document-properties-history-items.js
 
 class DocumentDefaultTabWidthHistoryItem extends HistoryItem {
     constructor(modelManipulator, newDefaultTabWidth) {
@@ -126051,7 +126093,7 @@ class DifferentOddAndEvenPagesHistoryItem extends HistoryItem {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-page-setup-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-page-setup-command.js
 
 
 
@@ -126268,7 +126310,7 @@ var PageSetupDialogTab;
     PageSetupDialogTab[PageSetupDialogTab["Layout"] = 2] = "Layout";
 })(PageSetupDialogTab || (PageSetupDialogTab = {}));
 
-;// ./src/common/commands/dialogs/dialog-columns-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-columns-command.js
 
 
 
@@ -126769,7 +126811,7 @@ class RightNarrowColumnsInfoPreset extends (/* unused pure expression or super *
     getFirstColumnRelativeWidth() { return 0.708; }
 }
 
-;// ./src/common/commands/dialogs/dialog-custom-numbering-list-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-custom-numbering-list-command.js
 /* unused harmony import specifier */ var dialog_custom_numbering_list_command_BoxWrap;
 /* unused harmony import specifier */ var dialog_custom_numbering_list_command_LayoutBox;
 /* unused harmony import specifier */ var dialog_custom_numbering_list_command_LayoutNumberingListBox;
@@ -127076,7 +127118,7 @@ class NumberingListFormPreviewHelper {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-find-replace-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-find-replace-command.js
 
 
 
@@ -127153,7 +127195,7 @@ function encodeHtml(html) {
     return html;
 }
 
-;// ./src/common/commands/dialogs/dialog-finish-and-merge-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-finish-and-merge-command.js
 
 
 
@@ -127217,7 +127259,7 @@ var MailMergeExportRange;
     MailMergeExportRange[MailMergeExportRange["Range"] = 2] = "Range";
 })(MailMergeExportRange || (MailMergeExportRange = {}));
 
-;// ./src/common/commands/dialogs/dialog-font-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-font-command.js
 
 
 
@@ -127387,7 +127429,7 @@ class FontDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/fields/create-field-command.ts
+;// ../dev-richedit-common/dist/commands/fields/create-field-command.js
 
 
 
@@ -127625,7 +127667,7 @@ class CreateTableCaptionFieldCommand extends CreatePredefinedFieldCommand {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-hyperlink-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-hyperlink-command.js
 
 
 
@@ -127787,7 +127829,7 @@ class DialogHyperlinkParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-insert-image-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-insert-image-command.js
 
 
 
@@ -127840,7 +127882,7 @@ class InsertImageDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-insert-merge-field-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-insert-merge-field-command.js
 
 
 
@@ -127886,7 +127928,7 @@ class InsertMergeFieldDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-insert-table-cells-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-insert-table-cells-command.js
 
 
 
@@ -127985,7 +128027,7 @@ var TableCellOperation;
     TableCellOperation[TableCellOperation["ColumnOperation"] = 3] = "ColumnOperation";
 })(TableCellOperation || (TableCellOperation = {}));
 
-;// ./src/common/commands/dialogs/dialog-insert-table-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-insert-table-command.js
 
 
 
@@ -128023,7 +128065,7 @@ class InsertTableDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/change-anchored-text-box-size-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/change-anchored-text-box-size-history-item.js
 
 class ChangeAnchoredTextBoxSizeHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, size) {
@@ -128038,7 +128080,7 @@ class ChangeAnchoredTextBoxSizeHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/model/history/items/floating-objects/change-text-box-properties-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/floating-objects/change-text-box-properties-history-item.js
 
 class ChangeTextBoxPropertiesHistoryItem extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, textBoxProperties) {
@@ -128053,7 +128095,7 @@ class ChangeTextBoxPropertiesHistoryItem extends IntervalBasedHistoryItem {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-layout-options-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-layout-options-command.js
 
 
 
@@ -128424,7 +128466,7 @@ var LayoutDialogAlignmentType;
     LayoutDialogAlignmentType[LayoutDialogAlignmentType["Relative"] = 3] = "Relative";
 })(LayoutDialogAlignmentType || (LayoutDialogAlignmentType = {}));
 
-;// ./src/common/commands/dialogs/dialog-numbering-list-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-numbering-list-command.js
 
 
 
@@ -128547,7 +128589,7 @@ class DialogNumberingListParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-paragraph-properties-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-paragraph-properties-command.js
 
 
 
@@ -128723,7 +128765,7 @@ class ParagraphDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-spell-checker-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-spell-checker-command.js
 
 
 
@@ -128807,7 +128849,7 @@ class SpellCheckerDialogController {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-split-table-cells-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-split-table-cells-command.js
 
 
 
@@ -128857,7 +128899,7 @@ class SplitTableCellsDialogParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-symbols-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-symbols-command.js
 
 
 
@@ -128932,7 +128974,7 @@ class DialogSymbolsParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/rich-utils/table-utils-ex.ts
+;// ../dev-richedit-common/dist/rich-utils/table-utils-ex.js
 
 
 class TableUtilsEx {
@@ -128949,7 +128991,7 @@ class TableUtilsEx {
     }
 }
 
-;// ./src/common/commands/dialogs/dialog-table-properties-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-table-properties-command.js
 
 
 
@@ -129368,7 +129410,7 @@ var TablePropertiesDialogTab;
     TablePropertiesDialogTab[TablePropertiesDialogTab["Cell"] = 3] = "Cell";
 })(TablePropertiesDialogTab || (TablePropertiesDialogTab = {}));
 
-;// ./src/common/commands/dialogs/dialog-tabs-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/dialog-tabs-command.js
 
 
 
@@ -129445,7 +129487,7 @@ class DialogTabsParameters extends DialogParametersBase {
     }
 }
 
-;// ./src/common/commands/dialogs/show-quick-search-panel-command.ts
+;// ../dev-richedit-common/dist/commands/dialogs/show-quick-search-panel-command.js
 
 
 class ShowQuickSearchPanelCommand extends CommandBase {
@@ -129461,7 +129503,7 @@ class ShowQuickSearchPanelCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/document-properties/change-page-color-command.ts
+;// ../dev-richedit-common/dist/commands/document-properties/change-page-color-command.js
 
 
 
@@ -129489,7 +129531,7 @@ class ChangePageColorCommand extends CommandBase {
     }
 }
 
-;// ./src/common/utils/information-creator.ts
+;// ../dev-richedit-common/dist/utils/information-creator.js
 
 
 
@@ -129583,7 +129625,7 @@ class InformationCreator {
     }
 }
 
-;// ./src/common/commands/document/print-document-on-client-command.ts
+;// ../dev-richedit-common/dist/commands/document/print-document-on-client-command.js
 
 
 
@@ -129668,14 +129710,20 @@ class PrintDocumentOnClient extends CommandBase {
     }
     printCore(htmlPrinting, printWindow, closePrintDialogWithHtmlPreview, needSwitchViewType, needToggleHiddenSymbols) {
         if (htmlPrinting) {
-            this.generatePrintDocument(printWindow.document);
             printWindow.focus();
+            const doc = document.implementation.createHTMLDocument("");
+            this.generatePrintDocument(doc);
+            const html = `<!DOCTYPE html>${doc.documentElement.outerHTML}`;
+            const blob = new Blob([html], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            printWindow.location.href = url;
             const interval = setInterval(() => {
-                if (printWindow.document.readyState == 'complete') {
+                if (printWindow.location.href === url && printWindow.document.readyState == 'complete') {
                     printWindow.print();
                     if (closePrintDialogWithHtmlPreview && !(browser_namespaceFn().Browser).AndroidMobilePlatform)
                         printWindow.close();
                     clearInterval(interval);
+                    URL.revokeObjectURL(url);
                 }
             }, 100);
         }
@@ -129710,16 +129758,13 @@ class PrintDocumentOnClient extends CommandBase {
                 return prev ? [prev, ...result].join('\n') : result.join('\n');
             }, null);
         }
-        document.documentElement.innerHTML =
-            `<!DOCTYPE html>
-            <html moznomarginboxes mozdisallowselectionprint>
-                <head>
-                    ${fontLink}
-                </head>
-                <body>
-                    ${divsToLoadFonts}
-                </body>
-            </html>`;
+        document.documentElement.setAttribute("moznomarginboxes", "true");
+        document.documentElement.setAttribute("mozdisallowselectionprint", "true");
+        document.head.innerHTML = fontLink;
+        const meta = document.createElement('meta');
+        meta.setAttribute('charset', 'utf-8');
+        document.head.appendChild(meta);
+        document.body.innerHTML = divsToLoadFonts;
         const styleElement = document.createElement("STYLE");
         if (this._nonce)
             styleElement.setAttribute("nonce", this._nonce);
@@ -129739,6 +129784,7 @@ class PrintDocumentOnClient extends CommandBase {
                     const prop = props[i];
                     const priority = prop.length == 3 && prop[2] ? 'important' : '';
                     el.style.setProperty(prop[0], prop[1], priority);
+                    console.log(`${prop[0]}: ${el.style.getPropertyValue(prop[0])}`);
                 }
             });
         }
@@ -129884,7 +129930,7 @@ class PrintPageSizesCalculator {
     }
 }
 
-;// ./src/common/commands/fields/change-hyperlink-command.ts
+;// ../dev-richedit-common/dist/commands/fields/change-hyperlink-command.js
 
 
 
@@ -129909,7 +129955,7 @@ class ChangeHyperlinkCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/go-to-record-command.ts
+;// ../dev-richedit-common/dist/commands/fields/go-to-record-command.js
 
 
 
@@ -129976,10 +130022,10 @@ class GoToLastDataRecordCommand extends GoToRecordCommandBase {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/url.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/url.js
 url_namespaceFn();
 
-;// ./src/common/commands/fields/hyperlink-command-base.ts
+;// ../dev-richedit-common/dist/commands/fields/hyperlink-command-base.js
 
 
 
@@ -129997,7 +130043,7 @@ class HyperlinkCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/open-hyperlink-command.ts
+;// ../dev-richedit-common/dist/commands/fields/open-hyperlink-command.js
 
 
 
@@ -130045,7 +130091,7 @@ class OpenHyperlinkCommand extends HyperlinkCommandBase {
     }
 }
 
-;// ./src/common/commands/fields/remove-hyperlink-command.ts
+;// ../dev-richedit-common/dist/commands/fields/remove-hyperlink-command.js
 
 class RemoveHyperlinkCommand extends HyperlinkCommandBase {
     executeCore(state, _options) {
@@ -130055,7 +130101,7 @@ class RemoveHyperlinkCommand extends HyperlinkCommandBase {
     }
 }
 
-;// ./src/common/commands/fields/remove-hyperlinks-command.ts
+;// ../dev-richedit-common/dist/commands/fields/remove-hyperlinks-command.js
 
 
 
@@ -130098,7 +130144,7 @@ class RemoveHyperlinksCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/show-all-field-code-result-command.ts
+;// ../dev-richedit-common/dist/commands/fields/show-all-field-code-result-command.js
 
 
 
@@ -130127,7 +130173,7 @@ class ShowAllFieldResultCommand extends ShowAllFieldCodesCommand {
     }
 }
 
-;// ./src/common/commands/fields/toggle-all-fields-command.ts
+;// ../dev-richedit-common/dist/commands/fields/toggle-all-fields-command.js
 
 
 
@@ -130166,7 +130212,7 @@ class ToggleAllFieldsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/toggle-field-codes-command.ts
+;// ../dev-richedit-common/dist/commands/fields/toggle-field-codes-command.js
 
 
 
@@ -130267,7 +130313,7 @@ class ToggleFieldCodesCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/toggle-view-merged-data-command.ts
+;// ../dev-richedit-common/dist/commands/fields/toggle-view-merged-data-command.js
 
 
 
@@ -130301,7 +130347,7 @@ class ToggleViewMergedDataCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/fields/update-all-fields-command.ts
+;// ../dev-richedit-common/dist/commands/fields/update-all-fields-command.js
 
 
 
@@ -130327,7 +130373,7 @@ class UpdateAllFieldsCommand extends UpdateFieldCommandBase {
     }
 }
 
-;// ./src/common/commands/fields/update-table-of-contents-command.ts
+;// ../dev-richedit-common/dist/commands/fields/update-table-of-contents-command.js
 
 
 
@@ -130360,7 +130406,7 @@ class UpdateTableOfContentsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/find-replace/hide-find-results-command.ts
+;// ../dev-richedit-common/dist/commands/find-replace/hide-find-results-command.js
 
 
 class HideFindResultsCommand extends CommandBase {
@@ -130377,7 +130423,7 @@ class HideFindResultsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/floating-objects/change-shape-property-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/change-shape-property-command.js
 
 
 
@@ -130478,7 +130524,7 @@ class ChangeShapeOutlineWidthCommand extends ChangeShapePropertyCommandBase {
     }
 }
 
-;// ./src/common/commands/floating-objects/change-text-box-properties-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/change-text-box-properties-command.js
 
 
 
@@ -130514,7 +130560,7 @@ class ChangeTextBoxPropertiesCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/floating-objects/context-item-floating-objects.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/context-item-floating-objects.js
 
 
 
@@ -130540,7 +130586,7 @@ class FloatingObjectBringForwardMenu extends ContextItemFloatingObjects {
 class FloatingObjectSendBackwardMenu extends ContextItemFloatingObjects {
 }
 
-;// ./src/common/commands/floating-objects/floating-object-bring-forward-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/floating-object-bring-forward-command.js
 
 
 
@@ -130603,7 +130649,7 @@ class FloatingObjectSendBehindTextCommand extends FloatingObjectBringForwardBack
     }
 }
 
-;// ./src/common/commands/floating-objects/insert-anchored-text-box-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/insert-anchored-text-box-command.js
 
 
 
@@ -130659,7 +130705,7 @@ class InsertAnchoredTextBoxCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/floating-objects/set-floating-object-alignment-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/set-floating-object-alignment-command.js
 
 
 
@@ -130793,7 +130839,7 @@ class SetFloatingObjectBottomRightAlignmentCommand extends SetFloatingObjectAlig
     }
 }
 
-;// ./src/common/commands/floating-objects/set-floating-object-text-wrap-type-command.ts
+;// ../dev-richedit-common/dist/commands/floating-objects/set-floating-object-text-wrap-type-command.js
 
 
 
@@ -130905,7 +130951,7 @@ class SetFloatingObjectInlineTextWrapTypeCommand extends SetFloatingObjectTextWr
     }
 }
 
-;// ./src/common/commands/header-footer/close-header-footer-command.ts
+;// ../dev-richedit-common/dist/commands/header-footer/close-header-footer-command.js
 
 
 class CloseHeaderFooterCommand extends HeaderFooterCommandBase {
@@ -130918,7 +130964,7 @@ class CloseHeaderFooterCommand extends HeaderFooterCommandBase {
     }
 }
 
-;// ./src/common/commands/header-footer/context-item-headers-footers.ts
+;// ../dev-richedit-common/dist/commands/header-footer/context-item-headers-footers.js
 
 
 class ContextItemHeadersFooters extends CommandBase {
@@ -130929,7 +130975,7 @@ class ContextItemHeadersFooters extends CommandBase {
     }
 }
 
-;// ./src/common/commands/header-footer/different-first-odd-even-page-header-footer-command.ts
+;// ../dev-richedit-common/dist/commands/header-footer/different-first-odd-even-page-header-footer-command.js
 
 
 
@@ -130989,7 +131035,7 @@ class DifferentOddEvenHeaderFooterCommand extends DifferentFirstPageAndOddEvenHe
     }
 }
 
-;// ./src/common/commands/header-footer/go-to-header-footer-command.ts
+;// ../dev-richedit-common/dist/commands/header-footer/go-to-header-footer-command.js
 
 
 
@@ -131013,7 +131059,7 @@ class GoToFooterCommand extends GoToHeaderFooterCommandBase {
     }
 }
 
-;// ./src/common/commands/header-footer/go-to-prev-next-header-footer-command.ts
+;// ../dev-richedit-common/dist/commands/header-footer/go-to-prev-next-header-footer-command.js
 
 
 
@@ -131045,7 +131091,7 @@ class GoToPreviousHeaderFooterCommand extends GoToNextPrevHeaderFooterCommandBas
     }
 }
 
-;// ./src/common/commands/header-footer/insert-header-footer-commands.ts
+;// ../dev-richedit-common/dist/commands/header-footer/insert-header-footer-commands.js
 
 
 
@@ -131090,7 +131136,7 @@ class InsertFooterCommand extends InsertHeaderFooterCommandBase {
     }
 }
 
-;// ./src/common/commands/header-footer/link-header-footer-commands.ts
+;// ../dev-richedit-common/dist/commands/header-footer/link-header-footer-commands.js
 
 
 
@@ -131192,7 +131238,7 @@ class LinkHeaderFooterToPreviousCommand extends HeaderFooterCommandBase {
     }
 }
 
-;// ./src/common/commands/layout/apply-style-command.ts
+;// ../dev-richedit-common/dist/commands/layout/apply-style-command.js
 
 
 
@@ -131353,7 +131399,7 @@ class ApplyStyleCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/layout/change-zoom-level-command.ts
+;// ../dev-richedit-common/dist/commands/layout/change-zoom-level-command.js
 
 
 
@@ -131385,7 +131431,7 @@ class ChangeZoomLevelCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/layout/clear-formatting-command.ts
+;// ../dev-richedit-common/dist/commands/layout/clear-formatting-command.js
 
 
 
@@ -131477,7 +131523,7 @@ class ClearFormattingCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/layout/switch-view-command.ts
+;// ../dev-richedit-common/dist/commands/layout/switch-view-command.js
 
 
 
@@ -131535,7 +131581,7 @@ class SwitchToSimpleViewCommand extends ChangeViewTypeCommand {
     }
 }
 
-;// ./src/common/commands/layout/toggle-full-screen-command.ts
+;// ../dev-richedit-common/dist/commands/layout/toggle-full-screen-command.js
 
 
 
@@ -131559,7 +131605,7 @@ class ToggleFullScreenCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/layout/toggle-show-hidden-symbols-command.ts
+;// ../dev-richedit-common/dist/commands/layout/toggle-show-hidden-symbols-command.js
 
 
 class ToggleShowHiddenSymbolsCommand extends CommandBase {
@@ -131583,7 +131629,7 @@ class ToggleShowHiddenSymbolsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/layout/toggle-show-table-grid-lines-command.ts
+;// ../dev-richedit-common/dist/commands/layout/toggle-show-table-grid-lines-command.js
 
 
 
@@ -131610,7 +131656,7 @@ class ToggleShowTableGridLinesCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/paragraph-indent-command-base.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/paragraph-indent-command-base.js
 
 
 
@@ -131689,7 +131735,7 @@ class ParagraphIndentCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/numbering/change-numbering-indent-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/change-numbering-indent-command.js
 
 
 
@@ -131795,7 +131841,7 @@ class DecrementNumberingIndentCommand extends ChangeNumberingIndentCommandBase {
     }
 }
 
-;// ./src/common/model/numbering-lists/numbering-list-index-calculator.ts
+;// ../dev-richedit-common/dist/model/numbering-lists/numbering-list-index-calculator.js
 class NumberingListIndexCalculator {
     constructor(subDocument, targetType, startIndex) {
         this.subDocument = subDocument;
@@ -131859,7 +131905,7 @@ class NumberingListIndexCalculator {
     }
 }
 
-;// ./src/common/commands/numbering/numbering-list-command-base.ts
+;// ../dev-richedit-common/dist/commands/numbering/numbering-list-command-base.js
 
 
 
@@ -132152,7 +132198,7 @@ class NumberingListCommandBase extends NumberingListCommandBaseBase {
     }
 }
 
-;// ./src/common/commands/numbering/continue-numbering-list-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/continue-numbering-list-command.js
 
 
 
@@ -132197,7 +132243,7 @@ class ContinueNumberingListCommand extends NumberingListCommandBase {
     }
 }
 
-;// ./src/common/commands/numbering/insert-numeration-to-paragraphs-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/insert-numeration-to-paragraphs-command.js
 
 
 
@@ -132236,7 +132282,7 @@ class InsertNumerationToParagraphsCommand extends NumberingListCommandBaseBase {
     }
 }
 
-;// ./src/common/commands/numbering/remove-numeration-from-paragraphs-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/remove-numeration-from-paragraphs-command.js
 
 
 
@@ -132256,7 +132302,7 @@ class DeleteNumerationFromParagraphsCommand extends NumberingListCommandBase {
     }
 }
 
-;// ./src/common/commands/numbering/restart-numbering-list-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/restart-numbering-list-command.js
 
 
 
@@ -132302,7 +132348,7 @@ class RestartNumberingListCommand extends NumberingListCommandBase {
     }
 }
 
-;// ./src/common/commands/numbering/toggle-numbering-list-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/toggle-numbering-list-command.js
 
 
 
@@ -132364,7 +132410,7 @@ class ToggleNumberingListCommand extends NumberingListCommandBase {
     }
 }
 
-;// ./src/common/commands/numbering/toggle-bulleted-list-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/toggle-bulleted-list-command.js
 
 
 
@@ -132377,7 +132423,7 @@ class ToggleBulletedListCommand extends ToggleNumberingListCommand {
     }
 }
 
-;// ./src/common/commands/numbering/toggle-multi-level-list-command.ts
+;// ../dev-richedit-common/dist/commands/numbering/toggle-multi-level-list-command.js
 
 
 
@@ -132390,7 +132436,7 @@ class ToggleMultiLevelListCommand extends NumberingListCommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-paragraph-properties-command-base.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-paragraph-properties-command-base.js
 
 
 
@@ -132445,7 +132491,7 @@ class ChangeParagraphPropertiesCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/add-spacing-after-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/add-spacing-after-paragraph-command.js
 
 
 
@@ -132475,7 +132521,7 @@ class AddSpacingAfterParagraphCommand extends LineSpacingParagraphCommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/add-spacing-before-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/add-spacing-before-paragraph-command.js
 
 
 
@@ -132491,7 +132537,7 @@ class AddSpacingBeforeParagraphCommand extends LineSpacingParagraphCommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-heading-level-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-heading-level-command.js
 
 
 class ChangeHeadingLevelCommand extends ChangeParagraphPropertiesCommandBase {
@@ -132503,7 +132549,7 @@ class ChangeHeadingLevelCommand extends ChangeParagraphPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-indent-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-indent-command.js
 
 
 
@@ -132558,7 +132604,7 @@ class IncrementIndentCommand extends ChangeIndentCommandBase {
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-paragraph-back-color-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-paragraph-back-color-command.js
 
 
 
@@ -132595,7 +132641,7 @@ class ChangeParagraphBackColorCommand extends ChangeParagraphPropertiesCommandBa
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-paragraph-indent-from-first-row-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-paragraph-indent-from-first-row-command.js
 
 
 
@@ -132710,7 +132756,7 @@ class DecrementParagraphIndentFromFirstRowCommand extends ChangeParagraphIndentF
     }
 }
 
-;// ./src/common/commands/paragraph-properties/change-paragraph-left-indent-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/change-paragraph-left-indent-command.js
 
 
 
@@ -132800,7 +132846,7 @@ class DecrementParagraphLeftIndentCommand extends ChangeParagraphLeftIndentComma
     }
 }
 
-;// ./src/common/commands/paragraph-properties/remove-spacing-after-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/remove-spacing-after-paragraph-command.js
 
 
 class RemoveSpacingAfterParagraphCommand extends LineSpacingParagraphCommandBase {
@@ -132815,7 +132861,7 @@ class RemoveSpacingAfterParagraphCommand extends LineSpacingParagraphCommandBase
     }
 }
 
-;// ./src/common/commands/paragraph-properties/remove-spacing-before-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/remove-spacing-before-paragraph-command.js
 
 
 class RemoveSpacingBeforeParagraphCommand extends LineSpacingParagraphCommandBase {
@@ -132830,7 +132876,7 @@ class RemoveSpacingBeforeParagraphCommand extends LineSpacingParagraphCommandBas
     }
 }
 
-;// ./src/common/commands/paragraph-properties/set-double-paragraph-spacing-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/set-double-paragraph-spacing-command.js
 
 
 class SetParagraphSpacingTypeCommandBase extends LineSpacingParagraphCommandBase {
@@ -132860,7 +132906,7 @@ class SetDoubleParagraphSpacingCommand extends SetParagraphSpacingTypeCommandBas
     }
 }
 
-;// ./src/common/commands/paragraph-properties/toggle-paragraph-alignment-command.ts
+;// ../dev-richedit-common/dist/commands/paragraph-properties/toggle-paragraph-alignment-command.js
 
 
 
@@ -132910,7 +132956,7 @@ class ToggleParagraphAlignmentJustifyCommand extends ToggleParagraphAlignmentCom
     }
 }
 
-;// ./src/common/commands/redo-command.ts
+;// ../dev-richedit-common/dist/commands/redo-command.js
 
 
 
@@ -132933,7 +132979,7 @@ class RedoCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-paragraph-tabs-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-paragraph-tabs-command.js
 
 
 
@@ -132994,7 +133040,7 @@ class MoveTabRulerInParagraphCommand extends TabRulerCommandBase {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-section-columns-settings-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-section-columns-settings-command.js
 
 
 
@@ -133055,7 +133101,7 @@ class RulerSectionColumnsSettingsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/ruler/ruler-section-margins-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/ruler-section-margins-command.js
 
 
 
@@ -133118,7 +133164,7 @@ class RulerSectionMarginRightCommand extends RulerSectionMarginCommandBase {
     }
 }
 
-;// ./src/common/commands/ruler/toggle-show-horizontal-ruler-command.ts
+;// ../dev-richedit-common/dist/commands/ruler/toggle-show-horizontal-ruler-command.js
 
 
 class ToggleShowHorizontalRulerCommand extends CommandBase {
@@ -133142,7 +133188,7 @@ class ToggleShowHorizontalRulerCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/section-properties/change-section-properties-command-base.ts
+;// ../dev-richedit-common/dist/commands/section-properties/change-section-properties-command-base.js
 
 class ChangeSectionPropertiesCommandBase extends SectionPropertiesCommandBase {
     getStateValue(_options) {
@@ -133164,7 +133210,7 @@ class ChangeSectionPropertiesCommandBase extends SectionPropertiesCommandBase {
     }
 }
 
-;// ./src/common/commands/section-properties/change-footer-offset-command.ts
+;// ../dev-richedit-common/dist/commands/section-properties/change-footer-offset-command.js
 
 
 class ChangeFooterOffsetCommand extends ChangeSectionPropertiesCommandBase {
@@ -133186,7 +133232,7 @@ class ChangeFooterOffsetRibbonCommand extends ChangeFooterOffsetCommand {
     }
 }
 
-;// ./src/common/commands/section-properties/change-header-offset-command.ts
+;// ../dev-richedit-common/dist/commands/section-properties/change-header-offset-command.js
 
 
 class ChangeHeaderOffsetCommand extends ChangeSectionPropertiesCommandBase {
@@ -133208,7 +133254,7 @@ class ChangeHeaderOffsetRibbonCommand extends ChangeHeaderOffsetCommand {
     }
 }
 
-;// ./src/common/commands/section-properties/set-landscape-command.ts
+;// ../dev-richedit-common/dist/commands/section-properties/set-landscape-command.js
 
 
 
@@ -133254,7 +133300,7 @@ class SetPortraitPageOrientationCommand extends SetLandscapePageOrientationComma
     }
 }
 
-;// ./src/common/commands/section-properties/set-predefined-section-page-margins-commands.ts
+;// ../dev-richedit-common/dist/commands/section-properties/set-predefined-section-page-margins-commands.js
 
 
 
@@ -133331,7 +133377,7 @@ class SetWideSectionPageMarginsCommand extends SetPredefinedSectionPageMarginsCo
     }
 }
 
-;// ./src/common/commands/section-properties/set-section-column-count-commands.ts
+;// ../dev-richedit-common/dist/commands/section-properties/set-section-column-count-commands.js
 
 
 
@@ -133390,7 +133436,7 @@ class SetSectionThreeColumnsCommand extends SetSectionColumnPredefinedCountComma
     }
 }
 
-;// ./src/common/commands/section-properties/set-section-paper-kind-commands.ts
+;// ../dev-richedit-common/dist/commands/section-properties/set-section-paper-kind-commands.js
 
 
 
@@ -133494,7 +133540,7 @@ class SetSectionExecutivePaperKindCommand extends SetSectionPaperKindCommand {
     getPaperKind() { return PaperKind.Executive; }
 }
 
-;// ./src/common/commands/selection/go-to-document-end-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-document-end-command.js
 
 
 class GoToDocumentEndCommandBase extends CommandBase {
@@ -133546,7 +133592,7 @@ class ExtendGoToDocumentEndCommand extends GoToDocumentEndCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-document-start-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-document-start-command.js
 
 
 class GoToDocumentStartCommandBase extends CommandBase {
@@ -133574,7 +133620,7 @@ class ExtendGoToDocumentStartCommand extends GoToDocumentStartCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/selection-command-base.ts
+;// ../dev-richedit-common/dist/commands/selection/selection-command-base.js
 
 
 
@@ -133685,7 +133731,7 @@ class SelectionCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-line-vertically-command-base.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-line-vertically-command-base.js
 
 
 
@@ -133924,7 +133970,7 @@ class GoToLineVerticallyCommandBase extends SelectionCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-line-above-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-line-above-command.js
 
 
 
@@ -133999,7 +134045,7 @@ class ExtendGoToLineAboveCommand extends GoToLineAboveCommand {
     }
 }
 
-;// ./src/common/commands/selection/go-to-line-below-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-line-below-command.js
 
 
 
@@ -134067,7 +134113,7 @@ class ExtendLineDownCommand extends LineDownCommand {
     }
 }
 
-;// ./src/common/commands/selection/go-to-line-end-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-line-end-command.js
 
 
 
@@ -134114,7 +134160,7 @@ class ExtendGoToLineEndCommand extends GoToLineEndCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-line-start-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-line-start-command.js
 
 
 
@@ -134151,7 +134197,7 @@ class ExtendGoToLineStartCommand extends GoToLineStartCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-next-character-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-next-character-command.js
 
 
 
@@ -134315,7 +134361,7 @@ class ExtendGoToNextCharacterCommand extends GoToNextCharacterCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-page-command-base.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-page-command-base.js
 
 
 
@@ -134408,7 +134454,7 @@ class GoToPageCommandBase extends SelectionCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-next-page-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-next-page-command.js
 
 
 class GoToNextPageCommandBase extends GoToPageCommandBase {
@@ -134450,7 +134496,7 @@ class ExtendGoToNextPageCommand extends GoToNextPageCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-next-word-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-next-word-command.js
 
 
 
@@ -134482,7 +134528,7 @@ class ExtendGoToNextWordCommand extends GoToNextWordCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-paragraph-end-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-paragraph-end-command.js
 
 
 
@@ -134535,7 +134581,7 @@ class ExtendGoToParagraphEndCommand extends GoToParagraphEndCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-paragraph-start-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-paragraph-start-command.js
 
 
 
@@ -134592,7 +134638,7 @@ class ExtendGoToParagraphStartCommand extends GoToParagraphStartCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-prev-character-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-prev-character-command.js
 
 
 
@@ -134736,7 +134782,7 @@ class ExtendGoToPrevCharacterCommand extends GoToPrevCharacterCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-prev-page-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-prev-page-command.js
 
 
 class GoToPrevPageCommandBase extends GoToPageCommandBase {
@@ -134779,7 +134825,7 @@ class ExtendGoToPrevPageCommand extends GoToPrevPageCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-prev-word-command.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-prev-word-command.js
 
 
 
@@ -134833,7 +134879,7 @@ class ExtendGoToPrevWordCommand extends GoToPrevWordCommandBase {
     }
 }
 
-;// ./src/common/commands/selection/go-to-start-page-command-base.ts
+;// ../dev-richedit-common/dist/commands/selection/go-to-start-page-command-base.js
 
 
 
@@ -134893,7 +134939,7 @@ class ExtendGoToStartPrevPageCommand extends GoToStartPrevPageCommand {
     }
 }
 
-;// ./src/common/commands/selection/select-all-document-command.ts
+;// ../dev-richedit-common/dist/commands/selection/select-all-document-command.js
 
 
 
@@ -134919,7 +134965,7 @@ class SelectAllDocumentCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/selection/select-line-command.ts
+;// ../dev-richedit-common/dist/commands/selection/select-line-command.js
 
 
 
@@ -135019,7 +135065,7 @@ class SelectLineCommandNoUpdateControlState extends SelectLineCommand {
 class ExtendSelectLineCommandNoUpdateControlState extends ExtendSelectLineCommand {
 }
 
-;// ./src/common/commands/selection/select-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/selection/select-paragraph-command.js
 
 
 class SelectParagraphCommand extends SelectionCommandBase {
@@ -135032,7 +135078,7 @@ class SelectParagraphCommand extends SelectionCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/spelling-command-base.ts
+;// ../dev-richedit-common/dist/commands/spelling/spelling-command-base.js
 
 
 class SpellingCommandBase extends CommandBase {
@@ -135051,7 +135097,7 @@ class SpellingCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/add-word-to-dictionary-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/add-word-to-dictionary-command.js
 
 
 class AddWordToDictionary extends SpellingCommandBase {
@@ -135068,7 +135114,7 @@ class AddWordToDictionary extends SpellingCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/change-spelling-error-command-base.ts
+;// ../dev-richedit-common/dist/commands/spelling/change-spelling-error-command-base.js
 
 
 
@@ -135088,7 +135134,7 @@ class ChangeSpellingErrorCommandBase extends SpellingCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/change-all-spelling-errors-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/change-all-spelling-errors-command.js
 
 
 class ChangeAllSpellingErrorsCommand extends ChangeSpellingErrorCommandBase {
@@ -135112,7 +135158,7 @@ class ChangeAllSpellingErrorsCommand extends ChangeSpellingErrorCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/change-spelling-error-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/change-spelling-error-command.js
 
 
 
@@ -135141,7 +135187,7 @@ class NoSpellingSuggestionsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/delete-repeated-word-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/delete-repeated-word-command.js
 
 
 
@@ -135162,7 +135208,7 @@ class DeleteRepeatedWordCommand extends SpellingCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/ignore-all-spelling-errors-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/ignore-all-spelling-errors-command.js
 
 
 class IgnoreAllSpellingErrorsCommand extends SpellingCommandBase {
@@ -135176,7 +135222,7 @@ class IgnoreAllSpellingErrorsCommand extends SpellingCommandBase {
     }
 }
 
-;// ./src/common/commands/spelling/ignore-spelling-error-command.ts
+;// ../dev-richedit-common/dist/commands/spelling/ignore-spelling-error-command.js
 
 class IgnoreSpellingErrorCommand extends SpellingCommandBase {
     executeCore(state, _options) {
@@ -135186,7 +135232,7 @@ class IgnoreSpellingErrorCommand extends SpellingCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/table-command-base.ts
+;// ../dev-richedit-common/dist/commands/tables/table-command-base.js
 
 
 class TableCommandBase extends CommandBase {
@@ -135200,7 +135246,7 @@ class TableCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/apply-table-style-command.ts
+;// ../dev-richedit-common/dist/commands/tables/apply-table-style-command.js
 
 
 
@@ -135241,7 +135287,7 @@ class ApplyTableStyleCommand extends TableCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/auto-fit-commands.ts
+;// ../dev-richedit-common/dist/commands/tables/auto-fit-commands.js
 
 
 
@@ -135333,7 +135379,7 @@ class FixedColumnWidthCommand extends AutoFitCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-border-repository-item.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-border-repository-item.js
 
 
 
@@ -135392,7 +135438,7 @@ class ChangeTableBorderStyleRepositoryItemCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-cell-alignment-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-cell-alignment-command.js
 
 
 
@@ -135517,7 +135563,7 @@ class ChangeTableCellBottomRightAlignmentCommand extends ChangeTableCellAlignmen
     }
 }
 
-;// ./src/common/commands/tables/change-table-cell-shading-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-cell-shading-command.js
 
 
 
@@ -135585,7 +135631,7 @@ class ChangeTableCellShadingCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-cell-width-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-cell-width-command.js
 
 
 
@@ -135618,7 +135664,7 @@ class ChangeTableCellWidthCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-column-width-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-column-width-command.js
 
 
 
@@ -135673,7 +135719,7 @@ class ChangeTableColumnWidthCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-look-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-look-command.js
 
 
 
@@ -135781,7 +135827,7 @@ class ToggleBandedColumnCommand extends ChangeTableLookCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/change-table-row-height-command.ts
+;// ../dev-richedit-common/dist/commands/tables/change-table-row-height-command.js
 
 
 
@@ -135818,7 +135864,7 @@ class ChangeTableRowHeightCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/context-item-tables.ts
+;// ../dev-richedit-common/dist/commands/tables/context-item-tables.js
 
 
 class ContextItemTables extends CommandBase {
@@ -135833,7 +135879,7 @@ class ContextItemTables extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/delete-table-cells-by-backspace.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-cells-by-backspace.js
 
 
 
@@ -135857,7 +135903,7 @@ class DeleteTableCellsByBackspaceCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/delete-table-cells-with-shift-to-the-horizontally-command.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-cells-with-shift-to-the-horizontally-command.js
 
 
 
@@ -135914,7 +135960,7 @@ class DeleteTableCellsWithShiftToTheHorizontallyCommand extends TableCommandBase
     }
 }
 
-;// ./src/common/commands/tables/delete-table-cells-with-shift-to-the-vertically-command.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-cells-with-shift-to-the-vertically-command.js
 
 
 
@@ -135965,7 +136011,7 @@ class DeleteTableCellsWithShiftToTheVerticallyCommand extends TableCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/delete-table-columns-command.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-columns-command.js
 
 
 
@@ -136048,7 +136094,7 @@ class DeleteTableColumnsCommand extends TableCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/delete-table-command.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-command.js
 
 
 
@@ -136072,7 +136118,7 @@ class DeleteTableCommand extends TableCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/row-command-base.ts
+;// ../dev-richedit-common/dist/commands/tables/row-command-base.js
 
 
 
@@ -136088,7 +136134,7 @@ class RowCommandBase extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/delete-table-rows-command.ts
+;// ../dev-richedit-common/dist/commands/tables/delete-table-rows-command.js
 
 
 
@@ -136125,7 +136171,7 @@ class DeleteTableRowsCommand extends RowCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/insert-table-cells-with-shift-to-the-horizontally-command.ts
+;// ../dev-richedit-common/dist/commands/tables/insert-table-cells-with-shift-to-the-horizontally-command.js
 
 
 
@@ -136181,7 +136227,7 @@ class InsertTableCellWithShiftToTheLeftCommand extends InsertTableCellWithShiftT
     }
 }
 
-;// ./src/common/commands/tables/insert-table-cells-with-shift-to-the-vertically-command.ts
+;// ../dev-richedit-common/dist/commands/tables/insert-table-cells-with-shift-to-the-vertically-command.js
 
 
 
@@ -136308,7 +136354,7 @@ class InsertTableCellsWithShiftToTheVerticallyCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/insert-table-column-commands.ts
+;// ../dev-richedit-common/dist/commands/tables/insert-table-column-commands.js
 
 
 
@@ -136419,7 +136465,7 @@ class InsertTableColumnToTheRightCommand extends InsertTableColumnCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/insert-table-core-command.ts
+;// ../dev-richedit-common/dist/commands/tables/insert-table-core-command.js
 
 
 
@@ -136458,7 +136504,7 @@ class InsertTableCoreCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/insert-table-row-commands.ts
+;// ../dev-richedit-common/dist/commands/tables/insert-table-row-commands.js
 
 
 
@@ -136507,7 +136553,7 @@ class InsertTableRowBelowCommand extends InsertTableRowCommandBase {
     }
 }
 
-;// ./src/common/commands/tables/merge-table-cells-command.ts
+;// ../dev-richedit-common/dist/commands/tables/merge-table-cells-command.js
 
 
 
@@ -136553,7 +136599,7 @@ class MergeTableCellsCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/tables/split-table-cells-command.ts
+;// ../dev-richedit-common/dist/commands/tables/split-table-cells-command.js
 
 
 
@@ -136644,7 +136690,7 @@ class SplitTableCellsCommand extends TableCommandBase {
     }
 }
 
-;// ./src/common/commands/text/backspace-command.ts
+;// ../dev-richedit-common/dist/commands/text/backspace-command.js
 
 
 
@@ -136778,7 +136824,7 @@ class BackspaceCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/change-inline-picture-scale-command.ts
+;// ../dev-richedit-common/dist/commands/text/change-inline-picture-scale-command.js
 
 
 
@@ -136806,7 +136852,7 @@ class ChangeInlinePictureScaleCommand extends CommandBase {
     }
 }
 
-;// ./src/common/model/history/items/text-run-change-case-history-item.ts
+;// ../dev-richedit-common/dist/model/history/items/text-run-change-case-history-item.js
 
 class ChangeCaseHistoryItemBase extends IntervalBasedHistoryItem {
     constructor(modelManipulator, subDocInterval, selection, layoutFormatterManager) {
@@ -136844,7 +136890,7 @@ class SentenceCaseHistoryItem extends ChangeCaseHistoryItemBase {
     }
 }
 
-;// ./src/common/commands/text/change-text-case-commands.ts
+;// ../dev-richedit-common/dist/commands/text/change-text-case-commands.js
 
 
 
@@ -136981,7 +137027,7 @@ class SwitchTextCaseCommand extends ChangeTextCaseCommandBaseBase {
     }
 }
 
-;// ./src/common/rich-utils/html-utils.ts
+;// ../dev-richedit-common/dist/rich-utils/html-utils.js
 let shadowRoot;
 if (document.readyState === 'loading')
     document.addEventListener('DOMContentLoaded', createShadowRoot);
@@ -137026,7 +137072,7 @@ class HTMLResult {
     }
 }
 
-;// ./src/common/commands/text/clipboard-commands.ts
+;// ../dev-richedit-common/dist/commands/text/clipboard-commands.js
 
 
 
@@ -137475,7 +137521,7 @@ var BuiltInClipboardAction;
     BuiltInClipboardAction[BuiltInClipboardAction["Cut"] = 2] = "Cut";
 })(BuiltInClipboardAction || (BuiltInClipboardAction = {}));
 
-;// ./src/common/commands/text/delete-command.ts
+;// ../dev-richedit-common/dist/commands/text/delete-command.js
 
 
 
@@ -137520,7 +137566,7 @@ class DeleteCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/drag-drop-commands.ts
+;// ../dev-richedit-common/dist/commands/text/drag-drop-commands.js
 
 
 
@@ -137663,7 +137709,7 @@ class DragMoveContentCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-column-break-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-column-break-command.js
 
 
 
@@ -137682,7 +137728,7 @@ class InsertColumnBreakCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-line-break-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-line-break-command.js
 
 
 
@@ -137696,7 +137742,7 @@ class InsertLineBreakCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-page-break-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-page-break-command.js
 
 
 
@@ -137727,7 +137773,7 @@ class InsertPageBreakCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-paragraph-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-paragraph-command.js
 
 
 
@@ -137795,7 +137841,7 @@ class InsertParagraphCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-section-break-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-section-break-command.js
 
 
 
@@ -137836,7 +137882,7 @@ class InsertSectionBreakOddPageCommand extends InsertSectionBreakCommand {
     }
 }
 
-;// ./src/common/commands/text/insert-space-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-space-command.js
 
 
 
@@ -137864,7 +137910,7 @@ class InsertNonBreakingSpaceCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-tab-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-tab-command.js
 
 
 
@@ -138070,7 +138116,7 @@ class InsertShiftTabCommand extends InsertTabCommandBase {
     }
 }
 
-;// ./src/common/commands/text/insert-text-command.ts
+;// ../dev-richedit-common/dist/commands/text/insert-text-command.js
 
 
 
@@ -138140,7 +138186,7 @@ class InsertTextCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/text/remove-word-command.ts
+;// ../dev-richedit-common/dist/commands/text/remove-word-command.js
 
 
 
@@ -138209,7 +138255,7 @@ class RemoveNextWordCommand extends RemoveWordCommandBase {
     }
 }
 
-;// ./src/common/commands/toc/set-paragraph-level-command.ts
+;// ../dev-richedit-common/dist/commands/toc/set-paragraph-level-command.js
 
 
 
@@ -138299,7 +138345,7 @@ class SetParagraphHeading9LevelCommand extends SetParagraphLevelCommandBase {
     getLevel(_parameter) { return 9; }
 }
 
-;// ./src/common/commands/undo-command.ts
+;// ../dev-richedit-common/dist/commands/undo-command.js
 
 
 
@@ -138322,7 +138368,7 @@ class UndoCommand extends CommandBase {
     }
 }
 
-;// ./src/common/commands/command-manager.ts
+;// ../dev-richedit-common/dist/commands/command-manager.js
 
 
 
@@ -138945,7 +138991,7 @@ class CommandManager {
     }
 }
 
-;// ./src/client/commands/download-document-command.ts
+;// ./src/commands/download-document-command.ts
 
 
 
@@ -139030,7 +139076,7 @@ class DownloadDocumentParameters {
     }
 }
 
-;// ./src/client/commands/export-document-command.ts
+;// ./src/commands/export-document-command.ts
 
 
 
@@ -139093,7 +139139,7 @@ class ExportDocumentCommand extends CommandBase {
     }
 }
 
-;// ./src/client/commands/insert-picture-command.ts
+;// ./src/commands/insert-picture-command.ts
 
 
 
@@ -139127,7 +139173,7 @@ class InsertPictureCommand extends CommandBase {
     }
 }
 
-;// ./src/client/commands/mail-merge-command.ts
+;// ./src/commands/mail-merge-command.ts
 
 
 
@@ -139320,7 +139366,7 @@ class MailMergeCommandParameters {
     }
 }
 
-;// ./src/client/commands/new-document-command.ts
+;// ./src/commands/new-document-command.ts
 
 
 
@@ -139376,7 +139422,7 @@ class NewDocumentCommand extends CommandBase {
     }
 }
 
-;// ./src/common/model/fields/update-sequence-info.ts
+;// ../dev-richedit-common/dist/model/fields/update-sequence-info.js
 
 function updateFieldSequenceInfo(modelManager, layoutFormatterManager, fieldRequestManager) {
     for (let field of modelManager.model.mainSubDocument.fields) {
@@ -139386,7 +139432,7 @@ function updateFieldSequenceInfo(modelManager, layoutFormatterManager, fieldRequ
     }
 }
 
-;// ./src/client/commands/open-document-command.ts
+;// ./src/commands/open-document-command.ts
 
 
 
@@ -139625,7 +139671,7 @@ class FileInfo {
     }
 }
 
-;// ./src/client/commands/client-command-manager.ts
+;// ./src/commands/client-command-manager.ts
 
 
 
@@ -139650,7 +139696,7 @@ class ClientCommandManager extends CommandManager {
     }
 }
 
-;// ./src/common/commands/shortcut-manager.ts
+;// ../dev-richedit-common/dist/commands/shortcut-manager.js
 
 
 
@@ -139814,7 +139860,7 @@ class UserDefinedFunctionHolder extends CommandHolderBase {
     }
 }
 
-;// ./src/client/commands/shortcut-manager.ts
+;// ./src/commands/shortcut-manager.ts
 
 
 
@@ -139828,7 +139874,7 @@ class ClientShortcutManager extends ShortcutManager {
     }
 }
 
-;// ./src/common/loading-panel/manager.ts
+;// ../dev-richedit-common/dist/loading-panel/manager.js
 class LoadingPanelManagerBase {
     dispose() {
         this.loadingPanel.dispose();
@@ -139836,10 +139882,10 @@ class LoadingPanelManagerBase {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/delayed-manager.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/delayed-manager.js
 delayed_manager_namespaceFn();
 
-;// ./src/common/loading-panel/panel.ts
+;// ../dev-richedit-common/dist/loading-panel/panel.js
 
 class ShowLoadingPanelDelayedManager extends (delayed_manager_namespaceFn().S) {
     constructor(action, hidePanelAction) {
@@ -139885,7 +139931,7 @@ class LoadingPanelBase {
     }
 }
 
-;// ./src/client/loading-panel/panel.ts
+;// ./src/loading-panel/panel.ts
 
 
 class ClientBuiltinLoadingPanel {
@@ -139925,7 +139971,7 @@ class ClientLoadingPanel extends LoadingPanelBase {
     }
 }
 
-;// ./src/client/loading-panel/status-bar-panel.ts
+;// ./src/loading-panel/status-bar-panel.ts
 
 class ClientBuiltinStatusBarLoadingPanel {
     constructor() {
@@ -139942,7 +139988,7 @@ class ClientStatusBarLoadingPanel extends LoadingPanelBase {
     }
 }
 
-;// ./src/client/loading-panel/manager.ts
+;// ./src/loading-panel/manager.ts
 
 
 
@@ -139954,7 +140000,7 @@ class ClientLoadingPanelManager extends LoadingPanelManagerBase {
     }
 }
 
-;// ./src/client/model/fields/field-client-request-manager.ts
+;// ./src/model/fields/field-client-request-manager.ts
 
 
 
@@ -140090,7 +140136,7 @@ class FieldClientRequestManager extends FieldRequestManager {
     }
 }
 
-;// ./src/client/model/font-changes-listener.ts
+;// ./src/model/font-changes-listener.ts
 
 
 class ClientFontChangesListener {
@@ -140132,7 +140178,7 @@ class ClientFontChangesListener {
     }
 }
 
-;// ./src/common/model/simple-sentence-model-builder.ts
+;// ../dev-richedit-common/dist/model/simple-sentence-model-builder.js
 
 
 class SimpleSentenceWord {
@@ -140239,7 +140285,7 @@ class SimpleSentenceStructureBuilder {
     }
 }
 
-;// ./src/client/client-spell-checker.ts
+;// ./src/client-spell-checker.ts
 
 
 
@@ -140314,7 +140360,7 @@ class ClientSpellChecker extends SpellChecker {
     }
 }
 
-;// ./src/client/client-rich-edit-core.ts
+;// ./src/client-rich-edit-core.ts
 
 
 
@@ -140368,7 +140414,7 @@ class ClientRichEditCore extends RichEditCore {
 ;// external "DevExpress.data.DataSource"
 var external_DevExpress_data_DataSource_namespaceObject = DevExpress.data.DataSource;
 var external_DevExpress_data_DataSource_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_data_DataSource_namespaceObject);
-;// ./src/client/data-source-helper.ts
+;// ./src/data-source-helper.ts
 
 class DataSourceHelper {
     static getDxDataSource(datasource) {
@@ -140378,7 +140424,7 @@ class DataSourceHelper {
     }
 }
 
-;// ./src/client/localization.ts
+;// ./src/localization.ts
 
 
 
@@ -140419,7 +140465,7 @@ var external_DevExpress_ui_dxForm_default = /*#__PURE__*/__webpack_require__.n(e
 ;// external "DevExpress.ui.dxPopup"
 var external_DevExpress_ui_dxPopup_namespaceObject = DevExpress.ui.dxPopup;
 var external_DevExpress_ui_dxPopup_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxPopup_namespaceObject);
-;// ./src/client/dialogs/dialog-base.ts
+;// ./src/dialogs/dialog-base.ts
 
 
 
@@ -140508,7 +140554,7 @@ class DialogBase {
     }
 }
 
-;// ./src/client/dialogs/alert-dialog.ts
+;// ./src/dialogs/alert-dialog.ts
 
 
 
@@ -140565,7 +140611,7 @@ var external_DevExpress_ui_dxRadioGroup_default = /*#__PURE__*/__webpack_require
 ;// external "DevExpress.ui.dxTextBox"
 var external_DevExpress_ui_dxTextBox_namespaceObject = DevExpress.ui.dxTextBox;
 var external_DevExpress_ui_dxTextBox_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxTextBox_namespaceObject);
-;// ./src/client/dialogs/bookmark-dialog.ts
+;// ./src/dialogs/bookmark-dialog.ts
 
 
 
@@ -140755,7 +140801,7 @@ class BookmarkInfoForDialog {
     }
 }
 
-;// ./src/client/dialogs/delete-table-cells-dialog.ts
+;// ./src/dialogs/delete-table-cells-dialog.ts
 
 
 
@@ -140792,7 +140838,7 @@ class DeleteTableCellsDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/find-replace-dialog.ts
+;// ./src/dialogs/find-replace-dialog.ts
 
 
 
@@ -141038,7 +141084,7 @@ class FindReplaceDialog extends DialogBase {
     updateParameters(_parameters, _data) { }
 }
 
-;// ./src/client/dialogs/finish-and-merge-dialog.ts
+;// ./src/dialogs/finish-and-merge-dialog.ts
 
 
 
@@ -141164,7 +141210,7 @@ class FinishAndMergeDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/font-dialog.ts
+;// ./src/dialogs/font-dialog.ts
 
 
 
@@ -141362,7 +141408,7 @@ class FontDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/hyperlink-dialog.ts
+;// ./src/dialogs/hyperlink-dialog.ts
 
 
 
@@ -141529,7 +141575,7 @@ class HyperlinkDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/insert-merge-field-dialog.ts
+;// ./src/dialogs/insert-merge-field-dialog.ts
 
 
 
@@ -141628,7 +141674,7 @@ class InsertMergeFieldDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/insert-table-cells-dialog.ts
+;// ./src/dialogs/insert-table-cells-dialog.ts
 
 
 
@@ -141665,7 +141711,7 @@ class InsertTableCellsDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/insert-table-dialog.ts
+;// ./src/dialogs/insert-table-dialog.ts
 
 
 class InsertTableDialog extends DialogBase {
@@ -141707,7 +141753,7 @@ class InsertTableDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/page-setup-dialog.ts
+;// ./src/dialogs/page-setup-dialog.ts
 
 
 
@@ -142034,7 +142080,7 @@ class PageSetupDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/paragraph-dialog.ts
+;// ./src/dialogs/paragraph-dialog.ts
 
 
 
@@ -142303,7 +142349,7 @@ class ParagraphDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/split-table-cells-dialog.ts
+;// ./src/dialogs/split-table-cells-dialog.ts
 
 
 class SplitTableCellsDialog extends DialogBase {
@@ -142358,7 +142404,7 @@ class SplitTableCellsDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/tabs-dialog.ts
+;// ./src/dialogs/tabs-dialog.ts
 
 
 
@@ -142645,7 +142691,7 @@ class TabsDialog extends DialogBase {
     }
 }
 
-;// ./src/client/dialogs/dialog-manager.ts
+;// ./src/dialogs/dialog-manager.ts
 
 
 
@@ -142700,11 +142746,451 @@ class DialogManager {
     }
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_type.js
+/**
+ * DevExtreme (esm/__internal/core/utils/m_type.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+const types = {
+    "[object Array]": "array",
+    "[object Date]": "date",
+    "[object Object]": "object",
+    "[object String]": "string"
+};
+const m_type_type = function(object) {
+    if (null === object) {
+        return "null"
+    }
+    const typeOfObject = Object.prototype.toString.call(object);
+    return "object" === typeof object ? types[typeOfObject] || "object" : typeof object
+};
+const isBoolean = function(object) {
+    return "boolean" === typeof object
+};
+const isExponential = function(value) {
+    return isNumeric(value) && -1 !== value.toString().indexOf("e")
+};
+const isDate = function(object) {
+    return "date" === m_type_type(object)
+};
+const m_type_isDefined = function(object) {
+    return null !== object && void 0 !== object
+};
+const isFunction = function(object) {
+    return "function" === typeof object
+};
+const m_type_isString = function(object) {
+    return "string" === typeof object
+};
+const isNumeric = function(object) {
+    return "number" === typeof object && isFinite(object) || !isNaN(object - parseFloat(object))
+};
+const isObject = function(object) {
+    return "object" === m_type_type(object)
+};
+const isEmptyObject = function(object) {
+    let property;
+    for (property in object) {
+        return false
+    }
+    return true
+};
+const isPlainObject = function(object) {
+    if (!object || "object" !== m_type_type(object)) {
+        return false
+    }
+    const proto = Object.getPrototypeOf(object);
+    if (!proto) {
+        return true
+    }
+    const ctor = Object.hasOwnProperty.call(proto, "constructor") && proto.constructor;
+    return "function" === typeof ctor && Object.toString.call(ctor) === Object.toString.call(Object)
+};
+const isPrimitive = function(value) {
+    return !["object", "array", "function"].includes(m_type_type(value))
+};
+const isWindow = function(object) {
+    return null != object && object === object.window
+};
+const isRenderer = function(object) {
+    return !!object && !!(object.jquery || object.dxRenderer)
+};
+const isPromise = function(object) {
+    return !!object && isFunction(object.then)
+};
+const isDeferred = function(object) {
+    return !!object && isFunction(object.done) && isFunction(object.fail)
+};
+const isEvent = function(object) {
+    return !!(object && object.preventDefault)
+};
+
+/* harmony default export */ var m_type = ((/* unused pure expression or super */ null && ({
+    isBoolean: isBoolean,
+    isDate: isDate,
+    isDeferred: isDeferred,
+    isDefined: m_type_isDefined,
+    isEmptyObject: isEmptyObject,
+    isEvent: isEvent,
+    isExponential: isExponential,
+    isFunction: isFunction,
+    isNumeric: isNumeric,
+    isObject: isObject,
+    isPlainObject: isPlainObject,
+    isPrimitive: isPrimitive,
+    isPromise: isPromise,
+    isRenderer: isRenderer,
+    isString: m_type_isString,
+    isWindow: isWindow,
+    type: m_type_type
+})));
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_extend.js
+/**
+ * DevExtreme (esm/__internal/core/utils/m_extend.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+const extendFromObject = function(target, source, overrideExistingValues) {
+    const result = target || {};
+    for (const prop in source) {
+        if (Object.prototype.hasOwnProperty.call(source, prop)) {
+            const value = source[prop];
+            if (!(prop in result) || overrideExistingValues) {
+                result[prop] = value
+            }
+        }
+    }
+    return result
+};
+const extend = function extend() {
+    let target = (arguments.length <= 0 ? void 0 : arguments[0]) || {};
+    let i = 1;
+    let deep = false;
+    if ("boolean" === typeof target) {
+        deep = target;
+        target = (arguments.length <= 1 ? void 0 : arguments[1]) || {};
+        i += 1
+    }
+    for (; i < arguments.length; i += 1) {
+        const source = i < 0 || arguments.length <= i ? void 0 : arguments[i];
+        if (null == source) {
+            continue
+        }
+        for (const key in source) {
+            const targetValue = target[key];
+            const sourceValue = source[key];
+            let sourceValueIsArray = false;
+            let clone;
+            if ("__proto__" === key || "constructor" === key || target === sourceValue) {
+                continue
+            }
+            if (deep && sourceValue && (isPlainObject(sourceValue) || (sourceValueIsArray = Array.isArray(sourceValue)))) {
+                if (sourceValueIsArray) {
+                    clone = targetValue && Array.isArray(targetValue) ? targetValue : []
+                } else {
+                    clone = targetValue && isPlainObject(targetValue) ? targetValue : {}
+                }
+                target[key] = extend(deep, clone, sourceValue)
+            } else if (void 0 !== sourceValue) {
+                target[key] = sourceValue
+            }
+        }
+    }
+    return target
+};
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/string.js
+/**
+ * DevExtreme (esm/__internal/core/utils/string.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+const string_encodeHtml = function() {
+    const encodeRegExp = [new RegExp("&", "g"), new RegExp('"', "g"), new RegExp("'", "g"), new RegExp("<", "g"), new RegExp(">", "g")];
+    return function(str) {
+        return String(str).replace(encodeRegExp[0], "&amp;").replace(encodeRegExp[1], "&quot;").replace(encodeRegExp[2], "&#39;").replace(encodeRegExp[3], "&lt;").replace(encodeRegExp[4], "&gt;")
+    }
+}();
+const splitQuad = function(raw) {
+    switch (typeof raw) {
+        case "string":
+            return raw.split(/\s+/, 4);
+        case "object":
+            return [raw.x || raw.h || raw.left, raw.y || raw.v || raw.top, raw.x || raw.h || raw.right, raw.y || raw.v || raw.bottom];
+        case "number":
+            return [raw];
+        default:
+            return raw
+    }
+};
+const quadToObject = function(raw) {
+    const quad = splitQuad(raw);
+    let left = parseInt(quad && quad[0], 10);
+    let top = parseInt(quad && quad[1], 10);
+    let right = parseInt(quad && quad[2], 10);
+    let bottom = parseInt(quad && quad[3], 10);
+    if (!isFinite(left)) {
+        left = 0
+    }
+    if (!isFinite(top)) {
+        top = left
+    }
+    if (!isFinite(right)) {
+        right = left
+    }
+    if (!isFinite(bottom)) {
+        bottom = top
+    }
+    return {
+        top: top,
+        right: right,
+        bottom: bottom,
+        left: left
+    }
+};
+function string_format(template) {
+    for (var _len = arguments.length, values = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+        values[_key - 1] = arguments[_key]
+    }
+    if (isFunction(template)) {
+        return template(...values)
+    }
+    let result = template;
+    values.forEach((value, index) => {
+        const replacement = m_type_isString(value) ? value.replace(/\$/g, "$$$$") : value;
+        const placeholderReg = new RegExp(`\\{${index}\\}`, "gm");
+        result = result.replace(placeholderReg, replacement)
+    });
+    return result
+}
+const isEmpty = function() {
+    const SPACE_REGEXP = /\s/g;
+    return function(text) {
+        return !text || !text.replace(SPACE_REGEXP, "")
+    }
+}();
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/string.js
+/**
+ * DevExtreme (esm/core/utils/string.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_console.js
+/**
+ * DevExtreme (esm/__internal/core/utils/m_console.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+const noop = function() {};
+const getConsoleMethod = function(method) {
+    if ("undefined" === typeof console || !isFunction(console[method])) {
+        return noop
+    }
+    return console[method].bind(console)
+};
+const logger = {
+    log: getConsoleMethod("log"),
+    info: getConsoleMethod("info"),
+    warn: getConsoleMethod("warn"),
+    error: getConsoleMethod("error")
+};
+const debug = function() {
+    function assert(condition, message) {
+        if (!condition) {
+            throw new Error(message)
+        }
+    }
+    return {
+        assert: assert,
+        assertParam: function(parameter, message) {
+            assert(null !== parameter && void 0 !== parameter, message)
+        }
+    }
+}();
+/* harmony default export */ var m_console = ({
+    logger: logger,
+    debug: debug
+});
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/error.js
+/**
+ * DevExtreme (esm/__internal/core/utils/error.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+
+
+
+const ERROR_URL = `https://js.devexpress.com/error/${(/* inlined export .version */"26.1.6").split(".").slice(0,2).join("_")}/`;
+
+function error_error(baseErrors, errors) {
+    function getErrorUrl(id) {
+        return ERROR_URL + id
+    }
+
+    function formatDetails(id, args) {
+        const formatArgs = [exports.ERROR_MESSAGES[id], ...args];
+        return string_format.apply(this, formatArgs).replace(/\.*\s*?$/, "")
+    }
+
+    function formatMessage(id, details) {
+        const kind = null !== id && void 0 !== id && id.startsWith("W") ? "warning" : "error";
+        return string_format.apply(this, ["{0} - {1}.\n\nFor additional information on this {2} message, see: {3}", id, details, kind, getErrorUrl(id)])
+    }
+
+    function makeError(_ref2) {
+        let [id, ...args] = _ref2;
+        const details = formatDetails(id, args);
+        const url = getErrorUrl(id);
+        const message = formatMessage(id, details);
+        return extend(new Error(message), {
+            __id: id,
+            __details: details,
+            url: url
+        })
+    }
+    const exports = {
+        ERROR_MESSAGES: extend(errors, baseErrors),
+        Error: function() {
+            for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+                args[_key] = arguments[_key]
+            }
+            return makeError(args)
+        },
+        log() {
+            for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+                args[_key2] = arguments[_key2]
+            }
+            const [id] = args;
+            let method = "log";
+            if (/^E\d+$/.test(id)) {
+                method = "error"
+            } else if (/^W\d+$/.test(id)) {
+                method = "warn"
+            }
+            m_console.logger[method]("log" === method ? id : function(_ref) {
+                let [id, ...details] = _ref;
+                return formatMessage(id, formatDetails(id, details))
+            }(args))
+        }
+    };
+    return exports
+}
+
+/* harmony default export */ var utils_error = ((/* unused pure expression or super */ null && (error_error)));
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/error.js
+/**
+ * DevExtreme (esm/core/utils/error.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+/* harmony default export */ var core_utils_error = (error_error);
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/errors.js
+/**
+ * DevExtreme (esm/__internal/core/errors.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
+ *
+ * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
+ * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
+ */
+
+/* harmony default export */ var errors = (core_utils_error({
+    E0001: "Method is not implemented",
+    E0002: "Member name collision: {0}",
+    E0003: "A class must be instantiated using the 'new' keyword",
+    E0004: "The NAME property of the component is not specified",
+    E0005: "Unknown device",
+    E0006: "Unknown endpoint key is requested",
+    E0007: "'Invalidate' method is called outside the update transaction",
+    E0008: "Type of the option name is not appropriate to create an action",
+    E0009: "Component '{0}' has not been initialized for an element",
+    E0010: "Animation configuration with the '{0}' type requires '{1}' configuration as {2}",
+    E0011: "Unknown animation type '{0}'",
+    E0012: "jQuery version is too old. Please upgrade jQuery to 1.10.0 or later",
+    E0013: "KnockoutJS version is too old. Please upgrade KnockoutJS to 2.3.0 or later",
+    E0014: "The 'release' method shouldn't be called for an unlocked Lock object",
+    E0015: "Queued task returned an unexpected result",
+    E0017: "Event namespace is not defined",
+    E0018: "DevExpress.ui.DevExpressPopup widget is required",
+    E0020: "Template engine '{0}' is not supported",
+    E0021: "Unknown theme is set: {0}",
+    E0022: "LINK[rel=DevExpress-theme] tags must go before DevExpress included scripts",
+    E0023: "Template name is not specified",
+    E0024: "DevExtreme bundle already included",
+    E0025: "Unexpected argument type",
+    E0100: "Unknown validation type is detected",
+    E0101: "Misconfigured range validation rule is detected",
+    E0102: "Misconfigured comparison validation rule is detected",
+    E0103: "validationCallback of an asynchronous rule should return a jQuery or a native promise",
+    E0110: "Unknown validation group is detected",
+    E0120: "Adapter for a DevExpressValidator component cannot be configured",
+    E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
+    E0122: "AIIntegration: The sendRequest method is missing.",
+    E0123: "Disallowed property name in expression: '{0}'",
+    W0000: "'{0}' is deprecated in {1}. {2}",
+    W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
+    W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
+    W0003: "{0} - '{1}' property is deprecated in {2}. {3}",
+    W0004: "Timeout for theme loading is over: {0}",
+    W0005: "'{0}' event is deprecated in {1}. {2}",
+    W0006: "Invalid recurrence rule: '{0}'",
+    W0007: "'{0}' Globalize culture is not defined",
+    W0008: "Invalid view type: {0}",
+    W0009: "Invalid time zone name: '{0}'",
+    W0010: "{0} is deprecated in {1}. {2}",
+    W0011: "Number parsing is invoked while the parser is not defined",
+    W0012: "Date parsing is invoked while the parser is not defined",
+    W0013: "'{0}' file is deprecated in {1}. {2}",
+    W0014: "{0} - '{1}' type is deprecated in {2}. {3}",
+    W0015: "Instead of returning a value from the '{0}' function, write it into the '{1}' field of the function's parameter.",
+    W0016: 'The "{0}" option does not accept the "{1}" value since v{2}. {3}.',
+    W0017: 'Setting the "{0}" property with a function is deprecated since v21.2',
+    W0018: 'Setting the "position" property with a function is deprecated since v21.2',
+    W0019: "DevExtreme: Unable to Locate a Valid License Key.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nIf you are using a 30-day trial version of DevExtreme, you must uninstall all copies of DevExtreme once your 30-day trial period expires. For terms and conditions that govern use of DevExtreme UI components/libraries, please refer to the DevExtreme End User License Agreement: https://js.devexpress.com/EULAs/DevExtremeComplete.\n\nTo use DevExtreme in a commercial project, you must purchase a license. For pricing/licensing options, please visit: https://js.devexpress.com/Buy.\n\nIf you have licensing-related questions or need help with a purchase, please email clientservices@devexpress.com.\n\n",
+    W0020: "DevExtreme: License Key Has Expired.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nA mismatch exists between the license key used and the DevExtreme version referenced in this project.\n\nTo proceed, you can:\n\u2022 use a version of DevExtreme linked to your license key: https://www.devexpress.com/ClientCenter/DownloadManager\n\u2022 renew your DevExpress Subscription: https://www.devexpress.com/buy/renew (once you renew your subscription, you will be entitled to product updates and support service as defined in the DevExtreme End User License Agreement)\n\nIf you have licensing-related questions or need help with a renewal, please email clientservices@devexpress.com.\n\n",
+    W0021: "DevExtreme: License Key Verification Has Failed.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nTo verify your DevExtreme license, make certain to specify a correct key in the GlobalConfig. If you continue to encounter this error, please visit https://www.devexpress.com/ClientCenter/DownloadManager to obtain a valid license key.\n\nIf you have a valid license and this problem persists, please submit a support ticket via the DevExpress Support Center. We will be happy to follow-up: https://supportcenter.devexpress.com/ticket/create.\n\n",
+    W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n"
+}));
+
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/cldr-data/parent_locales.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/parent_locales.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142886,11 +143372,11 @@ class DialogManager {
     "zh-Hant-MO": "zh-Hant-HK"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/parentLocale.js
 /**
  * DevExtreme (esm/__internal/core/localization/parentLocale.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -142905,178 +143391,18 @@ const PARENT_LOCALE_SEPARATOR = "-";
 });
 __webpack_require__.dn(parentLocale);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_type.js
-/**
- * DevExtreme (esm/__internal/core/utils/m_type.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-const types = {
-    "[object Array]": "array",
-    "[object Date]": "date",
-    "[object Object]": "object",
-    "[object String]": "string"
-};
-const m_type_type = function(object) {
-    if (null === object) {
-        return "null"
-    }
-    const typeOfObject = Object.prototype.toString.call(object);
-    return "object" === typeof object ? types[typeOfObject] || "object" : typeof object
-};
-const isBoolean = function(object) {
-    return "boolean" === typeof object
-};
-const isExponential = function(value) {
-    return isNumeric(value) && -1 !== value.toString().indexOf("e")
-};
-const isDate = function(object) {
-    return "date" === m_type_type(object)
-};
-const m_type_isDefined = function(object) {
-    return null !== object && void 0 !== object
-};
-const isFunction = function(object) {
-    return "function" === typeof object
-};
-const m_type_isString = function(object) {
-    return "string" === typeof object
-};
-const isNumeric = function(object) {
-    return "number" === typeof object && isFinite(object) || !isNaN(object - parseFloat(object))
-};
-const isObject = function(object) {
-    return "object" === m_type_type(object)
-};
-const isEmptyObject = function(object) {
-    let property;
-    for (property in object) {
-        return false
-    }
-    return true
-};
-const isPlainObject = function(object) {
-    if (!object || "object" !== m_type_type(object)) {
-        return false
-    }
-    const proto = Object.getPrototypeOf(object);
-    if (!proto) {
-        return true
-    }
-    const ctor = Object.hasOwnProperty.call(proto, "constructor") && proto.constructor;
-    return "function" === typeof ctor && Object.toString.call(ctor) === Object.toString.call(Object)
-};
-const isPrimitive = function(value) {
-    return !["object", "array", "function"].includes(m_type_type(value))
-};
-const isWindow = function(object) {
-    return null != object && object === object.window
-};
-const isRenderer = function(object) {
-    return !!object && !!(object.jquery || object.dxRenderer)
-};
-const isPromise = function(object) {
-    return !!object && isFunction(object.then)
-};
-const isDeferred = function(object) {
-    return !!object && isFunction(object.done) && isFunction(object.fail)
-};
-const isEvent = function(object) {
-    return !!(object && object.preventDefault)
-};
-
-/* harmony default export */ var m_type = ((/* unused pure expression or super */ null && ({
-    isBoolean: isBoolean,
-    isDate: isDate,
-    isDeferred: isDeferred,
-    isDefined: m_type_isDefined,
-    isEmptyObject: isEmptyObject,
-    isEvent: isEvent,
-    isExponential: isExponential,
-    isFunction: isFunction,
-    isNumeric: isNumeric,
-    isObject: isObject,
-    isPlainObject: isPlainObject,
-    isPrimitive: isPrimitive,
-    isPromise: isPromise,
-    isRenderer: isRenderer,
-    isString: m_type_isString,
-    isWindow: isWindow,
-    type: m_type_type
-})));
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_extend.js
-/**
- * DevExtreme (esm/__internal/core/utils/m_extend.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-const extendFromObject = function(target, source, overrideExistingValues) {
-    target = target || {};
-    for (const prop in source) {
-        if (Object.prototype.hasOwnProperty.call(source, prop)) {
-            const value = source[prop];
-            if (!(prop in target) || overrideExistingValues) {
-                target[prop] = value
-            }
-        }
-    }
-    return target
-};
-const extend = function(target) {
-    target = target || {};
-    let i = 1;
-    let deep = false;
-    if ("boolean" === typeof target) {
-        deep = target;
-        target = arguments[1] || {};
-        i++
-    }
-    for (; i < arguments.length; i++) {
-        const source = arguments[i];
-        if (null == source) {
-            continue
-        }
-        for (const key in source) {
-            const targetValue = target[key];
-            const sourceValue = source[key];
-            let sourceValueIsArray = false;
-            let clone;
-            if ("__proto__" === key || "constructor" === key || target === sourceValue) {
-                continue
-            }
-            if (deep && sourceValue && (isPlainObject(sourceValue) || (sourceValueIsArray = Array.isArray(sourceValue)))) {
-                if (sourceValueIsArray) {
-                    clone = targetValue && Array.isArray(targetValue) ? targetValue : []
-                } else {
-                    clone = targetValue && isPlainObject(targetValue) ? targetValue : {}
-                }
-                target[key] = extend(deep, clone, sourceValue)
-            } else if (void 0 !== sourceValue) {
-                target[key] = sourceValue
-            }
-        }
-    }
-    return target
-};
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_iterator.js
 /**
  * DevExtreme (esm/__internal/core/utils/m_iterator.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
-const m_iterator_map = (values, callback) => {
+const hasLength = values => "length" in values;
+
+function m_iterator_map(values, callback) {
     if (Array.isArray(values)) {
         return values.map(callback)
     }
@@ -143085,13 +143411,14 @@ const m_iterator_map = (values, callback) => {
         result.push(callback(values[key], key))
     }
     return result
-};
-const each = (values, callback) => {
+}
+
+function each(values, callback) {
     if (!values) {
         return
     }
-    if ("length" in values) {
-        for (let i = 0; i < values.length; i++) {
+    if (hasLength(values)) {
+        for (let i = 0; i < values.length; i += 1) {
             if (false === callback.call(values[i], i, values[i])) {
                 break
             }
@@ -143104,24 +143431,25 @@ const each = (values, callback) => {
         }
     }
     return values
-};
-const reverseEach = (array, callback) => {
+}
+
+function reverseEach(array, callback) {
     if (!array || !("length" in array) || 0 === array.length) {
         return
     }
-    for (let i = array.length - 1; i >= 0; i--) {
+    for (let i = array.length - 1; i >= 0; i -= 1) {
         if (false === callback.call(array[i], i, array[i])) {
             break
         }
     }
-};
+}
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/dependency_injector.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/dependency_injector.js
 /**
  * DevExtreme (esm/__internal/core/utils/dependency_injector.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143211,11 +143539,11 @@ function injector(object) {
 }
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/core.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/core.js
 /**
  * DevExtreme (esm/__internal/core/localization/core.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143253,11 +143581,11 @@ const DEFAULT_LOCALE = "en";
     }
 }));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/core/localization/core.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/core/localization/core.js
 /**
  * DevExtreme (esm/common/core/localization/core.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143265,309 +143593,30 @@ const DEFAULT_LOCALE = "en";
 
 /* harmony default export */ var localization_core = (core);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_string.js
-/**
- * DevExtreme (esm/__internal/core/utils/m_string.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-const m_string_encodeHtml = function() {
-    const encodeRegExp = [new RegExp("&", "g"), new RegExp('"', "g"), new RegExp("'", "g"), new RegExp("<", "g"), new RegExp(">", "g")];
-    return function(str) {
-        return String(str).replace(encodeRegExp[0], "&amp;").replace(encodeRegExp[1], "&quot;").replace(encodeRegExp[2], "&#39;").replace(encodeRegExp[3], "&lt;").replace(encodeRegExp[4], "&gt;")
-    }
-}();
-const splitQuad = function(raw) {
-    switch (typeof raw) {
-        case "string":
-            return raw.split(/\s+/, 4);
-        case "object":
-            return [raw.x || raw.h || raw.left, raw.y || raw.v || raw.top, raw.x || raw.h || raw.right, raw.y || raw.v || raw.bottom];
-        case "number":
-            return [raw];
-        default:
-            return raw
-    }
-};
-const quadToObject = function(raw) {
-    const quad = splitQuad(raw);
-    let left = parseInt(quad && quad[0], 10);
-    let top = parseInt(quad && quad[1], 10);
-    let right = parseInt(quad && quad[2], 10);
-    let bottom = parseInt(quad && quad[3], 10);
-    if (!isFinite(left)) {
-        left = 0
-    }
-    if (!isFinite(top)) {
-        top = left
-    }
-    if (!isFinite(right)) {
-        right = left
-    }
-    if (!isFinite(bottom)) {
-        bottom = top
-    }
-    return {
-        top: top,
-        right: right,
-        bottom: bottom,
-        left: left
-    }
-};
-function m_string_format(template) {
-    for (var _len = arguments.length, values = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
-        values[_key - 1] = arguments[_key]
-    }
-    if (isFunction(template)) {
-        return template(...values)
-    }
-    values.forEach((value, index) => {
-        if (m_type_isString(value)) {
-            value = value.replace(/\$/g, "$$$$")
-        }
-        const placeholderReg = new RegExp(`\\{${index}\\}`, "gm");
-        template = template.replace(placeholderReg, value)
-    });
-    return template
-}
-const isEmpty = function() {
-    const SPACE_REGEXP = /\s/g;
-    return function(text) {
-        return !text || !text.replace(SPACE_REGEXP, "")
-    }
-}();
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/string.js
-/**
- * DevExtreme (esm/core/utils/string.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_console.js
-/**
- * DevExtreme (esm/__internal/core/utils/m_console.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-const noop = function() {};
-const getConsoleMethod = function(method) {
-    if ("undefined" === typeof console || !isFunction(console[method])) {
-        return noop
-    }
-    return console[method].bind(console)
-};
-const logger = {
-    log: getConsoleMethod("log"),
-    info: getConsoleMethod("info"),
-    warn: getConsoleMethod("warn"),
-    error: getConsoleMethod("error")
-};
-const debug = function() {
-    function assert(condition, message) {
-        if (!condition) {
-            throw new Error(message)
-        }
-    }
-    return {
-        assert: assert,
-        assertParam: function(parameter, message) {
-            assert(null !== parameter && void 0 !== parameter, message)
-        }
-    }
-}();
-/* harmony default export */ var m_console = ({
-    logger: logger,
-    debug: debug
-});
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_error.js
-/**
- * DevExtreme (esm/__internal/core/utils/m_error.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-
-
-const ERROR_URL = `https://js.devexpress.com/error/${(/* inlined export .version */"26.1.5").split(".").slice(0,2).join("_")}/`;
-
-function m_error_error(baseErrors, errors) {
-    const exports = {
-        ERROR_MESSAGES: extend(errors, baseErrors),
-        Error: function() {
-            for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
-                args[_key] = arguments[_key]
-            }
-            return function(args) {
-                const id = args[0];
-                args = args.slice(1);
-                const details = formatDetails(id, args);
-                const url = getErrorUrl(id);
-                const message = formatMessage(id, details);
-                return extend(new Error(message), {
-                    __id: id,
-                    __details: details,
-                    url: url
-                })
-            }(args)
-        },
-        log() {
-            for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
-                args[_key2] = arguments[_key2]
-            }
-            const id = args[0];
-            let method = "log";
-            if (/^E\d+$/.test(id)) {
-                method = "error"
-            } else if (/^W\d+$/.test(id)) {
-                method = "warn"
-            }
-            m_console.logger[method]("log" === method ? id : function(args) {
-                const id = args[0];
-                args = args.slice(1);
-                return formatMessage(id, formatDetails(id, args))
-            }(args))
-        }
-    };
-
-    function formatDetails(id, args) {
-        args = [exports.ERROR_MESSAGES[id]].concat(args);
-        return m_string_format.apply(this, args).replace(/\.*\s*?$/, "")
-    }
-
-    function formatMessage(id, details) {
-        const kind = null !== id && void 0 !== id && id.startsWith("W") ? "warning" : "error";
-        return m_string_format.apply(this, ["{0} - {1}.\n\nFor additional information on this {2} message, see: {3}", id, details, kind, getErrorUrl(id)])
-    }
-
-    function getErrorUrl(id) {
-        return ERROR_URL + id
-    }
-    return exports
-}
-
-/* harmony default export */ var m_error = ((/* unused pure expression or super */ null && (m_error_error)));
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/error.js
-/**
- * DevExtreme (esm/core/utils/error.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-/* harmony default export */ var utils_error = (m_error_error);
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/m_errors.js
-/**
- * DevExtreme (esm/__internal/core/m_errors.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-/* harmony default export */ var m_errors = (utils_error({
-    E0001: "Method is not implemented",
-    E0002: "Member name collision: {0}",
-    E0003: "A class must be instantiated using the 'new' keyword",
-    E0004: "The NAME property of the component is not specified",
-    E0005: "Unknown device",
-    E0006: "Unknown endpoint key is requested",
-    E0007: "'Invalidate' method is called outside the update transaction",
-    E0008: "Type of the option name is not appropriate to create an action",
-    E0009: "Component '{0}' has not been initialized for an element",
-    E0010: "Animation configuration with the '{0}' type requires '{1}' configuration as {2}",
-    E0011: "Unknown animation type '{0}'",
-    E0012: "jQuery version is too old. Please upgrade jQuery to 1.10.0 or later",
-    E0013: "KnockoutJS version is too old. Please upgrade KnockoutJS to 2.3.0 or later",
-    E0014: "The 'release' method shouldn't be called for an unlocked Lock object",
-    E0015: "Queued task returned an unexpected result",
-    E0017: "Event namespace is not defined",
-    E0018: "DevExpress.ui.DevExpressPopup widget is required",
-    E0020: "Template engine '{0}' is not supported",
-    E0021: "Unknown theme is set: {0}",
-    E0022: "LINK[rel=DevExpress-theme] tags must go before DevExpress included scripts",
-    E0023: "Template name is not specified",
-    E0024: "DevExtreme bundle already included",
-    E0025: "Unexpected argument type",
-    E0100: "Unknown validation type is detected",
-    E0101: "Misconfigured range validation rule is detected",
-    E0102: "Misconfigured comparison validation rule is detected",
-    E0103: "validationCallback of an asynchronous rule should return a jQuery or a native promise",
-    E0110: "Unknown validation group is detected",
-    E0120: "Adapter for a DevExpressValidator component cannot be configured",
-    E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
-    E0122: "AIIntegration: The sendRequest method is missing.",
-    E0123: "Disallowed property name in expression: '{0}'",
-    W0000: "'{0}' is deprecated in {1}. {2}",
-    W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
-    W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
-    W0003: "{0} - '{1}' property is deprecated in {2}. {3}",
-    W0004: "Timeout for theme loading is over: {0}",
-    W0005: "'{0}' event is deprecated in {1}. {2}",
-    W0006: "Invalid recurrence rule: '{0}'",
-    W0007: "'{0}' Globalize culture is not defined",
-    W0008: "Invalid view type: {0}",
-    W0009: "Invalid time zone name: '{0}'",
-    W0010: "{0} is deprecated in {1}. {2}",
-    W0011: "Number parsing is invoked while the parser is not defined",
-    W0012: "Date parsing is invoked while the parser is not defined",
-    W0013: "'{0}' file is deprecated in {1}. {2}",
-    W0014: "{0} - '{1}' type is deprecated in {2}. {3}",
-    W0015: "Instead of returning a value from the '{0}' function, write it into the '{1}' field of the function's parameter.",
-    W0016: 'The "{0}" option does not accept the "{1}" value since v{2}. {3}.',
-    W0017: 'Setting the "{0}" property with a function is deprecated since v21.2',
-    W0018: 'Setting the "position" property with a function is deprecated since v21.2',
-    W0019: "DevExtreme: Unable to Locate a Valid License Key.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nIf you are using a 30-day trial version of DevExtreme, you must uninstall all copies of DevExtreme once your 30-day trial period expires. For terms and conditions that govern use of DevExtreme UI components/libraries, please refer to the DevExtreme End User License Agreement: https://js.devexpress.com/EULAs/DevExtremeComplete.\n\nTo use DevExtreme in a commercial project, you must purchase a license. For pricing/licensing options, please visit: https://js.devexpress.com/Buy.\n\nIf you have licensing-related questions or need help with a purchase, please email clientservices@devexpress.com.\n\n",
-    W0020: "DevExtreme: License Key Has Expired.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nA mismatch exists between the license key used and the DevExtreme version referenced in this project.\n\nTo proceed, you can:\n\u2022 use a version of DevExtreme linked to your license key: https://www.devexpress.com/ClientCenter/DownloadManager\n\u2022 renew your DevExpress Subscription: https://www.devexpress.com/buy/renew (once you renew your subscription, you will be entitled to product updates and support service as defined in the DevExtreme End User License Agreement)\n\nIf you have licensing-related questions or need help with a renewal, please email clientservices@devexpress.com.\n\n",
-    W0021: "DevExtreme: License Key Verification Has Failed.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nTo verify your DevExtreme license, make certain to specify a correct key in the GlobalConfig. If you continue to encounter this error, please visit https://www.devexpress.com/ClientCenter/DownloadManager to obtain a valid license key.\n\nIf you have a valid license and this problem persists, please submit a support ticket via the DevExpress Support Center. We will be happy to follow-up: https://supportcenter.devexpress.com/ticket/create.\n\n",
-    W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n"
-}));
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/errors.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/errors.js
 /**
  * DevExtreme (esm/core/errors.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var errors = (m_errors);
+/* harmony default export */ var core_errors = (errors);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/m_config.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/config.js
 /**
- * DevExtreme (esm/__internal/core/m_config.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/config.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
+const normalizeToJSONString = optionsString => optionsString.replace(/'/g, '"').replace(/,\s*([\]}])/g, "$1").replace(/([{,])\s*([^":\s]+)\s*:/g, '$1"$2":');
 const config = {
     rtlEnabled: false,
     defaultCurrency: "USD",
@@ -143607,21 +143656,18 @@ const config = {
         direction: "auto"
     },
     optionsParser: optionsString => {
-        if ("{" !== optionsString.trim().charAt(0)) {
-            optionsString = `{${optionsString}}`
-        }
+        const normalizedString = !optionsString.trim().startsWith("{") ? `{${optionsString}}` : optionsString;
         try {
-            return JSON.parse(optionsString)
+            return JSON.parse(normalizedString)
         } catch (ex) {
             try {
-                return JSON.parse(normalizeToJSONString(optionsString))
+                return JSON.parse(normalizeToJSONString(normalizedString))
             } catch (exNormalize) {
-                throw errors.Error("E3018", ex, optionsString)
+                throw core_errors.Error("E3018", ex, normalizedString)
             }
         }
     }
 };
-const normalizeToJSONString = optionsString => optionsString.replace(/'/g, '"').replace(/,\s*([\]}])/g, "$1").replace(/([{,])\s*([^":\s]+)\s*:/g, '$1"$2":');
 const deprecatedFields = ["decimalSeparator", "thousandsSeparator"];
 const configMethod = function() {
     if (!arguments.length) {
@@ -143631,35 +143677,36 @@ const configMethod = function() {
     deprecatedFields.forEach(deprecatedField => {
         if (newConfig[deprecatedField]) {
             const message = `Now, the ${deprecatedField} is selected based on the specified locale.`;
-            errors.log("W0003", "config", deprecatedField, "19.2", message)
+            core_errors.log("W0003", "config", deprecatedField, "19.2", message)
         }
     });
-    extend(config, newConfig)
+    extend(config, newConfig);
+    return
 };
 if ("undefined" !== typeof DevExpress && DevExpress.config) {
     configMethod(DevExpress.config)
 }
-/* harmony default export */ var m_config = (configMethod);
+/* harmony default export */ var core_config = (configMethod);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/config.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/config.js
 /**
  * DevExtreme (esm/common/config.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var common_config = (m_config);
+/* harmony default export */ var common_config = (core_config);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/templates/m_template_engine_registry.js
-/* unused harmony import specifier */ var m_template_engine_registry_errors;
-/* unused harmony import specifier */ var m_template_engine_registry_isString;
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/templates/template_engine_registry.js
+/* unused harmony import specifier */ var template_engine_registry_errors;
+/* unused harmony import specifier */ var template_engine_registry_isString;
 /**
- * DevExtreme (esm/__internal/core/templates/m_template_engine_registry.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/templates/template_engine_registry.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143672,10 +143719,10 @@ function registerTemplateEngine(name, templateEngine) {
     templateEngines[name] = templateEngine
 }
 function setTemplateEngine(templateEngine) {
-    if (m_template_engine_registry_isString(templateEngine)) {
+    if (template_engine_registry_isString(templateEngine)) {
         currentTemplateEngine = templateEngines[templateEngine];
         if (!currentTemplateEngine) {
-            throw m_template_engine_registry_errors.Error("E0020", templateEngine)
+            throw template_engine_registry_errors.Error("E0020", templateEngine)
         }
     } else {
         currentTemplateEngine = templateEngine
@@ -143685,34 +143732,23 @@ function getCurrentTemplateEngine() {
     return currentTemplateEngine
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/templates/template_engine_registry.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/templates/template_engine_registry.js
 /**
  * DevExtreme (esm/core/templates/template_engine_registry.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/m_set_template_engine.js
-/**
- * DevExtreme (esm/__internal/core/m_set_template_engine.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/set_template_engine.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/set_template_engine.js
 /* unused harmony import specifier */ var set_template_engine_setTemplateEngine;
 /**
  * DevExtreme (esm/common/set_template_engine.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143720,11 +143756,11 @@ function getCurrentTemplateEngine() {
 
 /* harmony default export */ var set_template_engine = ((/* unused pure expression or super */ null && (set_template_engine_setTemplateEngine)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common.js
 /**
  * DevExtreme (esm/common.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143734,23 +143770,23 @@ function getCurrentTemplateEngine() {
 
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/config.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/config.js
 /**
  * DevExtreme (esm/core/config.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var core_config = (common_config);
+/* harmony default export */ var esm_core_config = (common_config);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/global_format_config.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/global_format_config.js
 /**
  * DevExtreme (esm/__internal/core/global_format_config.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -143789,7 +143825,7 @@ const resolveConfigValue = value => {
 const resolveGlobalFormat = optionName => {
     const {
         [optionName]: optionValue
-    } = core_config();
+    } = esm_core_config();
     return resolveConfigValue(optionValue)
 };
 const getGlobalFormatByDataType = dataType => {
@@ -143809,7 +143845,7 @@ const getGlobalFormatByDataType = dataType => {
 const resolvePresetOverride = presetName => {
     const {
         dateTimeFormatPresets: presets
-    } = core_config();
+    } = esm_core_config();
     if (!presets || !isPlainObject(presets)) {
         return
     }
@@ -143825,11 +143861,11 @@ const resolvePresetOverride = presetName => {
     resolvePresetOverride: resolvePresetOverride
 })));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/cldr-data/first_day_of_week_data.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/first_day_of_week_data.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144025,11 +144061,11 @@ const resolvePresetOverride = presetName => {
     zgh: 1
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/default_date_names.js
 /**
  * DevExtreme (esm/__internal/core/localization/default_date_names.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144054,11 +144090,11 @@ const cutCaptions = (captions, format) => {
     getPeriodNames: _format => PERIODS
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/intl/date.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/intl/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/date.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144380,11 +144416,11 @@ const monthNameStrategies = {
     }
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/currency.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/currency.js
 /**
  * DevExtreme (esm/__internal/core/localization/currency.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144408,11 +144444,11 @@ const monthNameStrategies = {
     getOpenXmlCurrencyFormat: currency => "$#,##0{0}_);\\($#,##0{0}\\)"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/cldr-data/accounting_formats.js
 /**
  * DevExtreme (esm/__internal/core/localization/cldr-data/accounting_formats.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -144992,11 +145028,11 @@ const monthNameStrategies = {
     zu: "\xa4#,##0.00;(\xa4#,##0.00)"
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/open_xml_currency_format.js
 /**
  * DevExtreme (esm/__internal/core/localization/open_xml_currency_format.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145036,11 +145072,11 @@ const monthNameStrategies = {
 });
 __webpack_require__.dn(open_xml_currency_format);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/intl/number.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/intl/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/intl/number.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145089,9 +145125,9 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
         if ("percent" === format) {
             config.style = "percent"
         } else if ("currency" === format) {
-            const useAccountingStyle = formatConfig.useCurrencyAccountingStyle ?? core_config().defaultUseCurrencyAccountingStyle;
+            const useAccountingStyle = formatConfig.useCurrencyAccountingStyle ?? esm_core_config().defaultUseCurrencyAccountingStyle;
             config.style = "currency";
-            config.currency = formatConfig.currency || core_config().defaultCurrency;
+            config.currency = formatConfig.currency || esm_core_config().defaultCurrency;
             config.currencySign = CURRENCY_STYLES[+useAccountingStyle]
         }
         return config
@@ -145121,7 +145157,7 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
         }
         format = this._normalizeFormat(format);
         if ("default" === format.currency) {
-            format.currency = core_config().defaultCurrency
+            format.currency = esm_core_config().defaultCurrency
         }
         if (!format || "function" !== typeof format && !format.type && !format.formatter) {
             return number_getFormatter(format)(value)
@@ -145145,7 +145181,7 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
     },
     getCurrencySymbol(currency) {
         if (!currency) {
-            currency = core_config().defaultCurrency
+            currency = esm_core_config().defaultCurrency
         }
         const symbolInfo = this._getCurrencySymbolInfo(currency);
         return {
@@ -145153,19 +145189,19 @@ const getCurrencyFormatter = currency => new Intl.NumberFormat(core.locale(), {
         }
     },
     getOpenXmlCurrencyFormat(currency) {
-        const targetCurrency = currency || core_config().defaultCurrency;
+        const targetCurrency = currency || esm_core_config().defaultCurrency;
         const currencySymbol = this._getCurrencySymbolInfo(targetCurrency).symbol;
         const closestAccountingFormat = core.getValueByClosestLocale(locale => accounting_formats[locale]);
         return open_xml_currency_format(currencySymbol, closestAccountingFormat)
     }
 });
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_math.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_math.js
 /* unused harmony import specifier */ var m_math_isExponential;
 /**
  * DevExtreme (esm/__internal/core/utils/m_math.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145340,11 +145376,11 @@ function roundFloatPart(value) {
 }
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/utils.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/utils.js
 /**
  * DevExtreme (esm/__internal/core/localization/utils.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145368,11 +145404,11 @@ function toFixed(value, precision) {
     return adjustedValue.toFixed(valuePrecision)
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/ldml/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/number.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145609,12 +145645,12 @@ function getFormat(formatter) {
     return negativeFormat === `-${positiveFormat}` ? positiveFormat : `${positiveFormat};${negativeFormat}`
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/guid.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/guid.js
 /* unused harmony import specifier */ var Guid;
 /**
  * DevExtreme (esm/core/guid.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145622,169 +145658,22 @@ function getFormat(formatter) {
 
 /* harmony default export */ var guid = ((/* unused pure expression or super */ null && (Guid)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/m_class.js
-/**
- * DevExtreme (esm/__internal/core/m_class.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-
-const m_class_wrapOverridden = function(baseProto, methodName, method) {
-    return function() {
-        const prevCallBase = this.callBase;
-        this.callBase = baseProto[methodName];
-        try {
-            return method.apply(this, arguments)
-        } finally {
-            this.callBase = prevCallBase
-        }
-    }
-};
-const clonePrototype = function(obj) {
-    const func = function() {};
-    func.prototype = obj.prototype;
-    return new func
-};
-const redefine = function(members) {
-    const that = this;
-    let overridden;
-    let memberName;
-    let member;
-    if (!members) {
-        return that
-    }
-    for (memberName in members) {
-        member = members[memberName];
-        overridden = "function" === typeof that.prototype[memberName] && "function" === typeof member;
-        that.prototype[memberName] = overridden ? m_class_wrapOverridden(that.parent.prototype, memberName, member) : member
-    }
-    return that
-};
-const include = function() {
-    const classObj = this;
-    let argument;
-    let name;
-    let i;
-    const hasClassObjOwnProperty = Object.prototype.hasOwnProperty.bind(classObj);
-    const isES6Class = !hasClassObjOwnProperty("_includedCtors") && !hasClassObjOwnProperty("_includedPostCtors");
-    if (isES6Class) {
-        classObj._includedCtors = classObj._includedCtors.slice(0);
-        classObj._includedPostCtors = classObj._includedPostCtors.slice(0)
-    }
-    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
-        args[_key] = arguments[_key]
-    }
-    for (i = 0; i < args.length; i++) {
-        argument = args[i];
-        if (argument.ctor) {
-            classObj._includedCtors.push(argument.ctor)
-        }
-        if (argument.postCtor) {
-            classObj._includedPostCtors.push(argument.postCtor)
-        }
-        for (name in argument) {
-            if ("ctor" === name || "postCtor" === name || "default" === name) {
-                continue
-            }
-            classObj.prototype[name] = argument[name]
-        }
-    }
-    return classObj
-};
-const subclassOf = function(parentClass) {
-    const hasParentProperty = Object.prototype.hasOwnProperty.bind(this)("parent");
-    const isES6Class = !hasParentProperty && this.parent;
-    if (isES6Class) {
-        const baseClass = Object.getPrototypeOf(this);
-        return baseClass === parentClass || baseClass.subclassOf(parentClass)
-    }
-    if (this.parent === parentClass) {
-        return true
-    }
-    if (!this.parent || !this.parent.subclassOf) {
-        return false
-    }
-    return this.parent.subclassOf(parentClass)
-};
-const m_class_abstract = function() {
-    throw errors.Error("E0001")
-};
-const classImpl = function() {};
-classImpl.inherit = function(members) {
-    const inheritor = function() {
-        if (!this || isWindow(this) || "function" !== typeof this.constructor) {
-            throw errors.Error("E0003")
-        }
-        const instance = this;
-        const {
-            ctor: ctor
-        } = instance;
-        const includedCtors = instance.constructor._includedCtors;
-        const includedPostCtors = instance.constructor._includedPostCtors;
-        let i;
-        for (i = 0; i < includedCtors.length; i++) {
-            includedCtors[i].call(instance)
-        }
-        if (ctor) {
-            for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
-                args[_key2] = arguments[_key2]
-            }
-            ctor.apply(instance, args)
-        }
-        for (i = 0; i < includedPostCtors.length; i++) {
-            includedPostCtors[i].call(instance)
-        }
-    };
-    inheritor.prototype = clonePrototype(this);
-    Object.setPrototypeOf(inheritor, this);
-    inheritor.inherit = this.inherit;
-    inheritor.abstract = m_class_abstract;
-    inheritor.redefine = redefine;
-    inheritor.include = include;
-    inheritor.subclassOf = subclassOf;
-    inheritor.parent = this;
-    inheritor._includedCtors = this._includedCtors ? this._includedCtors.slice(0) : [];
-    inheritor._includedPostCtors = this._includedPostCtors ? this._includedPostCtors.slice(0) : [];
-    inheritor.prototype.constructor = inheritor;
-    inheritor.redefine(members);
-    return inheritor
-};
-classImpl.abstract = m_class_abstract;
-/* harmony default export */ var m_class = ((/* unused pure expression or super */ null && (classImpl)));
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/class.js
-/* unused harmony import specifier */ var class_classImpl;
-/**
- * DevExtreme (esm/core/class.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
- *
- * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
- * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
- */
-
-/* harmony default export */ var core_class = ((/* unused pure expression or super */ null && (class_classImpl)));
-
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/console.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/console.js
 /**
  * DevExtreme (esm/core/utils/console.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_variable_wrapper.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/variable_wrapper.js
 /**
- * DevExtreme (esm/__internal/core/utils/m_variable_wrapper.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/utils/variable_wrapper.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145792,29 +145681,21 @@ classImpl.abstract = m_class_abstract;
 
 
 const variableWrapper = injector({
-    isWrapped: function() {
-        return false
-    },
-    isWritableWrapped: function() {
-        return false
-    },
-    wrap: function(value) {
-        return value
-    },
-    unwrap: function(value) {
-        return value
-    },
-    assign: function() {
+    isWrapped: () => false,
+    isWritableWrapped: () => false,
+    wrap: value => value,
+    unwrap: value => value,
+    assign() {
         logger.error("Method 'assign' should not be used for not wrapped variables. Use 'isWrapped' method for ensuring.")
     }
 });
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/variable_wrapper.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/variable_wrapper.js
 /**
  * DevExtreme (esm/core/utils/variable_wrapper.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -145822,22 +145703,22 @@ const variableWrapper = injector({
 
 /* harmony default export */ var variable_wrapper = (variableWrapper);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_object.js
-/* unused harmony import specifier */ var m_object_isNumeric;
-/* unused harmony import specifier */ var m_object_isObject;
-/* unused harmony import specifier */ var m_object_isPlainObject;
-/* unused harmony import specifier */ var m_object_variableWrapper;
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/object.js
+/* unused harmony import specifier */ var object_isNumeric;
+/* unused harmony import specifier */ var object_isObject;
+/* unused harmony import specifier */ var object_isPlainObject;
+/* unused harmony import specifier */ var object_variableWrapper;
 /**
- * DevExtreme (esm/__internal/core/utils/m_object.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/utils/object.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-const m_object_clone = function() {
+const object_clone = function() {
     function Clone() {}
     return function(obj) {
         Clone.prototype = obj;
@@ -145852,16 +145733,14 @@ const isCollectionLike = function(value) {
 };
 const orderEach = function(map, func) {
     const keys = [];
-    let key;
-    let i;
-    for (key in map) {
+    for (const key in map) {
         if (Object.prototype.hasOwnProperty.call(map, key)) {
             keys.push(key)
         }
     }
-    keys.sort(function(x, y) {
-        const isNumberX = m_object_isNumeric(x);
-        const isNumberY = m_object_isNumeric(y);
+    keys.sort((x, y) => {
+        const isNumberX = object_isNumeric(x);
+        const isNumberY = object_isNumeric(y);
         if (isNumberX && isNumberY) {
             return x - y
         }
@@ -145879,20 +145758,19 @@ const orderEach = function(map, func) {
         }
         return 0
     });
-    for (i = 0; i < keys.length; i++) {
-        key = keys[i];
+    for (const key of keys) {
         func(key, map[key])
     }
 };
 const getDeepCopyTarget = item => {
-    if (m_object_isObject(item)) {
+    if (object_isObject(item)) {
         if (Array.isArray(item)) {
             return []
         }
         if (isCollectionLike(item)) {
             return item
         }
-        if (!m_object_isPlainObject(item)) {
+        if (!object_isPlainObject(item)) {
             return Object.create(Object.getPrototypeOf(item))
         }
         return {}
@@ -145900,16 +145778,42 @@ const getDeepCopyTarget = item => {
     return item
 };
 const legacyAssign = function(target, property, value, extendComplexObject, assignByReference, shouldCopyUndefined) {
-    if (!assignByReference && m_object_variableWrapper.isWrapped(target[property])) {
-        m_object_variableWrapper.assign(target[property], value)
+    if (!assignByReference && object_variableWrapper.isWrapped(target[property])) {
+        object_variableWrapper.assign(target[property], value)
     } else {
         target[property] = value
     }
 };
-const newAssign = function(target, property, value, extendComplexObject, assignByReference, shouldCopyUndefined) {
-    const goDeeper = extendComplexObject ? m_object_isObject(target) : m_object_isPlainObject(target);
-    if (!assignByReference && m_object_variableWrapper.isWrapped(target[property])) {
-        m_object_variableWrapper.assign(target[property], value)
+
+function deepExtendArraySafe(target, changes, extendComplexObject, assignByReference, shouldCopyUndefined, useNewAssign) {
+    const assignFunc = useNewAssign ? newAssign : legacyAssign;
+    if (isBlobLike(changes) || isCollectionLike(changes)) {
+        return changes
+    }
+    const targetObject = target;
+    const changesObject = changes;
+    for (const name in changesObject) {
+        const prevValue = targetObject[name];
+        let newValue = changesObject[name];
+        if ("__proto__" === name || "constructor" === name || target === newValue) {
+            continue
+        }
+        if (object_isPlainObject(newValue)) {
+            const goDeeper = extendComplexObject ? object_isObject(prevValue) : object_isPlainObject(prevValue);
+            newValue = deepExtendArraySafe(goDeeper ? prevValue : {}, newValue, extendComplexObject, assignByReference, shouldCopyUndefined)
+        }
+        const isDeepCopyArray = Array.isArray(newValue) && !assignByReference && prevValue !== newValue;
+        const hasDifferentNewValue = (!!shouldCopyUndefined || void 0 !== newValue) && prevValue !== newValue || shouldCopyUndefined && void 0 === prevValue;
+        if (isDeepCopyArray || hasDifferentNewValue) {
+            assignFunc(targetObject, name, newValue, extendComplexObject, assignByReference, shouldCopyUndefined)
+        }
+    }
+    return target
+}
+const newAssign = function newAssign(target, property, value, extendComplexObject, assignByReference, shouldCopyUndefined) {
+    const goDeeper = extendComplexObject ? object_isObject(target) : object_isPlainObject(target);
+    if (!assignByReference && object_variableWrapper.isWrapped(target[property])) {
+        object_variableWrapper.assign(target[property], value)
     } else if (!assignByReference && Array.isArray(value)) {
         target[property] = value.map(item => deepExtendArraySafe(getDeepCopyTarget(item), item, extendComplexObject, assignByReference, shouldCopyUndefined))
     } else if (!assignByReference && goDeeper) {
@@ -145918,46 +145822,20 @@ const newAssign = function(target, property, value, extendComplexObject, assignB
         target[property] = value
     }
 };
-const deepExtendArraySafe = function(target, changes, extendComplexObject, assignByReference, shouldCopyUndefined, useNewAssign) {
-    let prevValue;
-    let newValue;
-    const assignFunc = useNewAssign ? newAssign : legacyAssign;
-    if (isBlobLike(changes) || isCollectionLike(changes)) {
-        return changes
-    }
-    for (const name in changes) {
-        prevValue = target[name];
-        newValue = changes[name];
-        if ("__proto__" === name || "constructor" === name || target === newValue) {
-            continue
-        }
-        if (m_object_isPlainObject(newValue)) {
-            const goDeeper = extendComplexObject ? m_object_isObject(prevValue) : m_object_isPlainObject(prevValue);
-            newValue = deepExtendArraySafe(goDeeper ? prevValue : {}, newValue, extendComplexObject, assignByReference, shouldCopyUndefined)
-        }
-        const isDeepCopyArray = Array.isArray(newValue) && !assignByReference && prevValue !== newValue;
-        const hasDifferentNewValue = (shouldCopyUndefined || void 0 !== newValue) && prevValue !== newValue || shouldCopyUndefined && void 0 === prevValue;
-        if (isDeepCopyArray || hasDifferentNewValue) {
-            assignFunc(target, name, newValue, extendComplexObject, assignByReference, shouldCopyUndefined)
-        }
-    }
-    return target
-};
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/object.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/object.js
 /**
  * DevExtreme (esm/core/utils/object.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_data.js
-/* unused harmony import specifier */ var m_data_Class;
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_data.js
 /* unused harmony import specifier */ var m_data_errors;
 /* unused harmony import specifier */ var m_data_each;
 /* unused harmony import specifier */ var m_data_deepExtendArraySafe;
@@ -145968,13 +145846,12 @@ const deepExtendArraySafe = function(target, changes, extendComplexObject, assig
 /* unused harmony import specifier */ var m_data_Guid;
 /**
  * DevExtreme (esm/__internal/core/utils/m_data.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
-
 
 
 
@@ -146174,7 +146051,7 @@ const toComparable = function(value, caseSensitive) {
         return value.getTime()
     }
     const collatorSensitivity = null === options || void 0 === options || null === (_options$collatorOpti = options.collatorOptions) || void 0 === _options$collatorOpti ? void 0 : _options$collatorOpti.sensitivity;
-    if (value && (value instanceof m_data_Class || value instanceof m_data_Guid) && value.valueOf) {
+    if (value instanceof m_data_Guid) {
         value = value.valueOf()
     } else if ("string" === typeof value && ("base" === collatorSensitivity || "case" === collatorSensitivity)) {
         const REMOVE_DIACRITICAL_MARKS_REGEXP = /[\u0300-\u036f]/g;
@@ -146194,22 +146071,22 @@ const toComparable = function(value, caseSensitive) {
     return value
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/data.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/data.js
 /**
  * DevExtreme (esm/core/utils/data.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_callbacks.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/callbacks.js
 /**
- * DevExtreme (esm/__internal/core/utils/m_callbacks.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/utils/callbacks.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146229,7 +146106,7 @@ Callback.prototype._fireCore = function(context, args) {
         stopOnFalse: stopOnFalse
     } = this._options;
     const step = firingIndexes.length;
-    for (firingIndexes[step] = 0; firingIndexes[step] < list.length; firingIndexes[step]++) {
+    for (firingIndexes[step] = 0; firingIndexes[step] < list.length; firingIndexes[step] += 1) {
         const result = list[firingIndexes[step]].apply(context, args);
         if (false === result && stopOnFalse) {
             break
@@ -146250,9 +146127,9 @@ Callback.prototype.remove = function(fn) {
     if (index > -1) {
         list.splice(index, 1);
         if (this._firing && firingIndexes.length) {
-            for (let step = 0; step < firingIndexes.length; step++) {
+            for (let step = 0; step < firingIndexes.length; step += 1) {
                 if (index <= firingIndexes[step]) {
-                    firingIndexes[step]--
+                    firingIndexes[step] -= 1
                 }
             }
         }
@@ -146261,7 +146138,7 @@ Callback.prototype.remove = function(fn) {
 };
 Callback.prototype.has = function(fn) {
     const list = this._list;
-    return fn ? list.indexOf(fn) > -1 : !!list.length
+    return fn ? list.includes(fn) : !!list.length
 };
 Callback.prototype.empty = function(fn) {
     this._list = [];
@@ -146269,13 +146146,13 @@ Callback.prototype.empty = function(fn) {
 };
 Callback.prototype.fireWith = function(context, args) {
     const queue = this._queue;
-    args = args || [];
-    args = args.slice ? args.slice() : args;
+    const initialArgs = args || [];
+    const queuedArgs = initialArgs.slice ? initialArgs.slice() : initialArgs;
     if (this._options.syncStrategy) {
         this._firing = true;
-        this._fireCore(context, args)
+        this._fireCore(context, queuedArgs)
     } else {
-        queue.push([context, args]);
+        queue.push([context, queuedArgs]);
         if (this._firing) {
             return
         }
@@ -146290,7 +146167,10 @@ Callback.prototype.fireWith = function(context, args) {
     return this
 };
 Callback.prototype.fire = function() {
-    this.fireWith(this, arguments)
+    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+        args[_key] = arguments[_key]
+    }
+    this.fireWith(this, args)
 };
 Callback.prototype.fired = function() {
     return this._fired
@@ -146299,27 +146179,27 @@ const Callbacks = function(options) {
     return new Callback(options)
 };
 
-/* harmony default export */ var m_callbacks = ((/* unused pure expression or super */ null && (Callbacks)));
+/* harmony default export */ var callbacks = ((/* unused pure expression or super */ null && (Callbacks)));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/callbacks.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/callbacks.js
 /**
  * DevExtreme (esm/core/utils/callbacks.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
-/* harmony default export */ var callbacks = (Callbacks);
+/* harmony default export */ var utils_callbacks = (Callbacks);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_deferred.js
-/* unused harmony import specifier */ var m_deferred_isDeferred;
-/* unused harmony import specifier */ var m_deferred_isPromise;
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/deferred.js
+/* unused harmony import specifier */ var deferred_isDeferred;
+/* unused harmony import specifier */ var deferred_isPromise;
 /**
- * DevExtreme (esm/__internal/core/utils/m_deferred.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * DevExtreme (esm/__internal/core/utils/deferred.js)
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146339,31 +146219,36 @@ const deferredConfig = [{
     method: "notify",
     handler: "progress"
 }];
-let DeferredObj = function() {
+const isDeferredLike = value => isDeferred(value);
+const DeferredObj = function() {
+    var _this = this;
     const that = this;
     this._state = "pending";
     this._promise = {};
-    deferredConfig.forEach(function(config) {
+    deferredConfig.forEach(config => {
         const methodName = config.method;
-        this[`${methodName}Callbacks`] = callbacks();
+        this[`${methodName}Callbacks`] = utils_callbacks();
         this[methodName] = function() {
-            return this[`${methodName}With`](this._promise, arguments)
-        }.bind(this);
+            for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+                args[_key] = arguments[_key]
+            }
+            return _this[`${methodName}With`](_this._promise, args)
+        };
         this._promise[config.handler] = function(handler) {
             if (!handler) {
                 return this
             }
             const callbacks = that[`${methodName}Callbacks`];
             if (callbacks.fired()) {
-                handler.apply(that[`${methodName}Context`], that[`${methodName}Args`])
+                handler.apply(that[`${methodName}Context`], that[`${methodName}Args`] ?? [])
             } else {
-                callbacks.add(function(context, args) {
-                    handler.apply(context, args)
+                callbacks.add((context, args) => {
+                    handler.apply(context, args ?? [])
                 })
             }
             return this
         }
-    }.bind(this));
+    });
     this._promise.always = function(handler) {
         return this.done(handler).fail(handler)
     };
@@ -146371,24 +146256,27 @@ let DeferredObj = function() {
         return this.then(null, handler)
     };
     this._promise.then = function(resolve, reject) {
-        const result = new DeferredObj;
-        ["done", "fail"].forEach(function(method) {
+        const result = new StrategyDeferred;
+        ["done", "fail"].forEach(method => {
             const callback = "done" === method ? resolve : reject;
             this[method](function() {
+                for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+                    args[_key2] = arguments[_key2]
+                }
                 if (!callback) {
-                    result["done" === method ? "resolve" : "reject"].apply(this, arguments);
+                    result["done" === method ? "resolve" : "reject"].apply(this, args);
                     return
                 }
-                const callbackResult = callback && callback.apply(this, arguments);
-                if (isDeferred(callbackResult)) {
+                const callbackResult = callback.apply(this, args);
+                if (isDeferredLike(callbackResult)) {
                     callbackResult.done(result.resolve).fail(result.reject)
                 } else if (isPromise(callbackResult)) {
                     callbackResult.then(result.resolve, result.reject)
                 } else {
-                    result.resolve.apply(this, m_type_isDefined(callbackResult) ? [callbackResult] : arguments)
+                    result.resolve.apply(this, m_type_isDefined(callbackResult) ? [callbackResult] : args)
                 }
             })
-        }.bind(this));
+        });
         return result.promise()
     };
     this._promise.state = function() {
@@ -146399,7 +146287,7 @@ let DeferredObj = function() {
     };
     this._promise.promise(this)
 };
-deferredConfig.forEach(function(config) {
+deferredConfig.forEach(config => {
     const methodName = config.method;
     const {
         state: state
@@ -146421,48 +146309,58 @@ deferredConfig.forEach(function(config) {
         return this
     }
 });
+let StrategyDeferred = DeferredObj;
 function fromPromise(promise, context) {
-    if (m_deferred_isDeferred(promise)) {
+    if (deferred_isDeferred(promise)) {
         return promise
     }
-    if (m_deferred_isPromise(promise)) {
-        const d = new DeferredObj;
+    if (deferred_isPromise(promise)) {
+        const d = new StrategyDeferred;
         promise.then(function() {
-            d.resolveWith.apply(d, [context].concat([
-                [].slice.call(arguments)
-            ]))
+            for (var _len3 = arguments.length, args = new Array(_len3), _key3 = 0; _key3 < _len3; _key3++) {
+                args[_key3] = arguments[_key3]
+            }
+            d.resolveWith(context, args)
         }, function() {
-            d.rejectWith.apply(d, [context].concat([
-                [].slice.call(arguments)
-            ]))
+            for (var _len4 = arguments.length, args = new Array(_len4), _key4 = 0; _key4 < _len4; _key4++) {
+                args[_key4] = arguments[_key4]
+            }
+            d.rejectWith(context, args)
         });
         return d
     }
-    return (new DeferredObj).resolveWith(context, [promise])
+    return (new StrategyDeferred).resolveWith(context, [promise])
 }
 let whenFunc = function() {
-    if (1 === arguments.length) {
-        return fromPromise(arguments[0])
+    for (var _len5 = arguments.length, args = new Array(_len5), _key5 = 0; _key5 < _len5; _key5++) {
+        args[_key5] = arguments[_key5]
     }
-    const values = [].slice.call(arguments);
+    if (1 === args.length) {
+        return fromPromise(args[0])
+    }
+    const values = args;
     const contexts = [];
     let resolvedCount = 0;
-    const deferred = new DeferredObj;
+    const deferred = new StrategyDeferred;
     const updateState = function(i) {
-        return function(value) {
+        return function() {
             contexts[i] = this;
-            values[i] = arguments.length > 1 ? [].slice.call(arguments) : value;
-            resolvedCount++;
+            for (var _len6 = arguments.length, stateArgs = new Array(_len6), _key6 = 0; _key6 < _len6; _key6++) {
+                stateArgs[_key6] = arguments[_key6]
+            }
+            values[i] = stateArgs.length > 1 ? stateArgs : stateArgs[0];
+            resolvedCount += 1;
             if (resolvedCount === values.length) {
                 deferred.resolveWith(contexts, values)
             }
         }
     };
-    for (let i = 0; i < values.length; i++) {
-        if (m_deferred_isDeferred(values[i])) {
-            values[i].promise().done(updateState(i)).fail(deferred.reject)
+    for (let i = 0; i < values.length; i += 1) {
+        const value = values[i];
+        if (isDeferredLike(value)) {
+            value.promise().done(updateState(i)).fail(deferred.reject)
         } else {
-            resolvedCount++
+            resolvedCount += 1
         }
     }
     if (resolvedCount === values.length) {
@@ -146471,28 +146369,31 @@ let whenFunc = function() {
     return deferred.promise()
 };
 function setStrategy(value) {
-    DeferredObj = value.Deferred;
+    StrategyDeferred = value.Deferred;
     whenFunc = value.when
 }
 function Deferred() {
-    return new DeferredObj
+    return new StrategyDeferred
 }
 function when() {
-    return whenFunc.apply(this, arguments)
+    for (var _len7 = arguments.length, args = new Array(_len7), _key7 = 0; _key7 < _len7; _key7++) {
+        args[_key7] = arguments[_key7]
+    }
+    return whenFunc.apply(this, args)
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/core/utils/deferred.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/core/utils/deferred.js
 /**
  * DevExtreme (esm/core/utils/deferred.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
  */
 
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/utils/m_common.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/utils/m_common.js
 /* unused harmony import specifier */ var m_common_config;
 /* unused harmony import specifier */ var m_common_Guid;
 /* unused harmony import specifier */ var m_common_toComparable;
@@ -146506,8 +146407,8 @@ function when() {
 /* unused harmony import specifier */ var m_common_isObject;
 /**
  * DevExtreme (esm/__internal/core/utils/m_common.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146598,7 +146499,7 @@ const deferUpdater = function(func) {
         })
     }
 };
-const findBestMatches = (targetFilter, items, mapFn) => {
+function findBestMatches(targetFilter, items, mapFn) {
     const bestMatches = [];
     let maxMatchCount = 0;
     m_common_each(items, (index, itemSrc) => {
@@ -146626,7 +146527,7 @@ const findBestMatches = (targetFilter, items, mapFn) => {
         bestMatches.push(itemSrc)
     });
     return bestMatches
-};
+}
 const m_common_match = function(value, targetValue) {
     if (Array.isArray(value) && Array.isArray(targetValue)) {
         let mismatch = false;
@@ -146798,11 +146699,11 @@ const equalByValue = function(value1, value2) {
     equalByValue: equalByValue
 })));
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/number.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/number.js
 /**
  * DevExtreme (esm/__internal/core/localization/number.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -146926,7 +146827,7 @@ const numberLocalizationBase = {
     },
     _addGroupSeparators(value) {
         const parts = value.toString().split(".");
-        return parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, core_config().thousandsSeparator) + (parts[1] ? core_config().decimalSeparator + parts[1] : "")
+        return parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, esm_core_config().thousandsSeparator) + (parts[1] ? esm_core_config().decimalSeparator + parts[1] : "")
     },
     _formatNumberCore(value, format, formatConfig) {
         if ("exponential" === format) {
@@ -146949,7 +146850,7 @@ const numberLocalizationBase = {
         if ("decimal" !== format) {
             result = this._addGroupSeparators(result)
         } else {
-            result = result.toString().replace(".", core_config().decimalSeparator)
+            result = result.toString().replace(".", esm_core_config().decimalSeparator)
         }
         if ("percent" === format) {
             result += "%"
@@ -147056,7 +146957,7 @@ const numberLocalizationBase = {
         }
         text = this.convertDigits(text, true);
         if (format && "string" !== typeof format) {
-            errors.log("W0011")
+            core_errors.log("W0011")
         }
         const decimalSeparator = this.getDecimalSeparator();
         const regExp = new RegExp(`[^0-9${escapeRegExp(decimalSeparator)}]`, "g");
@@ -147114,11 +147015,11 @@ if (hasIntl) {
 }
 /* harmony default export */ var localization_number = (numberLocalization);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/ldml/date.format.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.format.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147308,11 +147209,11 @@ const date_format_getFormat = formatter => {
     return
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/ldml/date.formatter.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.formatter.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147435,11 +147336,11 @@ function date_formatter_getFormatter(format, dateParts) {
     }
 }
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/ldml/date.parser.js
 /**
  * DevExtreme (esm/__internal/core/localization/ldml/date.parser.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147604,7 +147505,7 @@ const isPossibleForParsingFormat = patterns => {
         return possibleForParsing
     })
 };
-const getRegExpInfo = (format, dateParts) => {
+let getRegExpInfo = (format, dateParts) => {
     let regexpText = "";
     let stubText = "";
     let isEscaping = false;
@@ -147714,11 +147615,11 @@ const getParser = (format, dateParts) => {
     }
 };
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/__internal/core/localization/date.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/__internal/core/localization/date.js
 /**
  * DevExtreme (esm/__internal/core/localization/date.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147880,7 +147781,7 @@ const dateLocalization = injector({
             text = localization_number.convertDigits(text, true);
             return getParser(ldmlFormat, this)(text)
         }
-        m_errors.log("W0012");
+        errors.log("W0012");
         const result = new Date(text);
         if (!result || isNaN(result.getTime())) {
             return
@@ -147897,11 +147798,11 @@ if (date_hasIntl) {
 }
 /* harmony default export */ var localization_date = (dateLocalization);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/core/localization/date.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/core/localization/date.js
 /**
  * DevExtreme (esm/common/core/localization/date.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147909,11 +147810,11 @@ if (date_hasIntl) {
 
 /* harmony default export */ var core_localization_date = (localization_date);
 
-;// ./node_modules/.pnpm/devextreme@26.1.5/node_modules/devextreme/esm/common/core/localization/number.js
+;// ../../node_modules/.pnpm/devextreme@26.1.6/node_modules/devextreme/esm/common/core/localization/number.js
 /**
  * DevExtreme (esm/common/core/localization/number.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -147921,7 +147822,7 @@ if (date_hasIntl) {
 
 /* harmony default export */ var core_localization_number = (localization_number);
 
-;// ./src/client/formatters-options.ts
+;// ./src/formatters-options.ts
 
 
 class ClientFormattersOptions {
@@ -147964,7 +147865,7 @@ class ClientFormattersOptions {
     }
 }
 
-;// ./src/client/losing-changes-watcher.ts
+;// ./src/losing-changes-watcher.ts
 
 class LosingChangesWatcherSingleton {
     static { this.evtHandlersHolder = new (event_handlers_holder_namespaceFn().G)(); }
@@ -148022,7 +147923,7 @@ class LosingChangesWatcher {
     }
 }
 
-;// ./src/client/public/client-events.ts
+;// ./src/public/client-events.ts
 
 class Events {
     constructor() {
@@ -148089,14 +147990,14 @@ class Events {
     }
 }
 
-;// ./src/client/context-menu/settings.ts
+;// ./src/context-menu/settings.ts
 class ContextMenuSettings {
     constructor() {
         this.enabled = true;
     }
 }
 
-;// ./src/client/settings.ts
+;// ./src/settings.ts
 
 
 
@@ -148459,7 +148360,7 @@ class ConfirmOnLosingChangesSettings {
     }
 }
 
-;// ./src/common/ui/quick-search-panel.ts
+;// ../dev-richedit-common/dist/ui/quick-search-panel.js
 
 
 
@@ -148687,7 +148588,7 @@ class QuickSearchPanel {
     }
 }
 
-;// ./src/client/ui/client-quick-search-panel.ts
+;// ./src/ui/client-quick-search-panel.ts
 
 
 
@@ -148823,7 +148724,7 @@ class ClientQuickSearchPanel extends QuickSearchPanel {
     }
 }
 
-;// ./src/common/rich-utils/attribute-utils.ts
+;// ../dev-richedit-common/dist/rich-utils/attribute-utils.js
 
 class AttributeUtils {
     static changeElementStyleAttribute(obj, attrName, newValue) {
@@ -148838,7 +148739,7 @@ class AttributeUtils {
     }
 }
 
-;// ./src/client/ui/full-screen-helper.ts
+;// ./src/ui/full-screen-helper.ts
 
 
 
@@ -148931,7 +148832,7 @@ class FullScreenHelper {
 ;// external "DevExpress.config"
 var external_DevExpress_config_namespaceObject = DevExpress.config;
 var external_DevExpress_config_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_config_namespaceObject);
-;// ./src/common/string-resources.ts
+;// ../dev-richedit-common/dist/string-resources.js
 
 class StringResources {
     constructor() {
@@ -148992,7 +148893,7 @@ function getStringResources() {
     return sr;
 }
 
-;// ./src/client/client-rich-edit.ts
+;// ./src/client-rich-edit.ts
 
 
 
@@ -149608,7 +149509,7 @@ class ClientRichEdit {
     }
 }
 
-;// ./src/client/public/api/authentication-options.ts
+;// ./src/public/api/authentication-options.ts
 class AuthenticationOptionsApi {
     get userName() {
         return this._native.core.modelManager.richOptions.documentProtection.authenticationUserName;
@@ -149629,7 +149530,7 @@ class AuthenticationOptionsApi {
     }
 }
 
-;// ./src/client/public/api/mail-merge-options.ts
+;// ./src/public/api/mail-merge-options.ts
 
 class MailMergeOptionsApi {
     constructor(native) {
@@ -149651,7 +149552,7 @@ class MailMergeOptionsApi {
     }
 }
 
-;// ./src/client/public/api/range-permission-options.ts
+;// ./src/public/api/range-permission-options.ts
 class RangePermissionOptionsApi {
     get highlightRanges() {
         return this._native.core.modelManager.richOptions.documentProtection.highlightRanges;
@@ -149694,7 +149595,7 @@ class RangePermissionOptionsApi {
     }
 }
 
-;// ./src/client/public/api/simple-view.ts
+;// ./src/public/api/simple-view.ts
 class Paddings {
     constructor(top, right, bottom, left) {
         this.top = top;
@@ -149728,7 +149629,7 @@ class SimpleViewSettings {
     }
 }
 
-;// ./src/client/public/api/spell-checker-options.ts
+;// ./src/public/api/spell-checker-options.ts
 class SpellCheckerOptionsApi {
     constructor(_control) {
         this._control = _control;
@@ -149749,7 +149650,7 @@ class SpellCheckerOptionsApi {
     }
 }
 
-;// ./src/client/commands/commands.ts
+;// ./src/commands/commands.ts
 
 
 
@@ -150712,7 +150613,7 @@ function getNumberParameter(parameter) {
     ]);
 }
 
-;// ./src/client/public/commands/commands.ts
+;// ./src/public/commands/commands.ts
 
 
 
@@ -150777,7 +150678,7 @@ function getApiCommandState(commandManager, commandId) {
     return new CommandState(state.visible, state.enabled, value);
 }
 
-;// ./src/common/selection/selection-base.ts
+;// ../dev-richedit-common/dist/selection/selection-base.js
 class ISelectionBase {
     constructor() {
         this.pageIndex = -1;
@@ -150789,7 +150690,7 @@ class SelectionBase {
     }
 }
 
-;// ./src/client/document-processor/processor.ts
+;// ./src/document-processor/processor.ts
 
 
 
@@ -150907,7 +150808,7 @@ class DocumentProcessorBase {
     }
 }
 
-;// ./src/client/public/document-processor.ts
+;// ./src/public/document-processor.ts
 
 
 
@@ -150928,7 +150829,7 @@ class DocumentProcessorApi extends DocumentProcessorBaseApi {
     }
 }
 
-;// ./src/client/public/nusa/commands.ts
+;// ./src/public/nusa/commands.ts
 function createDefaultCommandSets() {
     return [
         {
@@ -150952,7 +150853,7 @@ function createDefaultCommandSets() {
     ];
 }
 
-;// ./src/client/public/nusa/external-types.ts
+;// ./src/public/nusa/external-types.ts
 const external_types_timeout = 500;
 function setPlaceholders(placeholders) {
     const placeholderCreator = window.NUSA_createCommandPlaceholder;
@@ -151066,7 +150967,7 @@ const WRE_NUSA_containerTypeAttr = 'data-nusa-custom-container-type';
 const WRE_NUSA_enabledAttr = 'data-nusa-enabled';
 const WRE_NUSA_conceptNameAttr = 'data-nusa-concept-name';
 
-;// ./src/client/public/nusa/custom-container-registrator.ts
+;// ./src/public/nusa/custom-container-registrator.ts
 
 function registerRichEditCustomContainerType(customContainerTypeName, richEditsHolder) {
     if (richEditsHolder.isContainerTypeRegistered(customContainerTypeName))
@@ -151084,7 +150985,7 @@ function registerRichEditCustomContainerType(customContainerTypeName, richEditsH
     });
 }
 
-;// ./src/client/public/characters.ts
+;// ./src/public/characters.ts
 
 class characters_Characters {
     static { this.PageBreak = RichUtils.specialCharacters.PageBreak; }
@@ -151092,7 +150993,7 @@ class characters_Characters {
     static { this.ParagraphBreak = RichUtils.specialCharacters.ParagraphMark; }
 }
 
-;// ./src/client/public/nusa/custom-control-registrator.ts
+;// ./src/public/nusa/custom-control-registrator.ts
 
 
 
@@ -151143,7 +151044,7 @@ function registerRichEditCustomControlType(controlTypeName, richEditsHolder) {
     });
 }
 
-;// ./src/client/public/nusa/placeholders.ts
+;// ./src/public/nusa/placeholders.ts
 function createDefaultPlaceholders() {
     return [
         {
@@ -151171,7 +151072,7 @@ function createDefaultPlaceholders() {
     ];
 }
 
-;// ./src/client/public/nusa/rich-edits-holder.ts
+;// ./src/public/nusa/rich-edits-holder.ts
 
 class RichEditsHolder {
     getRichEditGlobalObject() {
@@ -151255,7 +151156,7 @@ class RichEditsHolder {
     }
 }
 
-;// ./src/client/public/nusa/settings.ts
+;// ./src/public/nusa/settings.ts
 
 
 
@@ -151357,11 +151258,11 @@ function addAttribute(element, name, value) {
 ;// external "DevExpress.trial"
 var external_DevExpress_trial_namespaceObject = DevExpress.trial;
 var external_DevExpress_trial_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_trial_namespaceObject);
-;// ./src/common/utils/_license.ts
+;// ../dev-richedit-common/dist/utils/_license.js
 
 external_DevExpress_trial_default().registerTrialPanelComponents();
 
-;// ./src/client/public/rich-edit.ts
+;// ./src/public/rich-edit.ts
 
 
 
@@ -151812,7 +151713,7 @@ var PrintModeApi;
 
 
 
-;// ./src/client/public/ribbon/item-ids.ts
+;// ./src/public/ribbon/item-ids.ts
 
 var FileTabItemId;
 (function (FileTabItemId) {
@@ -152083,7 +151984,7 @@ var FloatingObjectsFormatTabItemId;
     FloatingObjectsFormatTabItemId[FloatingObjectsFormatTabItemId["FloatingObjectSendBehindText"] = 366] = "FloatingObjectSendBehindText";
 })(FloatingObjectsFormatTabItemId || (FloatingObjectsFormatTabItemId = {}));
 
-;// ./src/client/public/ribbon/index.ts
+;// ./src/public/ribbon/index.ts
 
 
 
@@ -152095,7 +151996,7 @@ var FloatingObjectsFormatTabItemId;
 
 
 
-;// ./src/client/public/options.ts
+;// ./src/public/options.ts
 
 
 
@@ -152158,7 +152059,7 @@ function create(htmlElement, options) {
 }
 
 
-;// ./src/client/public/all.ts
+;// ./src/public/all.ts
 
 
 

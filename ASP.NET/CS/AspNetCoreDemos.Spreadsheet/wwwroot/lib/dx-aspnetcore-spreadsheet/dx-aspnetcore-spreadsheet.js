@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.js)
-* Version: 26.1.5
+* Version: 26.1.6
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -62432,7 +62432,7 @@ Object.defineProperty(ASPxClientSpreadsheet, 'Functions', {
 
 /**
 * DevExpress ASPxSpreadsheet (dx-aspnetcore-ribbon.js)
-* Version: 26.1.5
+* Version: 26.2
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -62503,7 +62503,7 @@ __webpack_require__.d(__webpack_exports__, {
   Ribbon: function() { return /* reexport */ Ribbon; }
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/browser.js
 var browser_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -62738,7 +62738,7 @@ exports.Browser = Browser;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/flag.js
 var flag_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -62788,7 +62788,7 @@ exports.Flag = Flag;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/class/min-max.js
 var min_max_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -62847,7 +62847,7 @@ exports.ExtendedMinMax = ExtendedMinMax;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/point.js
 var point_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -62925,7 +62925,7 @@ exports.Point = Point;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
 var rectangle_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -63244,7 +63244,7 @@ __webpack_unused_export__ = RectangleDeviation;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/size.js
 var size_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63312,7 +63312,7 @@ exports.Size = Size;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
 var algorithms_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63479,7 +63479,7 @@ exports.IntervalAlgorithms = IntervalAlgorithms;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/const.js
 var const_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63527,7 +63527,7 @@ exports.ConstInterval = ConstInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
 var fixed_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63596,7 +63596,7 @@ exports.FixedInterval = FixedInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/mutable.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/mutable.js
 var mutable_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63619,7 +63619,7 @@ exports.MutableInterval = MutableInterval;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/collector.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/collector.js
 var collector_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63647,7 +63647,7 @@ exports.SparseIntervalsCollector = SparseIntervalsCollector;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/intervals.js
 var intervals_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63695,7 +63695,7 @@ exports.SparseIntervals = SparseIntervals;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/iterator.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/iterator.js
 var iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63757,7 +63757,7 @@ exports.SparseIntervalsIterator = SparseIntervalsIterator;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/objects-iterator.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/sparse/objects-iterator.js
 var objects_iterator_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63780,7 +63780,7 @@ exports.SparseObjectsIterator = SparseObjectsIterator;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
 var base64_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63850,7 +63850,7 @@ exports.Base64Utils = Base64Utils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
 var common_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63901,7 +63901,7 @@ exports.numberToStringHex = numberToStringHex;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/comparers.js
 var comparers_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -63938,7 +63938,7 @@ exports.Equals = Equals;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
 var dom_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 var __webpack_unused_export__;
 
@@ -64414,7 +64414,7 @@ function getAbsoluteScrollOffset_OperaFF(curEl, isX) {
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
 var file_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -64482,7 +64482,7 @@ exports.FileUtils = FileUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
 var list_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -64935,7 +64935,7 @@ exports.ListUtils = ListUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/math.js
 var math_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -64994,7 +64994,7 @@ exports.MathUtils = MathUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
 var mime_type_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 var _a, _b, _c;
@@ -65131,7 +65131,7 @@ exports.MimeTypeUtils = MimeTypeUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/search.js
 var search_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -65203,7 +65203,7 @@ exports.SearchUtils = SearchUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+// MODULE: ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
 var string_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, exports) {
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -65326,7 +65326,7 @@ exports.StringUtils = StringUtils;
 
 });
 
-// MODULE: ./node_modules/.pnpm/tslib@2.3.1/node_modules/tslib/tslib.es6.js
+// MODULE: ../../node_modules/.pnpm/tslib@2.3.1/node_modules/tslib/tslib.es6.js
 var tslib_es6_namespaceFn = /*#__PURE__*/__webpack_require__.cw(function(module, __webpack_exports__) {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
@@ -65605,7 +65605,7 @@ var external_DevExpress_ui_dxToolbar_namespaceObject = DevExpress.ui.dxToolbar;
 var external_DevExpress_ui_dxToolbar_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxToolbar_namespaceObject);
 ;// external "DevExpress.viz"
 var external_DevExpress_viz_namespaceObject = DevExpress.viz;
-;// ./src/client/ribbon/toolbar-items/toolbar-item-base.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-base.ts
 class ToolbarItemBase {
     get toolbarItemTemplateCreator() {
         if (!this._toolbarItemTemplateCreator)
@@ -65617,7 +65617,7 @@ class ToolbarItemBase {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-interactive-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-interactive-item.ts
 
 class ToolbarInteractiveItem extends ToolbarItemBase {
     constructor(options, onCommandExecuted) {
@@ -65640,7 +65640,7 @@ class ToolbarInteractiveItem extends ToolbarItemBase {
     }
 }
 
-;// ./src/client/utils/devextreme/dxt-utils.ts
+;// ../devexpress-richedit/src/utils/devextreme/dxt-utils.ts
 class DxtUtils {
     static correctIconName(icon) {
         return icon.indexOf('dx') == 0 ? ` ${icon}` : icon;
@@ -65655,7 +65655,7 @@ class DxtUtils {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/base-types.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/base-types.ts
 class ToolbarItemTemplateCreator {
     createTemplate() {
         return {
@@ -65699,7 +65699,7 @@ class ToolbarDropDownItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/button-group-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/button-group-toolbar-item-template-creator.ts
 
 
 class ButtonGroupToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -65729,7 +65729,7 @@ class ButtonGroupToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-button-group-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-button-group-item.ts
 
 
 class ToolbarButtonGroupItem extends ToolbarInteractiveItem {
@@ -65754,7 +65754,7 @@ class ToolbarButtonGroupItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/button-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/button-toolbar-item-template-creator.ts
 
 
 class ButtonToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -65782,7 +65782,7 @@ class ButtonToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-button-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-button-item.ts
 
 
 class ToolbarButtonItem extends ToolbarInteractiveItem {
@@ -65838,7 +65838,7 @@ class ToolbarButtonItem extends ToolbarInteractiveItem {
 ;// external "DevExpress.ui.dxColorBox"
 var external_DevExpress_ui_dxColorBox_namespaceObject = DevExpress.ui.dxColorBox;
 var external_DevExpress_ui_dxColorBox_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxColorBox_namespaceObject);
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/color-box-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/color-box-toolbar-item-template-creator.ts
 
 
 class ColorBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -65886,7 +65886,7 @@ class ColorBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-color-box-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-color-box-item.ts
 
 
 class ToolbarColorBoxItem extends ToolbarInteractiveItem {
@@ -65931,25 +65931,25 @@ class ToolbarColorBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/list.js
 list_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/fixed.js
 fixed_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/intervals/algorithms.js
 algorithms_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/geometry/rectangle.js
 rectangle_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/string.js
 string_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/common.js
 common_namespaceFn();
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/menu-toolbar-item-template-creator.ts
 
 
 
@@ -66058,7 +66058,7 @@ const setHeight = function (content, value) {
         element.style.height = '';
 };
 
-;// ./src/client/ribbon/toolbar-items/toolbar-sub-menu-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-sub-menu-item.ts
 class ToolbarSubMenuItem {
     static { this.SelectedItemClassName = 'dx-menu-item-selected'; }
     constructor(name, menuItem) {
@@ -66118,7 +66118,7 @@ class ToolbarSubMenuItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-menu-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-menu-item.ts
 
 
 
@@ -66185,7 +66185,7 @@ class ToolbarMenuItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/number-box-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/number-box-toolbar-item-template-creator.ts
 
 class NumberBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     constructor(options) {
@@ -66220,7 +66220,7 @@ class NumberBoxToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-number-box-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-number-box-item.ts
 
 
 class ToolbarNumberBoxItem extends ToolbarInteractiveItem {
@@ -66249,7 +66249,7 @@ class ToolbarNumberBoxItem extends ToolbarInteractiveItem {
 ;// external "DevExpress.ui.dxSelectBox"
 var external_DevExpress_ui_dxSelectBox_namespaceObject = DevExpress.ui.dxSelectBox;
 var external_DevExpress_ui_dxSelectBox_default = /*#__PURE__*/__webpack_require__.n(external_DevExpress_ui_dxSelectBox_namespaceObject);
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/select-box-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/select-box-toolbar-item-template-creator.ts
 
 
 class SelectBoxToolbarItemTemplateCreator extends ToolbarDropDownItemTemplateCreator {
@@ -66296,7 +66296,7 @@ class SelectBoxToolbarItemTemplateCreator extends ToolbarDropDownItemTemplateCre
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-select-box-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-select-box-item.ts
 
 
 class ToolbarSelectBoxItem extends ToolbarInteractiveItem {
@@ -66322,7 +66322,7 @@ class ToolbarSelectBoxItem extends ToolbarInteractiveItem {
     }
 }
 
-;// ./src/client/utils/devextreme/dxt-theme-css-classes.ts
+;// ../devexpress-richedit/src/utils/devextreme/dxt-theme-css-classes.ts
 var DxtThemeCssClasses;
 (function (DxtThemeCssClasses) {
     DxtThemeCssClasses["AccentAsBackgroundColor"] = "dx-theme-accent-as-background-color";
@@ -66339,7 +66339,7 @@ var DxtThemeCssClasses;
     DxtThemeCssClasses["TextColorAsBorderColor"] = "dx-theme-text-color-as-border-color";
 })(DxtThemeCssClasses || (DxtThemeCssClasses = {}));
 
-;// ./src/client/ribbon/toolbar-items/toolbar-item-template-creators/separator-toolbar-item-template-creator.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-item-template-creators/separator-toolbar-item-template-creator.ts
 
 
 class SeparatorToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
@@ -66358,7 +66358,7 @@ class SeparatorToolbarItemTemplateCreator extends ToolbarItemTemplateCreator {
     }
 }
 
-;// ./src/client/ribbon/toolbar-items/toolbar-separator-item.ts
+;// ../devexpress-richedit/src/ribbon/toolbar-items/toolbar-separator-item.ts
 
 
 class ToolbarSeparatorItem extends ToolbarItemBase {
@@ -66376,13 +66376,13 @@ class ToolbarSeparatorItem extends ToolbarItemBase {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/dom.js
 dom_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/mime-type.js
 mime_type_namespaceFn();
 
-;// ./src/common/document-format.ts
+;// ../dev-richedit-common/dist/document-format.js
 
 var DocumentFormat;
 (function (DocumentFormat) {
@@ -66411,7 +66411,7 @@ const documentFormatIntoMimeType = {
     [DocumentFormat.Html]: (mime_type_namespaceFn().DxMimeType).Html,
 };
 
-;// ./src/common/formats/file-name-helper.ts
+;// ../dev-richedit-common/dist/formats/file-name-helper.js
 
 
 class FileNameHelper {
@@ -66513,13 +66513,13 @@ class FileNameHelper {
     }
 }
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/file.js
 file_namespaceFn();
 
-;// ./node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
+;// ../../node_modules/.pnpm/@devexpress+utils@2.1.3/node_modules/@devexpress/utils/lib/utils/base64.js
 base64_namespaceFn();
 
-;// ./src/client/model-api/interval.ts
+;// ../devexpress-richedit/src/model-api/interval.ts
 
 class IntervalApi {
     get end() { return this.start + this.length; }
@@ -66537,7 +66537,7 @@ function convertFromIntervalApi(curr) {
 
 ;// external "DevExpress.localization"
 var external_DevExpress_localization_namespaceObject = DevExpress.localization;
-;// ./src/client/public/utils.ts
+;// ../devexpress-richedit/src/public/utils.ts
 
 
 
@@ -66637,7 +66637,7 @@ class TypeConverterFactory {
     }
 }
 
-;// ./src/client/ribbon/ribbon.ts
+;// ../devexpress-richedit/src/ribbon/ribbon.ts
 
 
 
@@ -66906,7 +66906,7 @@ class Ribbon {
     }
 }
 
-;// ./src/spreadsheet-ribbon/index.ts
+;// ./index.ts
 
 
 

@@ -5,7 +5,7 @@
   <PropertyGroup>
     <NuGetAuditMode>all</NuGetAuditMode>
     <NoWarn>NU1507;$(NoWarn)</NoWarn>
-    <WarningsNotAsErrors>CS0618;NU1901;NU1902;NU1903;NU1904;NU1604;NU1103;NU1510;DX1000;DX1001;DX1002;$(WarningsNotAsErrors)</WarningsNotAsErrors>
+    <WarningsNotAsErrors>CS0618;NU1901;NU1902;NU1903;NU1904;NU1603;NU1604;NU1103;NU1510;DX1000;DX1001;DX1002;$(WarningsNotAsErrors)</WarningsNotAsErrors>
   </PropertyGroup>
 
   <!-- Common (.NET/.NET Framework) PackageReferences -->

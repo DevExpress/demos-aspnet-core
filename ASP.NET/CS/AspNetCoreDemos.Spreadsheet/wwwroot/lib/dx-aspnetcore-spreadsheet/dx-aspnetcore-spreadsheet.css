@@ -1,1092 +1,9 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.css)
-* Version: 26.1.5
+* Version: 26.1.6
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
-@charset "UTF-8";
-.dx-ribbon .dx-toolbar .dx-toolbar-items-container {
-  padding-top: 5px;
-  padding-bottom: 5px;
-  box-sizing: content-box;
-}
-
-.dx-ribbon .dx-tab-text {
-  font-weight: 500;
-}
-
-.dx-ribbon .dx-texteditor.dx-editor-filled,
-.dx-toolbar-menu-section .dx-texteditor.dx-editor-filled {
-  background-color: transparent;
-}
-
-.dx-ribbon .dx-toolbar .dx-toolbar-items-container .dx-numberbox {
-  box-sizing: border-box;
-  padding-left: 8px;
-  padding-right: 8px;
-}
-
-.dx-ribbon .dx-tabs {
-  border-width: 0;
-}
-.dx-ribbon .dx-multiview-wrapper {
-  border-left-width: 0;
-  border-right-width: 0;
-}
-.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-wrapper, .dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-scrollable > .dx-scrollable-wrapper > .dx-scrollable-container > .dx-scrollable-content > .dx-tabs-wrapper {
-  border-block-start: none;
-  -webkit-border-before: none;
-}
-.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-wrapper::after, .dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-scrollable > .dx-scrollable-wrapper > .dx-scrollable-container > .dx-scrollable-content > .dx-tabs-wrapper::after {
-  border-inline-start: none;
-  -webkit-border-start: none;
-  border-inline-end: none;
-  -webkit-border-end: none;
-}
-.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-nav-button {
-  border-left-width: 0;
-  border-right-width: 0;
-  border-top-width: 0;
-}
-
-.dx-ribbon .dx-toolbar .dx-toolbar-item {
-  padding: 0;
-}
-
-.dx-ribbon .dx-toolbar-item .dx-button {
-  margin-left: 1px;
-  margin-right: 1px;
-}
-
-.dx-ribbon .dx-toolbar-item .dx-selectbox {
-  margin: 0 6px;
-}
-
-.dx-ribbon .dx-toolbar-before {
-  padding-left: 8px;
-}
-
-.dx-ribbon .dx-r-separator,
-.dx-toolbar-menu-section .dx-r-separator {
-  border-style: solid;
-  border-width: 0;
-}
-
-.dx-ribbon .dx-r-separator-container {
-  height: 2.6em;
-}
-
-.dx-ribbon .dx-r-separator {
-  margin: 0 7px 0 8px;
-  border-right-width: 1px;
-  height: 100%;
-}
-
-.dx-toolbar-menu-section .dx-r-separator {
-  margin: 0 -16px 0 -16px;
-  border-bottom-width: 1px;
-  height: 0;
-}
-
-.dx-ribbon-item.dx-colorbox .dx-colorbox-color-result-preview {
-  cursor: pointer;
-}
-
-.dx-toolbar-menu-section .dx-ribbon-item.dx-numberbox,
-.dx-toolbar-menu-section .dx-ribbon-item.dx-colorbox,
-.dx-toolbar-menu-section .dx-ribbon-item.dx-selectbox,
-.dx-toolbar-menu-section .dx-ribbon-item .dx-menu-items-container,
-.dx-toolbar-menu-section .dx-ribbon-item .dx-menu-items-container .dx-menu-item-wrapper {
-  width: 100% !important;
-}
-
-.dx-ribbon .dx-menu .dx-menu-item .dx-menu-item-content {
-  padding-right: 8px;
-  padding-left: 8px;
-}
-
-.dx-ribbon[class*=material] .dx-menu-base.dx-ribbon-item :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text {
-  text-transform: uppercase;
-  font-weight: 500;
-}
-.dx-ribbon[class*=material] .dx-dropdowneditor.dx-editor-filled::after {
-  border-bottom-color: transparent;
-}
-.dx-ribbon[class*=material] .dx-menu-item-content {
-  display: flex;
-  align-items: center;
-}
-.dx-ribbon[class*=material][class*=compact] .dx-menu-base .dx-icon {
-  font-size: 16px;
-}
-.dx-ribbon[class*=material]:not([class*=compact]) .dx-menu-base .dx-icon {
-  font-size: 18px;
-}
-
-.dx-ribbon .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text, .dx-ribbon .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-popout-container {
-  display: none;
-}
-
-.dx-toolbar-menu-section .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text {
-  display: inline;
-}
-
-.dx-menu.dx-ribbon-item .dx-menu-item.dx-menu-item-has-text.dx-menu-item-has-icon .dx-icon {
-  margin-right: 12px;
-}
-
-.dx-ribbon .dx-menu.dx-ribbon-item.dx-showTextInMenu .dx-menu-item.dx-menu-item-has-text.dx-menu-item-has-icon .dx-icon {
-  margin-right: 0;
-}
-
-.dx-ribbon .dx-toolbar-menu-container .dx-dropdownmenu-button {
-  margin-right: 10px;
-  border-width: 0;
-}
-
-.dx-ribbon input.dx-colorbox-input {
-  color: transparent;
-  user-select: none;
-}
-
-@font-face {
-  font-family: "dxss-icons";
-  src: url("./icons/dxss-icons.woff2") format("woff2"), url("./icons/dxss-icons.woff") format("woff"), url("./icons/dxss-icons.ttf") format("truetype");
-}
-.dxss-icon-UnfreezePanes:before, .dxss-icon-FreezeTopRow:before, .dxss-icon-FreezePanes:before, .dxss-icon-FreezeFirstColumn:before, .dxss-icon-FullScreen:before, .dxss-icon-TableConvertToRange:before, .dxss-icon-ShowHideComment:before, .dxss-icon-InsertComment:before, .dxss-icon-EditComment:before, .dxss-icon-DeleteComment:before, .dxss-icon-InsertTable:before, .dxss-icon-Hyperlink:before, .dxss-icon-InsertFloatingObjectImage:before, .dxss-icon-PivotTable:before, .dxss-icon-CreateStockChartVolumeOpenHighLowClose:before, .dxss-icon-CreateStockChartVolumeHighLowClose:before, .dxss-icon-CreateStockChartOpenHighLowClose:before, .dxss-icon-CreateStockChartHighLowClose:before, .dxss-icon-CreateStackedLineChartNoMarkers:before, .dxss-icon-CreateStackedLineChart:before, .dxss-icon-CreateStackedBarChart:before, .dxss-icon-CreateStackedBar3DChart:before, .dxss-icon-CreateStackedAreaChart:before, .dxss-icon-CreateStackedArea3DChart:before, .dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before, .dxss-icon-CreateScatterChartSmoothLines:before, .dxss-icon-CreateScatterChartMarkersOnly:before, .dxss-icon-CreateScatterChartLinesAndMarkers:before, .dxss-icon-CreateScatterChartLines:before, .dxss-icon-CreateRotatedStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedStackedConeBar3DChart:before, .dxss-icon-CreateRotatedStackedBarChart:before, .dxss-icon-CreateRotatedStackedBar3DChart:before, .dxss-icon-CreateRotatedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedFullStackedConeBar3DChart:before, .dxss-icon-CreateRotatedFullStackedBarChart:before, .dxss-icon-CreateRotatedFullStackedBar3DChart:before, .dxss-icon-CreateRotatedCylinderBar3DChart:before, .dxss-icon-CreateRotatedConeBar3DChart:before, .dxss-icon-CreateRotatedBarChart:before, .dxss-icon-CreateRotatedBar3DChart:before, .dxss-icon-CreateRadarLineChartNoMarkers:before, .dxss-icon-CreateRadarLineChartFilled:before, .dxss-icon-CreateRadarLineChart:before, .dxss-icon-CreatePyramidStackedBar3DChart:before, .dxss-icon-CreatePyramidManhattanBarChart:before, .dxss-icon-CreatePyramidFullStackedBar3DChart:before, .dxss-icon-CreatePyramidBar3DChart:before, .dxss-icon-CreatePieChart:before, .dxss-icon-CreatePie3DChart:before, .dxss-icon-CreateManhattanBarChart:before, .dxss-icon-CreateLineChartNoMarkers:before, .dxss-icon-CreateLineChart:before, .dxss-icon-CreateLine3DChart:before, .dxss-icon-CreateFullStackedLineChartNoMarkers:before, .dxss-icon-CreateFullStackedLineChart:before, .dxss-icon-CreateFullStackedBarChart:before, .dxss-icon-CreateFullStackedBar3DChart:before, .dxss-icon-CreateFullStackedAreaChart:before, .dxss-icon-CreateFullStackedArea3DChart:before, .dxss-icon-CreateExplodedPieChart:before, .dxss-icon-CreateExplodedPie3DChart:before, .dxss-icon-CreateExplodedDoughnutChart:before, .dxss-icon-CreateDoughnutChart:before, .dxss-icon-CreateCylinderStackedBar3DChart:before, .dxss-icon-CreateCylinderManhattanBarChart:before, .dxss-icon-CreateCylinderFullStackedBar3DChart:before, .dxss-icon-CreateCylinderBar3DChart:before, .dxss-icon-CreateConeStackedBar3DChart:before, .dxss-icon-CreateConeManhattanBarChart:before, .dxss-icon-CreateConeFullStackedBar3DChart:before, .dxss-icon-CreateConeBar3DChart:before, .dxss-icon-CreateBubbleChart:before, .dxss-icon-CreateBubble3DChart:before, .dxss-icon-CreateBarChart:before, .dxss-icon-CreateBar3DChart:before, .dxss-icon-CreateAreaChart:before, .dxss-icon-CreateArea3DChart:before, .dxss-icon-ChartGroupScatter:before, .dxss-icon-ChartGroupPie:before, .dxss-icon-ChartGroupOther:before, .dxss-icon-ChartGroupLine:before, .dxss-icon-ChartGroupColumn:before, .dxss-icon-ChartGroupBar:before, .dxss-icon-ChartGroupArea:before, .dxss-icon-Undo:before, .dxss-icon-Redo:before, .dxss-icon-FormatAsTable:before, .dxss-icon-PrintDialog:before, .dxss-icon-FormatNumberPercent:before, .dxss-icon-FormatNumberIncreaseDecimal:before, .dxss-icon-FormatNumberDecreaseDecimal:before, .dxss-icon-FormatNumberCurrency:before, .dxss-icon-FormatNumberCommaStyle:before, .dxss-icon-Underline:before, .dxss-icon-Strikeout:before, .dxss-icon-LineColor:before, .dxss-icon-Italic:before, .dxss-icon-FontSizeIncrease:before, .dxss-icon-FontSizeDecrease:before, .dxss-icon-FontColor:before, .dxss-icon-FillBackground:before, .dxss-icon-BordersOutsideThick:before, .dxss-icon-BordersOutside:before, .dxss-icon-BordersAll:before, .dxss-icon-BorderTopAndBottomThick:before, .dxss-icon-BorderTopAndBottom:before, .dxss-icon-BorderTop:before, .dxss-icon-BorderRight:before, .dxss-icon-BorderNone:before, .dxss-icon-BorderLineStyle:before, .dxss-icon-BorderLeft:before, .dxss-icon-BorderBottomThick:before, .dxss-icon-BorderBottom:before, .dxss-icon-Bold:before, .dxss-icon-SortDesc:before, .dxss-icon-SortAsc:before, .dxss-icon-SortAndFilter:before, .dxss-icon-FormatCells:before, .dxss-icon-Find:before, .dxss-icon-EditingFillUp:before, .dxss-icon-EditingFillRight:before, .dxss-icon-EditingFillLeft:before, .dxss-icon-EditingFillDown:before, .dxss-icon-Delete_Hyperlink:before, .dxss-icon-ClearFormats:before, .dxss-icon-ClearAll:before, .dxss-icon-Paste:before, .dxss-icon-Cut:before, .dxss-icon-Copy:before, .dxss-icon-RemoveSheetRows:before, .dxss-icon-RemoveSheetColumns:before, .dxss-icon-RemoveSheet:before, .dxss-icon-RemoveCellsCommandGroup:before, .dxss-icon-InsertSheetRows:before, .dxss-icon-InsertSheetColumns:before, .dxss-icon-InsertSheet:before, .dxss-icon-InsertCellsCommandGroup:before, .dxss-icon-Format:before, .dxss-icon-IndentIncrease:before, .dxss-icon-IndentDecrease:before, .dxss-icon-FormatWrapText:before, .dxss-icon-EditingUnmergeCells:before, .dxss-icon-EditingMergeCellsAcross:before, .dxss-icon-EditingMergeCells:before, .dxss-icon-EditingMergeAndCenterCells:before, .dxss-icon-AlignTopCenter:before, .dxss-icon-AlignRight:before, .dxss-icon-AlignMiddleCenter:before, .dxss-icon-AlignLeft:before, .dxss-icon-AlignCenter:before, .dxss-icon-AlignBottomCenter:before, .dxss-icon-FunctionsText:before, .dxss-icon-FunctionsStatistical:before, .dxss-icon-FunctionsMore:before, .dxss-icon-FunctionsMathAndTrigonometry:before, .dxss-icon-FunctionsLookupAndReference:before, .dxss-icon-FunctionsLogical:before, .dxss-icon-FunctionsInformation:before, .dxss-icon-FunctionsFinancial:before, .dxss-icon-FunctionsEngineering:before, .dxss-icon-FunctionsDateAndTime:before, .dxss-icon-FunctionsCompatibility:before, .dxss-icon-FunctionSum:before, .dxss-icon-CalculationOptions:before, .dxss-icon-CalculateSheet:before, .dxss-icon-CalculateNow:before, .dxss-icon-ReapplyFilter:before, .dxss-icon-Filter:before, .dxss-icon-ClearFilter:before, .dxss-icon-DataValidation:before, .dxss-icon-ClearValidationCircles:before, .dxss-icon-CircleInvalidData:before, .dxss-icon-ChartTitleNone:before, .dxss-icon-ChartTitleGroup:before, .dxss-icon-ChartTitleCenteredOverlay:before, .dxss-icon-ChartTitleAbove:before, .dxss-icon-ChartLegend_Top:before, .dxss-icon-ChartLegend_RightOverlay:before, .dxss-icon-ChartLegend_Right:before, .dxss-icon-ChartLegend_None:before, .dxss-icon-ChartLegend_LeftOverlay:before, .dxss-icon-ChartLegend_Left:before, .dxss-icon-ChartLegend_Bottom:before, .dxss-icon-ChartLabels_OutsideEnd:before, .dxss-icon-ChartLabels_None:before, .dxss-icon-ChartLabels_InsideEnd:before, .dxss-icon-ChartLabels_InsideCenter:before, .dxss-icon-ChartLabels_InsideBase:before, .dxss-icon-ChartAxisTitleVertical_VerticalText:before, .dxss-icon-ChartAxisTitleVertical_RotatedText:before, .dxss-icon-ChartAxisTitleVertical_None:before, .dxss-icon-ChartAxisTitleVertical_HorizonlalText:before, .dxss-icon-ChartAxisTitleVertical:before, .dxss-icon-ChartAxisTitleHorizontal_None:before, .dxss-icon-ChartAxisTitleHorizontal:before, .dxss-icon-ChartAxisTitleGroup:before, .dxss-icon-ChartVerticalAxis_Thousands:before, .dxss-icon-ChartVerticalAxis_None:before, .dxss-icon-ChartVerticalAxis_Millions:before, .dxss-icon-ChartVerticalAxis_LogScale:before, .dxss-icon-ChartVerticalAxis_Default:before, .dxss-icon-ChartVerticalAxis_Billions:before, .dxss-icon-ChartUpDownBars_None:before, .dxss-icon-ChartHorizontalAxis_WithoutLabeling:before, .dxss-icon-ChartHorizontalAxis_RightToLeft:before, .dxss-icon-ChartHorizontalAxis_None:before, .dxss-icon-ChartHorizontalAxis_LeftToRight:before, .dxss-icon-ChartHorizontalAxis_Default:before, .dxss-icon-ChartGridlinesVertical_None:before, .dxss-icon-ChartGridlinesVertical_Minor:before, .dxss-icon-ChartGridlinesVertical_MajorMinor:before, .dxss-icon-ChartGridlinesVertical_Major:before, .dxss-icon-ChartGridlinesHorizontal_None:before, .dxss-icon-ChartGridlinesHorizontal_Minor:before, .dxss-icon-ChartGridlinesHorizontal_MajorMinor:before, .dxss-icon-ChartGridlinesHorizontal_Major:before, .dxss-icon-ChartGridlines:before, .dxss-icon-ChartAxesGroup:before, .dxss-icon-FloatingObjectSendToBack:before, .dxss-icon-FloatingObjectSendBackward:before, .dxss-icon-FloatingObjectBringToFront:before, .dxss-icon-FloatingObjectBringForward:before, .dxss-icon-ChartSwitchRowColumn:before, .dxss-icon-ChartSelectData:before, .dxss-icon-ChartChangeType:before, .dxss-icon-ChartChangeStyle:before, .dxss-icon-ChartChangeLayout:before {
-  font-family: "dxss-icons";
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-style: normal;
-  font-variant: normal;
-  font-weight: normal;
-  text-decoration: none;
-  text-transform: none;
-}
-
-.dxss-icon-ChartChangeLayout:before {
-  content: "";
-}
-
-.dxss-icon-ChartChangeStyle:before {
-  content: "";
-}
-
-.dxss-icon-ChartChangeType:before {
-  content: "";
-}
-
-.dxss-icon-ChartSelectData:before {
-  content: "";
-}
-
-.dxss-icon-ChartSwitchRowColumn:before {
-  content: "";
-}
-
-.dxss-icon-FloatingObjectBringForward:before {
-  content: "";
-}
-
-.dxss-icon-FloatingObjectBringToFront:before {
-  content: "";
-}
-
-.dxss-icon-FloatingObjectSendBackward:before {
-  content: "";
-}
-
-.dxss-icon-FloatingObjectSendToBack:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxesGroup:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlines:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesHorizontal_Major:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesHorizontal_MajorMinor:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesHorizontal_Minor:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesHorizontal_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesVertical_Major:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesVertical_MajorMinor:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesVertical_Minor:before {
-  content: "";
-}
-
-.dxss-icon-ChartGridlinesVertical_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartHorizontalAxis_Default:before {
-  content: "";
-}
-
-.dxss-icon-ChartHorizontalAxis_LeftToRight:before {
-  content: "";
-}
-
-.dxss-icon-ChartHorizontalAxis_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartHorizontalAxis_RightToLeft:before {
-  content: "";
-}
-
-.dxss-icon-ChartHorizontalAxis_WithoutLabeling:before {
-  content: "";
-}
-
-.dxss-icon-ChartUpDownBars_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_Billions:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_Default:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_LogScale:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_Millions:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartVerticalAxis_Thousands:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleGroup:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleHorizontal:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleHorizontal_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleVertical:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleVertical_HorizonlalText:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleVertical_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleVertical_RotatedText:before {
-  content: "";
-}
-
-.dxss-icon-ChartAxisTitleVertical_VerticalText:before {
-  content: "";
-}
-
-.dxss-icon-ChartLabels_InsideBase:before {
-  content: "";
-}
-
-.dxss-icon-ChartLabels_InsideCenter:before {
-  content: "";
-}
-
-.dxss-icon-ChartLabels_InsideEnd:before {
-  content: "";
-}
-
-.dxss-icon-ChartLabels_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartLabels_OutsideEnd:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_Bottom:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_Left:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_LeftOverlay:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_None:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_Right:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_RightOverlay:before {
-  content: "";
-}
-
-.dxss-icon-ChartLegend_Top:before {
-  content: "";
-}
-
-.dxss-icon-ChartTitleAbove:before {
-  content: "";
-}
-
-.dxss-icon-ChartTitleCenteredOverlay:before {
-  content: "";
-}
-
-.dxss-icon-ChartTitleGroup:before {
-  content: "";
-}
-
-.dxss-icon-ChartTitleNone:before {
-  content: "";
-}
-
-.dxss-icon-CircleInvalidData:before {
-  content: "";
-}
-
-.dxss-icon-ClearValidationCircles:before {
-  content: "";
-}
-
-.dxss-icon-DataValidation:before {
-  content: "";
-}
-
-.dxss-icon-ClearFilter:before {
-  content: "";
-}
-
-.dxss-icon-Filter:before {
-  content: "";
-}
-
-.dxss-icon-ReapplyFilter:before {
-  content: "";
-}
-
-.dxss-icon-CalculateNow:before {
-  content: "";
-}
-
-.dxss-icon-CalculateSheet:before {
-  content: "";
-}
-
-.dxss-icon-CalculationOptions:before {
-  content: "";
-}
-
-.dxss-icon-FunctionSum:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsCompatibility:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsDateAndTime:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsEngineering:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsFinancial:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsInformation:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsLogical:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsLookupAndReference:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsMathAndTrigonometry:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsMore:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsStatistical:before {
-  content: "";
-}
-
-.dxss-icon-FunctionsText:before {
-  content: "";
-}
-
-.dxss-icon-AlignBottomCenter:before {
-  content: "";
-}
-
-.dxss-icon-AlignCenter:before {
-  content: "";
-}
-
-.dxss-icon-AlignLeft:before {
-  content: "";
-}
-
-.dxss-icon-AlignMiddleCenter:before {
-  content: "";
-}
-
-.dxss-icon-AlignRight:before {
-  content: "";
-}
-
-.dxss-icon-AlignTopCenter:before {
-  content: "";
-}
-
-.dxss-icon-EditingMergeAndCenterCells:before {
-  content: "";
-}
-
-.dxss-icon-EditingMergeCells:before {
-  content: "";
-}
-
-.dxss-icon-EditingMergeCellsAcross:before {
-  content: "";
-}
-
-.dxss-icon-EditingUnmergeCells:before {
-  content: "";
-}
-
-.dxss-icon-FormatWrapText:before {
-  content: "";
-}
-
-.dxss-icon-IndentDecrease:before {
-  content: "";
-}
-
-.dxss-icon-IndentIncrease:before {
-  content: "";
-}
-
-.dxss-icon-Format:before {
-  content: "";
-}
-
-.dxss-icon-InsertCellsCommandGroup:before {
-  content: "";
-}
-
-.dxss-icon-InsertSheet:before {
-  content: "";
-}
-
-.dxss-icon-InsertSheetColumns:before {
-  content: "";
-}
-
-.dxss-icon-InsertSheetRows:before {
-  content: "";
-}
-
-.dxss-icon-RemoveCellsCommandGroup:before {
-  content: "";
-}
-
-.dxss-icon-RemoveSheet:before {
-  content: "";
-}
-
-.dxss-icon-RemoveSheetColumns:before {
-  content: "";
-}
-
-.dxss-icon-RemoveSheetRows:before {
-  content: "";
-}
-
-.dxss-icon-Copy:before {
-  content: "";
-}
-
-.dxss-icon-Cut:before {
-  content: "";
-}
-
-.dxss-icon-Paste:before {
-  content: "";
-}
-
-.dxss-icon-ClearAll:before {
-  content: "";
-}
-
-.dxss-icon-ClearFormats:before {
-  content: "";
-}
-
-.dxss-icon-Delete_Hyperlink:before {
-  content: "";
-}
-
-.dxss-icon-EditingFillDown:before {
-  content: "";
-}
-
-.dxss-icon-EditingFillLeft:before {
-  content: "";
-}
-
-.dxss-icon-EditingFillRight:before {
-  content: "";
-}
-
-.dxss-icon-EditingFillUp:before {
-  content: "";
-}
-
-.dxss-icon-Find:before {
-  content: "";
-}
-
-.dxss-icon-FormatCells:before {
-  content: "";
-}
-
-.dxss-icon-SortAndFilter:before {
-  content: "";
-}
-
-.dxss-icon-SortAsc:before {
-  content: "";
-}
-
-.dxss-icon-SortDesc:before {
-  content: "";
-}
-
-.dxss-icon-Bold:before {
-  content: "";
-}
-
-.dxss-icon-BorderBottom:before {
-  content: "";
-}
-
-.dxss-icon-BorderBottomThick:before {
-  content: "";
-}
-
-.dxss-icon-BorderLeft:before {
-  content: "";
-}
-
-.dxss-icon-BorderLineStyle:before {
-  content: "";
-}
-
-.dxss-icon-BorderNone:before {
-  content: "";
-}
-
-.dxss-icon-BorderRight:before {
-  content: "";
-}
-
-.dxss-icon-BorderTop:before {
-  content: "";
-}
-
-.dxss-icon-BorderTopAndBottom:before {
-  content: "";
-}
-
-.dxss-icon-BorderTopAndBottomThick:before {
-  content: "";
-}
-
-.dxss-icon-BordersAll:before {
-  content: "";
-}
-
-.dxss-icon-BordersOutside:before {
-  content: "";
-}
-
-.dxss-icon-BordersOutsideThick:before {
-  content: "";
-}
-
-.dxss-icon-FillBackground:before {
-  content: "";
-}
-
-.dxss-icon-FontColor:before {
-  content: "";
-}
-
-.dxss-icon-FontSizeDecrease:before {
-  content: "";
-}
-
-.dxss-icon-FontSizeIncrease:before {
-  content: "";
-}
-
-.dxss-icon-Italic:before {
-  content: "";
-}
-
-.dxss-icon-LineColor:before {
-  content: "";
-}
-
-.dxss-icon-Strikeout:before {
-  content: "";
-}
-
-.dxss-icon-Underline:before {
-  content: "";
-}
-
-.dxss-icon-FormatNumberCommaStyle:before {
-  content: "";
-}
-
-.dxss-icon-FormatNumberCurrency:before {
-  content: "";
-}
-
-.dxss-icon-FormatNumberDecreaseDecimal:before {
-  content: "";
-}
-
-.dxss-icon-FormatNumberIncreaseDecimal:before {
-  content: "";
-}
-
-.dxss-icon-FormatNumberPercent:before {
-  content: "";
-}
-
-.dxss-icon-PrintDialog:before {
-  content: "";
-}
-
-.dxss-icon-FormatAsTable:before {
-  content: "";
-}
-
-.dxss-icon-Redo:before {
-  content: "";
-}
-
-.dxss-icon-Undo:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupArea:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupBar:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupColumn:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupLine:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupOther:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupPie:before {
-  content: "";
-}
-
-.dxss-icon-ChartGroupScatter:before {
-  content: "";
-}
-
-.dxss-icon-CreateArea3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateAreaChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateBubble3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateBubbleChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateConeBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateConeFullStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateConeManhattanBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateConeStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateCylinderBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateCylinderFullStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateCylinderManhattanBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateCylinderStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateDoughnutChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateExplodedDoughnutChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateExplodedPie3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateExplodedPieChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedArea3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedAreaChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedLineChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateFullStackedLineChartNoMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateLine3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateLineChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateLineChartNoMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateManhattanBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePie3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePieChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePyramidBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePyramidFullStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePyramidManhattanBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreatePyramidStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRadarLineChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRadarLineChartFilled:before {
-  content: "";
-}
-
-.dxss-icon-CreateRadarLineChartNoMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedConeBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedCylinderBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedFullStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedFullStackedBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedFullStackedConeBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedPyramidBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedStackedBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedStackedConeBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedStackedCylinderBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateRotatedStackedPyramidBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateScatterChartLines:before {
-  content: "";
-}
-
-.dxss-icon-CreateScatterChartLinesAndMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateScatterChartMarkersOnly:before {
-  content: "";
-}
-
-.dxss-icon-CreateScatterChartSmoothLines:before {
-  content: "";
-}
-
-.dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedArea3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedAreaChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedBar3DChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedBarChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedLineChart:before {
-  content: "";
-}
-
-.dxss-icon-CreateStackedLineChartNoMarkers:before {
-  content: "";
-}
-
-.dxss-icon-CreateStockChartHighLowClose:before {
-  content: "";
-}
-
-.dxss-icon-CreateStockChartOpenHighLowClose:before {
-  content: "";
-}
-
-.dxss-icon-CreateStockChartVolumeHighLowClose:before {
-  content: "";
-}
-
-.dxss-icon-CreateStockChartVolumeOpenHighLowClose:before {
-  content: "";
-}
-
-.dxss-icon-PivotTable:before {
-  content: "";
-}
-
-.dxss-icon-InsertFloatingObjectImage:before {
-  content: "";
-}
-
-.dxss-icon-Hyperlink:before {
-  content: "";
-}
-
-.dxss-icon-InsertTable:before {
-  content: "";
-}
-
-.dxss-icon-DeleteComment:before {
-  content: "";
-}
-
-.dxss-icon-EditComment:before {
-  content: "";
-}
-
-.dxss-icon-InsertComment:before {
-  content: "";
-}
-
-.dxss-icon-ShowHideComment:before {
-  content: "";
-}
-
-.dxss-icon-TableConvertToRange:before {
-  content: "";
-}
-
-.dxss-icon-FullScreen:before {
-  content: "";
-}
-
-.dxss-icon-FreezeFirstColumn:before {
-  content: "";
-}
-
-.dxss-icon-FreezePanes:before {
-  content: "";
-}
-
-.dxss-icon-FreezeTopRow:before {
-  content: "";
-}
-
-.dxss-icon-UnfreezePanes:before {
-  content: "";
-}
 /*Main container*/
 .dxssControlSys {
 	width: 1000px;
@@ -2292,6 +1209,1089 @@
     -webkit-box-sizing: content-box;
     -moz-box-sizing: content-box;
     box-sizing: content-box;
+}
+@charset "UTF-8";
+.dx-ribbon .dx-toolbar .dx-toolbar-items-container {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  box-sizing: content-box;
+}
+
+.dx-ribbon .dx-tab-text {
+  font-weight: 500;
+}
+
+.dx-ribbon .dx-texteditor.dx-editor-filled,
+.dx-toolbar-menu-section .dx-texteditor.dx-editor-filled {
+  background-color: transparent;
+}
+
+.dx-ribbon .dx-toolbar .dx-toolbar-items-container .dx-numberbox {
+  box-sizing: border-box;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.dx-ribbon .dx-tabs {
+  border-width: 0;
+}
+.dx-ribbon .dx-multiview-wrapper {
+  border-left-width: 0;
+  border-right-width: 0;
+}
+.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-wrapper, .dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-scrollable > .dx-scrollable-wrapper > .dx-scrollable-container > .dx-scrollable-content > .dx-tabs-wrapper {
+  border-block-start: none;
+  -webkit-border-before: none;
+}
+.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-wrapper::after, .dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-scrollable > .dx-scrollable-wrapper > .dx-scrollable-container > .dx-scrollable-content > .dx-tabs-wrapper::after {
+  border-inline-start: none;
+  -webkit-border-start: none;
+  border-inline-end: none;
+  -webkit-border-end: none;
+}
+.dx-ribbon.dx-tabpanel[class*="generic."] > .dx-tabpanel-tabs > .dx-tabs > .dx-tabs-nav-button {
+  border-left-width: 0;
+  border-right-width: 0;
+  border-top-width: 0;
+}
+
+.dx-ribbon .dx-toolbar .dx-toolbar-item {
+  padding: 0;
+}
+
+.dx-ribbon .dx-toolbar-item .dx-button {
+  margin-left: 1px;
+  margin-right: 1px;
+}
+
+.dx-ribbon .dx-toolbar-item .dx-selectbox {
+  margin: 0 6px;
+}
+
+.dx-ribbon .dx-toolbar-before {
+  padding-left: 8px;
+}
+
+.dx-ribbon .dx-r-separator,
+.dx-toolbar-menu-section .dx-r-separator {
+  border-style: solid;
+  border-width: 0;
+}
+
+.dx-ribbon .dx-r-separator-container {
+  height: 2.6em;
+}
+
+.dx-ribbon .dx-r-separator {
+  margin: 0 7px 0 8px;
+  border-right-width: 1px;
+  height: 100%;
+}
+
+.dx-toolbar-menu-section .dx-r-separator {
+  margin: 0 -16px 0 -16px;
+  border-bottom-width: 1px;
+  height: 0;
+}
+
+.dx-ribbon-item.dx-colorbox .dx-colorbox-color-result-preview {
+  cursor: pointer;
+}
+
+.dx-toolbar-menu-section .dx-ribbon-item.dx-numberbox,
+.dx-toolbar-menu-section .dx-ribbon-item.dx-colorbox,
+.dx-toolbar-menu-section .dx-ribbon-item.dx-selectbox,
+.dx-toolbar-menu-section .dx-ribbon-item .dx-menu-items-container,
+.dx-toolbar-menu-section .dx-ribbon-item .dx-menu-items-container .dx-menu-item-wrapper {
+  width: 100% !important;
+}
+
+.dx-ribbon .dx-menu .dx-menu-item .dx-menu-item-content {
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+.dx-ribbon[class*=material] .dx-menu-base.dx-ribbon-item :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text {
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.dx-ribbon[class*=material] .dx-dropdowneditor.dx-editor-filled::after {
+  border-bottom-color: transparent;
+}
+.dx-ribbon[class*=material] .dx-menu-item-content {
+  display: flex;
+  align-items: center;
+}
+.dx-ribbon[class*=material][class*=compact] .dx-menu-base .dx-icon {
+  font-size: 16px;
+}
+.dx-ribbon[class*=material]:not([class*=compact]) .dx-menu-base .dx-icon {
+  font-size: 18px;
+}
+
+.dx-ribbon .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text, .dx-ribbon .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-popout-container {
+  display: none;
+}
+
+.dx-toolbar-menu-section .dx-menu-base.dx-ribbon-item.dx-showTextInMenu :not(.dx-submenu) .dx-menu-item .dx-menu-item-content .dx-menu-item-text {
+  display: inline;
+}
+
+.dx-menu.dx-ribbon-item .dx-menu-item.dx-menu-item-has-text.dx-menu-item-has-icon .dx-icon {
+  margin-right: 12px;
+}
+
+.dx-ribbon .dx-menu.dx-ribbon-item.dx-showTextInMenu .dx-menu-item.dx-menu-item-has-text.dx-menu-item-has-icon .dx-icon {
+  margin-right: 0;
+}
+
+.dx-ribbon .dx-toolbar-menu-container .dx-dropdownmenu-button {
+  margin-right: 10px;
+  border-width: 0;
+}
+
+.dx-ribbon input.dx-colorbox-input {
+  color: transparent;
+  user-select: none;
+}
+
+@font-face {
+  font-family: "dxss-icons";
+  src: url("./icons/dxss-icons.woff2") format("woff2"), url("./icons/dxss-icons.woff") format("woff"), url("./icons/dxss-icons.ttf") format("truetype");
+}
+.dxss-icon-UnfreezePanes:before, .dxss-icon-FreezeTopRow:before, .dxss-icon-FreezePanes:before, .dxss-icon-FreezeFirstColumn:before, .dxss-icon-FullScreen:before, .dxss-icon-TableConvertToRange:before, .dxss-icon-ShowHideComment:before, .dxss-icon-InsertComment:before, .dxss-icon-EditComment:before, .dxss-icon-DeleteComment:before, .dxss-icon-InsertTable:before, .dxss-icon-Hyperlink:before, .dxss-icon-InsertFloatingObjectImage:before, .dxss-icon-PivotTable:before, .dxss-icon-CreateStockChartVolumeOpenHighLowClose:before, .dxss-icon-CreateStockChartVolumeHighLowClose:before, .dxss-icon-CreateStockChartOpenHighLowClose:before, .dxss-icon-CreateStockChartHighLowClose:before, .dxss-icon-CreateStackedLineChartNoMarkers:before, .dxss-icon-CreateStackedLineChart:before, .dxss-icon-CreateStackedBarChart:before, .dxss-icon-CreateStackedBar3DChart:before, .dxss-icon-CreateStackedAreaChart:before, .dxss-icon-CreateStackedArea3DChart:before, .dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before, .dxss-icon-CreateScatterChartSmoothLines:before, .dxss-icon-CreateScatterChartMarkersOnly:before, .dxss-icon-CreateScatterChartLinesAndMarkers:before, .dxss-icon-CreateScatterChartLines:before, .dxss-icon-CreateRotatedStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedStackedConeBar3DChart:before, .dxss-icon-CreateRotatedStackedBarChart:before, .dxss-icon-CreateRotatedStackedBar3DChart:before, .dxss-icon-CreateRotatedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before, .dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before, .dxss-icon-CreateRotatedFullStackedConeBar3DChart:before, .dxss-icon-CreateRotatedFullStackedBarChart:before, .dxss-icon-CreateRotatedFullStackedBar3DChart:before, .dxss-icon-CreateRotatedCylinderBar3DChart:before, .dxss-icon-CreateRotatedConeBar3DChart:before, .dxss-icon-CreateRotatedBarChart:before, .dxss-icon-CreateRotatedBar3DChart:before, .dxss-icon-CreateRadarLineChartNoMarkers:before, .dxss-icon-CreateRadarLineChartFilled:before, .dxss-icon-CreateRadarLineChart:before, .dxss-icon-CreatePyramidStackedBar3DChart:before, .dxss-icon-CreatePyramidManhattanBarChart:before, .dxss-icon-CreatePyramidFullStackedBar3DChart:before, .dxss-icon-CreatePyramidBar3DChart:before, .dxss-icon-CreatePieChart:before, .dxss-icon-CreatePie3DChart:before, .dxss-icon-CreateManhattanBarChart:before, .dxss-icon-CreateLineChartNoMarkers:before, .dxss-icon-CreateLineChart:before, .dxss-icon-CreateLine3DChart:before, .dxss-icon-CreateFullStackedLineChartNoMarkers:before, .dxss-icon-CreateFullStackedLineChart:before, .dxss-icon-CreateFullStackedBarChart:before, .dxss-icon-CreateFullStackedBar3DChart:before, .dxss-icon-CreateFullStackedAreaChart:before, .dxss-icon-CreateFullStackedArea3DChart:before, .dxss-icon-CreateExplodedPieChart:before, .dxss-icon-CreateExplodedPie3DChart:before, .dxss-icon-CreateExplodedDoughnutChart:before, .dxss-icon-CreateDoughnutChart:before, .dxss-icon-CreateCylinderStackedBar3DChart:before, .dxss-icon-CreateCylinderManhattanBarChart:before, .dxss-icon-CreateCylinderFullStackedBar3DChart:before, .dxss-icon-CreateCylinderBar3DChart:before, .dxss-icon-CreateConeStackedBar3DChart:before, .dxss-icon-CreateConeManhattanBarChart:before, .dxss-icon-CreateConeFullStackedBar3DChart:before, .dxss-icon-CreateConeBar3DChart:before, .dxss-icon-CreateBubbleChart:before, .dxss-icon-CreateBubble3DChart:before, .dxss-icon-CreateBarChart:before, .dxss-icon-CreateBar3DChart:before, .dxss-icon-CreateAreaChart:before, .dxss-icon-CreateArea3DChart:before, .dxss-icon-ChartGroupScatter:before, .dxss-icon-ChartGroupPie:before, .dxss-icon-ChartGroupOther:before, .dxss-icon-ChartGroupLine:before, .dxss-icon-ChartGroupColumn:before, .dxss-icon-ChartGroupBar:before, .dxss-icon-ChartGroupArea:before, .dxss-icon-Undo:before, .dxss-icon-Redo:before, .dxss-icon-FormatAsTable:before, .dxss-icon-PrintDialog:before, .dxss-icon-FormatNumberPercent:before, .dxss-icon-FormatNumberIncreaseDecimal:before, .dxss-icon-FormatNumberDecreaseDecimal:before, .dxss-icon-FormatNumberCurrency:before, .dxss-icon-FormatNumberCommaStyle:before, .dxss-icon-Underline:before, .dxss-icon-Strikeout:before, .dxss-icon-LineColor:before, .dxss-icon-Italic:before, .dxss-icon-FontSizeIncrease:before, .dxss-icon-FontSizeDecrease:before, .dxss-icon-FontColor:before, .dxss-icon-FillBackground:before, .dxss-icon-BordersOutsideThick:before, .dxss-icon-BordersOutside:before, .dxss-icon-BordersAll:before, .dxss-icon-BorderTopAndBottomThick:before, .dxss-icon-BorderTopAndBottom:before, .dxss-icon-BorderTop:before, .dxss-icon-BorderRight:before, .dxss-icon-BorderNone:before, .dxss-icon-BorderLineStyle:before, .dxss-icon-BorderLeft:before, .dxss-icon-BorderBottomThick:before, .dxss-icon-BorderBottom:before, .dxss-icon-Bold:before, .dxss-icon-SortDesc:before, .dxss-icon-SortAsc:before, .dxss-icon-SortAndFilter:before, .dxss-icon-FormatCells:before, .dxss-icon-Find:before, .dxss-icon-EditingFillUp:before, .dxss-icon-EditingFillRight:before, .dxss-icon-EditingFillLeft:before, .dxss-icon-EditingFillDown:before, .dxss-icon-Delete_Hyperlink:before, .dxss-icon-ClearFormats:before, .dxss-icon-ClearAll:before, .dxss-icon-Paste:before, .dxss-icon-Cut:before, .dxss-icon-Copy:before, .dxss-icon-RemoveSheetRows:before, .dxss-icon-RemoveSheetColumns:before, .dxss-icon-RemoveSheet:before, .dxss-icon-RemoveCellsCommandGroup:before, .dxss-icon-InsertSheetRows:before, .dxss-icon-InsertSheetColumns:before, .dxss-icon-InsertSheet:before, .dxss-icon-InsertCellsCommandGroup:before, .dxss-icon-Format:before, .dxss-icon-IndentIncrease:before, .dxss-icon-IndentDecrease:before, .dxss-icon-FormatWrapText:before, .dxss-icon-EditingUnmergeCells:before, .dxss-icon-EditingMergeCellsAcross:before, .dxss-icon-EditingMergeCells:before, .dxss-icon-EditingMergeAndCenterCells:before, .dxss-icon-AlignTopCenter:before, .dxss-icon-AlignRight:before, .dxss-icon-AlignMiddleCenter:before, .dxss-icon-AlignLeft:before, .dxss-icon-AlignCenter:before, .dxss-icon-AlignBottomCenter:before, .dxss-icon-FunctionsText:before, .dxss-icon-FunctionsStatistical:before, .dxss-icon-FunctionsMore:before, .dxss-icon-FunctionsMathAndTrigonometry:before, .dxss-icon-FunctionsLookupAndReference:before, .dxss-icon-FunctionsLogical:before, .dxss-icon-FunctionsInformation:before, .dxss-icon-FunctionsFinancial:before, .dxss-icon-FunctionsEngineering:before, .dxss-icon-FunctionsDateAndTime:before, .dxss-icon-FunctionsCompatibility:before, .dxss-icon-FunctionSum:before, .dxss-icon-CalculationOptions:before, .dxss-icon-CalculateSheet:before, .dxss-icon-CalculateNow:before, .dxss-icon-ReapplyFilter:before, .dxss-icon-Filter:before, .dxss-icon-ClearFilter:before, .dxss-icon-DataValidation:before, .dxss-icon-ClearValidationCircles:before, .dxss-icon-CircleInvalidData:before, .dxss-icon-ChartTitleNone:before, .dxss-icon-ChartTitleGroup:before, .dxss-icon-ChartTitleCenteredOverlay:before, .dxss-icon-ChartTitleAbove:before, .dxss-icon-ChartLegend_Top:before, .dxss-icon-ChartLegend_RightOverlay:before, .dxss-icon-ChartLegend_Right:before, .dxss-icon-ChartLegend_None:before, .dxss-icon-ChartLegend_LeftOverlay:before, .dxss-icon-ChartLegend_Left:before, .dxss-icon-ChartLegend_Bottom:before, .dxss-icon-ChartLabels_OutsideEnd:before, .dxss-icon-ChartLabels_None:before, .dxss-icon-ChartLabels_InsideEnd:before, .dxss-icon-ChartLabels_InsideCenter:before, .dxss-icon-ChartLabels_InsideBase:before, .dxss-icon-ChartAxisTitleVertical_VerticalText:before, .dxss-icon-ChartAxisTitleVertical_RotatedText:before, .dxss-icon-ChartAxisTitleVertical_None:before, .dxss-icon-ChartAxisTitleVertical_HorizonlalText:before, .dxss-icon-ChartAxisTitleVertical:before, .dxss-icon-ChartAxisTitleHorizontal_None:before, .dxss-icon-ChartAxisTitleHorizontal:before, .dxss-icon-ChartAxisTitleGroup:before, .dxss-icon-ChartVerticalAxis_Thousands:before, .dxss-icon-ChartVerticalAxis_None:before, .dxss-icon-ChartVerticalAxis_Millions:before, .dxss-icon-ChartVerticalAxis_LogScale:before, .dxss-icon-ChartVerticalAxis_Default:before, .dxss-icon-ChartVerticalAxis_Billions:before, .dxss-icon-ChartUpDownBars_None:before, .dxss-icon-ChartHorizontalAxis_WithoutLabeling:before, .dxss-icon-ChartHorizontalAxis_RightToLeft:before, .dxss-icon-ChartHorizontalAxis_None:before, .dxss-icon-ChartHorizontalAxis_LeftToRight:before, .dxss-icon-ChartHorizontalAxis_Default:before, .dxss-icon-ChartGridlinesVertical_None:before, .dxss-icon-ChartGridlinesVertical_Minor:before, .dxss-icon-ChartGridlinesVertical_MajorMinor:before, .dxss-icon-ChartGridlinesVertical_Major:before, .dxss-icon-ChartGridlinesHorizontal_None:before, .dxss-icon-ChartGridlinesHorizontal_Minor:before, .dxss-icon-ChartGridlinesHorizontal_MajorMinor:before, .dxss-icon-ChartGridlinesHorizontal_Major:before, .dxss-icon-ChartGridlines:before, .dxss-icon-ChartAxesGroup:before, .dxss-icon-FloatingObjectSendToBack:before, .dxss-icon-FloatingObjectSendBackward:before, .dxss-icon-FloatingObjectBringToFront:before, .dxss-icon-FloatingObjectBringForward:before, .dxss-icon-ChartSwitchRowColumn:before, .dxss-icon-ChartSelectData:before, .dxss-icon-ChartChangeType:before, .dxss-icon-ChartChangeStyle:before, .dxss-icon-ChartChangeLayout:before {
+  font-family: "dxss-icons";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.dxss-icon-ChartChangeLayout:before {
+  content: "";
+}
+
+.dxss-icon-ChartChangeStyle:before {
+  content: "";
+}
+
+.dxss-icon-ChartChangeType:before {
+  content: "";
+}
+
+.dxss-icon-ChartSelectData:before {
+  content: "";
+}
+
+.dxss-icon-ChartSwitchRowColumn:before {
+  content: "";
+}
+
+.dxss-icon-FloatingObjectBringForward:before {
+  content: "";
+}
+
+.dxss-icon-FloatingObjectBringToFront:before {
+  content: "";
+}
+
+.dxss-icon-FloatingObjectSendBackward:before {
+  content: "";
+}
+
+.dxss-icon-FloatingObjectSendToBack:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxesGroup:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlines:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesHorizontal_Major:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesHorizontal_MajorMinor:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesHorizontal_Minor:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesHorizontal_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesVertical_Major:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesVertical_MajorMinor:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesVertical_Minor:before {
+  content: "";
+}
+
+.dxss-icon-ChartGridlinesVertical_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartHorizontalAxis_Default:before {
+  content: "";
+}
+
+.dxss-icon-ChartHorizontalAxis_LeftToRight:before {
+  content: "";
+}
+
+.dxss-icon-ChartHorizontalAxis_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartHorizontalAxis_RightToLeft:before {
+  content: "";
+}
+
+.dxss-icon-ChartHorizontalAxis_WithoutLabeling:before {
+  content: "";
+}
+
+.dxss-icon-ChartUpDownBars_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_Billions:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_Default:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_LogScale:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_Millions:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartVerticalAxis_Thousands:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleGroup:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleHorizontal:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleHorizontal_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleVertical:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleVertical_HorizonlalText:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleVertical_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleVertical_RotatedText:before {
+  content: "";
+}
+
+.dxss-icon-ChartAxisTitleVertical_VerticalText:before {
+  content: "";
+}
+
+.dxss-icon-ChartLabels_InsideBase:before {
+  content: "";
+}
+
+.dxss-icon-ChartLabels_InsideCenter:before {
+  content: "";
+}
+
+.dxss-icon-ChartLabels_InsideEnd:before {
+  content: "";
+}
+
+.dxss-icon-ChartLabels_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartLabels_OutsideEnd:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_Bottom:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_Left:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_LeftOverlay:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_None:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_Right:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_RightOverlay:before {
+  content: "";
+}
+
+.dxss-icon-ChartLegend_Top:before {
+  content: "";
+}
+
+.dxss-icon-ChartTitleAbove:before {
+  content: "";
+}
+
+.dxss-icon-ChartTitleCenteredOverlay:before {
+  content: "";
+}
+
+.dxss-icon-ChartTitleGroup:before {
+  content: "";
+}
+
+.dxss-icon-ChartTitleNone:before {
+  content: "";
+}
+
+.dxss-icon-CircleInvalidData:before {
+  content: "";
+}
+
+.dxss-icon-ClearValidationCircles:before {
+  content: "";
+}
+
+.dxss-icon-DataValidation:before {
+  content: "";
+}
+
+.dxss-icon-ClearFilter:before {
+  content: "";
+}
+
+.dxss-icon-Filter:before {
+  content: "";
+}
+
+.dxss-icon-ReapplyFilter:before {
+  content: "";
+}
+
+.dxss-icon-CalculateNow:before {
+  content: "";
+}
+
+.dxss-icon-CalculateSheet:before {
+  content: "";
+}
+
+.dxss-icon-CalculationOptions:before {
+  content: "";
+}
+
+.dxss-icon-FunctionSum:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsCompatibility:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsDateAndTime:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsEngineering:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsFinancial:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsInformation:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsLogical:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsLookupAndReference:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsMathAndTrigonometry:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsMore:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsStatistical:before {
+  content: "";
+}
+
+.dxss-icon-FunctionsText:before {
+  content: "";
+}
+
+.dxss-icon-AlignBottomCenter:before {
+  content: "";
+}
+
+.dxss-icon-AlignCenter:before {
+  content: "";
+}
+
+.dxss-icon-AlignLeft:before {
+  content: "";
+}
+
+.dxss-icon-AlignMiddleCenter:before {
+  content: "";
+}
+
+.dxss-icon-AlignRight:before {
+  content: "";
+}
+
+.dxss-icon-AlignTopCenter:before {
+  content: "";
+}
+
+.dxss-icon-EditingMergeAndCenterCells:before {
+  content: "";
+}
+
+.dxss-icon-EditingMergeCells:before {
+  content: "";
+}
+
+.dxss-icon-EditingMergeCellsAcross:before {
+  content: "";
+}
+
+.dxss-icon-EditingUnmergeCells:before {
+  content: "";
+}
+
+.dxss-icon-FormatWrapText:before {
+  content: "";
+}
+
+.dxss-icon-IndentDecrease:before {
+  content: "";
+}
+
+.dxss-icon-IndentIncrease:before {
+  content: "";
+}
+
+.dxss-icon-Format:before {
+  content: "";
+}
+
+.dxss-icon-InsertCellsCommandGroup:before {
+  content: "";
+}
+
+.dxss-icon-InsertSheet:before {
+  content: "";
+}
+
+.dxss-icon-InsertSheetColumns:before {
+  content: "";
+}
+
+.dxss-icon-InsertSheetRows:before {
+  content: "";
+}
+
+.dxss-icon-RemoveCellsCommandGroup:before {
+  content: "";
+}
+
+.dxss-icon-RemoveSheet:before {
+  content: "";
+}
+
+.dxss-icon-RemoveSheetColumns:before {
+  content: "";
+}
+
+.dxss-icon-RemoveSheetRows:before {
+  content: "";
+}
+
+.dxss-icon-Copy:before {
+  content: "";
+}
+
+.dxss-icon-Cut:before {
+  content: "";
+}
+
+.dxss-icon-Paste:before {
+  content: "";
+}
+
+.dxss-icon-ClearAll:before {
+  content: "";
+}
+
+.dxss-icon-ClearFormats:before {
+  content: "";
+}
+
+.dxss-icon-Delete_Hyperlink:before {
+  content: "";
+}
+
+.dxss-icon-EditingFillDown:before {
+  content: "";
+}
+
+.dxss-icon-EditingFillLeft:before {
+  content: "";
+}
+
+.dxss-icon-EditingFillRight:before {
+  content: "";
+}
+
+.dxss-icon-EditingFillUp:before {
+  content: "";
+}
+
+.dxss-icon-Find:before {
+  content: "";
+}
+
+.dxss-icon-FormatCells:before {
+  content: "";
+}
+
+.dxss-icon-SortAndFilter:before {
+  content: "";
+}
+
+.dxss-icon-SortAsc:before {
+  content: "";
+}
+
+.dxss-icon-SortDesc:before {
+  content: "";
+}
+
+.dxss-icon-Bold:before {
+  content: "";
+}
+
+.dxss-icon-BorderBottom:before {
+  content: "";
+}
+
+.dxss-icon-BorderBottomThick:before {
+  content: "";
+}
+
+.dxss-icon-BorderLeft:before {
+  content: "";
+}
+
+.dxss-icon-BorderLineStyle:before {
+  content: "";
+}
+
+.dxss-icon-BorderNone:before {
+  content: "";
+}
+
+.dxss-icon-BorderRight:before {
+  content: "";
+}
+
+.dxss-icon-BorderTop:before {
+  content: "";
+}
+
+.dxss-icon-BorderTopAndBottom:before {
+  content: "";
+}
+
+.dxss-icon-BorderTopAndBottomThick:before {
+  content: "";
+}
+
+.dxss-icon-BordersAll:before {
+  content: "";
+}
+
+.dxss-icon-BordersOutside:before {
+  content: "";
+}
+
+.dxss-icon-BordersOutsideThick:before {
+  content: "";
+}
+
+.dxss-icon-FillBackground:before {
+  content: "";
+}
+
+.dxss-icon-FontColor:before {
+  content: "";
+}
+
+.dxss-icon-FontSizeDecrease:before {
+  content: "";
+}
+
+.dxss-icon-FontSizeIncrease:before {
+  content: "";
+}
+
+.dxss-icon-Italic:before {
+  content: "";
+}
+
+.dxss-icon-LineColor:before {
+  content: "";
+}
+
+.dxss-icon-Strikeout:before {
+  content: "";
+}
+
+.dxss-icon-Underline:before {
+  content: "";
+}
+
+.dxss-icon-FormatNumberCommaStyle:before {
+  content: "";
+}
+
+.dxss-icon-FormatNumberCurrency:before {
+  content: "";
+}
+
+.dxss-icon-FormatNumberDecreaseDecimal:before {
+  content: "";
+}
+
+.dxss-icon-FormatNumberIncreaseDecimal:before {
+  content: "";
+}
+
+.dxss-icon-FormatNumberPercent:before {
+  content: "";
+}
+
+.dxss-icon-PrintDialog:before {
+  content: "";
+}
+
+.dxss-icon-FormatAsTable:before {
+  content: "";
+}
+
+.dxss-icon-Redo:before {
+  content: "";
+}
+
+.dxss-icon-Undo:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupArea:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupBar:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupColumn:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupLine:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupOther:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupPie:before {
+  content: "";
+}
+
+.dxss-icon-ChartGroupScatter:before {
+  content: "";
+}
+
+.dxss-icon-CreateArea3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateAreaChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateBubble3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateBubbleChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateConeBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateConeFullStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateConeManhattanBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateConeStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateCylinderBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateCylinderFullStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateCylinderManhattanBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateCylinderStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateDoughnutChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateExplodedDoughnutChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateExplodedPie3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateExplodedPieChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedArea3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedAreaChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedLineChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateFullStackedLineChartNoMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateLine3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateLineChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateLineChartNoMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateManhattanBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePie3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePieChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePyramidBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePyramidFullStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePyramidManhattanBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreatePyramidStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRadarLineChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRadarLineChartFilled:before {
+  content: "";
+}
+
+.dxss-icon-CreateRadarLineChartNoMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedConeBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedCylinderBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedFullStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedFullStackedBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedFullStackedConeBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedPyramidBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedStackedBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedStackedConeBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedStackedCylinderBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateRotatedStackedPyramidBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateScatterChartLines:before {
+  content: "";
+}
+
+.dxss-icon-CreateScatterChartLinesAndMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateScatterChartMarkersOnly:before {
+  content: "";
+}
+
+.dxss-icon-CreateScatterChartSmoothLines:before {
+  content: "";
+}
+
+.dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedArea3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedAreaChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedBar3DChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedBarChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedLineChart:before {
+  content: "";
+}
+
+.dxss-icon-CreateStackedLineChartNoMarkers:before {
+  content: "";
+}
+
+.dxss-icon-CreateStockChartHighLowClose:before {
+  content: "";
+}
+
+.dxss-icon-CreateStockChartOpenHighLowClose:before {
+  content: "";
+}
+
+.dxss-icon-CreateStockChartVolumeHighLowClose:before {
+  content: "";
+}
+
+.dxss-icon-CreateStockChartVolumeOpenHighLowClose:before {
+  content: "";
+}
+
+.dxss-icon-PivotTable:before {
+  content: "";
+}
+
+.dxss-icon-InsertFloatingObjectImage:before {
+  content: "";
+}
+
+.dxss-icon-Hyperlink:before {
+  content: "";
+}
+
+.dxss-icon-InsertTable:before {
+  content: "";
+}
+
+.dxss-icon-DeleteComment:before {
+  content: "";
+}
+
+.dxss-icon-EditComment:before {
+  content: "";
+}
+
+.dxss-icon-InsertComment:before {
+  content: "";
+}
+
+.dxss-icon-ShowHideComment:before {
+  content: "";
+}
+
+.dxss-icon-TableConvertToRange:before {
+  content: "";
+}
+
+.dxss-icon-FullScreen:before {
+  content: "";
+}
+
+.dxss-icon-FreezeFirstColumn:before {
+  content: "";
+}
+
+.dxss-icon-FreezePanes:before {
+  content: "";
+}
+
+.dxss-icon-FreezeTopRow:before {
+  content: "";
+}
+
+.dxss-icon-UnfreezePanes:before {
+  content: "";
 }
 .dxssControlSys > .dx-tabs {
 	display: block;

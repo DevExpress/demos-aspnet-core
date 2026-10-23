@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.ai-integration.debug.js)
- * Version: 26.1.5
- * Build date: Fri Sep 11 2026
+ * Version: 26.1.6
+ * Build date: Fri Oct 16 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -1028,7 +1028,7 @@
                 }
             }
         },
-        5583(__unused_webpack_module, exports, __webpack_require__) {
+        83867(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
@@ -1111,6 +1111,76 @@
                 isValidDate: date => Boolean(date && !isNaN(new Date(date).valueOf()))
             }
         },
+        54034(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.default = void 0;
+            exports.error = error;
+            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
+            var _string = __webpack_require__( /*! ../../../core/utils/string */ 54497);
+            var _version = __webpack_require__( /*! ../../../core/version */ 1956);
+            var _m_console = (e = __webpack_require__( /*! ./m_console */ 35005), e && e.__esModule ? e : {
+                default: e
+            });
+            var e;
+            const ERROR_URL = `https://js.devexpress.com/error/${_version.version.split(".").slice(0,2).join("_")}/`;
+
+            function error(baseErrors, errors) {
+                function getErrorUrl(id) {
+                    return ERROR_URL + id
+                }
+
+                function formatDetails(id, args) {
+                    const formatArgs = [exports.ERROR_MESSAGES[id], ...args];
+                    return _string.format.apply(this, formatArgs).replace(/\.*\s*?$/, "")
+                }
+
+                function formatMessage(id, details) {
+                    const kind = null !== id && void 0 !== id && id.startsWith("W") ? "warning" : "error";
+                    return _string.format.apply(this, ["{0} - {1}.\n\nFor additional information on this {2} message, see: {3}", id, details, kind, getErrorUrl(id)])
+                }
+
+                function makeError(_ref2) {
+                    let [id, ...args] = _ref2;
+                    const details = formatDetails(id, args);
+                    const url = getErrorUrl(id);
+                    const message = formatMessage(id, details);
+                    return (0, _extend.extend)(new Error(message), {
+                        __id: id,
+                        __details: details,
+                        url: url
+                    })
+                }
+                const exports = {
+                    ERROR_MESSAGES: (0, _extend.extend)(errors, baseErrors),
+                    Error: function() {
+                        for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
+                            args[_key] = arguments[_key]
+                        }
+                        return makeError(args)
+                    },
+                    log() {
+                        for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+                            args[_key2] = arguments[_key2]
+                        }
+                        const [id] = args;
+                        let method = "log";
+                        if (/^E\d+$/.test(id)) {
+                            method = "error"
+                        } else if (/^W\d+$/.test(id)) {
+                            method = "warn"
+                        }
+                        _m_console.default.logger[method]("log" === method ? id : function(_ref) {
+                            let [id, ...details] = _ref;
+                            return formatMessage(id, formatDetails(id, details))
+                        }(args))
+                    }
+                };
+                return exports
+            }
+            exports.default = error
+        },
         35005(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -1148,77 +1218,6 @@
                 debug: debug
             }
         },
-        40818(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.default = void 0;
-            exports.error = error;
-            var _extend = __webpack_require__( /*! ../../../core/utils/extend */ 52576);
-            var _string = __webpack_require__( /*! ../../../core/utils/string */ 54497);
-            var _version = __webpack_require__( /*! ../../../core/version */ 1956);
-            var _m_console = (e = __webpack_require__( /*! ./m_console */ 35005), e && e.__esModule ? e : {
-                default: e
-            });
-            var e;
-            const ERROR_URL = `https://js.devexpress.com/error/${_version.version.split(".").slice(0,2).join("_")}/`;
-
-            function error(baseErrors, errors) {
-                const exports = {
-                    ERROR_MESSAGES: (0, _extend.extend)(errors, baseErrors),
-                    Error: function() {
-                        for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
-                            args[_key] = arguments[_key]
-                        }
-                        return function(args) {
-                            const id = args[0];
-                            args = args.slice(1);
-                            const details = formatDetails(id, args);
-                            const url = getErrorUrl(id);
-                            const message = formatMessage(id, details);
-                            return (0, _extend.extend)(new Error(message), {
-                                __id: id,
-                                __details: details,
-                                url: url
-                            })
-                        }(args)
-                    },
-                    log() {
-                        for (var _len2 = arguments.length, args = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
-                            args[_key2] = arguments[_key2]
-                        }
-                        const id = args[0];
-                        let method = "log";
-                        if (/^E\d+$/.test(id)) {
-                            method = "error"
-                        } else if (/^W\d+$/.test(id)) {
-                            method = "warn"
-                        }
-                        _m_console.default.logger[method]("log" === method ? id : function(args) {
-                            const id = args[0];
-                            args = args.slice(1);
-                            return formatMessage(id, formatDetails(id, args))
-                        }(args))
-                    }
-                };
-
-                function formatDetails(id, args) {
-                    args = [exports.ERROR_MESSAGES[id]].concat(args);
-                    return _string.format.apply(this, args).replace(/\.*\s*?$/, "")
-                }
-
-                function formatMessage(id, details) {
-                    const kind = null !== id && void 0 !== id && id.startsWith("W") ? "warning" : "error";
-                    return _string.format.apply(this, ["{0} - {1}.\n\nFor additional information on this {2} message, see: {3}", id, details, kind, getErrorUrl(id)])
-                }
-
-                function getErrorUrl(id) {
-                    return ERROR_URL + id
-                }
-                return exports
-            }
-            exports.default = error
-        },
         96298(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
@@ -1226,28 +1225,28 @@
             exports.extendFromObject = exports.extend = void 0;
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             exports.extendFromObject = function(target, source, overrideExistingValues) {
-                target = target || {};
+                const result = target || {};
                 for (const prop in source) {
                     if (Object.prototype.hasOwnProperty.call(source, prop)) {
                         const value = source[prop];
-                        if (!(prop in target) || overrideExistingValues) {
-                            target[prop] = value
+                        if (!(prop in result) || overrideExistingValues) {
+                            result[prop] = value
                         }
                     }
                 }
-                return target
+                return result
             };
-            const extend = function(target) {
-                target = target || {};
+            exports.extend = function extend() {
+                let target = (arguments.length <= 0 ? void 0 : arguments[0]) || {};
                 let i = 1;
                 let deep = false;
                 if ("boolean" === typeof target) {
                     deep = target;
-                    target = arguments[1] || {};
-                    i++
+                    target = (arguments.length <= 1 ? void 0 : arguments[1]) || {};
+                    i += 1
                 }
-                for (; i < arguments.length; i++) {
-                    const source = arguments[i];
+                for (; i < arguments.length; i += 1) {
+                    const source = i < 0 || arguments.length <= i ? void 0 : arguments[i];
                     if (null == source) {
                         continue
                     }
@@ -1272,80 +1271,7 @@
                     }
                 }
                 return target
-            };
-            exports.extend = extend
-        },
-        32527(__unused_webpack_module, exports, __webpack_require__) {
-            Object.defineProperty(exports, "__esModule", {
-                value: true
-            });
-            exports.encodeHtml = void 0;
-            exports.format = function(template) {
-                for (var _len = arguments.length, values = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
-                    values[_key - 1] = arguments[_key]
-                }
-                if ((0, _type.isFunction)(template)) {
-                    return template(...values)
-                }
-                values.forEach((value, index) => {
-                    if ((0, _type.isString)(value)) {
-                        value = value.replace(/\$/g, "$$$$")
-                    }
-                    const placeholderReg = new RegExp(`\\{${index}\\}`, "gm");
-                    template = template.replace(placeholderReg, value)
-                });
-                return template
-            };
-            exports.quadToObject = exports.isEmpty = void 0;
-            var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
-            exports.encodeHtml = function() {
-                const encodeRegExp = [new RegExp("&", "g"), new RegExp('"', "g"), new RegExp("'", "g"), new RegExp("<", "g"), new RegExp(">", "g")];
-                return function(str) {
-                    return String(str).replace(encodeRegExp[0], "&amp;").replace(encodeRegExp[1], "&quot;").replace(encodeRegExp[2], "&#39;").replace(encodeRegExp[3], "&lt;").replace(encodeRegExp[4], "&gt;")
-                }
-            }();
-            exports.quadToObject = function(raw) {
-                const quad = function(raw) {
-                    switch (typeof raw) {
-                        case "string":
-                            return raw.split(/\s+/, 4);
-                        case "object":
-                            return [raw.x || raw.h || raw.left, raw.y || raw.v || raw.top, raw.x || raw.h || raw.right, raw.y || raw.v || raw.bottom];
-                        case "number":
-                            return [raw];
-                        default:
-                            return raw
-                    }
-                }(raw);
-                let left = parseInt(quad && quad[0], 10);
-                let top = parseInt(quad && quad[1], 10);
-                let right = parseInt(quad && quad[2], 10);
-                let bottom = parseInt(quad && quad[3], 10);
-                if (!isFinite(left)) {
-                    left = 0
-                }
-                if (!isFinite(top)) {
-                    top = left
-                }
-                if (!isFinite(right)) {
-                    right = left
-                }
-                if (!isFinite(bottom)) {
-                    bottom = top
-                }
-                return {
-                    top: top,
-                    right: right,
-                    bottom: bottom,
-                    left: left
-                }
-            };
-            exports.isEmpty = function() {
-                const SPACE_REGEXP = /\s/g;
-                return function(text) {
-                    return !text || !text.replace(SPACE_REGEXP, "")
-                }
-            }()
+            }
         },
         39918(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
@@ -1462,20 +1388,91 @@
                 type: type
             }
         },
+        40335(__unused_webpack_module, exports, __webpack_require__) {
+            Object.defineProperty(exports, "__esModule", {
+                value: true
+            });
+            exports.encodeHtml = void 0;
+            exports.format = function(template) {
+                for (var _len = arguments.length, values = new Array(_len > 1 ? _len - 1 : 0), _key = 1; _key < _len; _key++) {
+                    values[_key - 1] = arguments[_key]
+                }
+                if ((0, _type.isFunction)(template)) {
+                    return template(...values)
+                }
+                let result = template;
+                values.forEach((value, index) => {
+                    const replacement = (0, _type.isString)(value) ? value.replace(/\$/g, "$$$$") : value;
+                    const placeholderReg = new RegExp(`\\{${index}\\}`, "gm");
+                    result = result.replace(placeholderReg, replacement)
+                });
+                return result
+            };
+            exports.quadToObject = exports.isEmpty = void 0;
+            var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
+            exports.encodeHtml = function() {
+                const encodeRegExp = [new RegExp("&", "g"), new RegExp('"', "g"), new RegExp("'", "g"), new RegExp("<", "g"), new RegExp(">", "g")];
+                return function(str) {
+                    return String(str).replace(encodeRegExp[0], "&amp;").replace(encodeRegExp[1], "&quot;").replace(encodeRegExp[2], "&#39;").replace(encodeRegExp[3], "&lt;").replace(encodeRegExp[4], "&gt;")
+                }
+            }();
+            exports.quadToObject = function(raw) {
+                const quad = function(raw) {
+                    switch (typeof raw) {
+                        case "string":
+                            return raw.split(/\s+/, 4);
+                        case "object":
+                            return [raw.x || raw.h || raw.left, raw.y || raw.v || raw.top, raw.x || raw.h || raw.right, raw.y || raw.v || raw.bottom];
+                        case "number":
+                            return [raw];
+                        default:
+                            return raw
+                    }
+                }(raw);
+                let left = parseInt(quad && quad[0], 10);
+                let top = parseInt(quad && quad[1], 10);
+                let right = parseInt(quad && quad[2], 10);
+                let bottom = parseInt(quad && quad[3], 10);
+                if (!isFinite(left)) {
+                    left = 0
+                }
+                if (!isFinite(top)) {
+                    top = left
+                }
+                if (!isFinite(right)) {
+                    right = left
+                }
+                if (!isFinite(bottom)) {
+                    bottom = top
+                }
+                return {
+                    top: top,
+                    right: right,
+                    bottom: bottom,
+                    left: left
+                }
+            };
+            exports.isEmpty = function() {
+                const SPACE_REGEXP = /\s/g;
+                return function(text) {
+                    return !text || !text.replace(SPACE_REGEXP, "")
+                }
+            }()
+        },
         93652(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "__esModule", {
                 value: true
             });
             exports.default = void 0;
-            var _m_errors = _interopRequireDefault(__webpack_require__( /*! ../core/m_errors */ 5583));
-            var _m_error = _interopRequireDefault(__webpack_require__( /*! ../core/utils/m_error */ 40818));
+            var _errors = _interopRequireDefault(__webpack_require__( /*! ../core/errors */ 83867));
+            var _error = _interopRequireDefault(__webpack_require__( /*! ../core/utils/error */ 54034));
 
             function _interopRequireDefault(e) {
                 return e && e.__esModule ? e : {
                     default: e
                 }
             }
-            exports.default = (0, _m_error.default)(_m_errors.default.ERROR_MESSAGES, {
+            exports.default = (0, _error.default)(_errors.default.ERROR_MESSAGES, {
                 E1001: "Module '{0}'. Controller '{1}' is already registered",
                 E1002: "Module '{0}'. Controller '{1}' does not inherit from DevExpress.ui.dxDataGrid.Controller",
                 E1003: "Module '{0}'. View '{1}' is already registered",
@@ -1846,18 +1843,18 @@
         },
         87129(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_errors = (e = __webpack_require__( /*! ../__internal/core/m_errors */ 5583), e && e.__esModule ? e : {
+            var _errors = (e = __webpack_require__( /*! ../__internal/core/errors */ 83867), e && e.__esModule ? e : {
                 default: e
             });
             var e;
-            exports.default = _m_errors.default;
+            exports.default = _errors.default;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
         67264(module, exports, __webpack_require__) {
             exports.default = void 0;
-            var _m_error = __webpack_require__( /*! ../../__internal/core/utils/m_error */ 40818);
-            exports.default = _m_error.error;
+            var _error = __webpack_require__( /*! ../../__internal/core/utils/error */ 54034);
+            exports.default = _error.error;
             module.exports = exports.default;
             module.exports.default = exports.default
         },
@@ -1880,28 +1877,28 @@
             Object.defineProperty(exports, "encodeHtml", {
                 enumerable: true,
                 get: function() {
-                    return _m_string.encodeHtml
+                    return _string.encodeHtml
                 }
             });
             Object.defineProperty(exports, "format", {
                 enumerable: true,
                 get: function() {
-                    return _m_string.format
+                    return _string.format
                 }
             });
             Object.defineProperty(exports, "isEmpty", {
                 enumerable: true,
                 get: function() {
-                    return _m_string.isEmpty
+                    return _string.isEmpty
                 }
             });
             Object.defineProperty(exports, "quadToObject", {
                 enumerable: true,
                 get: function() {
-                    return _m_string.quadToObject
+                    return _string.quadToObject
                 }
             });
-            var _m_string = __webpack_require__( /*! ../../__internal/core/utils/m_string */ 32527)
+            var _string = __webpack_require__( /*! ../../__internal/core/utils/string */ 40335)
         },
         11528(__unused_webpack_module, exports, __webpack_require__) {
             Object.defineProperty(exports, "isBoolean", {
@@ -2010,8 +2007,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.5";
-            exports.fullVersion = "26.1.5"
+            exports.version = "26.1.6";
+            exports.fullVersion = "26.1.6"
         },
         35185(module, exports, __webpack_require__) {
             exports.default = void 0;
