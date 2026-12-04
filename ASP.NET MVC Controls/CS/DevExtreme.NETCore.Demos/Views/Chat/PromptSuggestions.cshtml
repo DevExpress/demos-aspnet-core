@@ -18,24 +18,46 @@
     </script>
 }
 
-@(Html.DevExtreme().Chat()
-    .ID("dx-ai-chat")
-    .Height(520)
-    .User(user => user.Id(Model.CurrentUser.Id))
-    .DataSource(new JS("dataSource"))
-    .ReloadOnChange(false)
-    .ShowAvatar(false)
-    .ShowDayHeaders(false)
-    .SpeechToTextEnabled(true)
-    .Option("suggestions", new JS("suggestions"))
-    .OnMessageEntered("onMessageEntered")
-    .OnInitialized("chatInitialized")
-    .MessageTemplate(@<text>
-        <div class="chat-messagebubble-text">
-            <%= convertToHtml(message.text) %>
-        </div>
-    </text>)
-)
+<div class="ai-chat-card">
+    @(Html.DevExtreme().Toolbar()
+        .ID("dx-ai-chat-toolbar")
+        .Items(items => {
+            items.Add()
+                .Location(ToolbarItemLocation.Before)
+                .Text("AI Assistant")
+                .CssClass("ai-chat-title");
+
+            items.Add()
+                .Location(ToolbarItemLocation.After)
+                .Widget(w => w
+                    .Button()
+                    .Icon("clearhistory")
+                    .StylingMode(ButtonStylingMode.Text)
+                    .Hint("Clear chat")
+                    .OnClick("onClearButtonClick")
+                );
+        })
+        .OnInitialized("toolbarInitialized")
+    )
+    @(Html.DevExtreme().Chat()
+        .ID("dx-ai-chat")
+        .Height(520)
+        .User(user => user.Id(Model.CurrentUser.Id))
+        .DataSource(new JS("dataSource"))
+        .ReloadOnChange(false)
+        .ShowAvatar(false)
+        .ShowDayHeaders(false)
+        .SpeechToTextEnabled(true)
+        .Option("suggestions", new JS("suggestions"))
+        .OnMessageEntered("onMessageEntered")
+        .OnInitialized("chatInitialized")
+        .MessageTemplate(@<text>
+            <div class="chat-messagebubble-text">
+                <%= convertToHtml(message.text) %>
+            </div>
+        </text>)
+    )
+</div>
 
 <div class="options">
     <div class="caption">Suggestion Options</div>
@@ -115,6 +137,7 @@
             b. If replacement is unavailable, refund is issued instead.`;
 
     var instance;
+    var toolbar;
     var store = [];
     var messages = [
         { role: "system", content: SYSTEM_PROMPT },
@@ -178,6 +201,10 @@
         instance = component;
     }
 
+    function toolbarInitialized({ component }) {
+        toolbar = component;
+    }
+
     $(() => {
         chatService = new AzureOpenAI({
             dangerouslyAllowBrowser: true,
@@ -216,6 +243,7 @@
         isDisabled = disabled;
         instance.option({ suggestions: { disabled } });
         instance.element().toggleClass(CHAT_DISABLED_CLASS, disabled);
+        toolbar.option("items[1].options.disabled", disabled);
 
         if (disabled) {
             event?.target.blur();
@@ -233,13 +261,15 @@
         try {
             const aiResponse = await getAIResponse(messages);
 
-            setTimeout(() => {
-                instance.option({ typingUsers: [] });
+            await new Promise((resolve) => {
+                setTimeout(resolve, 200);
+            });
 
-                messages.push({ role: "assistant", content: aiResponse });
+            instance.option({ typingUsers: [] });
 
-                renderAssistantMessage(aiResponse);
-            }, 200);
+            messages.push({ role: "assistant", content: aiResponse });
+
+            renderAssistantMessage(aiResponse);
         } catch {
             instance.option({ typingUsers: [] });
             messages.pop();
@@ -298,6 +328,7 @@
     const dataSource = new DevExpress.data.DataSource({
         store: customStore,
         paginate: false,
+        pushAggregationTimeout: 0,
     });
 
     function onMessageEntered({ message, event }) {
@@ -308,6 +339,14 @@
         if (!instance.option("alerts").length) {
             processMessageSending(message, event);
         }
+    }
+
+    function onClearButtonClick() {
+        store.length = 0;
+        messages.length = 1;
+        instance.option({ alerts: [], typingUsers: [] });
+        instance.option("suggestions", suggestions);
+        dataSource.reload();
     }
 
     function sendImmediatelyValueChanged(e) {

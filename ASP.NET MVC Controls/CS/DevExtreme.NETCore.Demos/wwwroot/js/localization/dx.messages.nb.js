@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.nb.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Lukking av AI-assistent-chatten avbryter pågående forespørsler. Vil du lukke chatten?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Chatten er tom",
             "dxDataGrid-aiChatEmptyViewPrompt": "AI-assistenten er klar til å svare på spørsmålene dine.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Redaktør for AI-prompt",
             "dxDataGrid-aiPromptEditorPlaceholder": "Bruk AI for å generere kolonneverdier...",
             "dxDataGrid-aiPromptEditorApplyButton": "Bruk",

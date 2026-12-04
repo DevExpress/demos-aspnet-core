@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.zh-CN.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "关闭 AI 助手对话将中止正在进行的请求。是否关闭对话？",
             "dxDataGrid-aiAChatEmptyViewMessage": "对话为空",
             "dxDataGrid-aiChatEmptyViewPrompt": "AI 助手已准备好回答您的问题。",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "AI 提示编辑器",
             "dxDataGrid-aiPromptEditorPlaceholder": "提示 AI 生成列值...",
             "dxDataGrid-aiPromptEditorApplyButton": "应用",

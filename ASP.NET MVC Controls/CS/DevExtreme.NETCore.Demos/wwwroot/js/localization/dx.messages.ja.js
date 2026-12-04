@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ja.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "AI アシスタントのチャットを閉じると、進行中のリクエストが中止されます。チャットを閉じますか？",
             "dxDataGrid-aiAChatEmptyViewMessage": "チャットは空です",
             "dxDataGrid-aiChatEmptyViewPrompt": "AI アシスタントはご質問にお答えする準備ができています。",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "AI プロンプト エディター",
             "dxDataGrid-aiPromptEditorPlaceholder": "AI に列の値の生成を依頼する",
             "dxDataGrid-aiPromptEditorApplyButton": "適用",

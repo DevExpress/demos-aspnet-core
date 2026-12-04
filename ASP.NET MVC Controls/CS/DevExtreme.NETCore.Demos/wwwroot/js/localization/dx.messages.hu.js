@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.hu.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Az MI-asszisztens csevegő bezárása megszakítja a folyamatban lévő kéréseket. Szeretné bezárni a csevegőt?",
             "dxDataGrid-aiAChatEmptyViewMessage": "A csevegő üres",
             "dxDataGrid-aiChatEmptyViewPrompt": "Az MI-asszisztens készen áll a kérdések megválaszolására.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "MI-prompt-szerkesztő",
             "dxDataGrid-aiPromptEditorPlaceholder": "Kérje az AI-t az oszlopértékek generálásához...",
             "dxDataGrid-aiPromptEditorApplyButton": "Alkalmazás",

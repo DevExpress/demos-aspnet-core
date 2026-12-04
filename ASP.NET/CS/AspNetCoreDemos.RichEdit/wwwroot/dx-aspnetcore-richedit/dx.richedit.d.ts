@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.d.ts)
-* Version: 26.2
+* Version: 26.1.7
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -216,6 +216,7 @@ declare module DevExpress.RichEdit {
 	export abstract class TableElementBase {
 	}
 	export enum TableWidthType {
+		None = 0,
 		Auto = 1,
 		Percent = 2,
 		Twips = 3
@@ -590,6 +591,8 @@ declare module DevExpress.RichEdit {
 		set borders(value: ITableBorders);
 		get cellMargins(): Margins;
 		set cellMargins(value: IMargins);
+		get indent(): TableWidth;
+		set indent(value: TableWidth);
 		mergeCells(startPosition: TableCellPosition, endPosition: TableCellPosition): void;
 	}
 	export class TableCollection extends TableBaseCollection<Table> {
@@ -2075,6 +2078,7 @@ declare module DevExpress.RichEdit {
 		readonly calculateDocumentVariableAsync: CalculateDocumentVariableAsyncEvent;
 		readonly contextMenuShowing: ContextMenuShowingEvent;
 		readonly horizontalRulerVisibleChanged: HorizontalRulerVisibleChangedEvent;
+		readonly viewTypeChanged: ViewTypeChangedEvent;
 		clear(): void;
 	}
 	export enum PrintMode {
@@ -2483,6 +2487,7 @@ declare module DevExpress.RichEdit {
 		static convertBase64ToArrayBuffer(content: string): ArrayBuffer;
 		static convertBlobToArrayBuffer(content: File | Blob, callback: (buffer: ArrayBuffer) => void): void;
 		static getIntervalComplement(bound: Interval, intervals: Interval[]): Interval[];
+		static getTrimmedMessage(id: string): string;
 	}
 	export class Characters {
 		static readonly PageBreak: string;
@@ -2564,7 +2569,7 @@ declare module DevExpress.RichEdit {
 	export interface IMailMergeSettings {
 		viewMergedData?: boolean;
 		activeRecord?: number;
-		dataSource?: any[] | string | CustomStoreOptions | DataSourceOptions | DevExpress.data.Store | DevExpress.data.DataSource;
+		dataSource?: any[] | string | DevExpress.data.CustomStoreOptions | DevExpress.data.DataSourceOptions | DevExpress.data.Store | DevExpress.data.DataSource;
 	}
 	export interface IAutocorrectReplaceInfo {
 		replace: string;
@@ -2622,6 +2627,7 @@ declare module DevExpress.RichEdit {
 		commandStateChanged?: string | ((s: RichEdit, e: CommandStateChangedEventArgs) => void);
 		calculateDocumentVariableAsync?: string | ((s: RichEdit, e: CalculateDocumentVariableAsyncEventArgs) => void);
 		contextMenuShowing?: string | ((s: RichEdit, e: ContextMenuShowingEventArgs) => void);
+		viewTypeChanged?: string | ((s: RichEdit, e: ViewTypeChangedEventArgs) => void);
 	}
 	export interface Options {
 		width?: string;
@@ -2655,4 +2661,9 @@ declare module DevExpress.RichEdit {
 	}
 	export function createOptions(): Options;
 	export function create(htmlElement: HTMLElement, options: Options): RichEdit;
+	export class ViewTypeChangedEventArgs extends EventArgs {
+		viewType: ViewType;
+	}
+	export class ViewTypeChangedEvent extends RichEditEvent<ViewTypeChangedEventArgs> {
+	}
 }

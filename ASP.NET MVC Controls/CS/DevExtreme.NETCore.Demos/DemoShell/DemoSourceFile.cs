@@ -1,6 +1,4 @@
-﻿using System;
-using System.IO;
-using System.Linq;
+﻿using System.IO;
 
 namespace AspNetCoreDemos.DemoShell {
     public class DemoSourceFile {
@@ -18,10 +16,10 @@ namespace AspNetCoreDemos.DemoShell {
 
         public string GetRealPath() {
             var result = Path.Combine(_contentRootPath, _filePath);
-
+#pragma warning disable DX0025 // doesn't use user input
             if(!File.Exists(result))
                 result = Path.Combine(_contentRootPath, "Sources", _filePath + ".txt");
-
+#pragma warning restore DX0025
             return result;
         }
 

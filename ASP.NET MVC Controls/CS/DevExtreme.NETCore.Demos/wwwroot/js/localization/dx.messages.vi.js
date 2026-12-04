@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.vi.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Đóng hội thoại Trợ lý AI sẽ hủy các yêu cầu đang xử lý. Bạn có muốn đóng hội thoại không?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Cuộc trò chuyện trống",
             "dxDataGrid-aiChatEmptyViewPrompt": "Trợ lý AI đã sẵn sàng trả lời câu hỏi của bạn.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Trình soạn thảo AI Prompt",
             "dxDataGrid-aiPromptEditorPlaceholder": "Nhắc AI tạo giá trị cho các cột...",
             "dxDataGrid-aiPromptEditorApplyButton": "Áp dụng",

@@ -6,11 +6,7 @@
     const string DEMO_TEMPLATE_URL = "~/css/demo-template.css";
 
     [RazorInject]
-#if NETCOREAPP3_0_OR_GREATER
     IWebHostEnvironment Env { get; set; }
-#else
-    IWebHostEnvironment Env { get; set; }
-#endif
 
     bool ContentExists(string url) {
         return File.Exists(url.Replace("~", Env.ContentRootPath + "/wwwroot"));

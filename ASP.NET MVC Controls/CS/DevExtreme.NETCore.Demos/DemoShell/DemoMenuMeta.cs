@@ -58,16 +58,24 @@ namespace AspNetCoreDemos.DemoShell {
             _parentGroupsIndex = parentGroupsIndex;
         }
 
+        public string GetDemoKey(string controller, string action) {
+            return $"{controller}&{action}".ToLower();
+        }
+
         public Demo CurrentDemo {
             get {
                 var values = _httpAccessor.HttpContext.GetRouteData().Values;
-                var key = (values["controller"] + "&" + values["action"]).ToLower();
+                var key = GetDemoKey(values["controller"].ToString(), values["action"].ToString());
 
-                if(!_demoByRouteIndex.ContainsKey(key))
-                    return null;
-
-                return _demoByRouteIndex[key];
+                return GetDemoByKey(key);
             }
+        }
+
+        public Demo GetDemoByKey(string key) {
+            if(!_demoByRouteIndex.ContainsKey(key))
+                return null;
+
+            return _demoByRouteIndex[key];
         }
 
         public string GetBreadcrumb(Demo demo, string formatString) {
@@ -112,7 +120,7 @@ namespace AspNetCoreDemos.DemoShell {
 
                 var active = Equals(d.Controller, currentController) && Equals(d.Action, currentAction);
 
-                url = DemoUtils.KeepQueryString(url, req, "theme");
+                url = DemoUtils.KeepQueryString(url, req, null, "theme");
 
                 nodeStack.Peek().Items.Add(new DemoTreeNode {
                     Text = d.Title,

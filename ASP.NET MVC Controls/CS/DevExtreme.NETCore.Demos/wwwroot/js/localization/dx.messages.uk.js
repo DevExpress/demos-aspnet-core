@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.uk.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Закриття чату помічника ШІ перерве поточні запити. Закрити чат?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Чат порожній",
             "dxDataGrid-aiChatEmptyViewPrompt": "Помічник ШІ готовий відповісти на ваші запитання.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Редактор запитів AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Опишіть, які значення має згенерувати AI...",
             "dxDataGrid-aiPromptEditorApplyButton": "Застосувати",

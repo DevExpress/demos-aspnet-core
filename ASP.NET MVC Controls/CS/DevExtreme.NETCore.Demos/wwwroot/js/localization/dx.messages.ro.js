@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ro.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Închiderea chat-ului Asistentului AI anulează solicitările în curs. Doriți să închideți chat-ul?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Chat-ul este gol",
             "dxDataGrid-aiChatEmptyViewPrompt": "Asistentul AI este pregătit să vă răspundă la întrebări.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Editor prompturi AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Solicită AI să genereze valorile coloanei...",
             "dxDataGrid-aiPromptEditorApplyButton": "Aplicare",

@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ar.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "سيؤدي إغلاق محادثة مساعد الذكاء الاصطناعي إلى إلغاء الطلبات قيد التشغيل. هل تريد إغلاق المحادثة؟",
             "dxDataGrid-aiAChatEmptyViewMessage": "المحادثة فارغة",
             "dxDataGrid-aiChatEmptyViewPrompt": "مساعد الذكاء الاصطناعي جاهز للإجابة على أسئلتك.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "محرر موجهات AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "أطلب من AI إنشاء قيم الأعمدة...",
             "dxDataGrid-aiPromptEditorApplyButton": "تطبيق",

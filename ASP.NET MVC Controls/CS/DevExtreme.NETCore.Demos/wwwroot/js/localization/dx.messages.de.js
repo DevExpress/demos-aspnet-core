@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.de.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Das Schließen des KI-Assistenten-Chats bricht laufende Anfragen ab. Möchten Sie den Chat schließen?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Chat ist leer",
             "dxDataGrid-aiChatEmptyViewPrompt": "Der KI-Assistent beantwortet gerne Ihre Fragen.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "KI-Eingabeaufforderungseditor",
             "dxDataGrid-aiPromptEditorPlaceholder": "KI auffordern, Spaltenwerte zu generieren...",
             "dxDataGrid-aiPromptEditorApplyButton": "Anwenden",

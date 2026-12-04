@@ -6,7 +6,7 @@
   <ItemGroup>
     <PackageReference Include="System.Drawing.Common" />
     <PackageReference Include="CommonMark.NET" />
-    <PackageReference Include="DevExpress.AspNetCore.Spreadsheet" VersionOverride="26.1.6" />
+    <PackageReference Include="DevExpress.AspNetCore.Spreadsheet" VersionOverride="26.1.7" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="**" />

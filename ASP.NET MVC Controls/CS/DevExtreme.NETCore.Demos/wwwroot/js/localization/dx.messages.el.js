@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.el.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Το κλείσιμο του chat του Βοηθού AI θα διακόψει τα αιτήματα σε εξέλιξη. Θέλετε να κλείσετε το chat;",
             "dxDataGrid-aiAChatEmptyViewMessage": "Το chat είναι άδειο",
             "dxDataGrid-aiChatEmptyViewPrompt": "Ο Βοηθός AI είναι έτοιμος να απαντήσει στις ερωτήσεις σας.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Επεξεργαστής προτροπών AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Δώστε εντολή στο AI για δημιουργία τιμών στήλης...",
             "dxDataGrid-aiPromptEditorApplyButton": "Εφαρμογή",

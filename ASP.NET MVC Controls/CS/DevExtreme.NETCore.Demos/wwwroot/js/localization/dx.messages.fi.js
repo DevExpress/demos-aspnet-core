@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fi.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Tekoälyavustajan chatin sulkeminen keskeyttää käynnissä olevat pyynnöt. Haluatko sulkea chatin?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Chat on tyhjä",
             "dxDataGrid-aiChatEmptyViewPrompt": "Tekoälyavustaja on valmis vastaamaan kysymyksiisi.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "AI-kehotemuokkain",
             "dxDataGrid-aiPromptEditorPlaceholder": "Pyydä AI:ta luomaan sarakkeen arvot...",
             "dxDataGrid-aiPromptEditorApplyButton": "Käytä",

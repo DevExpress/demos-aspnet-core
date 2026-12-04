@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc.Razor;
@@ -43,8 +44,11 @@ namespace AspNetCoreDemos.DemoShell {
             return !http.Request.Query.ContainsKey("onlyview");
         }
 
-        public static string KeepQueryString(string urlWithoutQueryString, HttpRequest req, params string[] names) {
+        public static string KeepQueryString(string urlWithoutQueryString, HttpRequest req, IReadOnlyDictionary<string, string> additionalQuery, params string[] names) {
             var query = new QueryString();
+            foreach(var kvp in additionalQuery ?? Enumerable.Empty<KeyValuePair<string, string>>()) {
+                query = query.Add(kvp.Key, kvp.Value);
+            }
             foreach(var name in names) {
                 if(req.Query.ContainsKey(name))
                     query = query.Add(name, req.Query[name]);

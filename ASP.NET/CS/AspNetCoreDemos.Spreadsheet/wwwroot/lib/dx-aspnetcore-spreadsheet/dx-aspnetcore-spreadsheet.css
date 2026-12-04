@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.css)
-* Version: 26.1.6
+* Version: 26.1.7
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -1210,7 +1210,6 @@
     -moz-box-sizing: content-box;
     box-sizing: content-box;
 }
-@charset "UTF-8";
 .dx-ribbon .dx-toolbar .dx-toolbar-items-container {
   padding-top: 5px;
   padding-bottom: 5px;
@@ -1371,927 +1370,927 @@
 }
 
 .dxss-icon-ChartChangeLayout:before {
-  content: "";
+  content: "\e001";
 }
 
 .dxss-icon-ChartChangeStyle:before {
-  content: "";
+  content: "\e002";
 }
 
 .dxss-icon-ChartChangeType:before {
-  content: "";
+  content: "\e003";
 }
 
 .dxss-icon-ChartSelectData:before {
-  content: "";
+  content: "\e004";
 }
 
 .dxss-icon-ChartSwitchRowColumn:before {
-  content: "";
+  content: "\e005";
 }
 
 .dxss-icon-FloatingObjectBringForward:before {
-  content: "";
+  content: "\e006";
 }
 
 .dxss-icon-FloatingObjectBringToFront:before {
-  content: "";
+  content: "\e007";
 }
 
 .dxss-icon-FloatingObjectSendBackward:before {
-  content: "";
+  content: "\e008";
 }
 
 .dxss-icon-FloatingObjectSendToBack:before {
-  content: "";
+  content: "\e009";
 }
 
 .dxss-icon-ChartAxesGroup:before {
-  content: "";
+  content: "\e00a";
 }
 
 .dxss-icon-ChartGridlines:before {
-  content: "";
+  content: "\e00b";
 }
 
 .dxss-icon-ChartGridlinesHorizontal_Major:before {
-  content: "";
+  content: "\e00c";
 }
 
 .dxss-icon-ChartGridlinesHorizontal_MajorMinor:before {
-  content: "";
+  content: "\e00d";
 }
 
 .dxss-icon-ChartGridlinesHorizontal_Minor:before {
-  content: "";
+  content: "\e00e";
 }
 
 .dxss-icon-ChartGridlinesHorizontal_None:before {
-  content: "";
+  content: "\e00f";
 }
 
 .dxss-icon-ChartGridlinesVertical_Major:before {
-  content: "";
+  content: "\e010";
 }
 
 .dxss-icon-ChartGridlinesVertical_MajorMinor:before {
-  content: "";
+  content: "\e011";
 }
 
 .dxss-icon-ChartGridlinesVertical_Minor:before {
-  content: "";
+  content: "\e012";
 }
 
 .dxss-icon-ChartGridlinesVertical_None:before {
-  content: "";
+  content: "\e013";
 }
 
 .dxss-icon-ChartHorizontalAxis_Default:before {
-  content: "";
+  content: "\e014";
 }
 
 .dxss-icon-ChartHorizontalAxis_LeftToRight:before {
-  content: "";
+  content: "\e015";
 }
 
 .dxss-icon-ChartHorizontalAxis_None:before {
-  content: "";
+  content: "\e016";
 }
 
 .dxss-icon-ChartHorizontalAxis_RightToLeft:before {
-  content: "";
+  content: "\e017";
 }
 
 .dxss-icon-ChartHorizontalAxis_WithoutLabeling:before {
-  content: "";
+  content: "\e018";
 }
 
 .dxss-icon-ChartUpDownBars_None:before {
-  content: "";
+  content: "\e019";
 }
 
 .dxss-icon-ChartVerticalAxis_Billions:before {
-  content: "";
+  content: "\e01a";
 }
 
 .dxss-icon-ChartVerticalAxis_Default:before {
-  content: "";
+  content: "\e01b";
 }
 
 .dxss-icon-ChartVerticalAxis_LogScale:before {
-  content: "";
+  content: "\e01c";
 }
 
 .dxss-icon-ChartVerticalAxis_Millions:before {
-  content: "";
+  content: "\e01d";
 }
 
 .dxss-icon-ChartVerticalAxis_None:before {
-  content: "";
+  content: "\e01e";
 }
 
 .dxss-icon-ChartVerticalAxis_Thousands:before {
-  content: "";
+  content: "\e01f";
 }
 
 .dxss-icon-ChartAxisTitleGroup:before {
-  content: "";
+  content: "\e020";
 }
 
 .dxss-icon-ChartAxisTitleHorizontal:before {
-  content: "";
+  content: "\e021";
 }
 
 .dxss-icon-ChartAxisTitleHorizontal_None:before {
-  content: "";
+  content: "\e022";
 }
 
 .dxss-icon-ChartAxisTitleVertical:before {
-  content: "";
+  content: "\e023";
 }
 
 .dxss-icon-ChartAxisTitleVertical_HorizonlalText:before {
-  content: "";
+  content: "\e024";
 }
 
 .dxss-icon-ChartAxisTitleVertical_None:before {
-  content: "";
+  content: "\e025";
 }
 
 .dxss-icon-ChartAxisTitleVertical_RotatedText:before {
-  content: "";
+  content: "\e026";
 }
 
 .dxss-icon-ChartAxisTitleVertical_VerticalText:before {
-  content: "";
+  content: "\e027";
 }
 
 .dxss-icon-ChartLabels_InsideBase:before {
-  content: "";
+  content: "\e028";
 }
 
 .dxss-icon-ChartLabels_InsideCenter:before {
-  content: "";
+  content: "\e029";
 }
 
 .dxss-icon-ChartLabels_InsideEnd:before {
-  content: "";
+  content: "\e02a";
 }
 
 .dxss-icon-ChartLabels_None:before {
-  content: "";
+  content: "\e02b";
 }
 
 .dxss-icon-ChartLabels_OutsideEnd:before {
-  content: "";
+  content: "\e02c";
 }
 
 .dxss-icon-ChartLegend_Bottom:before {
-  content: "";
+  content: "\e02d";
 }
 
 .dxss-icon-ChartLegend_Left:before {
-  content: "";
+  content: "\e02e";
 }
 
 .dxss-icon-ChartLegend_LeftOverlay:before {
-  content: "";
+  content: "\e02f";
 }
 
 .dxss-icon-ChartLegend_None:before {
-  content: "";
+  content: "\e030";
 }
 
 .dxss-icon-ChartLegend_Right:before {
-  content: "";
+  content: "\e031";
 }
 
 .dxss-icon-ChartLegend_RightOverlay:before {
-  content: "";
+  content: "\e032";
 }
 
 .dxss-icon-ChartLegend_Top:before {
-  content: "";
+  content: "\e033";
 }
 
 .dxss-icon-ChartTitleAbove:before {
-  content: "";
+  content: "\e034";
 }
 
 .dxss-icon-ChartTitleCenteredOverlay:before {
-  content: "";
+  content: "\e035";
 }
 
 .dxss-icon-ChartTitleGroup:before {
-  content: "";
+  content: "\e036";
 }
 
 .dxss-icon-ChartTitleNone:before {
-  content: "";
+  content: "\e037";
 }
 
 .dxss-icon-CircleInvalidData:before {
-  content: "";
+  content: "\e038";
 }
 
 .dxss-icon-ClearValidationCircles:before {
-  content: "";
+  content: "\e039";
 }
 
 .dxss-icon-DataValidation:before {
-  content: "";
+  content: "\e03a";
 }
 
 .dxss-icon-ClearFilter:before {
-  content: "";
+  content: "\e03b";
 }
 
 .dxss-icon-Filter:before {
-  content: "";
+  content: "\e03c";
 }
 
 .dxss-icon-ReapplyFilter:before {
-  content: "";
+  content: "\e03d";
 }
 
 .dxss-icon-CalculateNow:before {
-  content: "";
+  content: "\e03e";
 }
 
 .dxss-icon-CalculateSheet:before {
-  content: "";
+  content: "\e03f";
 }
 
 .dxss-icon-CalculationOptions:before {
-  content: "";
+  content: "\e040";
 }
 
 .dxss-icon-FunctionSum:before {
-  content: "";
+  content: "\e041";
 }
 
 .dxss-icon-FunctionsCompatibility:before {
-  content: "";
+  content: "\e042";
 }
 
 .dxss-icon-FunctionsDateAndTime:before {
-  content: "";
+  content: "\e043";
 }
 
 .dxss-icon-FunctionsEngineering:before {
-  content: "";
+  content: "\e044";
 }
 
 .dxss-icon-FunctionsFinancial:before {
-  content: "";
+  content: "\e045";
 }
 
 .dxss-icon-FunctionsInformation:before {
-  content: "";
+  content: "\e046";
 }
 
 .dxss-icon-FunctionsLogical:before {
-  content: "";
+  content: "\e047";
 }
 
 .dxss-icon-FunctionsLookupAndReference:before {
-  content: "";
+  content: "\e048";
 }
 
 .dxss-icon-FunctionsMathAndTrigonometry:before {
-  content: "";
+  content: "\e049";
 }
 
 .dxss-icon-FunctionsMore:before {
-  content: "";
+  content: "\e04a";
 }
 
 .dxss-icon-FunctionsStatistical:before {
-  content: "";
+  content: "\e04b";
 }
 
 .dxss-icon-FunctionsText:before {
-  content: "";
+  content: "\e04c";
 }
 
 .dxss-icon-AlignBottomCenter:before {
-  content: "";
+  content: "\e04d";
 }
 
 .dxss-icon-AlignCenter:before {
-  content: "";
+  content: "\e04e";
 }
 
 .dxss-icon-AlignLeft:before {
-  content: "";
+  content: "\e04f";
 }
 
 .dxss-icon-AlignMiddleCenter:before {
-  content: "";
+  content: "\e050";
 }
 
 .dxss-icon-AlignRight:before {
-  content: "";
+  content: "\e051";
 }
 
 .dxss-icon-AlignTopCenter:before {
-  content: "";
+  content: "\e052";
 }
 
 .dxss-icon-EditingMergeAndCenterCells:before {
-  content: "";
+  content: "\e053";
 }
 
 .dxss-icon-EditingMergeCells:before {
-  content: "";
+  content: "\e054";
 }
 
 .dxss-icon-EditingMergeCellsAcross:before {
-  content: "";
+  content: "\e055";
 }
 
 .dxss-icon-EditingUnmergeCells:before {
-  content: "";
+  content: "\e056";
 }
 
 .dxss-icon-FormatWrapText:before {
-  content: "";
+  content: "\e057";
 }
 
 .dxss-icon-IndentDecrease:before {
-  content: "";
+  content: "\e058";
 }
 
 .dxss-icon-IndentIncrease:before {
-  content: "";
+  content: "\e059";
 }
 
 .dxss-icon-Format:before {
-  content: "";
+  content: "\e05a";
 }
 
 .dxss-icon-InsertCellsCommandGroup:before {
-  content: "";
+  content: "\e05b";
 }
 
 .dxss-icon-InsertSheet:before {
-  content: "";
+  content: "\e05c";
 }
 
 .dxss-icon-InsertSheetColumns:before {
-  content: "";
+  content: "\e05d";
 }
 
 .dxss-icon-InsertSheetRows:before {
-  content: "";
+  content: "\e05e";
 }
 
 .dxss-icon-RemoveCellsCommandGroup:before {
-  content: "";
+  content: "\e05f";
 }
 
 .dxss-icon-RemoveSheet:before {
-  content: "";
+  content: "\e060";
 }
 
 .dxss-icon-RemoveSheetColumns:before {
-  content: "";
+  content: "\e061";
 }
 
 .dxss-icon-RemoveSheetRows:before {
-  content: "";
+  content: "\e062";
 }
 
 .dxss-icon-Copy:before {
-  content: "";
+  content: "\e063";
 }
 
 .dxss-icon-Cut:before {
-  content: "";
+  content: "\e064";
 }
 
 .dxss-icon-Paste:before {
-  content: "";
+  content: "\e065";
 }
 
 .dxss-icon-ClearAll:before {
-  content: "";
+  content: "\e066";
 }
 
 .dxss-icon-ClearFormats:before {
-  content: "";
+  content: "\e067";
 }
 
 .dxss-icon-Delete_Hyperlink:before {
-  content: "";
+  content: "\e068";
 }
 
 .dxss-icon-EditingFillDown:before {
-  content: "";
+  content: "\e069";
 }
 
 .dxss-icon-EditingFillLeft:before {
-  content: "";
+  content: "\e06a";
 }
 
 .dxss-icon-EditingFillRight:before {
-  content: "";
+  content: "\e06b";
 }
 
 .dxss-icon-EditingFillUp:before {
-  content: "";
+  content: "\e06c";
 }
 
 .dxss-icon-Find:before {
-  content: "";
+  content: "\e06d";
 }
 
 .dxss-icon-FormatCells:before {
-  content: "";
+  content: "\e06e";
 }
 
 .dxss-icon-SortAndFilter:before {
-  content: "";
+  content: "\e06f";
 }
 
 .dxss-icon-SortAsc:before {
-  content: "";
+  content: "\e070";
 }
 
 .dxss-icon-SortDesc:before {
-  content: "";
+  content: "\e071";
 }
 
 .dxss-icon-Bold:before {
-  content: "";
+  content: "\e072";
 }
 
 .dxss-icon-BorderBottom:before {
-  content: "";
+  content: "\e073";
 }
 
 .dxss-icon-BorderBottomThick:before {
-  content: "";
+  content: "\e074";
 }
 
 .dxss-icon-BorderLeft:before {
-  content: "";
+  content: "\e075";
 }
 
 .dxss-icon-BorderLineStyle:before {
-  content: "";
+  content: "\e076";
 }
 
 .dxss-icon-BorderNone:before {
-  content: "";
+  content: "\e077";
 }
 
 .dxss-icon-BorderRight:before {
-  content: "";
+  content: "\e078";
 }
 
 .dxss-icon-BorderTop:before {
-  content: "";
+  content: "\e079";
 }
 
 .dxss-icon-BorderTopAndBottom:before {
-  content: "";
+  content: "\e07a";
 }
 
 .dxss-icon-BorderTopAndBottomThick:before {
-  content: "";
+  content: "\e07b";
 }
 
 .dxss-icon-BordersAll:before {
-  content: "";
+  content: "\e07c";
 }
 
 .dxss-icon-BordersOutside:before {
-  content: "";
+  content: "\e07d";
 }
 
 .dxss-icon-BordersOutsideThick:before {
-  content: "";
+  content: "\e07e";
 }
 
 .dxss-icon-FillBackground:before {
-  content: "";
+  content: "\e07f";
 }
 
 .dxss-icon-FontColor:before {
-  content: "";
+  content: "\e080";
 }
 
 .dxss-icon-FontSizeDecrease:before {
-  content: "";
+  content: "\e081";
 }
 
 .dxss-icon-FontSizeIncrease:before {
-  content: "";
+  content: "\e082";
 }
 
 .dxss-icon-Italic:before {
-  content: "";
+  content: "\e083";
 }
 
 .dxss-icon-LineColor:before {
-  content: "";
+  content: "\e084";
 }
 
 .dxss-icon-Strikeout:before {
-  content: "";
+  content: "\e085";
 }
 
 .dxss-icon-Underline:before {
-  content: "";
+  content: "\e086";
 }
 
 .dxss-icon-FormatNumberCommaStyle:before {
-  content: "";
+  content: "\e087";
 }
 
 .dxss-icon-FormatNumberCurrency:before {
-  content: "";
+  content: "\e088";
 }
 
 .dxss-icon-FormatNumberDecreaseDecimal:before {
-  content: "";
+  content: "\e089";
 }
 
 .dxss-icon-FormatNumberIncreaseDecimal:before {
-  content: "";
+  content: "\e08a";
 }
 
 .dxss-icon-FormatNumberPercent:before {
-  content: "";
+  content: "\e08b";
 }
 
 .dxss-icon-PrintDialog:before {
-  content: "";
+  content: "\e08c";
 }
 
 .dxss-icon-FormatAsTable:before {
-  content: "";
+  content: "\e08d";
 }
 
 .dxss-icon-Redo:before {
-  content: "";
+  content: "\e08e";
 }
 
 .dxss-icon-Undo:before {
-  content: "";
+  content: "\e08f";
 }
 
 .dxss-icon-ChartGroupArea:before {
-  content: "";
+  content: "\e090";
 }
 
 .dxss-icon-ChartGroupBar:before {
-  content: "";
+  content: "\e091";
 }
 
 .dxss-icon-ChartGroupColumn:before {
-  content: "";
+  content: "\e092";
 }
 
 .dxss-icon-ChartGroupLine:before {
-  content: "";
+  content: "\e093";
 }
 
 .dxss-icon-ChartGroupOther:before {
-  content: "";
+  content: "\e094";
 }
 
 .dxss-icon-ChartGroupPie:before {
-  content: "";
+  content: "\e095";
 }
 
 .dxss-icon-ChartGroupScatter:before {
-  content: "";
+  content: "\e096";
 }
 
 .dxss-icon-CreateArea3DChart:before {
-  content: "";
+  content: "\e097";
 }
 
 .dxss-icon-CreateAreaChart:before {
-  content: "";
+  content: "\e098";
 }
 
 .dxss-icon-CreateBar3DChart:before {
-  content: "";
+  content: "\e099";
 }
 
 .dxss-icon-CreateBarChart:before {
-  content: "";
+  content: "\e09a";
 }
 
 .dxss-icon-CreateBubble3DChart:before {
-  content: "";
+  content: "\e09b";
 }
 
 .dxss-icon-CreateBubbleChart:before {
-  content: "";
+  content: "\e09c";
 }
 
 .dxss-icon-CreateConeBar3DChart:before {
-  content: "";
+  content: "\e09d";
 }
 
 .dxss-icon-CreateConeFullStackedBar3DChart:before {
-  content: "";
+  content: "\e09e";
 }
 
 .dxss-icon-CreateConeManhattanBarChart:before {
-  content: "";
+  content: "\e09f";
 }
 
 .dxss-icon-CreateConeStackedBar3DChart:before {
-  content: "";
+  content: "\e0a0";
 }
 
 .dxss-icon-CreateCylinderBar3DChart:before {
-  content: "";
+  content: "\e0a1";
 }
 
 .dxss-icon-CreateCylinderFullStackedBar3DChart:before {
-  content: "";
+  content: "\e0a2";
 }
 
 .dxss-icon-CreateCylinderManhattanBarChart:before {
-  content: "";
+  content: "\e0a3";
 }
 
 .dxss-icon-CreateCylinderStackedBar3DChart:before {
-  content: "";
+  content: "\e0a4";
 }
 
 .dxss-icon-CreateDoughnutChart:before {
-  content: "";
+  content: "\e0a5";
 }
 
 .dxss-icon-CreateExplodedDoughnutChart:before {
-  content: "";
+  content: "\e0a6";
 }
 
 .dxss-icon-CreateExplodedPie3DChart:before {
-  content: "";
+  content: "\e0a7";
 }
 
 .dxss-icon-CreateExplodedPieChart:before {
-  content: "";
+  content: "\e0a8";
 }
 
 .dxss-icon-CreateFullStackedArea3DChart:before {
-  content: "";
+  content: "\e0a9";
 }
 
 .dxss-icon-CreateFullStackedAreaChart:before {
-  content: "";
+  content: "\e0aa";
 }
 
 .dxss-icon-CreateFullStackedBar3DChart:before {
-  content: "";
+  content: "\e0ab";
 }
 
 .dxss-icon-CreateFullStackedBarChart:before {
-  content: "";
+  content: "\e0ac";
 }
 
 .dxss-icon-CreateFullStackedLineChart:before {
-  content: "";
+  content: "\e0ad";
 }
 
 .dxss-icon-CreateFullStackedLineChartNoMarkers:before {
-  content: "";
+  content: "\e0ae";
 }
 
 .dxss-icon-CreateLine3DChart:before {
-  content: "";
+  content: "\e0af";
 }
 
 .dxss-icon-CreateLineChart:before {
-  content: "";
+  content: "\e0b0";
 }
 
 .dxss-icon-CreateLineChartNoMarkers:before {
-  content: "";
+  content: "\e0b1";
 }
 
 .dxss-icon-CreateManhattanBarChart:before {
-  content: "";
+  content: "\e0b2";
 }
 
 .dxss-icon-CreatePie3DChart:before {
-  content: "";
+  content: "\e0b3";
 }
 
 .dxss-icon-CreatePieChart:before {
-  content: "";
+  content: "\e0b4";
 }
 
 .dxss-icon-CreatePyramidBar3DChart:before {
-  content: "";
+  content: "\e0b5";
 }
 
 .dxss-icon-CreatePyramidFullStackedBar3DChart:before {
-  content: "";
+  content: "\e0b6";
 }
 
 .dxss-icon-CreatePyramidManhattanBarChart:before {
-  content: "";
+  content: "\e0b7";
 }
 
 .dxss-icon-CreatePyramidStackedBar3DChart:before {
-  content: "";
+  content: "\e0b8";
 }
 
 .dxss-icon-CreateRadarLineChart:before {
-  content: "";
+  content: "\e0b9";
 }
 
 .dxss-icon-CreateRadarLineChartFilled:before {
-  content: "";
+  content: "\e0ba";
 }
 
 .dxss-icon-CreateRadarLineChartNoMarkers:before {
-  content: "";
+  content: "\e0bb";
 }
 
 .dxss-icon-CreateRotatedBar3DChart:before {
-  content: "";
+  content: "\e0bc";
 }
 
 .dxss-icon-CreateRotatedBarChart:before {
-  content: "";
+  content: "\e0bd";
 }
 
 .dxss-icon-CreateRotatedConeBar3DChart:before {
-  content: "";
+  content: "\e0be";
 }
 
 .dxss-icon-CreateRotatedCylinderBar3DChart:before {
-  content: "";
+  content: "\e0bf";
 }
 
 .dxss-icon-CreateRotatedFullStackedBar3DChart:before {
-  content: "";
+  content: "\e0c0";
 }
 
 .dxss-icon-CreateRotatedFullStackedBarChart:before {
-  content: "";
+  content: "\e0c1";
 }
 
 .dxss-icon-CreateRotatedFullStackedConeBar3DChart:before {
-  content: "";
+  content: "\e0c2";
 }
 
 .dxss-icon-CreateRotatedFullStackedCylinderBar3DChart:before {
-  content: "";
+  content: "\e0c3";
 }
 
 .dxss-icon-CreateRotatedFullStackedPyramidBar3DChart:before {
-  content: "";
+  content: "\e0c4";
 }
 
 .dxss-icon-CreateRotatedPyramidBar3DChart:before {
-  content: "";
+  content: "\e0c5";
 }
 
 .dxss-icon-CreateRotatedStackedBar3DChart:before {
-  content: "";
+  content: "\e0c6";
 }
 
 .dxss-icon-CreateRotatedStackedBarChart:before {
-  content: "";
+  content: "\e0c7";
 }
 
 .dxss-icon-CreateRotatedStackedConeBar3DChart:before {
-  content: "";
+  content: "\e0c8";
 }
 
 .dxss-icon-CreateRotatedStackedCylinderBar3DChart:before {
-  content: "";
+  content: "\e0c9";
 }
 
 .dxss-icon-CreateRotatedStackedPyramidBar3DChart:before {
-  content: "";
+  content: "\e0ca";
 }
 
 .dxss-icon-CreateScatterChartLines:before {
-  content: "";
+  content: "\e0cb";
 }
 
 .dxss-icon-CreateScatterChartLinesAndMarkers:before {
-  content: "";
+  content: "\e0cc";
 }
 
 .dxss-icon-CreateScatterChartMarkersOnly:before {
-  content: "";
+  content: "\e0cd";
 }
 
 .dxss-icon-CreateScatterChartSmoothLines:before {
-  content: "";
+  content: "\e0ce";
 }
 
 .dxss-icon-CreateScatterChartSmoothLinesAndMarkers:before {
-  content: "";
+  content: "\e0cf";
 }
 
 .dxss-icon-CreateStackedArea3DChart:before {
-  content: "";
+  content: "\e0d0";
 }
 
 .dxss-icon-CreateStackedAreaChart:before {
-  content: "";
+  content: "\e0d1";
 }
 
 .dxss-icon-CreateStackedBar3DChart:before {
-  content: "";
+  content: "\e0d2";
 }
 
 .dxss-icon-CreateStackedBarChart:before {
-  content: "";
+  content: "\e0d3";
 }
 
 .dxss-icon-CreateStackedLineChart:before {
-  content: "";
+  content: "\e0d4";
 }
 
 .dxss-icon-CreateStackedLineChartNoMarkers:before {
-  content: "";
+  content: "\e0d5";
 }
 
 .dxss-icon-CreateStockChartHighLowClose:before {
-  content: "";
+  content: "\e0d6";
 }
 
 .dxss-icon-CreateStockChartOpenHighLowClose:before {
-  content: "";
+  content: "\e0d7";
 }
 
 .dxss-icon-CreateStockChartVolumeHighLowClose:before {
-  content: "";
+  content: "\e0d8";
 }
 
 .dxss-icon-CreateStockChartVolumeOpenHighLowClose:before {
-  content: "";
+  content: "\e0d9";
 }
 
 .dxss-icon-PivotTable:before {
-  content: "";
+  content: "\e0da";
 }
 
 .dxss-icon-InsertFloatingObjectImage:before {
-  content: "";
+  content: "\e0db";
 }
 
 .dxss-icon-Hyperlink:before {
-  content: "";
+  content: "\e0dc";
 }
 
 .dxss-icon-InsertTable:before {
-  content: "";
+  content: "\e0dd";
 }
 
 .dxss-icon-DeleteComment:before {
-  content: "";
+  content: "\e0de";
 }
 
 .dxss-icon-EditComment:before {
-  content: "";
+  content: "\e0df";
 }
 
 .dxss-icon-InsertComment:before {
-  content: "";
+  content: "\e0e0";
 }
 
 .dxss-icon-ShowHideComment:before {
-  content: "";
+  content: "\e0e1";
 }
 
 .dxss-icon-TableConvertToRange:before {
-  content: "";
+  content: "\e0e2";
 }
 
 .dxss-icon-FullScreen:before {
-  content: "";
+  content: "\e0e3";
 }
 
 .dxss-icon-FreezeFirstColumn:before {
-  content: "";
+  content: "\e0e4";
 }
 
 .dxss-icon-FreezePanes:before {
-  content: "";
+  content: "\e0e5";
 }
 
 .dxss-icon-FreezeTopRow:before {
-  content: "";
+  content: "\e0e6";
 }
 
 .dxss-icon-UnfreezePanes:before {
-  content: "";
+  content: "\e0e7";
 }
 .dxssControlSys > .dx-tabs {
 	display: block;

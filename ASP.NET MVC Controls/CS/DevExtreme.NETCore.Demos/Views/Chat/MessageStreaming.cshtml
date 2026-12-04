@@ -18,28 +18,51 @@
     </script>
 }
 
-@(Html.DevExtreme().Chat()
-    .ID("dx-ai-chat")
-    .Height(710)
-    .User(user => user.Id(Model.CurrentUser.Id))
-    .DataSource(new JS("dataSource"))
-    .ReloadOnChange(false)
-    .ShowAvatar(false)
-    .ShowDayHeaders(false)
-    .SpeechToTextEnabled(true)
-    .SendButtonOptions(opts => opts.Action(SendButtonAction.Send))
-    .OnMessageEntered("onMessageEntered")
-    .OnInitialized("chatInitialized")
-    .MessageTemplate(@<text>
-        <div class="chat-messagebubble-text">
-            <%= convertToHtml(message.text) %>
-        </div>
-    </text>)
-    .EmptyViewTemplate(new JS("emptyViewTemplate"))
-)
+<div class="ai-chat-card">
+    @(Html.DevExtreme().Toolbar()
+        .ID("dx-ai-chat-toolbar")
+        .Items(items => {
+            items.Add()
+                .Location(ToolbarItemLocation.Before)
+                .Text("AI Assistant")
+                .CssClass("ai-chat-title");
+
+            items.Add()
+                .Location(ToolbarItemLocation.After)
+                .Widget(w => w
+                    .Button()
+                    .Icon("clearhistory")
+                    .StylingMode(ButtonStylingMode.Text)
+                    .Hint("Clear chat")
+                    .OnClick("onClearButtonClick")
+                );
+        })
+        .OnInitialized("toolbarInitialized")
+    )
+    @(Html.DevExtreme().Chat()
+        .ID("dx-ai-chat")
+        .Height(710)
+        .User(user => user.Id(Model.CurrentUser.Id))
+        .DataSource(new JS("dataSource"))
+        .ReloadOnChange(false)
+        .ShowAvatar(false)
+        .ShowDayHeaders(false)
+        .SpeechToTextEnabled(true)
+        .SendButtonOptions(opts => opts.Action(SendButtonAction.Send))
+        .OnMessageEntered("onMessageEntered")
+        .OnInitialized("chatInitialized")
+        .MessageTemplate(@<text>
+            <div class="chat-messagebubble-text">
+                <%= convertToHtml(message.text) %>
+            </div>
+        </text>)
+        .EmptyViewTemplate(new JS("emptyViewTemplate"))
+    )
+</div>
 
 <script>
     var instance;
+    var toolbar;
     var store = [];
     var messages = [];
     var abortController = null;
@@ -85,6 +108,10 @@
         instance = component;
     }
 
+    function toolbarInitialized({ component }) {
+        toolbar = component;
+    }
+
     $(() => {
         chatService = new AzureOpenAI({
             dangerouslyAllowBrowser: true,
@@ -98,10 +125,17 @@
     function createDelayedRenderer({ delay = 20, onRender }) {
         let queue = [];
         let rendering = false;
+        let idleResolve = null;
+
+        function notifyIdle() {
+            idleResolve?.();
+            idleResolve = null;
+        }
 
         function processQueue() {
             if (!queue.length) {
                 rendering = false;
+                notifyIdle();
                 return;
             }
 
@@ -123,9 +157,20 @@
         function stop() {
             queue = [];
             rendering = false;
+            notifyIdle();
         }
 
-        return { pushChunk, stop };
+        function waitForIdle() {
+            if (!rendering) {
+                return Promise.resolve();
+            }
+
+            return new Promise((resolve) => {
+                idleResolve = resolve;
+            });
+        }
+
+        return { pushChunk, stop, waitForIdle };
     }
 
     async function getAIResponseStream(messages, { onAborted, onDelta, onError, signal }) {
@@ -167,6 +212,7 @@
     }
 
     function setMainButtonToDefault() {
+        toolbar.option("items[1].options.disabled", false);
         instance.option({
             sendButtonOptions: {
                 action: "send",
@@ -177,6 +223,7 @@
     }
 
     function setMainButtonToStop() {
+        toolbar.option("items[1].options.disabled", true);
         instance.option({
             sendButtonOptions: {
                 action: "custom",
@@ -224,6 +271,8 @@
             delayedRenderer.stop();
         };
 
+        abortController.signal.addEventListener("abort", delayedRenderer.stop);
+
         try {
             await getAIResponseStream(messages, {
                 onAborted,
@@ -231,9 +280,12 @@
                 signal: abortController.signal,
             });
 
+            await delayedRenderer.waitForIdle();
+
             instance.option({ typingUsers: [] });
             messages.push({ role: "assistant", content: buffer });
         } catch (e) {
+            delayedRenderer.stop();
             instance.option({ typingUsers: [] });
             messages.pop();
 
@@ -309,7 +361,15 @@
     const dataSource = new DevExpress.data.DataSource({
         store: customStore,
         paginate: false,
+        pushAggregationTimeout: 0,
     });
+
+    function onClearButtonClick() {
+        store.length = 0;
+        messages.length = 0;
+        instance.option({ alerts: [], typingUsers: [] });
+        dataSource.reload();
+    }
 
     function sendSuggestion(prompt) {
         const message = {

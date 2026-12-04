@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.cs.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "Uzavřením chatu Asistenta AI se přeruší probíhající požadavky. Chcete chat zavřít?",
             "dxDataGrid-aiAChatEmptyViewMessage": "Chat je prázdný",
             "dxDataGrid-aiChatEmptyViewPrompt": "Asistent AI je připraven odpovídat na vaše dotazy.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "Editor výzev AI",
             "dxDataGrid-aiPromptEditorPlaceholder": "Vyzvěte AI k vygenerování hodnot sloupců...",
             "dxDataGrid-aiPromptEditorApplyButton": "Použít",

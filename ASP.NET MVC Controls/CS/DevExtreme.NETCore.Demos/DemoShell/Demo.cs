@@ -1,7 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.IO;
-using System.Linq;
 using System.Text.Json.Serialization;
 
 namespace AspNetCoreDemos.DemoShell {
@@ -32,7 +30,9 @@ namespace AspNetCoreDemos.DemoShell {
 
         public string ViewPath => Path.Combine("Views", Controller, Action + ".cshtml");
 
+#pragma warning disable DX0025 // doesn't use user input
         public string ControllerPath => Path.Combine("Controllers", Controller + "Controller.cs");
+#pragma warning restore DX0025
     }
 
 }

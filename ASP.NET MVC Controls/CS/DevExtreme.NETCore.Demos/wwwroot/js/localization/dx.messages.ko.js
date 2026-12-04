@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ko.js)
-* Version: 26.1.6
-* Build date: Fri Oct 16 2026
+* Version: 26.1.7
+* Build date: Mon Nov 30 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -131,6 +131,7 @@
             "dxDataGrid-aiAssistantAbortConfirmText": "AI 어시스턴트 채팅을 닫으면 진행 중인 요청이 중단됩니다. 채팅을 닫겠습니까?",
             "dxDataGrid-aiAChatEmptyViewMessage": "채팅이 비어 있습니다",
             "dxDataGrid-aiChatEmptyViewPrompt": "AI 어시스턴트가 질문에 답변할 준비가 되어 있습니다.",
+            "dxDataGrid-aiChatTextareaPlaceholder": "Ask AI Assistant...",
             "dxDataGrid-aiPromptEditorTitle": "AI 프롬프트 편집기",
             "dxDataGrid-aiPromptEditorPlaceholder": "AI에게 열 값 생성을 요청하세요...",
             "dxDataGrid-aiPromptEditorApplyButton": "적용",

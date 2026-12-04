@@ -16,50 +16,77 @@
     </script>
 }
 
-@(Html.DevExtreme().Chat()
-    .ID("dx-ai-chat")
-    .Height(710)
-    .User(user => user
-        .Id(Model.CurrentUser.Id)
+<div class="ai-chat-card">
+    @(Html.DevExtreme().Toolbar()
+        .ID("dx-ai-chat-toolbar")
+        .Items(items => {
+            items.Add()
+                .Location(ToolbarItemLocation.Before)
+                .Text("AI Assistant")
+                .CssClass("ai-chat-title");
+
+            items.Add()
+                .Location(ToolbarItemLocation.After)
+                .Widget(w => w
+                    .Button()
+                    .Icon("clearhistory")
+                    .StylingMode(ButtonStylingMode.Text)
+                    .Hint("Clear chat")
+                    .OnClick("onClearButtonClick")
+                );
+        })
+        .OnInitialized("toolbarInitialized")
     )
-    .DataSource(new JS("dataSource"))
-    .ReloadOnChange(false)
-    .ShowAvatar(false)
-    .ShowDayHeaders(false)
-    .SpeechToTextEnabled(true)
-    .OnMessageEntered("onMessageEntered")
-    .OnInitialized("aiChatInitialized")
-    .MessageTemplate(@<text>
-        <% if (message.text === "Regeneration...") {%><div class="dx-chat-messagebubble-text">Regeneration...</div><%} else { %>
-            <div class="dx-chat-messagebubble-text">
-                <%= convertToHtml(message.text) %>
-            </div>
-            <div class="dx-bubble-button-container">
-                @(Html.DevExtreme().Button()
-                    .Icon("copy")
-                    .StylingMode(ButtonStylingMode.Text)
-                    .Hint("Copy")
-                    .OnClick("({ component }) => { onCopyButtonClick(component, message.text); }")
-                )
-                @(Html.DevExtreme().Button()
-                    .Icon("refresh")
-                    .StylingMode(ButtonStylingMode.Text)
-                    .Hint("Regenerate")
-                    .OnClick("onRegenerateButtonClick")
-                )
-            </div>
-        <% } %>
-    </text>)
-)
+    @(Html.DevExtreme().Chat()
+        .ID("dx-ai-chat")
+        .Height(710)
+        .User(user => user
+            .Id(Model.CurrentUser.Id)
+        )
+        .DataSource(new JS("dataSource"))
+        .ReloadOnChange(false)
+        .ShowAvatar(false)
+        .ShowDayHeaders(false)
+        .SpeechToTextEnabled(true)
+        .OnMessageEntered("onMessageEntered")
+        .OnInitialized("aiChatInitialized")
+        .MessageTemplate(@<text>
+            <% if (message.text === "Regeneration...") {%><div class="dx-chat-messagebubble-text">Regeneration...</div><%} else { %>
+                <div class="dx-chat-messagebubble-text">
+                    <%= convertToHtml(message.text) %>
+                </div>
+                <div class="dx-bubble-button-container">
+                    @(Html.DevExtreme().Button()
+                        .Icon("copy")
+                        .StylingMode(ButtonStylingMode.Text)
+                        .Hint("Copy")
+                        .OnClick("({ component }) => { onCopyButtonClick(component, message.text); }")
+                    )
+                    @(Html.DevExtreme().Button()
+                        .Icon("refresh")
+                        .StylingMode(ButtonStylingMode.Text)
+                        .Hint("Regenerate")
+                        .OnClick("onRegenerateButtonClick")
+                    )
+                </div>
+            <% } %>
+        </text>)
+    )
+</div>
 
 <script>
     var instance;
+    var toolbar;
     var chatService
     var store = [];
     var messages = [];
 
     function aiChatInitialized({ component }) {
         instance = component;
+    }
+
+    function toolbarInitialized({ component }) {
+        toolbar = component;
     }
 
     var assistant = {
@@ -162,6 +189,7 @@
 
     function toggleDisabledState(disabled, event) {
         instance.element().toggleClass(CHAT_DISABLED_CLASS, disabled);
+        toolbar.option("items[1].options.disabled", disabled);
 
         if (disabled) {
             event?.target.blur();
@@ -179,13 +207,15 @@
         try {
             const aiResponse = await getAIResponse(messages);
 
-            setTimeout(() => {
-                instance.option({ typingUsers: [] });
+            await new Promise((resolve) => {
+                setTimeout(resolve, 200);
+            });
 
-                messages.push({ role: "assistant", content: aiResponse });
+            instance.option({ typingUsers: [] });
 
-                renderAssistantMessage(aiResponse);
-            }, 200);
+            messages.push({ role: "assistant", content: aiResponse });
+
+            renderAssistantMessage(aiResponse);
         } catch {
             instance.option({ typingUsers: [] });
             messages.pop();
@@ -240,6 +270,7 @@
     const dataSource = new DevExpress.data.DataSource({
         store: customStore,
         paginate: false,
+        pushAggregationTimeout: 0,
     });
 
     function onCopyButtonClick(component, text) {
@@ -250,6 +281,13 @@
         setTimeout(() => {
             component.option({ icon: "copy" });
         }, 2500);
+    }
+
+    function onClearButtonClick() {
+        store.length = 0;
+        messages.length = 0;
+        instance.option({ alerts: [], typingUsers: [] });
+        dataSource.reload();
     }
 
     function onRegenerateButtonClick() {
