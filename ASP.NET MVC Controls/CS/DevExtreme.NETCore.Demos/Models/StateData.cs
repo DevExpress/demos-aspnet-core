@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 
 namespace DevExtreme.NETCore.Demos.Models {
     public class StateData {

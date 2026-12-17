@@ -1,7 +1,5 @@
-namespace DevExtreme.NETCore.Demos.Models
-{
-    public class DataGridProduct
-    {
+﻿namespace DevExtreme.NETCore.Demos.Models {
+    public class DataGridProduct {
         public int Product_ID { get; set; }
         public string Product_Name { get; set; }
         public string Product_Cost { get; set; }

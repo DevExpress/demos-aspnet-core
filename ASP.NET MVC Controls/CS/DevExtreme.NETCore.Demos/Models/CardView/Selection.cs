@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.Selection
-{
-    public class Employee
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.Selection {
+    public class Employee {
         public int ID { get; set; }
         public string FullName { get; set; }
         public string Position { get; set; }

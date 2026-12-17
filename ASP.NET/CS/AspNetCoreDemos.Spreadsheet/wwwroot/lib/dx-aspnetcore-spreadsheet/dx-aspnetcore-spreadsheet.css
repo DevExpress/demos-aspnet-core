@@ -1,6 +1,6 @@
 /**
 * DevExpress AspNetCore Spreadsheet (dx-aspnetcore-spreadsheet.css)
-* Version: 26.1.7
+* Version: 26.2.3
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs
 */
@@ -1210,6 +1210,563 @@
     -moz-box-sizing: content-box;
     box-sizing: content-box;
 }
+.dxssControlSys > .dx-tabs {
+	display: block;
+	border: 0!important;
+}
+.dxssControlSys .dxss-first-sheet-tab:after {
+	border-left: 0 !important;
+}
+.dxssControlSys > .dx-tabs .dx-tab.dx-state-focused:after {
+	border-bottom: 0!important;
+}
+
+.dxss-funcLB {
+    width: 150px;
+    background-color: white;
+    border: 1px solid #A0A0A0;
+    z-index: 1;
+}
+
+.dx-img16
+{
+    width: 16px;
+    height: 16px;
+}
+.dxss-ddb
+{
+    border: 1px solid #d4d4d4;
+}
+
+.dxss-svg-container {
+    display: block;
+    visibility: hidden;
+    position: absolute;
+    left: -10px;
+    top: -10px;
+    width: 1px;
+    height: 1px;
+}
+
+/*Insert picture dialog*/
+.dxss-dialogFormWrapper .dxss-imagePreviewCell {
+    display: table;
+    text-align: center;
+    width: 100%;
+    height: 170px;
+}
+.dxss-dialogFormWrapper .dxss-previewImage {
+    width: 100%;
+    height: 100px;
+}
+.dxss-dialogFormWrapper .dxss-imagePreviewText {
+    display: table-cell;
+    vertical-align: middle;
+}
+.dxss-insertPictureUploader .dx-fileuploader-upload-button,
+.dxss-insertPictureUploader .dx-fileuploader-button-container {
+    display: none;
+}
+.dxss-insertPictureUploader .dx-fileuploader-wrapper {
+    padding-left: 0;
+}
+.dxss-insertPictureUploader.dx-fileuploader-dragover .dx-fileuploader-input-container {
+    height: 200px;
+}
+/*Change table Style dialog*/
+.dxss-tableStyle svg {
+    width: 86px;
+    height: 66px;
+}
+
+.dxss-tableStyleButton.dx-button .dx-button-content {
+    padding: 8px;
+}
+
+/*Dialog labels vertical align middle*/
+.dxss-form-item-middle .dx-box-item-content {
+    justify-content: center;
+}
+
+/*Dialog labels horizontal align left*/
+.dx-single-column-item-content .dxss-dialog-item-label-left .dx-field-item-content {
+    max-width: 80px;
+}
+.dxMobileUI .dx-single-column-item-content .dxss-dialog-item-label-left .dx-field-item-content {
+    max-width: 110px;
+}
+
+
+/*Dialogs with tabs*/
+.dxss-dialogWithTabs .dx-popup-content {
+    padding: 0;
+}
+.dxss-dialogWithTabs .dx-tabpanel .dx-multiview-wrapper {
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+}
+.dxss-dialogWithTabs .dx-tabs {
+    border: none;
+}
+.dxss-button-like-popup-bottom .dx-button {
+    min-width: 100px;
+}
+.dxss-dialogWithTabs .dx-numberbox-spin-touch-friendly {
+    min-width: 110px;
+}
+.dx-layout-manager-one-col .dxss-button-one-col-center {
+    text-align: center !important;
+}
+.dx-layout-manager-one-col .dxss-button-one-col-center .dx-button {
+    min-width: 150px;
+}
+.dxss-dialogWithTabs .dx-numberbox-spin-touch-friendly {
+    min-width: 110px;
+}
+.dx-layout-manager-one-col .dxss-button-one-col-center {
+    text-align: center !important;
+}
+.dx-layout-manager-one-col .dxss-button-one-col-center .dx-button {
+    min-width: 150px;
+}
+.dxss-dialogWithTabs .dx-popup-bottom {
+    border-top: 1px solid #ddd;
+}
+.dxssControl 
+{
+	border-style: solid;
+	border-width: 1px;
+	font: 12px Tahoma, Geneva, sans-serif;
+}
+.dxss-fullscreen {
+    z-index: 1001 !important;
+}
+/*.dxssControl.generic-light,
+.dxssControl.generic-light-compact
+{
+    border-color: #ddd;
+}*/
+.dxssControl.generic-light,
+.dxssControl.generic-light-compact,
+.dxssControl.generic-softblue
+{
+    background-color: #f7f7f7;
+}
+.dxssControl.generic-dark,
+.dxssControl.generic-dark-compact
+{
+    background-color: #323232;
+}
+.dxssControl.generic-contrast,
+.dxssControl.generic-contrast-compact
+{
+    background-color: #000000;
+}
+.dxssControl.generic-darkmoon
+{
+    background-color: #4c5d7b;
+}
+.dxssControl.generic-carmine
+{
+    background-color: #fafafa;
+}
+.dxssControl.generic-darkviolet
+{
+    background-color: #17171f;
+}
+.dxssControl.generic-greenmist
+{
+    background-color: #f5f5f5;
+}
+.dxssControl[class*='material-'][class*='-dark']
+{
+    background-color: #363640;
+}
+.dxssControl[class*='fluent-']
+{
+    background-color: var(--dx-component-color-bg);
+}
+.dxssControl[class*='-dark']
+{
+   color: #000;
+}
+.dxssControl .dxss-md
+{
+    background-color: #FFFFFF;
+}
+
+/* CellPosHint */
+.dxss-cell-pos-hint > .dx-popup-normal {
+    background-color: #7493C0 !important;
+    color: white;
+    border-color: #7493C0 !important;
+    border-radius: 0 !important;
+    height: 19px;
+    line-height: 19px;
+}
+.dxss-cell-pos-hint .dx-popover-arrow {
+    display: none;
+    width: 4px !important;
+}
+.dxss-cell-pos-hint .dx-popup-content {
+    padding: 0px 10px;
+}
+/* DX Spreadsheet Cell Editor Element, Formula Bar, IntelliSense elements */
+.dxssControl .dxss-ctve {
+    border: 2px solid #7493C0; /*the same -dxss-cfe */
+    /*ANCxSpreadsheet test*/
+    background-color: red !important;
+    border: 10px dashed red !important;
+    display: block;
+}
+/* Hint */
+.dxssControl .dxss-hint {
+    border: 1px solid #A8A8A8;
+    background-color: white;
+    padding: 3px 8px 4px 8px;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -o-border-radius: 3px;
+    -khtml-border-radius: 3px;
+    -webkit-box-shadow: rgba(0, 0, 0, 0.1) 0 1px 3px;
+    -moz-box-shadow: rgba(0, 0, 0, 0.1) 0 1px 3px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.dxssControl .dxss-hint.dxss-funcInfo {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+/* --------------Select-All----------------- */
+.dxss-ssbi {
+    border-color: transparent;
+    border-bottom-color: #cecece;
+}
+.dxss-ssb:hover .dxss-ssbi {
+    border-bottom-color: #a8a8a8;
+}
+/* --------------Select-All------------------*/
+.dxss-ast-circle:hover .dxss-ast-btn:before,
+.dxss-ast-circle:hover .dxss-ast-btn:after {
+    background-color: #979797;
+}
+.dxss-ast-btn:before,
+.dxss-ast-btn:after {
+    background-color: #757575;
+}
+.dxss-ast {
+    border-top: 1px solid #A8A8A8;
+}
+/* Sheet tabs */
+.dxss-tab-container
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+}
+
+.dxss-tabs
+{
+    width: auto !important;
+    max-width: 100%;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-top: none !important;
+}
+
+.dx-button.dxss-plus-button
+{
+    margin: auto;
+    border: none;
+    border-radius: 0;
+    margin: auto auto auto 10px;
+    height: 100%;
+    vertical-align: middle;
+}
+.dxss-tab-container .dxss-tabs .dx-tabs-wrapper
+{
+    border-bottom: none;
+}
+
+.dxss-plus-button-container .dxss-plus-button .dx-button-content
+{
+    border-radius: 0;
+}
+div[class*='generic-'] .dxss-plus-button .dx-icon
+{
+    font-size: 14px;
+}
+div[class*='generic-'][class*='-compact'] .dxss-plus-button .dx-icon
+{
+    font-size: 12px;
+}
+div[class*='generic-'] .dxss-tabs-wrapper
+{
+    max-width: calc(100% - 55px);
+}
+
+div[class*='generic-'] .dxss-tabs-wrapper .dx-tab-text {
+    height: 25px;
+}
+
+div[class*='generic-'][class*='-compact'] .dxss-tabs-wrapper .dx-tab-text {
+    height: 21px;
+}
+
+div[class*='material-'] .dxss-tabs-wrapper .dx-tab-text {
+    height: 24px;
+}
+
+div[class*='fluent-'] .dxss-tabs-wrapper .dx-tab-text {
+    height: 20px;
+}
+
+div[class*='fluent-'][class*='-compact'] .dxss-tabs-wrapper .dx-tab-text {
+    height: 16px;
+}
+
+div[class*='generic-'][class*='-compact'] .dxss-tabs-wrapper
+{
+    max-width: calc(100% - 44px);
+}
+div[class*='material-'] .dxss-tabs-wrapper
+{
+    max-width: calc(100% - 66px);
+}
+.generic-light .dxss-plus-button,
+.generic-softblue .dxss-plus-button,
+.generic-light-compact .dxss-plus-button
+{
+    background-color: #f7f7f7;
+}
+.generic-dark .dxss-plus-button,
+.generic-dark-compact .dxss-plus-button
+{
+    background-color: #323232;
+}
+.generic-contrast .dxss-plus-button,
+.generic-contrast-compact .dxss-plus-button
+{
+    background-color: #000000;
+}
+.generic-carmine .dxss-plus-button
+{
+    background-color: #fafafa;
+}
+.generic-darkmoon .dxss-plus-button
+{
+    background-color: #4c5d7b;
+}
+.generic-darkviolet .dxss-plus-button
+{
+    background-color: #1e1e28;
+}
+.generic-greenmist .dxss-plus-button
+{
+    background-color: #ededed;
+}
+div[class*='material-'] .dxss-plus-button
+{
+    background-color: #f5f5f5;
+}
+div[class*='material-'][class*='-dark'] .dxss-plus-button
+{
+    background-color: #363640;
+}
+
+div[class*='generic-'] .dxss-tab-container
+{
+    border-top-style: solid;
+    border-top-width: 1px;
+}
+.generic-light .dxss-tab-container,
+.generic-light-compact .dxss-tab-container
+{
+    border-color: #ddd;
+}
+.generic-dark .dxss-tab-container,
+.generic-dark-compact .dxss-tab-container
+{
+    border-color: #4d4d4d;
+}
+.generic-contrast .dxss-tab-container,
+.generic-contrast-compact .dxss-tab-container
+{
+    border-color: #FFFFFF;
+}
+
+.generic-carmine .dxss-tab-container
+{
+    border-color: #dee1e3;
+}
+.generic-darkmoon .dxss-tab-container
+{
+    border-color: #596980;
+}
+.generic-softblue .dxss-tab-container
+{
+    border-color: #e8eaeb;
+}
+.generic-darkviolet .dxss-tab-container
+{
+    border-color: #343840;
+}
+.generic-greenmist .dxss-tab-container
+{
+    border-color: #dedede;
+}
+/* Toggle button style */
+.generic-light .dx-button.dx-button-success,
+.generic-light-compact .dx-button.dx-button-success,
+.generic-softblue .dx-button.dx-button-success
+{
+    background-color: #e6e6e6;
+}
+.generic-dark .dx-button.dx-button-success,
+.generic-dark-compact .dx-button.dx-button-success
+{
+    background-color: #444444;
+}
+.generic-contrast .dx-button.dx-button-success,
+.generic-contrast-compact .dx-button.dx-button-success
+{
+    background-color: #ffffff;
+}
+.generic-carmine .dx-button.dx-button-success
+{
+    background-color: #f8b1a4;
+}
+.generic-darkmoon .dx-button.dx-button-success
+{
+    background-color: #596e92;
+}
+.generic-darkviolet .dx-button.dx-button-success
+{
+    background-color: #573199;
+}
+.generic-greenmist .dx-button.dx-button-success
+{
+    background-color: #dcdcdc;
+}
+div[class*='material-'][class*='-light'] .dx-button.dx-button-success
+{
+    background-color: #e0e0e0;
+}
+div[class*='material-'][class*='-dark'] .dx-button.dx-button-success
+{
+    background-color: #525261;
+}
+
+/* Dialogs */
+div[class*='generic-'] .dxss-insertHyperlinkDialog
+{
+    min-height: 210px;
+}
+div[class*='generic-'] .dxss-insertHyperlinkDialog.dxss-mv
+{
+    min-height: 286px;
+}
+div[class*='generic-'][class*='-compact'] .dxss-insertHyperlinkDialog
+{
+    min-height: 164px;
+}
+div[class*='generic-'][class*='-compact'] .dxss-insertHyperlinkDialog.dxss-mv
+{
+    min-height: 228px;
+}
+div[class*='material-'] .dxss-insertHyperlinkDialog
+{
+    min-height: 256px;
+}
+div[class*='material-'] .dxss-insertHyperlinkDialog.dxss-mv
+{
+    min-height: 392px;
+}
+
+.dxss-dialogFormWrapper .dx-tile
+{
+    border: none;
+}
+/*Find and replace dialog*/
+.dxss-findAndReplaceDialog .dx-layout-manager .dx-field-item:not(.dx-first-col) {
+    padding-left: 0px;
+}
+.dxss-findAndReplaceDialog .dx-layout-manager .dx-field-item:not(.dx-last-col) {
+    padding-right: 10px;
+}
+
+.dxss-chartType svg,
+.dxss-chartLayoutPreset svg {
+    width: 32px;
+    height: 32px;
+}
+
+.dxss-chartType,
+.dxss-chartLayoutPreset
+{
+    top: 50%;
+    transform: translateY(-50%);
+    position: relative;
+}
+
+.dxss-chartCategory
+{
+    display: flex;
+    align-items: center;
+}
+.dxss-chartCategory svg
+{
+    width: 18px;
+    height: 18px;
+    margin-right: 4px;
+}
+
+.dxss-chartStyle svg
+{
+    width: 93px;
+    height: 56px;
+}
+
+.dxss-chartStyle
+{
+    top: 50%;
+    transform: translateY(-50%);
+    position: relative;
+}
+
+/*Insert picture dialog*/
+.dxss-dialogFormWrapper .dxss-imagePreviewCell {
+    color: #878787;
+    border: dashed 1px #cac8c8;
+}
+
+/* Auto filter dialogs */
+.dxss-date-cell-container {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100%;
+    display: table-row;
+}
+
+.dxss-date-cell-container > div {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.dxss-date-cell-container .dxss-calendar-button-container {
+    padding-left: 4px;
+}
+
+.dxIE .dxss-date-cell-container .dx-selectbox {
+    max-width: 172px;
+}
 .dx-ribbon .dx-toolbar .dx-toolbar-items-container {
   padding-top: 5px;
   padding-bottom: 5px;
@@ -2291,561 +2848,4 @@
 
 .dxss-icon-UnfreezePanes:before {
   content: "\e0e7";
-}
-.dxssControlSys > .dx-tabs {
-	display: block;
-	border: 0!important;
-}
-.dxssControlSys .dxss-first-sheet-tab:after {
-	border-left: 0 !important;
-}
-.dxssControlSys > .dx-tabs .dx-tab.dx-state-focused:after {
-	border-bottom: 0!important;
-}
-
-.dxss-funcLB {
-    width: 150px;
-    background-color: white;
-    border: 1px solid #A0A0A0;
-    z-index: 1;
-}
-
-.dx-img16
-{
-    width: 16px;
-    height: 16px;
-}
-.dxss-ddb
-{
-    border: 1px solid #d4d4d4;
-}
-
-.dxss-svg-container {
-    display: block;
-    visibility: hidden;
-    position: absolute;
-    left: -10px;
-    top: -10px;
-    width: 1px;
-    height: 1px;
-}
-
-/*Insert picture dialog*/
-.dxss-dialogFormWrapper .dxss-imagePreviewCell {
-    display: table;
-    text-align: center;
-    width: 100%;
-    height: 170px;
-}
-.dxss-dialogFormWrapper .dxss-previewImage {
-    width: 100%;
-    height: 100px;
-}
-.dxss-dialogFormWrapper .dxss-imagePreviewText {
-    display: table-cell;
-    vertical-align: middle;
-}
-.dxss-insertPictureUploader .dx-fileuploader-upload-button,
-.dxss-insertPictureUploader .dx-fileuploader-button-container {
-    display: none;
-}
-.dxss-insertPictureUploader .dx-fileuploader-wrapper {
-    padding-left: 0;
-}
-.dxss-insertPictureUploader.dx-fileuploader-dragover .dx-fileuploader-input-container {
-    height: 200px;
-}
-/*Change table Style dialog*/
-.dxss-tableStyle svg {
-    width: 86px;
-    height: 66px;
-}
-
-.dxss-tableStyleButton.dx-button .dx-button-content {
-    padding: 8px;
-}
-
-/*Dialog labels vertical align middle*/
-.dxss-form-item-middle .dx-box-item-content {
-    justify-content: center;
-}
-
-/*Dialog labels horizontal align left*/
-.dx-single-column-item-content .dxss-dialog-item-label-left .dx-field-item-content {
-    max-width: 80px;
-}
-.dxMobileUI .dx-single-column-item-content .dxss-dialog-item-label-left .dx-field-item-content {
-    max-width: 110px;
-}
-
-
-/*Dialogs with tabs*/
-.dxss-dialogWithTabs .dx-popup-content {
-    padding: 0;
-}
-.dxss-dialogWithTabs .dx-tabpanel .dx-multiview-wrapper {
-    border-left: none;
-    border-right: none;
-    border-bottom: none;
-}
-.dxss-dialogWithTabs .dx-tabs {
-    border: none;
-}
-.dxss-button-like-popup-bottom .dx-button {
-    min-width: 100px;
-}
-.dxss-dialogWithTabs .dx-numberbox-spin-touch-friendly {
-    min-width: 110px;
-}
-.dx-layout-manager-one-col .dxss-button-one-col-center {
-    text-align: center !important;
-}
-.dx-layout-manager-one-col .dxss-button-one-col-center .dx-button {
-    min-width: 150px;
-}
-.dxss-dialogWithTabs .dx-numberbox-spin-touch-friendly {
-    min-width: 110px;
-}
-.dx-layout-manager-one-col .dxss-button-one-col-center {
-    text-align: center !important;
-}
-.dx-layout-manager-one-col .dxss-button-one-col-center .dx-button {
-    min-width: 150px;
-}
-.dxss-dialogWithTabs .dx-popup-bottom {
-    border-top: 1px solid #ddd;
-}
-.dxssControl 
-{
-	border-style: solid;
-	border-width: 1px;
-	font: 12px Tahoma, Geneva, sans-serif;
-}
-.dxss-fullscreen {
-    z-index: 1001 !important;
-}
-/*.dxssControl.generic-light,
-.dxssControl.generic-light-compact
-{
-    border-color: #ddd;
-}*/
-.dxssControl.generic-light,
-.dxssControl.generic-light-compact,
-.dxssControl.generic-softblue
-{
-    background-color: #f7f7f7;
-}
-.dxssControl.generic-dark,
-.dxssControl.generic-dark-compact
-{
-    background-color: #323232;
-}
-.dxssControl.generic-contrast,
-.dxssControl.generic-contrast-compact
-{
-    background-color: #000000;
-}
-.dxssControl.generic-darkmoon
-{
-    background-color: #4c5d7b;
-}
-.dxssControl.generic-carmine
-{
-    background-color: #fafafa;
-}
-.dxssControl.generic-darkviolet
-{
-    background-color: #17171f;
-}
-.dxssControl.generic-greenmist
-{
-    background-color: #f5f5f5;
-}
-.dxssControl[class*='material-'][class*='-dark']
-{
-    background-color: #363640;
-}
-.dxssControl[class*='fluent-']
-{
-    background-color: var(--dx-component-color-bg);
-}
-.dxssControl[class*='-dark']
-{
-   color: #000;
-}
-.dxssControl .dxss-md
-{
-    background-color: #FFFFFF;
-}
-
-/* CellPosHint */
-.dxss-cell-pos-hint > .dx-popup-normal {
-    background-color: #7493C0 !important;
-    color: white;
-    border-color: #7493C0 !important;
-    border-radius: 0 !important;
-    height: 19px;
-    line-height: 19px;
-}
-.dxss-cell-pos-hint .dx-popover-arrow {
-    display: none;
-    width: 4px !important;
-}
-.dxss-cell-pos-hint .dx-popup-content {
-    padding: 0px 10px;
-}
-/* DX Spreadsheet Cell Editor Element, Formula Bar, IntelliSense elements */
-.dxssControl .dxss-ctve {
-    border: 2px solid #7493C0; /*the same -dxss-cfe */
-    /*ANCxSpreadsheet test*/
-    background-color: red !important;
-    border: 10px dashed red !important;
-    display: block;
-}
-/* Hint */
-.dxssControl .dxss-hint {
-    border: 1px solid #A8A8A8;
-    background-color: white;
-    padding: 3px 8px 4px 8px;
-    border-radius: 3px;
-    -webkit-border-radius: 3px;
-    -moz-border-radius: 3px;
-    -o-border-radius: 3px;
-    -khtml-border-radius: 3px;
-    -webkit-box-shadow: rgba(0, 0, 0, 0.1) 0 1px 3px;
-    -moz-box-shadow: rgba(0, 0, 0, 0.1) 0 1px 3px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-.dxssControl .dxss-hint.dxss-funcInfo {
-    margin-left: 10px;
-    margin-right: 10px;
-}
-
-
-/* --------------Select-All----------------- */
-.dxss-ssbi {
-    border-color: transparent;
-    border-bottom-color: #cecece;
-}
-.dxss-ssb:hover .dxss-ssbi {
-    border-bottom-color: #a8a8a8;
-}
-/* --------------Select-All------------------*/
-.dxss-ast-circle:hover .dxss-ast-btn:before,
-.dxss-ast-circle:hover .dxss-ast-btn:after {
-    background-color: #979797;
-}
-.dxss-ast-btn:before,
-.dxss-ast-btn:after {
-    background-color: #757575;
-}
-.dxss-ast {
-    border-top: 1px solid #A8A8A8;
-}
-/* Sheet tabs */
-.dxss-tab-container
-{
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    width: 100%;
-    display: flex;
-}
-
-.dxss-tabs
-{
-    width: auto !important;
-    max-width: 100%;
-    border-bottom: none !important;
-    border-left: none !important;
-    border-top: none !important;
-}
-
-.dx-button.dxss-plus-button
-{
-    margin: auto;
-    border: none;
-    border-radius: 0;
-    margin: auto auto auto 10px;
-    height: 100%;
-    vertical-align: middle;
-}
-.dxss-tab-container .dxss-tabs .dx-tabs-wrapper
-{
-    border-bottom: none;
-}
-
-.dxss-plus-button-container .dxss-plus-button .dx-button-content
-{
-    border-radius: 0;
-}
-div[class*='generic-'] .dxss-plus-button .dx-icon
-{
-    font-size: 14px;
-}
-div[class*='generic-'][class*='-compact'] .dxss-plus-button .dx-icon
-{
-    font-size: 12px;
-}
-div[class*='generic-'] .dxss-tabs-wrapper
-{
-    max-width: calc(100% - 55px);
-}
-
-div[class*='generic-'] .dxss-tabs-wrapper .dx-tab-text {
-    height: 25px;
-}
-
-div[class*='generic-'][class*='-compact'] .dxss-tabs-wrapper .dx-tab-text {
-    height: 21px;
-}
-
-div[class*='material-'] .dxss-tabs-wrapper .dx-tab-text {
-    height: 24px;
-}
-
-div[class*='fluent-'] .dxss-tabs-wrapper .dx-tab-text {
-    height: 20px;
-}
-
-div[class*='fluent-'][class*='-compact'] .dxss-tabs-wrapper .dx-tab-text {
-    height: 16px;
-}
-
-div[class*='generic-'][class*='-compact'] .dxss-tabs-wrapper
-{
-    max-width: calc(100% - 44px);
-}
-div[class*='material-'] .dxss-tabs-wrapper
-{
-    max-width: calc(100% - 66px);
-}
-.generic-light .dxss-plus-button,
-.generic-softblue .dxss-plus-button,
-.generic-light-compact .dxss-plus-button
-{
-    background-color: #f7f7f7;
-}
-.generic-dark .dxss-plus-button,
-.generic-dark-compact .dxss-plus-button
-{
-    background-color: #323232;
-}
-.generic-contrast .dxss-plus-button,
-.generic-contrast-compact .dxss-plus-button
-{
-    background-color: #000000;
-}
-.generic-carmine .dxss-plus-button
-{
-    background-color: #fafafa;
-}
-.generic-darkmoon .dxss-plus-button
-{
-    background-color: #4c5d7b;
-}
-.generic-darkviolet .dxss-plus-button
-{
-    background-color: #1e1e28;
-}
-.generic-greenmist .dxss-plus-button
-{
-    background-color: #ededed;
-}
-div[class*='material-'] .dxss-plus-button
-{
-    background-color: #f5f5f5;
-}
-div[class*='material-'][class*='-dark'] .dxss-plus-button
-{
-    background-color: #363640;
-}
-
-div[class*='generic-'] .dxss-tab-container
-{
-    border-top-style: solid;
-    border-top-width: 1px;
-}
-.generic-light .dxss-tab-container,
-.generic-light-compact .dxss-tab-container
-{
-    border-color: #ddd;
-}
-.generic-dark .dxss-tab-container,
-.generic-dark-compact .dxss-tab-container
-{
-    border-color: #4d4d4d;
-}
-.generic-contrast .dxss-tab-container,
-.generic-contrast-compact .dxss-tab-container
-{
-    border-color: #FFFFFF;
-}
-
-.generic-carmine .dxss-tab-container
-{
-    border-color: #dee1e3;
-}
-.generic-darkmoon .dxss-tab-container
-{
-    border-color: #596980;
-}
-.generic-softblue .dxss-tab-container
-{
-    border-color: #e8eaeb;
-}
-.generic-darkviolet .dxss-tab-container
-{
-    border-color: #343840;
-}
-.generic-greenmist .dxss-tab-container
-{
-    border-color: #dedede;
-}
-/* Toggle button style */
-.generic-light .dx-button.dx-button-success,
-.generic-light-compact .dx-button.dx-button-success,
-.generic-softblue .dx-button.dx-button-success
-{
-    background-color: #e6e6e6;
-}
-.generic-dark .dx-button.dx-button-success,
-.generic-dark-compact .dx-button.dx-button-success
-{
-    background-color: #444444;
-}
-.generic-contrast .dx-button.dx-button-success,
-.generic-contrast-compact .dx-button.dx-button-success
-{
-    background-color: #ffffff;
-}
-.generic-carmine .dx-button.dx-button-success
-{
-    background-color: #f8b1a4;
-}
-.generic-darkmoon .dx-button.dx-button-success
-{
-    background-color: #596e92;
-}
-.generic-darkviolet .dx-button.dx-button-success
-{
-    background-color: #573199;
-}
-.generic-greenmist .dx-button.dx-button-success
-{
-    background-color: #dcdcdc;
-}
-div[class*='material-'][class*='-light'] .dx-button.dx-button-success
-{
-    background-color: #e0e0e0;
-}
-div[class*='material-'][class*='-dark'] .dx-button.dx-button-success
-{
-    background-color: #525261;
-}
-
-/* Dialogs */
-div[class*='generic-'] .dxss-insertHyperlinkDialog
-{
-    min-height: 210px;
-}
-div[class*='generic-'] .dxss-insertHyperlinkDialog.dxss-mv
-{
-    min-height: 286px;
-}
-div[class*='generic-'][class*='-compact'] .dxss-insertHyperlinkDialog
-{
-    min-height: 164px;
-}
-div[class*='generic-'][class*='-compact'] .dxss-insertHyperlinkDialog.dxss-mv
-{
-    min-height: 228px;
-}
-div[class*='material-'] .dxss-insertHyperlinkDialog
-{
-    min-height: 256px;
-}
-div[class*='material-'] .dxss-insertHyperlinkDialog.dxss-mv
-{
-    min-height: 392px;
-}
-
-.dxss-dialogFormWrapper .dx-tile
-{
-    border: none;
-}
-/*Find and replace dialog*/
-.dxss-findAndReplaceDialog .dx-layout-manager .dx-field-item:not(.dx-first-col) {
-    padding-left: 0px;
-}
-.dxss-findAndReplaceDialog .dx-layout-manager .dx-field-item:not(.dx-last-col) {
-    padding-right: 10px;
-}
-
-.dxss-chartType svg,
-.dxss-chartLayoutPreset svg {
-    width: 32px;
-    height: 32px;
-}
-
-.dxss-chartType,
-.dxss-chartLayoutPreset
-{
-    top: 50%;
-    transform: translateY(-50%);
-    position: relative;
-}
-
-.dxss-chartCategory
-{
-    display: flex;
-    align-items: center;
-}
-.dxss-chartCategory svg
-{
-    width: 18px;
-    height: 18px;
-    margin-right: 4px;
-}
-
-.dxss-chartStyle svg
-{
-    width: 93px;
-    height: 56px;
-}
-
-.dxss-chartStyle
-{
-    top: 50%;
-    transform: translateY(-50%);
-    position: relative;
-}
-
-/*Insert picture dialog*/
-.dxss-dialogFormWrapper .dxss-imagePreviewCell {
-    color: #878787;
-    border: dashed 1px #cac8c8;
-}
-
-/* Auto filter dialogs */
-.dxss-date-cell-container {
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    width: 100%;
-    display: table-row;
-}
-
-.dxss-date-cell-container > div {
-    display: table-cell;
-    vertical-align: middle;
-}
-
-.dxss-date-cell-container .dxss-calendar-button-container {
-    padding-left: 4px;
-}
-
-.dxIE .dxss-date-cell-container .dx-selectbox {
-    max-width: 172px;
 }

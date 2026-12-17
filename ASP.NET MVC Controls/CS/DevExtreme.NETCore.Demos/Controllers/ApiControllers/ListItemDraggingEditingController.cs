@@ -1,11 +1,11 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
+﻿using System.Linq;
 using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using System.Linq;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
     [Route("api/[controller]/[action]")]
@@ -64,6 +64,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [ValidateAntiForgeryToken]
         public IActionResult UpdatePlannedTasks(int key, string values) {
             var listItem = _plannedTasksData.ListItems.First(a => a.ID == key);
             var oldOrderIndex = listItem.Sort;
@@ -77,6 +78,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [ValidateAntiForgeryToken]
         public IActionResult UpdateDoingTasks(int key, string values) {
             var listItem = _doingTasksData.ListItems.First(a => a.ID == key);
             var oldOrderIndex = listItem.Sort;
@@ -107,7 +109,8 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
                             sortedTasks.ElementAt(i).Sort--;
                         }
                     }
-                } else if(oldOrderIndex > listItem.Sort) {
+                }
+                else if(oldOrderIndex > listItem.Sort) {
                     for(var i = listItem.Sort; i < oldOrderIndex; i++) {
 
                         if(sortedTasks.ElementAt(i).Sort < sortedTasks.Count()) {
@@ -119,11 +122,13 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [ValidateAntiForgeryToken]
         public void DeletePlannedTasks(int key) {
             DeleteTask(key, _plannedTasksData);
         }
 
         [HttpDelete]
+        [ValidateAntiForgeryToken]
         public void DeleteDoingTasks(int key) {
             DeleteTask(key, _doingTasksData);
         }

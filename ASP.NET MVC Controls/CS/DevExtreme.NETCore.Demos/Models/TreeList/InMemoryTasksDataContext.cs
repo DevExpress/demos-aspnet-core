@@ -1,7 +1,7 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Caching.Memory;
-using System;
+﻿using System;
 using System.Collections.Generic;
+using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace DevExtreme.NETCore.Demos.Models.TreeList {
     public class InMemoryTasksDataContext : InMemoryDataContext<EmployeeTask> {

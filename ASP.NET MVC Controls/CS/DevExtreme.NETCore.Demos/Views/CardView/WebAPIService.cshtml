@@ -1,3 +1,5 @@
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Xsrf
+
 @(Html.DevExtreme().CardView<DevExtreme.NETCore.Demos.Models.TreeList.EmployeeTask>()
         .ID("cardView")
         .DataSource(ds => ds.Mvc()
@@ -7,6 +9,7 @@
             .InsertAction("InsertTask")
             .DeleteAction("DeleteTask")
             .Key("Task_ID")
+            .OnBeforeSend("dataSource_beforeSend")
         )
         .RemoteOperations(true)
         .CardsPerRow(Mode.Auto)
@@ -48,3 +51,11 @@
                 }));
         })
 )
+
+<script>
+    function dataSource_beforeSend(operation, ajaxSettings) {
+        ajaxSettings.headers = {
+            RequestVerificationToken: '@Xsrf.GetAndStoreTokens(ViewContext.HttpContext).RequestToken'
+        };
+    }
+</script>

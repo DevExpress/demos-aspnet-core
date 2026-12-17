@@ -1,8 +1,8 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Caching.Memory;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using DevExtreme.NETCore.Demos.Models;
+using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace DevExtreme.NETCore.Demos.Models.DataGrid {
     public class InMemoryRowReorderingTasksDataContext : InMemoryDataContext<RowReorderingTask> {

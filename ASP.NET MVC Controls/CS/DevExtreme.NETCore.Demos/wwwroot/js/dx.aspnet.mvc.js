@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.aspnet.mvc.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -15,7 +15,10 @@
         DevExpress.aspnet = factory(window.jQuery, DevExpress.setTemplateEngine, DevExpress.templateRendered, DevExpress.data.Guid, DevExpress.validationEngine, DevExpress.utils.iterator, DevExpress.utils.dom.extractTemplateMarkup, DevExpress.utils.string.encodeHtml, DevExpress.utils.ajax)
     }
 }(function($, setTemplateEngine, templateRendered, Guid, validationEngine, iteratorUtils, extractTemplateMarkup, encodeHtml, ajax) {
-    var templateCompiler = function() {
+    var pendingCreateComponentRoutines = [];
+
+    function createTemplateCompiler(options) {
+        var noUnsafeEval = Boolean(options && options.noUnsafeEval);
         var EXTENDED_OPEN_TAG = /[<[]%/g,
             EXTENDED_CLOSE_TAG = /%[>\]]/g;
 
@@ -59,9 +62,7 @@
             }
             bag.push("}", "return _.join('')");
             var code = bag.join("");
-            try {
-                return new Function("obj", "encodeHtml", code)
-            } catch (e) {
+            return noUnsafeEval ? function(element, text, code) {
                 var src = element[0];
                 if ("SCRIPT" === src.tagName) {
                     var funcName = src.id.replaceAll("-", "");
@@ -71,10 +72,11 @@
                 } else {
                     return text
                 }
-            }
+            }(element, text, code) : function(code) {
+                return new Function("obj", "encodeHtml", code)
+            }(code)
         }
-    }();
-    var pendingCreateComponentRoutines = [];
+    }
 
     function createComponent(name, options, id, validatorOptions) {
         var selector = "#" + String(id).replace(/[^\w-]/g, "\\$&");
@@ -118,29 +120,32 @@
                 }
             }
         },
-        setTemplateEngine: function() {
+        setTemplateEngine: function(options) {
             if (setTemplateEngine) {
-                setTemplateEngine({
-                    compile: function(element) {
-                        return templateCompiler(element)
-                    },
-                    render: function(template, data) {
-                        if (template instanceof Function) {
-                            var html = template(data, encodeHtml);
-                            var dxMvcExtensionsObj = window.MVCx;
-                            if (dxMvcExtensionsObj && !dxMvcExtensionsObj.isDXScriptInitializedOnLoad) {
-                                html = html.replace(/(<script[^>]+)id="dxss_.+?"/g, "$1")
+                setTemplateEngine(function(options) {
+                    var templateCompiler = createTemplateCompiler(options);
+                    return {
+                        compile: function(element) {
+                            return templateCompiler(element)
+                        },
+                        render: function(template, data) {
+                            if (template instanceof Function) {
+                                var html = template(data, encodeHtml);
+                                var dxMvcExtensionsObj = window.MVCx;
+                                if (dxMvcExtensionsObj && !dxMvcExtensionsObj.isDXScriptInitializedOnLoad) {
+                                    html = html.replace(/(<script[^>]+)id="dxss_.+?"/g, "$1")
+                                }
+                                return html
+                            } else if (window[template] instanceof Function) {
+                                return window[template](data, encodeHtml)
+                            } else if ("string" === typeof template) {
+                                return template
+                            } else {
+                                throw "Unknown template type"
                             }
-                            return html
-                        } else if (window[template] instanceof Function) {
-                            return window[template](data, encodeHtml)
-                        } else if ("string" === typeof template) {
-                            return template
-                        } else {
-                            throw "Unknown template type"
                         }
                     }
-                })
+                }(options))
             }
         },
         createValidationSummaryItems: function(validationGroup, editorNames) {

@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ja.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "データ フィールドをこちらへドラッグ＆ドロップ",
             "dxPivotGrid-rowFieldArea": "行フィールドをこちらへドラッグ＆ドロップ",
             "dxPivotGrid-filterFieldArea": "フィルター フィールドをこちらへドラッグ＆ドロップ",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "{0} から {1} まで",
             "dxScheduler-ariaLabel": "スケジューラー。{0} ビュー: {2} 件の予定がある {1}",
             "dxScheduler-ariaLabel-currentIndicator-present": "現在時刻のインジケーターがビューに表示されています",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "ファイル リスト",
             "dxChat-downloadButtonLabel": "ファイル {0} をダウンロード",
             "dxChat-fileLimitReachedWarning": "ファイルが多すぎます。{0} 件以下のファイルを選択してやり直してください。",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "赤",
             "dxColorView-ariaGreen": "緑",
             "dxColorView-ariaBlue": "青",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "アイテム フィールド",
             "dxFilterBuilder-filterAriaItemOperation": "アイテム操作",
             "dxFilterBuilder-filterAriaItemValue": "アイテムの値",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "フォントの色を変更",
             "dxHtmlEditor-dialogBackgroundCaption": "背景色を変更",
             "dxHtmlEditor-dialogLinkCaption": "リンクの追加",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "依存関係を表示",
             "dxGantt-dialogStartDateValidation": "開始日を {0} 以降にする必要があります",
             "dxGantt-dialogEndDateValidation": "終了日は {0} より後にする必要があります",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "ギャラリー アイテム",
             "dxMultiView-elementAriaRoleDescription": "マルチビュー",
             "dxMultiView-elementAriaLabel": "矢印キーまたはスワイプでビュー間を移動する",

@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ko.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -249,7 +249,7 @@
             "dxTreeList-ariaToolbar": "트리 목록 도구 모음",
             "dxTreeList-editingAddRowToNode": "추가",
             "dxPager-infoText": "{1}페이지 중 {0}페이지 ({2}개 항목)",
-            "dxPager-pagesCountText": "/ ",
+            "dxPager-pagesCountText": "/",
             "dxPager-pageSize": "페이지당 항목: {0}",
             "dxPager-pageSizesAllText": "전체",
             "dxPager-page": "{0}페이지",
@@ -259,7 +259,7 @@
             "dxPager-ariaPageSize": "페이지 크기",
             "dxPager-ariaPageNumber": "페이지 번호",
             "dxPagination-infoText": "{1}페이지 중 {0}페이지 ({2}개 항목)",
-            "dxPagination-pagesCountText": "/ ",
+            "dxPagination-pagesCountText": "/",
             "dxPagination-pageSize": "페이지당 항목: {0}",
             "dxPagination-pageSizesAllText": "전체",
             "dxPagination-page": "{0}페이지",
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "여기에 데이터 필드를 놓으세요",
             "dxPivotGrid-rowFieldArea": "여기에 행 필드를 놓으세요",
             "dxPivotGrid-filterFieldArea": "여기에 필터 필드를 놓으세요",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "{0}부터 {1}까지",
             "dxScheduler-ariaLabel": "스케줄러. {0} 보기: {1}, 일정 {2}개",
             "dxScheduler-ariaLabel-currentIndicator-present": "현재 시간 표시기가 보기에 표시되어 있습니다",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "파일 목록",
             "dxChat-downloadButtonLabel": "파일 {0} 다운로드",
             "dxChat-fileLimitReachedWarning": "파일을 너무 많이 선택했습니다. {0}개 이하의 파일을 선택하고 다시 시도하세요.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "빨강",
             "dxColorView-ariaGreen": "초록",
             "dxColorView-ariaBlue": "파랑",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "항목 필드",
             "dxFilterBuilder-filterAriaItemOperation": "항목 연산",
             "dxFilterBuilder-filterAriaItemValue": "항목 값",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "글꼴 색 변경",
             "dxHtmlEditor-dialogBackgroundCaption": "배경색 변경",
             "dxHtmlEditor-dialogLinkCaption": "링크 추가",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "종속 관계 표시",
             "dxGantt-dialogStartDateValidation": "시작 날짜는 {0} 이후여야 합니다",
             "dxGantt-dialogEndDateValidation": "종료 날짜는 {0} 이후여야 합니다",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "갤러리 항목",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "화살표 키 또는 스와이프로 보기 간에 이동하세요",

@@ -1,8 +1,9 @@
-﻿using DevExtreme.AspNet.Mvc.FileManagement;
+﻿using System;
+using System.Diagnostics.CodeAnalysis;
+using DevExtreme.AspNet.Mvc.FileManagement;
 using DevExtreme.NETCore.Demos.Models.FileManagement;
-using Microsoft.Extensions.DependencyInjection;
 using Microsoft.AspNetCore.Mvc;
-using System;
+using Microsoft.Extensions.DependencyInjection;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class FileManagerDbProviderApiController : Controller {
@@ -12,7 +13,9 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
         DbFileProvider DBFileProvider { get; }
 
+        [HttpGet, HttpPost]
         [Route("api/file-manager-db", Name = "FileManagerDBProviderApi")]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult Process(FileSystemCommand command, string arguments) {
             var config = new FileSystemConfiguration {
                 Request = Request,

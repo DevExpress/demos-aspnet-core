@@ -2,8 +2,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.Chat
-{
+namespace DevExtreme.NETCore.Demos.Models.Chat {
     public class Message {
         [JsonPropertyName("id")]
         public string Id { get; set; }

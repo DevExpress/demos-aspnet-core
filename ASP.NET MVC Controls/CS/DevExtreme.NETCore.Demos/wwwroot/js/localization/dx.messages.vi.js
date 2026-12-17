@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.vi.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Thả các trường dữ liệu vào đây",
             "dxPivotGrid-rowFieldArea": "Thả các trường của hàng vào đây",
             "dxPivotGrid-filterFieldArea": "Thả bộ lọc các trường vào đây",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "từ {0} đến {1}",
             "dxScheduler-ariaLabel": "Lịch biểu. Chế độ xem {0}: {1} với {2} cuộc hẹn",
             "dxScheduler-ariaLabel-currentIndicator-present": "Chỉ báo thời gian hiện tại đang hiển thị trong chế độ xem",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Danh sách tập tin",
             "dxChat-downloadButtonLabel": "Tải xuống tập tin {0}",
             "dxChat-fileLimitReachedWarning": "Bạn đã chọn quá nhiều tập tin. Chọn không quá {0} tập tin và thử lại.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Đỏ",
             "dxColorView-ariaGreen": "Xanh lá",
             "dxColorView-ariaBlue": "Xanh nước biển",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Trường mục",
             "dxFilterBuilder-filterAriaItemOperation": "Thao tác mục",
             "dxFilterBuilder-filterAriaItemValue": "Giá trị mục",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Đổi màu phông chữ",
             "dxHtmlEditor-dialogBackgroundCaption": "Đổi màu nền",
             "dxHtmlEditor-dialogLinkCaption": "Thêm Liên kết",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Hiển thị phụ thuộc",
             "dxGantt-dialogStartDateValidation": "Ngày bắt đầu phải sau {0}",
             "dxGantt-dialogEndDateValidation": "Ngày kết thúc phải sau {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Mục thư viện",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Sử dụng phím mũi tên hoặc vuốt để điều hướng giữa các chế độ xem",

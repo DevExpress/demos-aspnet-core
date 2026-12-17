@@ -1,6 +1,6 @@
-﻿using DevExtreme.NETCore.Demos.Models;
-using System;
+﻿using System;
 using System.Collections.Generic;
+using DevExtreme.NETCore.Demos.Models;
 
 namespace DevExtreme.NETCore.Demos.Models.SampleData {
     public partial class SampleData {

@@ -1,13 +1,14 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Linq;
 using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
+using DevExtreme.NETCore.Demos.Models;
+using DevExtreme.NETCore.Demos.Models.DataGrid;
+using DevExtreme.NETCore.Demos.Models.SampleData;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using System.Linq;
-using DevExtreme.NETCore.Demos.Models.SampleData;
-using DevExtreme.NETCore.Demos.Models;
-using DevExtreme.NETCore.Demos.Models.DataGrid;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
     [Route("api/[controller]/[action]")]
@@ -40,6 +41,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult UpdateTask(int key, string values) {
             var order = _context.Tasks.First(o => o.ID == key);
             JsonPopulateObjectExtensions.PopulateObject(values, order);

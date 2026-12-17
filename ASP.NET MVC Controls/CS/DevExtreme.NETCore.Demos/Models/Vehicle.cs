@@ -1,10 +1,10 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
 namespace DevExtreme.NETCore.Demos.Models {
-        public class Vehicle {
+    public class Vehicle {
         public int ID { get; set; }
         public string TrademarkName { get; set; }
         public int TrademarkID { get; set; }

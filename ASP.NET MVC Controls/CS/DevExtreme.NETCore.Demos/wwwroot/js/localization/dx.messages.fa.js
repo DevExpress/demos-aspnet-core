@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fa.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "فیلدهای داده ای را به اینجا انتقال دهید (درگ نمایید)",
             "dxPivotGrid-rowFieldArea": "فیلدهای مربوط به سطر را به اینجا انتقال دهید (درگ نمایید)",
             "dxPivotGrid-filterFieldArea": "فیلدهای مربوط به فیلتر را به اینجا انتقال دهید (درگ نمایید)",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "از {0} تا {1}",
             "dxScheduler-ariaLabel": "زمانبندی. نمای {0}: {1} با {2} قرار ملاقات",
             "dxScheduler-ariaLabel-currentIndicator-present": "نشانگر زمان جاری در نما قابل مشاهده است",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "لیست فایل",
             "dxChat-downloadButtonLabel": "دانلود فایل {0}",
             "dxChat-fileLimitReachedWarning": "تعداد فایل‌های انتخاب شده زیاد است. حداکثر {0} فایل انتخاب کنید و دوباره امتحان کنید.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "قرمز",
             "dxColorView-ariaGreen": "سبز",
             "dxColorView-ariaBlue": "آبی",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "فیلد مورد",
             "dxFilterBuilder-filterAriaItemOperation": "عملیات مورد",
             "dxFilterBuilder-filterAriaItemValue": "مقدار مورد",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "تغییر رنگ قلم",
             "dxHtmlEditor-dialogBackgroundCaption": "تغییر رنگ پس زمینه",
             "dxHtmlEditor-dialogLinkCaption": "افزودن پیوند",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "نمایش وابستگی‌ها",
             "dxGantt-dialogStartDateValidation": "تاریخ شروع باید بعد از {0} باشد",
             "dxGantt-dialogEndDateValidation": "تاریخ پایان باید بعد از {0} باشد",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "مورد گالری",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "از کلیدهای جهت یا کشیدن انگشت برای جابجایی بین نماها استفاده کنید",

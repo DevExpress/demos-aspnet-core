@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.lv.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Velciet datu laukus šeit",
             "dxPivotGrid-rowFieldArea": "Velciet rindu laukus šeit",
             "dxPivotGrid-filterFieldArea": "Velciet filtra laukus šeit",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "no {0} līdz {1}",
             "dxScheduler-ariaLabel": "Plānotājs. {0} skats: {1} ar {2} apmeklējumiem",
             "dxScheduler-ariaLabel-currentIndicator-present": "Pašreizējā laika indikators ir redzams skatā",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Failu saraksts",
             "dxChat-downloadButtonLabel": "Lejupielādēt failu {0}",
             "dxChat-fileLimitReachedWarning": "Jūs izvēlējāties pārāk daudz failu. Izvēlieties ne vairāk kā {0} failus un mēģinājiet vēlreiz.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Sarkans",
             "dxColorView-ariaGreen": "Zaļš",
             "dxColorView-ariaBlue": "Zils",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Elementa lauks",
             "dxFilterBuilder-filterAriaItemOperation": "Elementa operācija",
             "dxFilterBuilder-filterAriaItemValue": "Elementa vērtība",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Nomainīt fonta krāsu",
             "dxHtmlEditor-dialogBackgroundCaption": "Nomainīt fona krāsu",
             "dxHtmlEditor-dialogLinkCaption": "Pievienot saiti",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Rādīt sasaistes",
             "dxGantt-dialogStartDateValidation": "Sākuma datumam jābūt vēlākam par {0}",
             "dxGantt-dialogEndDateValidation": "Beigu datumam jābūt vēlākam par {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galerijas elements",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Izmantojiet bultiņu taustiņus vai velciet, lai pārvietotos starp skatiem",

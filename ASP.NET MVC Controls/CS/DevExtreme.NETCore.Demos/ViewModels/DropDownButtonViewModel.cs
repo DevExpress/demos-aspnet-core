@@ -1,5 +1,5 @@
-﻿using DevExtreme.NETCore.Demos.Models;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
+using DevExtreme.NETCore.Demos.Models;
 
 namespace DevExtreme.NETCore.Demos.ViewModels {
     public class DropDownButtonViewModel {

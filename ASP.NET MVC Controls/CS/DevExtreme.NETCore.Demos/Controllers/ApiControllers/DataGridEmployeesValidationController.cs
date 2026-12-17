@@ -1,13 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
-using Microsoft.AspNetCore.Mvc;
-using DevExtreme.NETCore.Demos.Models.DataGrid;
-using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Caching.Memory;
-using DevExtreme.AspNet.Mvc;
 using DevExpress.Utils.Serializing.Helpers;
 using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
+using DevExtreme.NETCore.Demos.Models.DataGrid;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
@@ -40,6 +41,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult Put(int key, string values) {
             var employee = _data.Employees.First(a => a.ID == key);
             JsonPopulateObjectExtensions.PopulateObject(values, employee);
@@ -53,6 +55,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public void Delete(int key) {
             var employee = _data.Employees.First(a => a.ID == key);
             _data.Employees.Remove(employee);

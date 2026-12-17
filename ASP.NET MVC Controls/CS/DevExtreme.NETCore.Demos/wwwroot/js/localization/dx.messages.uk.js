@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.uk.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Перетягніть поля даних сюди",
             "dxPivotGrid-rowFieldArea": "Перетягніть поля рядків сюди",
             "dxPivotGrid-filterFieldArea": "Перетягніть поля фільтрації сюди",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "з {0} по {1}",
             "dxScheduler-ariaLabel": "Планувальник. Вид {0}: {1}, подій: {2}",
             "dxScheduler-ariaLabel-currentIndicator-present": "Індикатор поточного часу відображається у поданні",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Список файлів",
             "dxChat-downloadButtonLabel": "Завантажити файл {0}",
             "dxChat-fileLimitReachedWarning": "Ви вибрали забагато файлів. Виберіть не більше {0} файлів і повторіть спробу.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Червоний",
             "dxColorView-ariaGreen": "Зелений",
             "dxColorView-ariaBlue": "Синій",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Поле елемента",
             "dxFilterBuilder-filterAriaItemOperation": "Операція елемента",
             "dxFilterBuilder-filterAriaItemValue": "Значення елемента",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Змінити колір тексту",
             "dxHtmlEditor-dialogBackgroundCaption": "Змінити колір фону",
             "dxHtmlEditor-dialogLinkCaption": "Додати посилання",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Показати залежності",
             "dxGantt-dialogStartDateValidation": "Дата початку має бути після {0}",
             "dxGantt-dialogEndDateValidation": "Дата завершення має бути після {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Елемент галереї",
             "dxMultiView-elementAriaRoleDescription": "Кілька представлень",
             "dxMultiView-elementAriaLabel": "Використовуйте клавіші зі стрілками або проведіть пальцем для переходу між переглядами",

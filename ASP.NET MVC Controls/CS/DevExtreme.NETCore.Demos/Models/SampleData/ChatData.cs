@@ -1,6 +1,6 @@
-﻿using DevExtreme.NETCore.Demos.Models.Chat;
-using System;
+﻿using System;
 using System.Collections.Generic;
+using DevExtreme.NETCore.Demos.Models.Chat;
 
 namespace DevExtreme.NETCore.Demos.Models.SampleData {
     public partial class SampleData {

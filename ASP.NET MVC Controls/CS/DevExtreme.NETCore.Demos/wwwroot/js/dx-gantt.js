@@ -1,7 +1,7 @@
 /*!
  * DevExpress Gantt (dx-gantt)
- * Version: 4.1.71
- * Build date: Wed Sep 30 2026
+ * Version: 4.1.73
+ * Build date: Fri Dec 04 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExpress licensing here: https://www.devexpress.com/Support/EULAs
@@ -683,7 +683,7 @@ var AttrUtils = (function () {
         AttrUtils.setStyleAttribute(obj.style, attrName, newValue);
     };
     AttrUtils.restoreElementStyleAttribute = function (obj, attrName) {
-        var savedAttrName = "dxwu_saved" + attrName;
+        var savedAttrName = "dxwu_saved".concat(attrName);
         var style = obj.style;
         if (AttrUtils.isExistsAttributeInElement(obj, savedAttrName)) {
             var oldValue = AttrUtils.getElementAttribute(obj, savedAttrName);
@@ -697,7 +697,7 @@ var AttrUtils = (function () {
         return false;
     };
     AttrUtils.saveStyleAttributeInElement = function (obj, attrName) {
-        var savedAttrName = "dxwu_saved" + attrName;
+        var savedAttrName = "dxwu_saved".concat(attrName);
         var style = obj.style;
         if (!AttrUtils.isExistsAttributeInElement(obj, savedAttrName)) {
             var oldValue = AttrUtils.getStyleAttribute(style, attrName);
@@ -971,13 +971,13 @@ var DomUtils = (function () {
     DomUtils.addClassName = function (element, className) {
         if (!DomUtils.hasClassName(element, className)) {
             var elementClassName = element.getAttribute && element.getAttribute('class');
-            element.setAttribute('class', elementClassName === '' ? className : elementClassName + " " + className);
+            element.setAttribute('class', elementClassName === '' ? className : "".concat(elementClassName, " ").concat(className));
         }
     };
     DomUtils.removeClassName = function (element, className) {
         var elementClassName = element.getAttribute && element.getAttribute('class');
-        var updClassName = " " + elementClassName + " ";
-        var newClassName = updClassName.replace(" " + className + " ", ' ');
+        var updClassName = " ".concat(elementClassName, " ");
+        var newClassName = updClassName.replace(" ".concat(className, " "), ' ');
         if (updClassName.length !== newClassName.length)
             element.setAttribute('class', string_1.StringUtils.trim(newClassName));
     };
@@ -1128,7 +1128,7 @@ var DomUtils = (function () {
         return DomUtils.pxToInt(currentStyle.paddingTop) + DomUtils.pxToInt(currentStyle.paddingBottom);
     };
     DomUtils.getVerticalBordersWidth = function (element, style) {
-        if (!common_1.isDefined(style))
+        if (!(0, common_1.isDefined)(style))
             style = (browser_1.Browser.IE && browser_1.Browser.MajorVersion !== 9 && window.getComputedStyle) ? window.getComputedStyle(element) : DomUtils.getCurrentStyle(element);
         var res = 0;
         if (style.borderTopStyle !== 'none')
@@ -1159,7 +1159,7 @@ var DomUtils = (function () {
     };
     DomUtils.getNodesByClassName = function (parent, className) {
         if (parent.querySelectorAll) {
-            var children = parent.querySelectorAll("." + className);
+            var children = parent.querySelectorAll(".".concat(className));
             var result_1 = [];
             children.forEach(function (element) { return result_1.push(element); });
             return result_1;
@@ -1178,13 +1178,13 @@ var DomUtils = (function () {
             return result;
         }
         if (parent.querySelectorAll) {
-            var children = parent.querySelectorAll("." + className);
+            var children = parent.querySelectorAll(".".concat(className));
             return nodeListToArray(children, function (element) { return element.parentNode === parent; });
         }
         else {
             return DomUtils.getChildNodes(parent, function (elem) {
                 if (DomUtils.isElementNode(elem))
-                    return common_1.isNonNullString(elem.className) && DomUtils.hasClassName(elem, elem.className);
+                    return (0, common_1.isNonNullString)(elem.className) && DomUtils.hasClassName(elem, elem.className);
                 else
                     return false;
             });
@@ -1209,7 +1209,7 @@ var DomUtils = (function () {
         return DomUtils.verticalScrollBarWidth;
     };
     DomUtils.getHorizontalBordersWidth = function (element, style) {
-        if (!common_1.isDefined(style))
+        if (!(0, common_1.isDefined)(style))
             style = (browser_1.Browser.IE && window.getComputedStyle) ? window.getComputedStyle(element) : DomUtils.getCurrentStyle(element);
         var res = 0;
         if (style.borderLeftStyle !== 'none')
@@ -1249,7 +1249,7 @@ var DomUtils = (function () {
 }());
 exports.DomUtils = DomUtils;
 function cloneObject(srcObject) {
-    if (typeof (srcObject) !== 'object' || !common_1.isDefined(srcObject))
+    if (typeof (srcObject) !== 'object' || !(0, common_1.isDefined)(srcObject))
         return srcObject;
     var newObject = {};
     for (var i in srcObject)
@@ -1258,7 +1258,7 @@ function cloneObject(srcObject) {
 }
 function pxToNumber(px, parseFunction) {
     var result = 0;
-    if (common_1.isDefined(px) && px !== '') {
+    if ((0, common_1.isDefined)(px) && px !== '') {
         try {
             var indexOfPx = px.indexOf('px');
             if (indexOfPx > -1)
@@ -1359,10 +1359,10 @@ var EvtUtils = (function () {
             evt.returnValue = false;
     };
     EvtUtils.getEventSource = function (evt) {
-        return common_1.isDefined(evt) ? EvtUtils.getEventSourceCore(evt) : null;
+        return (0, common_1.isDefined)(evt) ? EvtUtils.getEventSourceCore(evt) : null;
     };
     EvtUtils.getEventSourceByPosition = function (evt) {
-        if (!common_1.isDefined(evt))
+        if (!(0, common_1.isDefined)(evt))
             return null;
         if (!document.elementFromPoint)
             return EvtUtils.getEventSourceCore(evt);
@@ -1385,7 +1385,7 @@ var EvtUtils = (function () {
     EvtUtils.isLeftButtonPressed = function (evt) {
         if (touch_1.TouchUtils.isTouchEvent(evt))
             return true;
-        evt = (browser_1.Browser.IE && common_1.isDefined(event)) ? event : evt;
+        evt = (browser_1.Browser.IE && (0, common_1.isDefined)(event)) ? event : evt;
         if (!evt)
             return false;
         if (browser_1.Browser.IE && browser_1.Browser.Version < 11)
@@ -2323,7 +2323,7 @@ var StringUtils = (function () {
             return StringUtils.trimInternal(str, true, true);
         else {
             var joinedChars = trimChars.join('');
-            return str.replace(new RegExp("(^[" + joinedChars + "]*)|([" + joinedChars + "]*$)", 'g'), '');
+            return str.replace(new RegExp("(^[".concat(joinedChars, "]*)|([").concat(joinedChars, "]*$)"), 'g'), '');
         }
     };
     StringUtils.trimStart = function (str, trimChars) {
@@ -2331,7 +2331,7 @@ var StringUtils = (function () {
             return StringUtils.trimInternal(str, true, false);
         else {
             var joinedChars = trimChars.join('');
-            return str.replace(new RegExp("^[" + joinedChars + "]*", 'g'), '');
+            return str.replace(new RegExp("^[".concat(joinedChars, "]*"), 'g'), '');
         }
     };
     StringUtils.trimEnd = function (str, trimChars) {
@@ -2339,7 +2339,7 @@ var StringUtils = (function () {
             return StringUtils.trimInternal(str, false, true);
         else {
             var joinedChars = trimChars.join('');
-            return str.replace(new RegExp("[" + joinedChars + "]*$", 'g'), '');
+            return str.replace(new RegExp("[".concat(joinedChars, "]*$"), 'g'), '');
         }
     };
     StringUtils.getDecimalSeparator = function () {
@@ -2410,7 +2410,7 @@ var TouchUtils = (function () {
         return browser_1.Browser.WebKitTouchUI && (eventName.indexOf('touch') > -1 || eventName.indexOf('gesture') > -1);
     };
     TouchUtils.isTouchEvent = function (evt) {
-        return browser_1.Browser.WebKitTouchUI && common_1.isDefined(evt.changedTouches);
+        return browser_1.Browser.WebKitTouchUI && (0, common_1.isDefined)(evt.changedTouches);
     };
     TouchUtils.getEventX = function (evt) {
         return browser_1.Browser.IE ? evt.pageX : evt.changedTouches[0].pageX;

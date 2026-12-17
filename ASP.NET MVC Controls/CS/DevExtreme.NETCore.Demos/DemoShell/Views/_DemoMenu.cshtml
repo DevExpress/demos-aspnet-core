@@ -1,4 +1,8 @@
-﻿@inject DemoMenuMeta meta
+﻿@using Microsoft.AspNetCore.Http.Extensions
+@using Microsoft.Extensions.Caching.Memory
+@using Microsoft.Extensions.DependencyInjection
+
+@inject DemoMenuMeta meta
 
 @{
     var routeValues = ViewContext.RouteData.Values;

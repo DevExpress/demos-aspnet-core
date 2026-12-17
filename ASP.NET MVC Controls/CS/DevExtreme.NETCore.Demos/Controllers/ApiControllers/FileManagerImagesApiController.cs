@@ -1,8 +1,11 @@
-﻿using DevExtreme.AspNet.Mvc.FileManagement;
-using Microsoft.AspNetCore.Hosting;
-using Microsoft.AspNetCore.Mvc;
-using System;
+﻿using System;
+using System.Diagnostics.CodeAnalysis;
 using System.IO;
+using DevExtreme.AspNet.Mvc.FileManagement;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Http.Extensions;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class FileManagerImagesApiController : Controller {
@@ -11,9 +14,11 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         public FileManagerImagesApiController(IWebHostEnvironment webHostEnvironment) {
             WebHostEnvironment = webHostEnvironment;
         }
-        public IWebHostEnvironment WebHostEnvironment { get; }
+        IWebHostEnvironment WebHostEnvironment { get; }
 
+        [HttpGet, HttpPost]
         [Route("api/file-manager-file-system-images", Name = "FileManagementImagesApi")]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public object FileSystem(FileSystemCommand command, string arguments) {
             var config = new FileSystemConfiguration {
                 Request = Request,
@@ -42,7 +47,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
             var relativeUrl = fileSystemItem.FullName
                 .Replace(WebHostEnvironment.WebRootPath, "")
                 .Replace(Path.DirectorySeparatorChar, '/');
-            return $"{Request.Scheme}://{Request.Host}{Request.PathBase}{relativeUrl}";
+            return UriHelper.BuildAbsolute(Request.Scheme, Request.Host, Request.PathBase, new PathString(relativeUrl));
         }
     }
 }

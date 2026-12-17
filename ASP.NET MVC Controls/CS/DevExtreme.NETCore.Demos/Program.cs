@@ -2,9 +2,15 @@
 using System.ClientModel;
 using System.IO;
 using System.Text.Json;
-
-using Azure.AI.OpenAI;
-
+using AspNetCoreDemos.DemoShell;
+using DevExtreme.NETCore.Demos.Configuration;
+using DevExtreme.NETCore.Demos.DataProviders;
+using DevExtreme.NETCore.Demos.Hubs;
+using DevExtreme.NETCore.Demos.Models.FileManagement;
+using DevExtreme.NETCore.Demos.Models.Northwind;
+using DevExtreme.NETCore.Demos.Models.SignalR;
+using DevExtreme.NETCore.Demos.Models.SignalRTickData;
+using DevExtreme.NETCore.Demos.Services;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
@@ -14,17 +20,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
-
-using AspNetCoreDemos.DemoShell;
-
-using DevExtreme.NETCore.Demos.Configuration;
-using DevExtreme.NETCore.Demos.DataProviders;
-using DevExtreme.NETCore.Demos.Hubs;
-using DevExtreme.NETCore.Demos.Models.FileManagement;
-using DevExtreme.NETCore.Demos.Models.Northwind;
-using DevExtreme.NETCore.Demos.Models.SignalR;
-using DevExtreme.NETCore.Demos.Models.SignalRTickData;
-using DevExtreme.NETCore.Demos.Services;
+using OpenAI;
 
 namespace DevExtreme.NETCore.Demos {
     public class Program {
@@ -57,7 +53,11 @@ namespace DevExtreme.NETCore.Demos {
 
             builder.Services.AddSingleton(sp => {
                 var opts = sp.GetRequiredService<IOptions<AzureOpenAIOptions>>().Value;
-                return new AzureOpenAIClient(new Uri(opts.Endpoint), new ApiKeyCredential(opts.ApiKey));
+                var azureOpenAIV1Endpoint = new Uri($"{opts.Endpoint.TrimEnd('/')}/openai/v1");
+                return new OpenAIClient(
+                    new ApiKeyCredential(opts.ApiKey),
+                    new OpenAIClientOptions() { Endpoint = azureOpenAIV1Endpoint }
+                );
             });
 
             builder.Services.AddSingleton<SmartFilterProvider>();
@@ -112,7 +112,8 @@ namespace DevExtreme.NETCore.Demos {
             // Configure the HTTP request pipeline.
             if(app.Environment.IsDevelopment()) {
                 app.UseDeveloperExceptionPage();
-            } else {
+            }
+            else {
                 app.UseExceptionHandler("/Home/Error");
             }
 
@@ -149,13 +150,13 @@ namespace DevExtreme.NETCore.Demos {
         static void ConfigureNorthwindContext(IServiceProvider serviceProvider, DbContextOptionsBuilder options) {
             var env = serviceProvider.GetRequiredService<IWebHostEnvironment>();
 #if DB_LOCALDB
-            var dbPath = Path.Combine(env.ContentRootPath, "Northwind.mdf");
+            var dbPath = Path.Combine(env.ContentRootPath, "NWind.mdf");
             var connectionString = $@"Data Source=(localdb)\devextreme; AttachDbFileName={dbPath}; Integrated Security=True; MultipleActiveResultSets=True; App=EntityFramework";
             options.UseSqlServer(connectionString);
 #endif
 
 #if DB_SQLITE
-            var dbPath = Path.Combine(env.ContentRootPath, "Northwind.sqlite");
+            var dbPath = Path.Combine(env.ContentRootPath, "nwind.db");
             options.UseSqlite("Data Source=" + dbPath);
 #endif
         }

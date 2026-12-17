@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.bg.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Пуснете полета с данни тук",
             "dxPivotGrid-rowFieldArea": "Пуснете полета на реда тук",
             "dxPivotGrid-filterFieldArea": "Пуснете полета за филтриране тук",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "от {0} до {1}",
             "dxScheduler-ariaLabel": "Планиращ. Изглед {0}: {1} с {2} срещи",
             "dxScheduler-ariaLabel-currentIndicator-present": "Индикаторът за текущо време е видим в изгледа",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Списък с файлове",
             "dxChat-downloadButtonLabel": "Изтегляне на файл {0}",
             "dxChat-fileLimitReachedWarning": "Избрахте прекалено много файлове. Изберете не повече от {0} файла и опитайте отново.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Червен",
             "dxColorView-ariaGreen": "Зелен",
             "dxColorView-ariaBlue": "Син",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Поле на елемент",
             "dxFilterBuilder-filterAriaItemOperation": "Операция на елемент",
             "dxFilterBuilder-filterAriaItemValue": "Стойност на елемент",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Промяна на цвета на шрифта",
             "dxHtmlEditor-dialogBackgroundCaption": "Промяна на фоновия цвят",
             "dxHtmlEditor-dialogLinkCaption": "Добавяне на връзка",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Показване на зависимости",
             "dxGantt-dialogStartDateValidation": "Началната дата трябва да е след {0}",
             "dxGantt-dialogEndDateValidation": "Крайната дата трябва да е след {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Елемент от галерия",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Използвайте клавишните стрелки или плъзгане за навигиране между изгледите",

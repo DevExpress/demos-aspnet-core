@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.SearchPanel
-{
-    public class Task
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.SearchPanel {
+    public class Task {
         public int Task_ID { get; set; }
         public int Task_Assigned_Employee_ID { get; set; }
         public int Task_Owner_ID { get; set; }

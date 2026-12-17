@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.ColumnHeaderFilter
-{
-    public class Order
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.ColumnHeaderFilter {
+    public class Order {
         public int OrderNumber { get; set; }
         public int SaleAmount { get; set; }
         public string StoreCity { get; set; }

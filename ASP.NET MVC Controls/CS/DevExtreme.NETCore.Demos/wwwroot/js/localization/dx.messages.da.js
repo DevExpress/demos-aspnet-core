@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.da.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Slip datafelter her",
             "dxPivotGrid-rowFieldArea": "Slip rækkefelter her",
             "dxPivotGrid-filterFieldArea": "Slip filterfelter her",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "fra {0} til {1}",
             "dxScheduler-ariaLabel": "Planlægger. {0} visning: {1} med {2} aftaler",
             "dxScheduler-ariaLabel-currentIndicator-present": "Den aktuelle tidsmåler er synlig i visningen",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Filliste",
             "dxChat-downloadButtonLabel": "Download fil {0}",
             "dxChat-fileLimitReachedWarning": "Du valgte for mange filer. Vælg højst {0} filer og prøv igen.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Rød",
             "dxColorView-ariaGreen": "Grøn",
             "dxColorView-ariaBlue": "Blå",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Elementfelt",
             "dxFilterBuilder-filterAriaItemOperation": "Elementoperation",
             "dxFilterBuilder-filterAriaItemValue": "Elementværdi",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Skift skriftfarve",
             "dxHtmlEditor-dialogBackgroundCaption": "Skift baggrundsfarve",
             "dxHtmlEditor-dialogLinkCaption": "Tilføj link",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Vis afhængigheder",
             "dxGantt-dialogStartDateValidation": "Startdatoen skal være efter {0}",
             "dxGantt-dialogEndDateValidation": "Slutdatoen skal være efter {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Gallerielement",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Brug piletasterne eller stryg for at navigere mellem visninger",

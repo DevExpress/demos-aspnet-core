@@ -2,13 +2,13 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using Microsoft.AspNetCore.Mvc;
-using DevExtreme.AspNet.Mvc;
 using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models;
+using DevExtreme.NETCore.Demos.Models.DataGrid;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using DevExtreme.NETCore.Demos.ViewModels;
-using DevExtreme.NETCore.Demos.Models.DataGrid;
+using Microsoft.AspNetCore.Mvc;
 
 // For more information on enabling MVC for empty projects, visit http://go.microsoft.com/fwlink/?LinkID=397860
 
@@ -16,6 +16,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
     public class CommonController : Controller {
 
         #region EditorsRightToLeftSupport
+        [HttpGet]
         public ActionResult EditorsRightToLeftSupport() {
 
             var rtl = Request.Cookies.ContainsKey("direction") && Request.Cookies["direction"] == "rtl";
@@ -40,6 +41,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
         #region EditorsOverview
 
+        [HttpGet]
         public ActionResult EditorsOverview() {
             return View();
         }
@@ -48,6 +50,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
         #region FormsOverview
 
+        [HttpGet]
         public ActionResult FormsOverview() {
             return View(new FormViewModel {
                 ID = 1,
@@ -70,6 +73,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region NavigationRightToLeftSupport
+        [HttpGet]
         public ActionResult NavigationRightToLeftSupport() {
 
             var rtl = Request.Cookies.ContainsKey("direction") && Request.Cookies["direction"] == "rtl";
@@ -97,10 +101,12 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region NavigationOverview
+        [HttpGet]
         public ActionResult NavigationOverview() {
             return View(SampleData.ContinentsInfo.FirstOrDefault().Items.First());
         }
 
+        [HttpGet]
         public object GetContinentsInfo(DataSourceLoadOptions loadOptions) {
             return DataSourceLoader.Load(SampleData.ContinentsInfo, loadOptions);
         }
@@ -108,11 +114,13 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region ListsOverview
+        [HttpGet]
         public ActionResult ListsOverview() {
             return View();
         }
         #endregion
 
+        [HttpGet]
         public ActionResult PopupAndNotificationsOverview() {
             var i = 0;
 
@@ -130,12 +138,14 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         }
 
         #region CustomTextEditorButtons
+        [HttpGet]
         public ActionResult CustomTextEditorButtons() {
             return View();
         }
         #endregion
 
         #region EditorAppearanceVariants
+        [HttpGet]
         public ActionResult EditorAppearanceVariants() {
             return View();
         }

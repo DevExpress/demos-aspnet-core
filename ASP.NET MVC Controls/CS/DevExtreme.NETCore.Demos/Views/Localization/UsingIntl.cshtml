@@ -1,6 +1,6 @@
 ﻿@section Localization {
     <script src="~/js/localization/dx.messages.de.js"></script>
-    <script src="~/js/localization/dx.messages.ru.js"></script>
+    <script src="~/js/localization/dx.messages.fr.js"></script>
 }
 
 @model IEnumerable<DevExtreme.NETCore.Demos.Models.Payment>
@@ -62,7 +62,7 @@
         format: 'currency',
         showClearButton: true,
         inputAttr: {
-            'aria-label': 'Filter сell',
+            'aria-label': 'Filter cell',
         },
     };
 
@@ -81,12 +81,12 @@
             "Amount": "Betrag",
             "PaymentDate": "Zahlungsdatum"
         },
-        "ru": {
-            "Number": "Номер",
-            "Contact": "Имя",
-            "Company": "Организация",
-            "Amount": "Сумма",
-            "PaymentDate": "Дата оплаты"
+        "fr": {
+            "Number": "Numéro",
+            "Contact": "Contact",
+            "Company": "Entreprise",
+            "Amount": "Montant",
+            "PaymentDate": "Date de paiement"
         }
     };
     DevExpress.localization.loadMessages(dictionary);
@@ -95,7 +95,7 @@
     var locales = [
         { name: "English", value: "en" },
         { name: "Deutsch", value: "de" },
-        { name: "Русский", value: "ru" }
+        { name: "Français", value: "fr" }
     ];
 
     var locale = getLocale();
@@ -107,11 +107,11 @@
     }
 
     function getLocale() {
-        var locale = sessionStorage.getItem("locale");
+        var locale = sessionStorage.getItem("intlLocale");
         return locale != null ? locale : "en";
     }
 
     function setLocale(locale) {
-        sessionStorage.setItem("locale", locale);
+        sessionStorage.setItem("intlLocale", locale);
     }
 </script>

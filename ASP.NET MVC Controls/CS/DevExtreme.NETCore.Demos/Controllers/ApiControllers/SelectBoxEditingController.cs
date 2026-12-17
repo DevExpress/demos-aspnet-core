@@ -1,9 +1,9 @@
-﻿using DevExtreme.NETCore.Demos.Models;
+﻿using System;
+using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.NETCore.Demos.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using DevExpress.Utils.Serializing.Helpers;
-using System;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 

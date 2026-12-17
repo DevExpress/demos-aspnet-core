@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.nl.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Sleep gegevensvelden hier",
             "dxPivotGrid-rowFieldArea": "Sleep rijvelden hier",
             "dxPivotGrid-filterFieldArea": "Sleep filtervelden hier",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "van {0} tot {1}",
             "dxScheduler-ariaLabel": "Planner. {0} weergave: {1} met {2} afspraken",
             "dxScheduler-ariaLabel-currentIndicator-present": "De huidige tijdindicator is zichtbaar in de weergave",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Bestandslijst",
             "dxChat-downloadButtonLabel": "Bestand {0} downloaden",
             "dxChat-fileLimitReachedWarning": "U heeft te veel bestanden geselecteerd. Selecteer maximaal {0} bestanden en probeer opnieuw.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Rood",
             "dxColorView-ariaGreen": "Groen",
             "dxColorView-ariaBlue": "Blauw",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Itemveld",
             "dxFilterBuilder-filterAriaItemOperation": "Itembewerking",
             "dxFilterBuilder-filterAriaItemValue": "Itemwaarde",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Tekstkleur wijzigen",
             "dxHtmlEditor-dialogBackgroundCaption": "Achtergrondkleur wijzigen",
             "dxHtmlEditor-dialogLinkCaption": "Link toevoegen",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Afhankelijkheden tonen",
             "dxGantt-dialogStartDateValidation": "Startdatum moet na {0} vallen",
             "dxGantt-dialogEndDateValidation": "Einddatum moet na {0} vallen",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galerij-item",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Gebruik de pijltoetsen of veeg om tussen weergaven te navigeren",

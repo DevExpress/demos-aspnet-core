@@ -1,15 +1,16 @@
-﻿using DevExtreme.NETCore.Demos.Models.FileUploader;
-using Microsoft.AspNetCore.Cors;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using System;
+﻿using System;
 using System.IO;
 using System.Linq;
 using System.Text.Json;
+using DevExtreme.NETCore.Demos.Models.FileUploader;
+using Microsoft.AspNetCore.Cors;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public partial class FileUploaderController : Controller {
         #region FileUploading
+        [HttpGet]
         public ActionResult FileUploading() {
             return View();
         }
@@ -21,7 +22,8 @@ namespace DevExtreme.NETCore.Demos.Controllers {
             try {
                 // Write code that saves the 'myFile' file.
                 // Don't rely on or trust the FileName property without validation
-            } catch {
+            }
+            catch {
                 return BadRequest();
             }
 
@@ -30,6 +32,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region FileSelection
+        [HttpGet]
         public ActionResult FileSelection() {
             return View();
         }
@@ -56,6 +59,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         const long MaxFileSize = 4_000_000;
         string[] ImageExtensions = { ".JPG", ".JPEG", ".GIF", ".PNG" };
 
+        [HttpGet]
         public ActionResult Validation() {
             return View();
         }
@@ -73,7 +77,8 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
                 // Write code that saves the 'imageFile' file.
                 // Don't rely on or trust the FileName property without validation.
-            } catch {
+            }
+            catch {
                 return BadRequest();
             }
 
@@ -92,7 +97,8 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
                 // Write code that saves the 'smallFile' file.
                 // Don't rely on or trust the FileName property without validation.
-            } catch {
+            }
+            catch {
                 return BadRequest();
             }
 
@@ -101,6 +107,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region ChunkUpload
+        [HttpGet]
         public ActionResult ChunkUpload() {
             return View();
         }
@@ -123,7 +130,8 @@ namespace DevExtreme.NETCore.Demos.Controllers {
                         // Don't rely on or trust the FileName property without validation.
                     }
                 }
-            } catch {
+            }
+            catch {
                 return BadRequest();
             }
             return Ok();
@@ -131,6 +139,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region CustomDropzone
+        [HttpGet]
         public ActionResult CustomDropzone() {
             return View();
         }

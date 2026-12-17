@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.hu.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Húzza az adatmezőket ide",
             "dxPivotGrid-rowFieldArea": "Húzza a sormezőket ide",
             "dxPivotGrid-filterFieldArea": "Húzza a szűrőmezőket ide",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "{0}-tól {1}-ig",
             "dxScheduler-ariaLabel": "Ütemező. {0} nézet: {1}, {2} eseménnyel",
             "dxScheduler-ariaLabel-currentIndicator-present": "Az aktuális időjelző látható a nézetben",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Fájllista",
             "dxChat-downloadButtonLabel": "{0} fájl letöltése",
             "dxChat-fileLimitReachedWarning": "Túl sok fájlt választott. Válasszon legfeljebb {0} fájlt, és próbálja újra.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Piros",
             "dxColorView-ariaGreen": "Zöld",
             "dxColorView-ariaBlue": "Kék",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Elem mezője",
             "dxFilterBuilder-filterAriaItemOperation": "Elem művelete",
             "dxFilterBuilder-filterAriaItemValue": "Elem értéke",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Betűszín választás",
             "dxHtmlEditor-dialogBackgroundCaption": "Háttérszín választás",
             "dxHtmlEditor-dialogLinkCaption": "Link hozzáadása",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Függőségek megjelenítése",
             "dxGantt-dialogStartDateValidation": "A kezdő dátumnak {0} után kell lennie",
             "dxGantt-dialogEndDateValidation": "A befejezési dátumnak {0} után kell lennie",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galéria elem",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "A nézetek közötti navigáláshoz használja a nyílbillentyűket vagy húzzon",

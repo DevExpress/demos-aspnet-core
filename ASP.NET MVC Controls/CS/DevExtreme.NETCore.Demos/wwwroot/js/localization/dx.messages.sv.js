@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.sv.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Släpp datafält här",
             "dxPivotGrid-rowFieldArea": "Släpp radfält här",
             "dxPivotGrid-filterFieldArea": "Släpp filterfält här",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "från {0} till {1}",
             "dxScheduler-ariaLabel": "Schemaläggare. {0}-vy: {1} med {2} bokningar",
             "dxScheduler-ariaLabel-currentIndicator-present": "Aktuell tidsindikator visas i vyn",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Fillista",
             "dxChat-downloadButtonLabel": "Ladda ner fil {0}",
             "dxChat-fileLimitReachedWarning": "Du valde för många filer. Välj högst {0} filer och försök igen.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Röd",
             "dxColorView-ariaGreen": "Grön",
             "dxColorView-ariaBlue": "Blå",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Fält",
             "dxFilterBuilder-filterAriaItemOperation": "Åtgärd",
             "dxFilterBuilder-filterAriaItemValue": "Värde",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Ändra textfärg",
             "dxHtmlEditor-dialogBackgroundCaption": "Ändra bakgrundsfärg",
             "dxHtmlEditor-dialogLinkCaption": "Lägg till länk",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Visa beroenden",
             "dxGantt-dialogStartDateValidation": "Startdatum måste vara efter {0}",
             "dxGantt-dialogEndDateValidation": "Slutdatum måste vara efter {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Gallerielement",
             "dxMultiView-elementAriaRoleDescription": "Vyväxlare",
             "dxMultiView-elementAriaLabel": "Använd piltangenterna eller svep för att växla mellan vyer",

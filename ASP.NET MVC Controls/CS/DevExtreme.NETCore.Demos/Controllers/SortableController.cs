@@ -5,9 +5,11 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class SortableController : Controller {
+        [HttpGet]
         public ActionResult Customization() {
             return View(SampleData.EmployeeTasks.Where(task => task.Task_Parent_ID != 0));
         }
+        [HttpGet]
         public ActionResult Kanban() {
             return View(new KanbanViewModel {
                 Tasks = SampleData.EmployeeTasks,

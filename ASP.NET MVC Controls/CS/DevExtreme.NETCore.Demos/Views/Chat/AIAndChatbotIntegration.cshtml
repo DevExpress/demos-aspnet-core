@@ -1,4 +1,4 @@
-@model DevExtreme.NETCore.Demos.ViewModels.ChatViewModel
+﻿@model DevExtreme.NETCore.Demos.ViewModels.ChatViewModel
 
 @section ExternalDependencies {
     <script type="module">
@@ -97,10 +97,10 @@
     var CHAT_DISABLED_CLASS = "dx-chat-disabled";
     var ALERT_TIMEOUT = 1000 * 60;
 
-    function alertLimitReached() {
+    function alertError(message) {
         instance.option({
             alerts: [{
-                message: "Request limit reached, try again in a minute.",
+                message,
             }],
         });
 
@@ -137,13 +137,19 @@
             messages,
             model: deployment,
             max_completion_tokens: 1000,
-            temperature: 0.7,
+            reasoning_effort: "none",
         };
 
-        const response = await chatService.chat.completions.create(params);
+        const response = await chatService.chat.completions.create(params, { maxRetries: 0 });
         const data = { choices: response.choices };
 
         return data.choices[0].message?.content;
+    }
+
+    function getErrorMessage(err) {
+        if (err instanceof Error) return err.message;
+        if (typeof err === "string") return err;
+        return "Unknown error";
     }
 
     async function regenerate() {
@@ -154,9 +160,9 @@
             
             updateLastMessage(aiResponse);
             messages.at(-1).content = aiResponse;
-        } catch {
+        } catch (err) {
             updateLastMessage(messages.at(-1).content);
-            alertLimitReached();
+            alertError(getErrorMessage(err));
         } finally {
             toggleDisabledState(false);
         }
@@ -216,10 +222,10 @@
             messages.push({ role: "assistant", content: aiResponse });
 
             renderAssistantMessage(aiResponse);
-        } catch {
+        } catch (err) {
             instance.option({ typingUsers: [] });
             messages.pop();
-            alertLimitReached();
+            alertError(getErrorMessage(err));
         } finally {
             toggleDisabledState(false, event);
         }
@@ -227,10 +233,8 @@
 
     function onMessageEntered({ message, event }) {
         dataSource.store().push([{ type: "insert", data: { id: Date.now(), ...message } }]);
-        
-        if (!instance.option("alerts").length) {
-            processMessageSending(message, event);
-        }
+        instance.option("alerts", []);
+        processMessageSending(message, event);
     }
 
     function convertToHtml(value) {
@@ -291,10 +295,7 @@
     }
 
     function onRegenerateButtonClick() {
-        if (instance.option("alerts").length) {
-            return;
-        }
-
+        instance.option("alerts", []);
         updateLastMessage();
         regenerate();
     }

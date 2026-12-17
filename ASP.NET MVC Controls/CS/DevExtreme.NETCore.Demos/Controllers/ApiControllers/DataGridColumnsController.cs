@@ -1,8 +1,8 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System.Linq;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using Microsoft.AspNetCore.Mvc;
-using System.Linq;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 

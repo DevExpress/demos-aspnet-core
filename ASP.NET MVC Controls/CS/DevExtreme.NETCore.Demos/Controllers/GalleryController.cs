@@ -1,12 +1,13 @@
-﻿using DevExtreme.NETCore.Demos.Models.SampleData;
-using DevExtreme.NETCore.Demos.ViewModels;
-using Microsoft.AspNetCore.Mvc;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using DevExtreme.NETCore.Demos.Models.SampleData;
+using DevExtreme.NETCore.Demos.ViewModels;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class GalleryController : Controller {
+        [HttpGet]
         public ActionResult Overview() {
             var images = Enumerable.Range(1, 9).Select(i =>
                 new ImageItem {
@@ -18,6 +19,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
             return View(new GalleryViewModel { Images = images });
         }
 
+        [HttpGet]
         public ActionResult ItemTemplate() {
             return View(SampleData.GalleryItems);
         }

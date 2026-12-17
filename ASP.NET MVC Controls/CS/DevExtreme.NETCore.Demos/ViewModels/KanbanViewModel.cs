@@ -1,5 +1,5 @@
-﻿using DevExtreme.NETCore.Demos.Models.TreeList;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
+using DevExtreme.NETCore.Demos.Models.TreeList;
 
 namespace DevExtreme.NETCore.Demos.ViewModels {
     public class KanbanViewModel {

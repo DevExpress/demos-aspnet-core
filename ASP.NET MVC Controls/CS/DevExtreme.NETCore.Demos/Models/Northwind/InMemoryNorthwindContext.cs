@@ -1,8 +1,8 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using System;
+using System.Collections.Generic;
+using Microsoft.AspNetCore.Http;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
-using System;
-using System.Collections.Generic;
 
 namespace DevExtreme.NETCore.Demos.Models.Northwind {
     public class InMemoryNorthwindContext : InMemoryDataContext<Order> {

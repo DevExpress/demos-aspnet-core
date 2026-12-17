@@ -4,15 +4,15 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Numerics.Tensors;
 using System.Threading.Tasks;
-using Azure.AI.OpenAI;
 using Microsoft.Extensions.AI;
+using OpenAI;
 
 namespace DevExtreme.NETCore.Demos.DataProviders {
     public class SmartFilterProvider {
         readonly IEmbeddingGenerator<string, Embedding<float>> Embedder;
         readonly static ConcurrentDictionary<string, Embedding<float>> cache = new ConcurrentDictionary<string, Embedding<float>>(StringComparer.OrdinalIgnoreCase);
 
-        public SmartFilterProvider(AzureOpenAIClient openAIClient) {
+        public SmartFilterProvider(OpenAIClient openAIClient) {
             Embedder = openAIClient.GetEmbeddingClient("text-embedding-3-small").AsIEmbeddingGenerator();
         }
 
@@ -25,7 +25,8 @@ namespace DevExtreme.NETCore.Demos.DataProviders {
                 foreach(var (word, embedding) in nonCachedWords.Zip(embeddings, (word, embedding) => (word, embedding))) {
                     cache[word] = embedding;
                 }
-            } catch {
+            }
+            catch {
             }
         }
 

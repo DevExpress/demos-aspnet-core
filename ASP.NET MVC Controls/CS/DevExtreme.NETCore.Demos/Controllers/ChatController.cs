@@ -1,14 +1,15 @@
-using System;
-using System.Linq;
+﻿using System;
 using System.Collections.Generic;
-using Microsoft.AspNetCore.Mvc;
+using System.Linq;
 using DevExtreme.NETCore.Demos.Models.Chat;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using DevExtreme.NETCore.Demos.ViewModels;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class ChatController : Controller {
         #region Overview
+        [HttpGet]
         public ActionResult Overview() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -19,6 +20,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region AIAndChatbotIntegration
+        [HttpGet]
         public ActionResult AIAndChatbotIntegration() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -27,6 +29,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region MessageStreaming
+        [HttpGet]
         public ActionResult MessageStreaming() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -35,6 +38,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region Customization
+        [HttpGet]
         public ActionResult Customization() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -70,6 +74,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
             return messages;
         }
+        [HttpGet]
         public ActionResult MessageEditing() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -79,6 +84,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region Customization
+        [HttpGet]
         public ActionResult FileAttachments() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
@@ -89,7 +95,28 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region PromptSuggestions
+        [HttpGet]
         public ActionResult PromptSuggestions() {
+            return View(new ChatViewModel {
+                CurrentUser = SampleData.CurrentUser,
+            });
+        }
+        #endregion
+
+        #region PageLevelAIAssistant
+        [HttpGet]
+        public ActionResult PageLevelAIAssistant() {
+            return View(new ChatViewModel {
+                CurrentUser = SampleData.CurrentUser,
+                Employee = SampleData.PageLevelAIAssistantEmployee,
+                Tasks = SampleData.PageLevelAIAssistantTasks,
+            });
+        }
+        #endregion
+
+        #region ToolCallVisualization
+        [HttpGet]
+        public ActionResult ToolCallVisualization() {
             return View(new ChatViewModel {
                 CurrentUser = SampleData.CurrentUser,
             });

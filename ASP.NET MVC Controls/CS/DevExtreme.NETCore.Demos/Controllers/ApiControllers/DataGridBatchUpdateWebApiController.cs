@@ -1,14 +1,14 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.DataGrid;
 using DevExtreme.NETCore.Demos.Models.Northwind;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using System;
-using System.Collections.Generic;
-using System.Linq;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
     [Route("api/[controller]/[action]")]
@@ -33,7 +33,8 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
                 if(change.Type == "update" || change.Type == "remove") {
                     var key = Convert.ToInt32(change.Key);
                     order = _nwind.Orders.First(o => o.OrderID == key);
-                } else {
+                }
+                else {
                     order = new Order();
                 }
 
@@ -47,7 +48,8 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
                         _nwind.Orders.Add(order);
                     }
                     change.Data = order;
-                } else if(change.Type == "remove") {
+                }
+                else if(change.Type == "remove") {
                     _nwind.Orders.Remove(order);
                 }
             }

@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class AccordionController : Controller {
         #region Overview
+        [HttpGet]
         public ActionResult Overview() {
             return View();
         }

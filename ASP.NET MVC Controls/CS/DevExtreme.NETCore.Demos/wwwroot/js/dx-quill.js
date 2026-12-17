@@ -1,5 +1,5 @@
 /*!
- * DevExtreme-Quill Editor v.1.7.10
+ * DevExtreme-Quill Editor v.1.8.0
  * https://js.devexpress.com/
  * Copyright (c) 2020, Developer Express Inc.
  * Copyright (c) 2017, Slab
@@ -19,16 +19,16 @@
 return /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 2962
+/***/ 8483
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ OverriddenAttributor)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6392);
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4301);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4814);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -92,7 +92,7 @@ var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
 
 /***/ },
 
-/***/ 6392
+/***/ 4301
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -101,7 +101,7 @@ var OverriddenAttributor = /*#__PURE__*/function (_Attributor) {
 /* harmony export */   rM: () => (/* binding */ decorateCanAdd),
 /* harmony export */   rd: () => (/* binding */ decorateMethodWithKeyName)
 /* harmony export */ });
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(6525);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(4814);
 
 function decorateMethodWithKeyName(method) {
   var originalKeyName = this.keyName;
@@ -125,16 +125,16 @@ function decorateKeys(originKeys, node, keyType) {
 
 /***/ },
 
-/***/ 1596
+/***/ 7557
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ OverriddenStyleAttributor)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6392);
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _decorators__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(4301);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4814);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -198,7 +198,7 @@ var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
 
 /***/ },
 
-/***/ 6525
+/***/ 4814
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -207,8 +207,8 @@ var OverriddenStyleAttributor = /*#__PURE__*/function (_StyleAttributor) {
 /* harmony export */   CP: () => (/* binding */ removeCustomPrefixFromKeyName),
 /* harmony export */   f0: () => (/* binding */ KeyNameType)
 /* harmony export */ });
-/* harmony import */ var _formats_table_attributors_table_config__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3265);
-/* harmony import */ var _formats_table_attributors_cell_config__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(519);
+/* harmony import */ var _formats_table_attributors_table_config__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(5740);
+/* harmony import */ var _formats_table_attributors_cell_config__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2740);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
@@ -247,7 +247,7 @@ function removeCustomPrefixFromKeyName(keyNameWithPrefix) {
 
 /***/ },
 
-/***/ 9733
+/***/ 7259
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -261,18 +261,18 @@ __webpack_require__.d(__webpack_exports__, {
 });
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(7516);
+var parchment = __webpack_require__(857);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(9072);
+var blots_break = __webpack_require__(619);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(18);
+var inline = __webpack_require__(879);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(6424);
+var blots_text = __webpack_require__(378);
 // EXTERNAL MODULE: ./attributors/utils.js
-var utils = __webpack_require__(6525);
+var utils = __webpack_require__(4814);
 ;// ./parchment/override.js
 
 
@@ -544,14 +544,14 @@ function bubbleFormats(blot) {
 
 /***/ },
 
-/***/ 9072
+/***/ 619
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -602,14 +602,14 @@ Break.tagName = 'BR';
 
 /***/ },
 
-/***/ 5304
+/***/ 1835
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
@@ -636,15 +636,15 @@ var Container = /*#__PURE__*/function (_ContainerBlot) {
 
 /***/ },
 
-/***/ 3913
+/***/ 8272
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6424);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(378);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -822,15 +822,15 @@ Cursor.CONTENTS = "\uFEFF"; // Zero width no break space
 
 /***/ },
 
-/***/ 7170
+/***/ 6701
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6424);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(378);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -933,16 +933,16 @@ var Embed = /*#__PURE__*/function (_EmbedBlot) {
 
 /***/ },
 
-/***/ 18
+/***/ 879
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
-/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6424);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(619);
+/* harmony import */ var _text__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(378);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -1020,19 +1020,19 @@ Inline.order = ['cursor', 'inline',
 
 /***/ },
 
-/***/ 6014
+/***/ 2055
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9733);
-/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(9072);
-/* harmony import */ var _container__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5304);
-/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(298);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5923);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7259);
+/* harmony import */ var _break__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(619);
+/* harmony import */ var _container__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1835);
+/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(3189);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -1278,7 +1278,7 @@ Scroll.allowedChildren = [_block__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .
 
 /***/ },
 
-/***/ 6424
+/***/ 378
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1286,7 +1286,7 @@ Scroll.allowedChildren = [_block__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .
 /* harmony export */   A: () => (/* binding */ Text),
 /* harmony export */   X: () => (/* binding */ escapeText)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
 function _createClass(e, r, t) { return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
@@ -1328,27 +1328,27 @@ function escapeText(text) {
 
 /***/ },
 
-/***/ 7627
+/***/ 6614
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(37);
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9733);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9072);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5304);
-/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3913);
-/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(7170);
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(18);
-/* harmony import */ var _blots_scroll__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(6014);
-/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(6424);
-/* harmony import */ var _modules_clipboard__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(4946);
-/* harmony import */ var _modules_history__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(108);
-/* harmony import */ var _modules_keyboard__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(8451);
-/* harmony import */ var _modules_uploader__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(6496);
-/* harmony import */ var _modules_input__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(4792);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3576);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7259);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(619);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1835);
+/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(8272);
+/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6701);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(879);
+/* harmony import */ var _blots_scroll__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(2055);
+/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(378);
+/* harmony import */ var _modules_clipboard__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(5657);
+/* harmony import */ var _modules_history__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(9215);
+/* harmony import */ var _modules_keyboard__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2238);
+/* harmony import */ var _modules_uploader__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(6581);
+/* harmony import */ var _modules_input__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(5435);
 
 
 
@@ -1383,15 +1383,15 @@ _core_quill__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .Ay.register({
 
 /***/ },
 
-/***/ 8502
+/***/ 5131
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7170);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
+/* harmony import */ var _blots_embed__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(6701);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5923);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -1448,7 +1448,7 @@ var Composition = /*#__PURE__*/function () {
 
 /***/ },
 
-/***/ 7732
+/***/ 244
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1459,28 +1459,28 @@ __webpack_require__.d(__webpack_exports__, {
 });
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/lodash.clonedeep@4.5.0/node_modules/lodash.clonedeep/index.js
-var lodash_clonedeep = __webpack_require__(830);
+var lodash_clonedeep = __webpack_require__(687);
 var lodash_clonedeep_default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep);
 // EXTERNAL MODULE: ./node_modules/.pnpm/lodash.merge@4.6.2/node_modules/lodash.merge/index.js
-var lodash_merge = __webpack_require__(4621);
+var lodash_merge = __webpack_require__(4128);
 var lodash_merge_default = /*#__PURE__*/__webpack_require__.n(lodash_merge);
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(7516);
+var parchment = __webpack_require__(857);
 // EXTERNAL MODULE: ./utils/is_equal.js
-var is_equal = __webpack_require__(6229);
+var is_equal = __webpack_require__(1420);
 // EXTERNAL MODULE: ./core/selection.js
-var selection = __webpack_require__(7978);
+var selection = __webpack_require__(2543);
 // EXTERNAL MODULE: ./blots/cursor.js
-var cursor = __webpack_require__(3913);
+var cursor = __webpack_require__(8272);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var blots_block = __webpack_require__(9733);
+var blots_block = __webpack_require__(7259);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(9072);
+var blots_break = __webpack_require__(619);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(6424);
+var blots_text = __webpack_require__(378);
 ;// ./utils/remove_class.js
 function removeClass(node, className) {
   node.classList.remove(className);
@@ -1489,7 +1489,7 @@ function removeClass(node, className) {
   }
 }
 // EXTERNAL MODULE: ./utils/is_defined.js
-var is_defined = __webpack_require__(2372);
+var is_defined = __webpack_require__(6781);
 ;// ./core/editor.js
 function _toArray(r) { return _arrayWithHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableRest(); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
@@ -1987,18 +1987,18 @@ function splitOpLines(ops) {
 
 /***/ },
 
-/***/ 1730
+/***/ 5923
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9540);
+/* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9649);
 /* harmony import */ var eventemitter3__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(eventemitter3__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8583);
-/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(8076);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8042);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(254);
+/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4673);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2781);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -2113,7 +2113,7 @@ Emitter.sources = {
 
 /***/ },
 
-/***/ 8076
+/***/ 4673
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2124,7 +2124,7 @@ Emitter.sources = {
 
 /***/ },
 
-/***/ 8042
+/***/ 2781
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2156,7 +2156,7 @@ debug.level = namespace.level;
 
 /***/ },
 
-/***/ 6274
+/***/ 3533
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2180,7 +2180,7 @@ Module.DEFAULTS = {};
 
 /***/ },
 
-/***/ 37
+/***/ 3576
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2188,22 +2188,22 @@ Module.DEFAULTS = {};
 /* harmony export */   Ay: () => (/* binding */ Quill)
 /* harmony export */ });
 /* unused harmony exports globalRegistry, expandConfig, overload */
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(830);
+/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(687);
 /* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4621);
+/* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4128);
 /* harmony import */ var lodash_merge__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(lodash_merge__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(7516);
-/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(7732);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1730);
-/* harmony import */ var _module__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(6274);
-/* harmony import */ var _selection__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(7978);
-/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(8076);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(8042);
-/* harmony import */ var _theme__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(6457);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2372);
-/* harmony import */ var _composition__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(8502);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(857);
+/* harmony import */ var _editor__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(244);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(5923);
+/* harmony import */ var _module__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(3533);
+/* harmony import */ var _selection__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(2543);
+/* harmony import */ var _instances__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(4673);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(2781);
+/* harmony import */ var _theme__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(3628);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(6781);
+/* harmony import */ var _composition__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(5131);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
@@ -2734,7 +2734,7 @@ Quill.DEFAULTS = {
 Quill.events = _emitter__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A.events;
 Quill.sources = _emitter__WEBPACK_IMPORTED_MODULE_5__/* ["default"] */ .A.sources;
 // eslint-disable-next-line no-undef
-Quill.version =  false ? 0 : "1.7.10";
+Quill.version =  false ? 0 : "1.8.0";
 Quill.MS_LIST_DATA_KEY = 'mso-list-data';
 Quill.replaceStyleAttribute = function (html) {
   var tagAttrsRegex = /(<[a-z0-9]+)([^>]*)(>)/gi;
@@ -2912,7 +2912,7 @@ function shiftRange(range, index, length, source) {
 
 /***/ },
 
-/***/ 7978
+/***/ 2543
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2920,12 +2920,12 @@ function shiftRange(range, index, length, source) {
 /* harmony export */   A: () => (/* binding */ Selection),
 /* harmony export */   Q: () => (/* binding */ Range)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(830);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(687);
 /* harmony import */ var lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _utils_is_equal__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6229);
-/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(1730);
-/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(8042);
+/* harmony import */ var _utils_is_equal__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1420);
+/* harmony import */ var _emitter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5923);
+/* harmony import */ var _logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(2781);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -3380,7 +3380,7 @@ function contains(parent, descendant) {
 
 /***/ },
 
-/***/ 6457
+/***/ 3628
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3429,7 +3429,7 @@ Theme.themes = {
 
 /***/ },
 
-/***/ 8232
+/***/ 2503
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3438,7 +3438,7 @@ Theme.themes = {
 /* harmony export */   gS: () => (/* binding */ AlignAttribute),
 /* harmony export */   qh: () => (/* binding */ AlignClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 
 var config = {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.BLOCK,
@@ -3451,7 +3451,7 @@ var AlignStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('ali
 
 /***/ },
 
-/***/ 4253
+/***/ 2692
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3459,8 +3459,8 @@ var AlignStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('ali
 /* harmony export */   l: () => (/* binding */ BackgroundClass),
 /* harmony export */   s: () => (/* binding */ BackgroundStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2262);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7925);
 
 
 var BackgroundClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('background', 'ql-bg', {
@@ -3473,14 +3473,14 @@ var BackgroundStyle = new _color__WEBPACK_IMPORTED_MODULE_1__/* .ColorAttributor
 
 /***/ },
 
-/***/ 1214
+/***/ 8803
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(18);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(879);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -3530,7 +3530,7 @@ Bold.tagName = ['STRONG', 'B'];
 
 /***/ },
 
-/***/ 8100
+/***/ 341
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3539,13 +3539,13 @@ Bold.tagName = ['STRONG', 'B'];
 /* harmony export */   Cy: () => (/* binding */ Code),
 /* harmony export */   EJ: () => (/* binding */ CodeBlockContainer)
 /* harmony export */ });
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9733);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
-/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3913);
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(18);
-/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(6424);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(5304);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(37);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7259);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(619);
+/* harmony import */ var _blots_cursor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(8272);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(879);
+/* harmony import */ var _blots_text__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(378);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1835);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(3576);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -3638,7 +3638,7 @@ CodeBlock.TAB = '  ';
 
 /***/ },
 
-/***/ 2262
+/***/ 7925
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3647,7 +3647,7 @@ CodeBlock.TAB = '  ';
 /* harmony export */   a2: () => (/* binding */ ColorAttributor),
 /* harmony export */   g3: () => (/* binding */ ColorClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -3694,7 +3694,7 @@ var ColorStyle = new ColorAttributor('color', 'color', {
 
 /***/ },
 
-/***/ 5012
+/***/ 3667
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3703,7 +3703,7 @@ var ColorStyle = new ColorAttributor('color', 'color', {
 /* harmony export */   VL: () => (/* binding */ DirectionStyle),
 /* harmony export */   sY: () => (/* binding */ DirectionClass)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 
 var config = {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.BLOCK,
@@ -3716,7 +3716,7 @@ var DirectionStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor(
 
 /***/ },
 
-/***/ 728
+/***/ 2861
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3724,7 +3724,7 @@ var DirectionStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor(
 /* harmony export */   q: () => (/* binding */ FontClass),
 /* harmony export */   z: () => (/* binding */ FontStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -3765,7 +3765,7 @@ var FontStyle = new FontStyleAttributor('font', 'font-family', config);
 
 /***/ },
 
-/***/ 7805
+/***/ 1460
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3773,7 +3773,7 @@ var FontStyle = new FontStyleAttributor('font', 'font-family', config);
 /* harmony export */   A: () => (/* binding */ Link),
 /* harmony export */   a: () => (/* binding */ _sanitize)
 /* harmony export */ });
-/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(18);
+/* harmony import */ var _blots_inline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(879);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -3843,7 +3843,7 @@ function _sanitize(url, protocols) {
 
 /***/ },
 
-/***/ 8568
+/***/ 1997
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3851,7 +3851,7 @@ function _sanitize(url, protocols) {
 /* harmony export */   U: () => (/* binding */ SizeClass),
 /* harmony export */   r: () => (/* binding */ SizeStyle)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
 
 var SizeClass = new parchment__WEBPACK_IMPORTED_MODULE_0__.ClassAttributor('size', 'ql-size', {
   scope: parchment__WEBPACK_IMPORTED_MODULE_0__.Scope.INLINE,
@@ -3865,7 +3865,7 @@ var SizeStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('size
 
 /***/ },
 
-/***/ 4454
+/***/ 3175
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3875,9 +3875,9 @@ var SizeStyle = new parchment__WEBPACK_IMPORTED_MODULE_0__.StyleAttributor('size
 /* harmony export */   ko: () => (/* binding */ CELL_FORMATS),
 /* harmony export */   wr: () => (/* binding */ TABLE_CELL_STYLE_ATTRIBUTORS)
 /* harmony export */ });
-/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3034);
-/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7508);
-/* harmony import */ var _cell_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(519);
+/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(691);
+/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6517);
+/* harmony import */ var _cell_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2740);
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -3904,7 +3904,7 @@ var CELL_ATTRIBUTORS = [].concat(_toConsumableArray(TABLE_CELL_ATTR_ATTRIBUTORS)
 
 /***/ },
 
-/***/ 519
+/***/ 2740
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3924,16 +3924,16 @@ var TABLE_CELL_KEY_NAME_SET = new Set([].concat(TABLE_CELL_ATTRIBUTES, TABLE_CEL
 
 /***/ },
 
-/***/ 3034
+/***/ 691
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ prepareAttributor)
 /* harmony export */ });
-/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2962);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9872);
-/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
+/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(8483);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2701);
+/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4814);
 var _excluded = ["name"];
 function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
 function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
@@ -3950,16 +3950,16 @@ function prepareAttributor(_ref, domAttrName) {
 
 /***/ },
 
-/***/ 7508
+/***/ 6517
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ prepareStyleAttributor)
 /* harmony export */ });
-/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1596);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9872);
-/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6525);
+/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7557);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2701);
+/* harmony import */ var _attributors_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(4814);
 var _excluded = ["name", "formatName"];
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -3987,7 +3987,7 @@ function prepareStyleAttributor(_ref, prop) {
 
 /***/ },
 
-/***/ 1028
+/***/ 7823
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3997,9 +3997,9 @@ function prepareStyleAttributor(_ref, prop) {
 /* harmony export */   fx: () => (/* binding */ TABLE_ATTRIBUTORS),
 /* harmony export */   h2: () => (/* binding */ TABLE_ATTR_ATTRIBUTORS)
 /* harmony export */ });
-/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3034);
-/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7508);
-/* harmony import */ var _table_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3265);
+/* harmony import */ var _prepare_attributor__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(691);
+/* harmony import */ var _prepare_style_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6517);
+/* harmony import */ var _table_config__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(5740);
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -4026,7 +4026,7 @@ var TABLE_ATTRIBUTORS = [].concat(_toConsumableArray(TABLE_ATTR_ATTRIBUTORS), _t
 
 /***/ },
 
-/***/ 3265
+/***/ 5740
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4046,7 +4046,7 @@ var TABLE_KEY_NAME_SET = new Set([].concat(TABLE_ATTRIBUTES, TABLE_STYLES));
 
 /***/ },
 
-/***/ 384
+/***/ 9162
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4059,7 +4059,7 @@ function getId() {
 
 /***/ },
 
-/***/ 298
+/***/ 3189
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4076,14 +4076,14 @@ function getId() {
 /* harmony export */   s_: () => (/* binding */ tableId)
 /* harmony export */ });
 /* unused harmony export TABLE_TAGS */
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9733);
-/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(9072);
-/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(5304);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2372);
-/* harmony import */ var _attributors_cell__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(4454);
-/* harmony import */ var _attributors_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(1028);
-/* harmony import */ var _get_id__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(384);
-/* harmony import */ var _toggle_attribute__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(5039);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7259);
+/* harmony import */ var _blots_break__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(619);
+/* harmony import */ var _blots_container__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1835);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(6781);
+/* harmony import */ var _attributors_cell__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3175);
+/* harmony import */ var _attributors_table__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(7823);
+/* harmony import */ var _get_id__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(9162);
+/* harmony import */ var _toggle_attribute__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(6138);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -4796,7 +4796,7 @@ function cellId() {
 
 /***/ },
 
-/***/ 5039
+/***/ 6138
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4813,7 +4813,7 @@ function toggleAttribute(domNode, attrName, value) {
 
 /***/ },
 
-/***/ 4946
+/***/ 5657
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4824,22 +4824,22 @@ function toggleAttribute(domNode, attrName, value) {
 /* harmony export */   hV: () => (/* binding */ traverse)
 /* harmony export */ });
 /* unused harmony exports matchAttributor, matchBlot, matchNewline, matchText */
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7516);
-/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(9733);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(37);
-/* harmony import */ var _core_logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(8042);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6274);
-/* harmony import */ var _formats_align__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(8232);
-/* harmony import */ var _formats_background__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(4253);
-/* harmony import */ var _formats_code__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(8100);
-/* harmony import */ var _formats_color__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(2262);
-/* harmony import */ var _formats_direction__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(5012);
-/* harmony import */ var _formats_font__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(728);
-/* harmony import */ var _formats_size__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(8568);
-/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(8451);
-/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(9872);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(857);
+/* harmony import */ var _blots_block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7259);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(3576);
+/* harmony import */ var _core_logger__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(2781);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(3533);
+/* harmony import */ var _formats_align__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2503);
+/* harmony import */ var _formats_background__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(2692);
+/* harmony import */ var _formats_code__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(341);
+/* harmony import */ var _formats_color__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(7925);
+/* harmony import */ var _formats_direction__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(3667);
+/* harmony import */ var _formats_font__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2861);
+/* harmony import */ var _formats_size__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(1997);
+/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(2238);
+/* harmony import */ var _utils_capitalize__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(2701);
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
@@ -5403,7 +5403,7 @@ function matchText(node, delta) {
 
 /***/ },
 
-/***/ 108
+/***/ 9215
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5411,10 +5411,10 @@ function matchText(node, delta) {
 /* harmony export */   A: () => (/* binding */ History)
 /* harmony export */ });
 /* unused harmony export getLastChangeIndex */
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6274);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8583);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(3576);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3533);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(254);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -5585,18 +5585,18 @@ function getLastChangeIndex(scroll, delta) {
 
 /***/ },
 
-/***/ 4792
+/***/ 5435
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6274);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(37);
-/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8451);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(3533);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3576);
+/* harmony import */ var _keyboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2238);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function _defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, _toPropertyKey(o.key), o); } }
@@ -5717,7 +5717,7 @@ function getPlainTextFromInputEvent(event) {
 
 /***/ },
 
-/***/ 8451
+/***/ 2238
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5731,23 +5731,23 @@ __webpack_require__.d(__webpack_exports__, {
 // UNUSED EXPORTS: SHORTKEY, normalize
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/lodash.clonedeep@4.5.0/node_modules/lodash.clonedeep/index.js
-var lodash_clonedeep = __webpack_require__(830);
+var lodash_clonedeep = __webpack_require__(687);
 var lodash_clonedeep_default = /*#__PURE__*/__webpack_require__.n(lodash_clonedeep);
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(7516);
+var parchment = __webpack_require__(857);
 // EXTERNAL MODULE: ./utils/is_equal.js
-var is_equal = __webpack_require__(6229);
+var is_equal = __webpack_require__(1420);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(37);
+var core_quill = __webpack_require__(3576);
 // EXTERNAL MODULE: ./core/logger.js
-var logger = __webpack_require__(8042);
+var logger = __webpack_require__(2781);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(6274);
+var core_module = __webpack_require__(3533);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(8583);
+var has_window = __webpack_require__(254);
 ;// ./utils/get_scroll_into_view_config.js
 function getScrollIntoViewConfig(element) {
   var _window = window,
@@ -6189,16 +6189,18 @@ var Keyboard = /*#__PURE__*/function (_Module) {
   }]);
 }(core_module/* default */.A);
 Keyboard.DEFAULTS = {
+  inlineTabInsertion: true,
   bindings: {
     bold: makeFormatHandler('bold', 66),
     italic: makeFormatHandler('italic', 73),
     underline: makeFormatHandler('underline', 85),
     indent: {
-      // highlight tab or tab at beginning of list, indent or blockquote
       key: 'tab',
       format: ['blockquote', 'indent', 'list'],
       handler: function handler(range, context) {
-        if (context.collapsed && context.offset !== 0) return true;
+        if (this.options.inlineTabInsertion && context.collapsed && context.offset !== 0) {
+          return true;
+        }
         this.quill.format('indent', '+1', core_quill/* default */.Ay.sources.USER);
         return false;
       }
@@ -6207,9 +6209,10 @@ Keyboard.DEFAULTS = {
       key: 'tab',
       shiftKey: true,
       format: ['blockquote', 'indent', 'list'],
-      // highlight tab or tab at beginning of list, indent or blockquote
       handler: function handler(range, context) {
-        if (context.collapsed && context.offset !== 0) return true;
+        if (this.options.inlineTabInsertion && context.collapsed && context.offset !== 0) {
+          return true;
+        }
         this.quill.format('indent', '-1', core_quill/* default */.Ay.sources.USER);
         return false;
       }
@@ -6244,8 +6247,9 @@ Keyboard.DEFAULTS = {
     },
     tab: {
       key: 'tab',
-      handler: function handler(range, _ref4) {
-        var format = _ref4.format;
+      handler: function handler(range, context) {
+        if (!this.options.inlineTabInsertion) return true;
+        var format = context.format;
         var isInTable = format.tableCellLine || format.tableHeaderCellLine || format.tableHeaderCell || format.table;
         if (isInTable) return true;
         this.quill.history.cutoff();
@@ -6493,9 +6497,9 @@ function normalize(binding) {
   }
   return binding;
 }
-function deleteRange(_ref6) {
-  var quill = _ref6.quill,
-    range = _ref6.range;
+function deleteRange(_ref5) {
+  var quill = _ref5.quill,
+    range = _ref5.range;
   var lines = quill.getLines(range);
   var formats = {};
   if (lines.length > 1) {
@@ -6513,7 +6517,7 @@ function deleteRange(_ref6) {
 
 /***/ },
 
-/***/ 654
+/***/ 4745
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6526,30 +6530,30 @@ __webpack_require__.d(__webpack_exports__, {
 // UNUSED EXPORTS: CodeBlock, CodeToken
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(7516);
+var parchment = __webpack_require__(857);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(18);
+var inline = __webpack_require__(879);
 // EXTERNAL MODULE: ./core/quill.js
-var quill = __webpack_require__(37);
+var quill = __webpack_require__(3576);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(6274);
+var core_module = __webpack_require__(3533);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(9733);
+var block = __webpack_require__(7259);
 // EXTERNAL MODULE: ./blots/break.js
-var blots_break = __webpack_require__(9072);
+var blots_break = __webpack_require__(619);
 // EXTERNAL MODULE: ./blots/cursor.js
-var cursor = __webpack_require__(3913);
+var cursor = __webpack_require__(8272);
 // EXTERNAL MODULE: ./blots/text.js
-var blots_text = __webpack_require__(6424);
+var blots_text = __webpack_require__(378);
 // EXTERNAL MODULE: ./formats/code.js
-var code = __webpack_require__(8100);
+var code = __webpack_require__(341);
 // EXTERNAL MODULE: ./modules/clipboard.js
-var clipboard = __webpack_require__(4946);
+var clipboard = __webpack_require__(5657);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(8583);
+var has_window = __webpack_require__(254);
 ;// ./utils/is_version_not_less_than.js
 function isVersionNotLessThan(version, versionToCompare) {
   var aVersionArray = version.split('.').map(Number);
@@ -6971,26 +6975,26 @@ Syntax.DEFAULTS = {
 
 /***/ },
 
-/***/ 1483
+/***/ 2708
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(7516);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(37);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(6274);
-/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(298);
-/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(2372);
-/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(4946);
-/* harmony import */ var _utils_make_table_arrow_handler__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(2545);
-/* harmony import */ var _utils_prepare_attr_matcher__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(5419);
-/* harmony import */ var _formats_table_attributors_table__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(1028);
-/* harmony import */ var _formats_table_attributors_cell__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(4454);
-/* harmony import */ var _utils_insert_pr_above__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(9351);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(857);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3576);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(3533);
+/* harmony import */ var _formats_table__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3189);
+/* harmony import */ var _utils_is_defined__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6781);
+/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(5657);
+/* harmony import */ var _utils_make_table_arrow_handler__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(5964);
+/* harmony import */ var _utils_prepare_attr_matcher__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(3122);
+/* harmony import */ var _formats_table_attributors_table__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(7823);
+/* harmony import */ var _formats_table_attributors_cell__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(3175);
+/* harmony import */ var _utils_insert_pr_above__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(1680);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
@@ -7392,7 +7396,7 @@ function matchCell(node, delta) {
 
 /***/ },
 
-/***/ 7400
+/***/ 1037
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7403,24 +7407,24 @@ __webpack_require__.d(__webpack_exports__, {
 });
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(37);
+var core_quill = __webpack_require__(3576);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(6274);
+var core_module = __webpack_require__(3533);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(9733);
+var block = __webpack_require__(7259);
 // EXTERNAL MODULE: ./blots/container.js
-var container = __webpack_require__(5304);
+var container = __webpack_require__(1835);
 // EXTERNAL MODULE: ./utils/is_defined.js
-var is_defined = __webpack_require__(2372);
+var is_defined = __webpack_require__(6781);
 // EXTERNAL MODULE: ./formats/table/attributors/table.js
-var table = __webpack_require__(1028);
+var table = __webpack_require__(7823);
 // EXTERNAL MODULE: ./formats/table/get_id.js
-var get_id = __webpack_require__(384);
+var get_id = __webpack_require__(9162);
 // EXTERNAL MODULE: ./formats/table/toggle_attribute.js
-var toggle_attribute = __webpack_require__(5039);
+var toggle_attribute = __webpack_require__(6138);
 ;// ./formats/table/lite.js
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _readOnlyError(r) { throw new TypeError('"' + r + '" is read-only'); }
@@ -7893,9 +7897,9 @@ function tableId() {
 }
 
 // EXTERNAL MODULE: ./modules/clipboard.js
-var clipboard = __webpack_require__(4946);
+var clipboard = __webpack_require__(5657);
 // EXTERNAL MODULE: ./modules/table/utils/make_table_arrow_handler.js
-var make_table_arrow_handler = __webpack_require__(2545);
+var make_table_arrow_handler = __webpack_require__(5964);
 ;// ./modules/table/utils/insert_pr_below.js
 
 
@@ -7909,7 +7913,7 @@ function insertParagraphAbove(_ref) {
   quill.setSelection(range.index + 1, range.length, core_quill/* default */.Ay.sources.SILENT);
 }
 // EXTERNAL MODULE: ./modules/table/utils/insert_pr_above.js
-var insert_pr_above = __webpack_require__(9351);
+var insert_pr_above = __webpack_require__(1680);
 ;// ./modules/table/utils/table_side.js
 function tableSide(row, cell, offset) {
   if (row.prev == null && row.next == null) {
@@ -7927,9 +7931,9 @@ function tableSide(row, cell, offset) {
   return null;
 }
 // EXTERNAL MODULE: ./modules/table/utils/prepare_attr_matcher.js
-var prepare_attr_matcher = __webpack_require__(5419);
+var prepare_attr_matcher = __webpack_require__(3122);
 // EXTERNAL MODULE: ./formats/table/attributors/cell.js
-var cell = __webpack_require__(4454);
+var cell = __webpack_require__(3175);
 ;// ./modules/table/lite.js
 function lite_typeof(o) { "@babel/helpers - typeof"; return lite_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, lite_typeof(o); }
 function _defineProperty(e, r, t) { return (r = lite_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -8323,16 +8327,16 @@ function matchTable(node, delta) {
 
 /***/ },
 
-/***/ 9351
+/***/ 1680
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ insertParagraphBelow)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(3576);
 
 
 function insertParagraphBelow(_ref) {
@@ -8347,14 +8351,14 @@ function insertParagraphBelow(_ref) {
 
 /***/ },
 
-/***/ 2545
+/***/ 5964
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (/* binding */ makeTableArrowHandler)
 /* harmony export */ });
-/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(37);
+/* harmony import */ var _core_quill__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3576);
 
 function makeTableArrowHandler(up, formats) {
   return {
@@ -8395,7 +8399,7 @@ function makeTableArrowHandler(up, formats) {
 
 /***/ },
 
-/***/ 5419
+/***/ 3122
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8403,10 +8407,10 @@ function makeTableArrowHandler(up, formats) {
 /* harmony export */   A: () => (/* binding */ prepareCellAttributeMatcher),
 /* harmony export */   M: () => (/* binding */ prepareAttributeMatcher)
 /* harmony export */ });
-/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(7516);
-/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2962);
-/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1596);
-/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(4946);
+/* harmony import */ var parchment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(857);
+/* harmony import */ var _attributors_attributor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(8483);
+/* harmony import */ var _attributors_style_attributor__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(7557);
+/* harmony import */ var _clipboard__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(5657);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
@@ -8471,19 +8475,19 @@ function prepareCellAttributeMatcher(attributors) {
 
 /***/ },
 
-/***/ 6496
+/***/ 6581
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   A: () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(9732);
+/* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(3703);
 /* harmony import */ var quill_delta__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(quill_delta__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(1730);
-/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6274);
-/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(8583);
-/* harmony import */ var _utils_sanitize_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(4944);
+/* harmony import */ var _core_emitter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(5923);
+/* harmony import */ var _core_module__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(3533);
+/* harmony import */ var _utils_has_window__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(254);
+/* harmony import */ var _utils_sanitize_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(5457);
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -8628,7 +8632,7 @@ Uploader.DEFAULTS = {
 
 /***/ },
 
-/***/ 9872
+/***/ 2701
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8641,7 +8645,7 @@ function capitalize(text) {
 
 /***/ },
 
-/***/ 8583
+/***/ 254
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8655,7 +8659,7 @@ var hasWindow = function hasWindow() {
 
 /***/ },
 
-/***/ 2372
+/***/ 6781
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8668,7 +8672,7 @@ function isDefined(object) {
 
 /***/ },
 
-/***/ 6229
+/***/ 1420
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8700,7 +8704,7 @@ function isEqual(a, b) {
 
 /***/ },
 
-/***/ 4944
+/***/ 5457
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8768,7 +8772,7 @@ function sanitizeSvg(svgString) {
 
 /***/ },
 
-/***/ 7516
+/***/ 857
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -10646,7 +10650,7 @@ var TextBlot = /** @class */function (_super) {
 
 /***/ },
 
-/***/ 9540
+/***/ 9649
 (module, exports) {
 
 'use strict';
@@ -10989,7 +10993,7 @@ if ('undefined' !== typeof module) {
 
 /***/ },
 
-/***/ 1508
+/***/ 3645
 (module) {
 
 "use strict";
@@ -11043,7 +11047,7 @@ module.exports = function equal(a, b) {
 
 /***/ },
 
-/***/ 7840
+/***/ 8707
 (module) {
 
 /**
@@ -12188,7 +12192,7 @@ module.exports = diff;
 
 /***/ },
 
-/***/ 830
+/***/ 687
 (module, exports, __webpack_require__) {
 
 /* module decorator */ module = __webpack_require__.nmd(module);
@@ -13944,7 +13948,7 @@ module.exports = cloneDeep;
 
 /***/ },
 
-/***/ 4621
+/***/ 4128
 (module, exports, __webpack_require__) {
 
 /* module decorator */ module = __webpack_require__.nmd(module);
@@ -15929,14 +15933,15 @@ module.exports = merge;
 
 /***/ },
 
-/***/ 818
+/***/ 4371
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
+var __webpack_unused_export__;
 
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-const cloneDeep = __webpack_require__(830);
-const isEqual = __webpack_require__(1508);
+__webpack_unused_export__ = ({ value: true });
+const cloneDeep = __webpack_require__(687);
+const isEqual = __webpack_require__(3645);
 var AttributeMap;
 (function (AttributeMap) {
     function compose(a = {}, b = {}, keepNull = false) {
@@ -16022,21 +16027,21 @@ exports["default"] = AttributeMap;
 
 /***/ },
 
-/***/ 9732
+/***/ 3703
 (module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.AttributeMap = exports.OpIterator = exports.Op = void 0;
-const diff = __webpack_require__(7840);
-const cloneDeep = __webpack_require__(830);
-const isEqual = __webpack_require__(1508);
-const AttributeMap_1 = __webpack_require__(818);
+const diff = __webpack_require__(8707);
+const cloneDeep = __webpack_require__(687);
+const isEqual = __webpack_require__(3645);
+const AttributeMap_1 = __webpack_require__(4371);
 exports.AttributeMap = AttributeMap_1.default;
-const Op_1 = __webpack_require__(9071);
+const Op_1 = __webpack_require__(1458);
 exports.Op = Op_1.default;
-const OpIterator_1 = __webpack_require__(2253);
+const OpIterator_1 = __webpack_require__(7784);
 exports.OpIterator = OpIterator_1.default;
 const NULL_CHARACTER = String.fromCharCode(0); // Placeholder char for embed in diff()
 const getEmbedTypeAndData = (a, b) => {
@@ -16507,12 +16512,13 @@ if (true) {
 
 /***/ },
 
-/***/ 9071
+/***/ 1458
 (__unused_webpack_module, exports) {
 
 "use strict";
+var __webpack_unused_export__;
 
-Object.defineProperty(exports, "__esModule", ({ value: true }));
+__webpack_unused_export__ = ({ value: true });
 var Op;
 (function (Op) {
     function length(op) {
@@ -16536,13 +16542,14 @@ exports["default"] = Op;
 
 /***/ },
 
-/***/ 2253
+/***/ 7784
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
+var __webpack_unused_export__;
 
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-const Op_1 = __webpack_require__(9071);
+__webpack_unused_export__ = ({ value: true });
+const Op_1 = __webpack_require__(1458);
 class Iterator {
     constructor(ops) {
         this.ops = ops;
@@ -16649,202 +16656,202 @@ exports["default"] = Iterator;
 
 /***/ },
 
-/***/ 7278
+/***/ 533
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(3721);
+var parent = __webpack_require__(4246);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 4179
+/***/ 4076
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(6256);
+var parent = __webpack_require__(107);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 7087
+/***/ 8134
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(1906);
+var parent = __webpack_require__(5399);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 9094
+/***/ 7329
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(6981);
+var parent = __webpack_require__(142);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 6516
+/***/ 7687
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(5566);
-var entryUnbind = __webpack_require__(7252);
+__webpack_require__(5833);
+var entryUnbind = __webpack_require__(8253);
 
 module.exports = entryUnbind('Array', 'fill');
 
 
 /***/ },
 
-/***/ 8665
+/***/ 7158
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(2851);
-__webpack_require__(4899);
-var path = __webpack_require__(2816);
+__webpack_require__(7182);
+__webpack_require__(9616);
+var path = __webpack_require__(8209);
 
 module.exports = path.Array.from;
 
 
 /***/ },
 
-/***/ 9133
+/***/ 3864
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(673);
-var path = __webpack_require__(2816);
+__webpack_require__(2200);
+var path = __webpack_require__(8209);
 
 module.exports = path.Object.values;
 
 
 /***/ },
 
-/***/ 2316
+/***/ 7987
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-__webpack_require__(7460);
-var entryUnbind = __webpack_require__(7252);
+__webpack_require__(3191);
+var entryUnbind = __webpack_require__(8253);
 
 module.exports = entryUnbind('String', 'endsWith');
 
 
 /***/ },
 
-/***/ 4721
+/***/ 3094
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(2567);
+/* unused reexport */ __webpack_require__(8232);
 
 
 /***/ },
 
-/***/ 1832
+/***/ 7691
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(5926);
+/* unused reexport */ __webpack_require__(4621);
 
 
 /***/ },
 
-/***/ 2026
+/***/ 3607
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(7864);
+/* unused reexport */ __webpack_require__(5209);
 
 
 /***/ },
 
-/***/ 5757
+/***/ 5230
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-/* unused reexport */ __webpack_require__(979);
+/* unused reexport */ __webpack_require__(1408);
 
 
 /***/ },
 
-/***/ 2567
+/***/ 8232
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(7278);
+var parent = __webpack_require__(533);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 5926
+/***/ 4621
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(4179);
+var parent = __webpack_require__(4076);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 7864
+/***/ 5209
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(7087);
+var parent = __webpack_require__(8134);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 979
+/***/ 1408
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(9094);
+var parent = __webpack_require__(7329);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 5329
+/***/ 4780
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(5340);
-var tryToString = __webpack_require__(4262);
+var isCallable = __webpack_require__(1223);
+var tryToString = __webpack_require__(541);
 
 var $TypeError = TypeError;
 
@@ -16857,12 +16864,12 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 5993
+/***/ 7480
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isPossiblePrototype = __webpack_require__(3576);
+var isPossiblePrototype = __webpack_require__(1347);
 
 var $String = String;
 var $TypeError = TypeError;
@@ -16875,14 +16882,14 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 2642
+/***/ 4155
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(4458);
-var create = __webpack_require__(4473);
-var defineProperty = (__webpack_require__(3202).f);
+var wellKnownSymbol = __webpack_require__(5677);
+var create = __webpack_require__(8566);
+var defineProperty = (__webpack_require__(7727).f);
 
 var UNSCOPABLES = wellKnownSymbol('unscopables');
 var ArrayPrototype = Array.prototype;
@@ -16904,12 +16911,12 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 7786
+/***/ 1713
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isObject = __webpack_require__(1839);
+var isObject = __webpack_require__(604);
 
 var $String = String;
 var $TypeError = TypeError;
@@ -16923,14 +16930,14 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 5110
+/***/ 8907
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toObject = __webpack_require__(1260);
-var toAbsoluteIndex = __webpack_require__(4947);
-var lengthOfArrayLike = __webpack_require__(2909);
+var toObject = __webpack_require__(2655);
+var toAbsoluteIndex = __webpack_require__(3044);
+var lengthOfArrayLike = __webpack_require__(2524);
 
 // `Array.prototype.fill` method implementation
 // https://tc39.es/ecma262/#sec-array.prototype.fill
@@ -16948,23 +16955,23 @@ module.exports = function fill(value /* , start = 0, end = @length */) {
 
 /***/ },
 
-/***/ 971
+/***/ 506
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var bind = __webpack_require__(9501);
-var call = __webpack_require__(920);
-var toObject = __webpack_require__(1260);
-var callWithSafeIterationClosing = __webpack_require__(9260);
-var isArrayIteratorMethod = __webpack_require__(8882);
-var isConstructor = __webpack_require__(7986);
-var lengthOfArrayLike = __webpack_require__(2909);
-var createProperty = __webpack_require__(6593);
-var setArrayLength = __webpack_require__(2368);
-var getIterator = __webpack_require__(1486);
-var getIteratorMethod = __webpack_require__(210);
-var iteratorClose = __webpack_require__(1988);
+var bind = __webpack_require__(590);
+var call = __webpack_require__(4539);
+var toObject = __webpack_require__(2655);
+var callWithSafeIterationClosing = __webpack_require__(3913);
+var isArrayIteratorMethod = __webpack_require__(8895);
+var isConstructor = __webpack_require__(4019);
+var lengthOfArrayLike = __webpack_require__(2524);
+var createProperty = __webpack_require__(9130);
+var setArrayLength = __webpack_require__(8173);
+var getIterator = __webpack_require__(7155);
+var getIteratorMethod = __webpack_require__(877);
+var iteratorClose = __webpack_require__(6733);
 
 var $Array = Array;
 
@@ -17008,14 +17015,14 @@ module.exports = function from(arrayLike /* , mapfn = undefined, thisArg = undef
 
 /***/ },
 
-/***/ 7938
+/***/ 6535
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIndexedObject = __webpack_require__(1724);
-var toAbsoluteIndex = __webpack_require__(4947);
-var lengthOfArrayLike = __webpack_require__(2909);
+var toIndexedObject = __webpack_require__(5939);
+var toAbsoluteIndex = __webpack_require__(3044);
+var lengthOfArrayLike = __webpack_require__(2524);
 
 // `Array.prototype.{ indexOf, includes }` methods implementation
 var createMethod = function (IS_INCLUDES) {
@@ -17050,13 +17057,13 @@ module.exports = {
 
 /***/ },
 
-/***/ 2368
+/***/ 8173
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var isArray = __webpack_require__(2703);
+var DESCRIPTORS = __webpack_require__(1394);
+var isArray = __webpack_require__(3654);
 
 var $TypeError = TypeError;
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
@@ -17085,13 +17092,13 @@ module.exports = SILENT_ON_NON_WRITABLE_LENGTH_SET ? function (O, length) {
 
 /***/ },
 
-/***/ 9260
+/***/ 3913
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var anObject = __webpack_require__(7786);
-var iteratorClose = __webpack_require__(1988);
+var anObject = __webpack_require__(1713);
+var iteratorClose = __webpack_require__(6733);
 
 // call something on iterator step with safe closing on error
 module.exports = function (iterator, fn, value, ENTRIES) {
@@ -17105,12 +17112,12 @@ module.exports = function (iterator, fn, value, ENTRIES) {
 
 /***/ },
 
-/***/ 195
+/***/ 3550
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(4458);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var SAFE_CLOSING = false;
@@ -17156,12 +17163,12 @@ module.exports = function (exec, SKIP_CLOSING) {
 
 /***/ },
 
-/***/ 8833
+/***/ 8122
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
+var uncurryThis = __webpack_require__(5534);
 
 var toString = uncurryThis({}.toString);
 var stringSlice = uncurryThis(''.slice);
@@ -17173,15 +17180,15 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 1598
+/***/ 4845
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var TO_STRING_TAG_SUPPORT = __webpack_require__(4625);
-var isCallable = __webpack_require__(5340);
-var classofRaw = __webpack_require__(8833);
-var wellKnownSymbol = __webpack_require__(4458);
+var TO_STRING_TAG_SUPPORT = __webpack_require__(2510);
+var isCallable = __webpack_require__(1223);
+var classofRaw = __webpack_require__(8122);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 var $Object = Object;
@@ -17211,15 +17218,15 @@ module.exports = TO_STRING_TAG_SUPPORT ? classofRaw : function (it) {
 
 /***/ },
 
-/***/ 7889
+/***/ 1106
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var hasOwn = __webpack_require__(6450);
-var ownKeys = __webpack_require__(3792);
-var getOwnPropertyDescriptorModule = __webpack_require__(3944);
-var definePropertyModule = __webpack_require__(3202);
+var hasOwn = __webpack_require__(3063);
+var ownKeys = __webpack_require__(9053);
+var getOwnPropertyDescriptorModule = __webpack_require__(7997);
+var definePropertyModule = __webpack_require__(7727);
 
 module.exports = function (target, source, exceptions) {
   var keys = ownKeys(source);
@@ -17236,12 +17243,12 @@ module.exports = function (target, source, exceptions) {
 
 /***/ },
 
-/***/ 1593
+/***/ 9022
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(4458);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var MATCH = wellKnownSymbol('match');
 
@@ -17260,12 +17267,12 @@ module.exports = function (METHOD_NAME) {
 
 /***/ },
 
-/***/ 1864
+/***/ 8229
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(4562);
+var fails = __webpack_require__(5645);
 
 module.exports = !fails(function () {
   function F() { /* empty */ }
@@ -17277,7 +17284,7 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 9088
+/***/ 2091
 (module) {
 
 "use strict";
@@ -17291,14 +17298,14 @@ module.exports = function (value, done) {
 
 /***/ },
 
-/***/ 4648
+/***/ 4721
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var definePropertyModule = __webpack_require__(3202);
-var createPropertyDescriptor = __webpack_require__(8339);
+var DESCRIPTORS = __webpack_require__(1394);
+var definePropertyModule = __webpack_require__(7727);
+var createPropertyDescriptor = __webpack_require__(22);
 
 module.exports = DESCRIPTORS ? function (object, key, value) {
   return definePropertyModule.f(object, key, createPropertyDescriptor(1, value));
@@ -17310,7 +17317,7 @@ module.exports = DESCRIPTORS ? function (object, key, value) {
 
 /***/ },
 
-/***/ 8339
+/***/ 22
 (module) {
 
 "use strict";
@@ -17327,14 +17334,14 @@ module.exports = function (bitmap, value) {
 
 /***/ },
 
-/***/ 6593
+/***/ 9130
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var definePropertyModule = __webpack_require__(3202);
-var createPropertyDescriptor = __webpack_require__(8339);
+var DESCRIPTORS = __webpack_require__(1394);
+var definePropertyModule = __webpack_require__(7727);
+var createPropertyDescriptor = __webpack_require__(22);
 
 module.exports = function (object, key, value) {
   if (DESCRIPTORS) definePropertyModule.f(object, key, createPropertyDescriptor(0, value));
@@ -17344,15 +17351,15 @@ module.exports = function (object, key, value) {
 
 /***/ },
 
-/***/ 4357
+/***/ 4534
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(5340);
-var definePropertyModule = __webpack_require__(3202);
-var makeBuiltIn = __webpack_require__(6402);
-var defineGlobalProperty = __webpack_require__(1854);
+var isCallable = __webpack_require__(1223);
+var definePropertyModule = __webpack_require__(7727);
+var makeBuiltIn = __webpack_require__(4093);
+var defineGlobalProperty = __webpack_require__(1451);
 
 module.exports = function (O, key, value, options) {
   if (!options) options = {};
@@ -17380,12 +17387,12 @@ module.exports = function (O, key, value, options) {
 
 /***/ },
 
-/***/ 1854
+/***/ 1451
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
+var globalThis = __webpack_require__(654);
 
 // eslint-disable-next-line es/no-object-defineproperty -- safe
 var defineProperty = Object.defineProperty;
@@ -17401,12 +17408,12 @@ module.exports = function (key, value) {
 
 /***/ },
 
-/***/ 7613
+/***/ 1394
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(4562);
+var fails = __webpack_require__(5645);
 
 // Detect IE8's incomplete defineProperty implementation
 module.exports = !fails(function () {
@@ -17417,13 +17424,13 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 2534
+/***/ 5461
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var isObject = __webpack_require__(1839);
+var globalThis = __webpack_require__(654);
+var isObject = __webpack_require__(604);
 
 var document = globalThis.document;
 // typeof document.createElement is 'object' in old IE
@@ -17436,13 +17443,13 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 7252
+/***/ 8253
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var uncurryThis = __webpack_require__(9585);
+var globalThis = __webpack_require__(654);
+var uncurryThis = __webpack_require__(5534);
 
 module.exports = function (CONSTRUCTOR, METHOD) {
   return uncurryThis(globalThis[CONSTRUCTOR].prototype[METHOD]);
@@ -17451,7 +17458,7 @@ module.exports = function (CONSTRUCTOR, METHOD) {
 
 /***/ },
 
-/***/ 6554
+/***/ 561
 (module) {
 
 "use strict";
@@ -17470,12 +17477,12 @@ module.exports = [
 
 /***/ },
 
-/***/ 9292
+/***/ 7033
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
+var globalThis = __webpack_require__(654);
 
 var navigator = globalThis.navigator;
 var userAgent = navigator && navigator.userAgent;
@@ -17485,13 +17492,13 @@ module.exports = userAgent ? String(userAgent) : '';
 
 /***/ },
 
-/***/ 5568
+/***/ 137
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var userAgent = __webpack_require__(9292);
+var globalThis = __webpack_require__(654);
+var userAgent = __webpack_require__(7033);
 
 var process = globalThis.process;
 var Deno = globalThis.Deno;
@@ -17521,18 +17528,18 @@ module.exports = version;
 
 /***/ },
 
-/***/ 2477
+/***/ 9800
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var getOwnPropertyDescriptor = (__webpack_require__(3944).f);
-var createNonEnumerableProperty = __webpack_require__(4648);
-var defineBuiltIn = __webpack_require__(4357);
-var defineGlobalProperty = __webpack_require__(1854);
-var copyConstructorProperties = __webpack_require__(7889);
-var isForced = __webpack_require__(3833);
+var globalThis = __webpack_require__(654);
+var getOwnPropertyDescriptor = (__webpack_require__(7997).f);
+var createNonEnumerableProperty = __webpack_require__(4721);
+var defineBuiltIn = __webpack_require__(4534);
+var defineGlobalProperty = __webpack_require__(1451);
+var copyConstructorProperties = __webpack_require__(1106);
+var isForced = __webpack_require__(7334);
 
 /*
   options.target         - name of the target object
@@ -17584,7 +17591,7 @@ module.exports = function (options, source) {
 
 /***/ },
 
-/***/ 4562
+/***/ 5645
 (module) {
 
 "use strict";
@@ -17600,14 +17607,14 @@ module.exports = function (exec) {
 
 /***/ },
 
-/***/ 9501
+/***/ 590
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(7755);
-var aCallable = __webpack_require__(5329);
-var NATIVE_BIND = __webpack_require__(2991);
+var uncurryThis = __webpack_require__(118);
+var aCallable = __webpack_require__(4780);
+var NATIVE_BIND = __webpack_require__(62);
 
 var bind = uncurryThis(uncurryThis.bind);
 
@@ -17622,12 +17629,12 @@ module.exports = function (fn, that) {
 
 /***/ },
 
-/***/ 2991
+/***/ 62
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(4562);
+var fails = __webpack_require__(5645);
 
 module.exports = !fails(function () {
   // eslint-disable-next-line es/no-function-prototype-bind -- safe
@@ -17639,12 +17646,12 @@ module.exports = !fails(function () {
 
 /***/ },
 
-/***/ 920
+/***/ 4539
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_BIND = __webpack_require__(2991);
+var NATIVE_BIND = __webpack_require__(62);
 
 var call = Function.prototype.call;
 // eslint-disable-next-line es/no-function-prototype-bind -- safe
@@ -17655,13 +17662,13 @@ module.exports = NATIVE_BIND ? call.bind(call) : function () {
 
 /***/ },
 
-/***/ 2191
+/***/ 3828
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var hasOwn = __webpack_require__(6450);
+var DESCRIPTORS = __webpack_require__(1394);
+var hasOwn = __webpack_require__(3063);
 
 var FunctionPrototype = Function.prototype;
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
@@ -17681,13 +17688,13 @@ module.exports = {
 
 /***/ },
 
-/***/ 8369
+/***/ 2028
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var aCallable = __webpack_require__(5329);
+var uncurryThis = __webpack_require__(5534);
+var aCallable = __webpack_require__(4780);
 
 module.exports = function (object, key, method) {
   try {
@@ -17699,13 +17706,13 @@ module.exports = function (object, key, method) {
 
 /***/ },
 
-/***/ 7755
+/***/ 118
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classofRaw = __webpack_require__(8833);
-var uncurryThis = __webpack_require__(9585);
+var classofRaw = __webpack_require__(8122);
+var uncurryThis = __webpack_require__(5534);
 
 module.exports = function (fn) {
   // Nashorn bug:
@@ -17717,12 +17724,12 @@ module.exports = function (fn) {
 
 /***/ },
 
-/***/ 9585
+/***/ 5534
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_BIND = __webpack_require__(2991);
+var NATIVE_BIND = __webpack_require__(62);
 
 var FunctionPrototype = Function.prototype;
 var call = FunctionPrototype.call;
@@ -17738,13 +17745,13 @@ module.exports = NATIVE_BIND ? uncurryThisWithBind : function (fn) {
 
 /***/ },
 
-/***/ 3988
+/***/ 8805
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var isCallable = __webpack_require__(5340);
+var globalThis = __webpack_require__(654);
+var isCallable = __webpack_require__(1223);
 
 var aFunction = function (argument) {
   return isCallable(argument) ? argument : undefined;
@@ -17757,16 +17764,16 @@ module.exports = function (namespace, method) {
 
 /***/ },
 
-/***/ 210
+/***/ 877
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classof = __webpack_require__(1598);
-var getMethod = __webpack_require__(2561);
-var isNullOrUndefined = __webpack_require__(4158);
-var Iterators = __webpack_require__(5836);
-var wellKnownSymbol = __webpack_require__(4458);
+var classof = __webpack_require__(4845);
+var getMethod = __webpack_require__(8664);
+var isNullOrUndefined = __webpack_require__(4859);
+var Iterators = __webpack_require__(1739);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var ITERATOR = wellKnownSymbol('iterator');
 
@@ -17779,16 +17786,16 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 1486
+/***/ 7155
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(920);
-var aCallable = __webpack_require__(5329);
-var anObject = __webpack_require__(7786);
-var tryToString = __webpack_require__(4262);
-var getIteratorMethod = __webpack_require__(210);
+var call = __webpack_require__(4539);
+var aCallable = __webpack_require__(4780);
+var anObject = __webpack_require__(1713);
+var tryToString = __webpack_require__(541);
+var getIteratorMethod = __webpack_require__(877);
 
 var $TypeError = TypeError;
 
@@ -17801,13 +17808,13 @@ module.exports = function (argument, usingIterator) {
 
 /***/ },
 
-/***/ 2561
+/***/ 8664
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var aCallable = __webpack_require__(5329);
-var isNullOrUndefined = __webpack_require__(4158);
+var aCallable = __webpack_require__(4780);
+var isNullOrUndefined = __webpack_require__(4859);
 
 // `GetMethod` abstract operation
 // https://tc39.es/ecma262/#sec-getmethod
@@ -17819,7 +17826,7 @@ module.exports = function (V, P) {
 
 /***/ },
 
-/***/ 5341
+/***/ 654
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
@@ -17843,13 +17850,13 @@ module.exports =
 
 /***/ },
 
-/***/ 6450
+/***/ 3063
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var toObject = __webpack_require__(1260);
+var uncurryThis = __webpack_require__(5534);
+var toObject = __webpack_require__(2655);
 
 var hasOwnProperty = uncurryThis({}.hasOwnProperty);
 
@@ -17863,7 +17870,7 @@ module.exports = Object.hasOwn || function hasOwn(it, key) {
 
 /***/ },
 
-/***/ 180
+/***/ 9319
 (module) {
 
 "use strict";
@@ -17873,26 +17880,26 @@ module.exports = {};
 
 /***/ },
 
-/***/ 7122
+/***/ 1999
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(3988);
+var getBuiltIn = __webpack_require__(8805);
 
 module.exports = getBuiltIn('document', 'documentElement');
 
 
 /***/ },
 
-/***/ 3046
+/***/ 8763
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var fails = __webpack_require__(4562);
-var createElement = __webpack_require__(2534);
+var DESCRIPTORS = __webpack_require__(1394);
+var fails = __webpack_require__(5645);
+var createElement = __webpack_require__(5461);
 
 // Thanks to IE8 for its funny defineProperty
 module.exports = !DESCRIPTORS && !fails(function () {
@@ -17905,14 +17912,14 @@ module.exports = !DESCRIPTORS && !fails(function () {
 
 /***/ },
 
-/***/ 3776
+/***/ 8701
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var fails = __webpack_require__(4562);
-var classof = __webpack_require__(8833);
+var uncurryThis = __webpack_require__(5534);
+var fails = __webpack_require__(5645);
+var classof = __webpack_require__(8122);
 
 var $Object = Object;
 var split = uncurryThis(''.split);
@@ -17929,14 +17936,14 @@ module.exports = fails(function () {
 
 /***/ },
 
-/***/ 3285
+/***/ 6248
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var isCallable = __webpack_require__(5340);
-var store = __webpack_require__(5350);
+var uncurryThis = __webpack_require__(5534);
+var isCallable = __webpack_require__(1223);
+var store = __webpack_require__(387);
 
 var functionToString = uncurryThis(Function.toString);
 
@@ -17952,19 +17959,19 @@ module.exports = store.inspectSource;
 
 /***/ },
 
-/***/ 1662
+/***/ 983
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var NATIVE_WEAK_MAP = __webpack_require__(3769);
-var globalThis = __webpack_require__(5341);
-var isObject = __webpack_require__(1839);
-var createNonEnumerableProperty = __webpack_require__(4648);
-var hasOwn = __webpack_require__(6450);
-var shared = __webpack_require__(5350);
-var sharedKey = __webpack_require__(4536);
-var hiddenKeys = __webpack_require__(180);
+var NATIVE_WEAK_MAP = __webpack_require__(840);
+var globalThis = __webpack_require__(654);
+var isObject = __webpack_require__(604);
+var createNonEnumerableProperty = __webpack_require__(4721);
+var hasOwn = __webpack_require__(3063);
+var shared = __webpack_require__(387);
+var sharedKey = __webpack_require__(8026);
+var hiddenKeys = __webpack_require__(9319);
 
 var OBJECT_ALREADY_INITIALIZED = 'Object already initialized';
 var TypeError = globalThis.TypeError;
@@ -18031,13 +18038,13 @@ module.exports = {
 
 /***/ },
 
-/***/ 8882
+/***/ 8895
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(4458);
-var Iterators = __webpack_require__(5836);
+var wellKnownSymbol = __webpack_require__(5677);
+var Iterators = __webpack_require__(1739);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var ArrayPrototype = Array.prototype;
@@ -18050,12 +18057,12 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 2703
+/***/ 3654
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classof = __webpack_require__(8833);
+var classof = __webpack_require__(8122);
 
 // `IsArray` abstract operation
 // https://tc39.es/ecma262/#sec-isarray
@@ -18067,7 +18074,7 @@ module.exports = Array.isArray || function isArray(argument) {
 
 /***/ },
 
-/***/ 5340
+/***/ 1223
 (module) {
 
 "use strict";
@@ -18087,17 +18094,17 @@ module.exports = typeof documentAll == 'undefined' && documentAll !== undefined 
 
 /***/ },
 
-/***/ 7986
+/***/ 4019
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var fails = __webpack_require__(4562);
-var isCallable = __webpack_require__(5340);
-var classof = __webpack_require__(1598);
-var getBuiltIn = __webpack_require__(3988);
-var inspectSource = __webpack_require__(3285);
+var uncurryThis = __webpack_require__(5534);
+var fails = __webpack_require__(5645);
+var isCallable = __webpack_require__(1223);
+var classof = __webpack_require__(4845);
+var getBuiltIn = __webpack_require__(8805);
+var inspectSource = __webpack_require__(6248);
 
 var noop = function () { /* empty */ };
 var construct = getBuiltIn('Reflect', 'construct');
@@ -18147,13 +18154,13 @@ module.exports = !construct || fails(function () {
 
 /***/ },
 
-/***/ 3833
+/***/ 7334
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(4562);
-var isCallable = __webpack_require__(5340);
+var fails = __webpack_require__(5645);
+var isCallable = __webpack_require__(1223);
 
 var replacement = /#|\.prototype\./;
 
@@ -18178,7 +18185,7 @@ module.exports = isForced;
 
 /***/ },
 
-/***/ 4158
+/***/ 4859
 (module) {
 
 "use strict";
@@ -18192,12 +18199,12 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 1839
+/***/ 604
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isCallable = __webpack_require__(5340);
+var isCallable = __webpack_require__(1223);
 
 module.exports = function (it) {
   return typeof it == 'object' ? it !== null : isCallable(it);
@@ -18206,12 +18213,12 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 3576
+/***/ 1347
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isObject = __webpack_require__(1839);
+var isObject = __webpack_require__(604);
 
 module.exports = function (argument) {
   return isObject(argument) || argument === null;
@@ -18220,7 +18227,7 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 5494
+/***/ 2017
 (module) {
 
 "use strict";
@@ -18230,14 +18237,14 @@ module.exports = false;
 
 /***/ },
 
-/***/ 5321
+/***/ 2230
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isObject = __webpack_require__(1839);
-var classof = __webpack_require__(8833);
-var wellKnownSymbol = __webpack_require__(4458);
+var isObject = __webpack_require__(604);
+var classof = __webpack_require__(8122);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var MATCH = wellKnownSymbol('match');
 
@@ -18251,15 +18258,15 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 9888
+/***/ 211
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(3988);
-var isCallable = __webpack_require__(5340);
-var isPrototypeOf = __webpack_require__(2594);
-var USE_SYMBOL_AS_UID = __webpack_require__(7777);
+var getBuiltIn = __webpack_require__(8805);
+var isCallable = __webpack_require__(1223);
+var isPrototypeOf = __webpack_require__(2608);
+var USE_SYMBOL_AS_UID = __webpack_require__(3234);
 
 var $Object = Object;
 
@@ -18273,14 +18280,14 @@ module.exports = USE_SYMBOL_AS_UID ? function (it) {
 
 /***/ },
 
-/***/ 1988
+/***/ 6733
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(920);
-var anObject = __webpack_require__(7786);
-var getMethod = __webpack_require__(2561);
+var call = __webpack_require__(4539);
+var anObject = __webpack_require__(1713);
+var getMethod = __webpack_require__(8664);
 
 module.exports = function (iterator, kind, value) {
   var innerResult, innerError;
@@ -18305,16 +18312,16 @@ module.exports = function (iterator, kind, value) {
 
 /***/ },
 
-/***/ 9111
+/***/ 6124
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var IteratorPrototype = (__webpack_require__(3026).IteratorPrototype);
-var create = __webpack_require__(4473);
-var createPropertyDescriptor = __webpack_require__(8339);
-var setToStringTag = __webpack_require__(5690);
-var Iterators = __webpack_require__(5836);
+var IteratorPrototype = (__webpack_require__(6063).IteratorPrototype);
+var create = __webpack_require__(8566);
+var createPropertyDescriptor = __webpack_require__(22);
+var setToStringTag = __webpack_require__(6393);
+var Iterators = __webpack_require__(1739);
 
 var returnThis = function () { return this; };
 
@@ -18329,25 +18336,25 @@ module.exports = function (IteratorConstructor, NAME, next, ENUMERABLE_NEXT) {
 
 /***/ },
 
-/***/ 8065
+/***/ 1618
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(2477);
-var call = __webpack_require__(920);
-var IS_PURE = __webpack_require__(5494);
-var FunctionName = __webpack_require__(2191);
-var isCallable = __webpack_require__(5340);
-var createIteratorConstructor = __webpack_require__(9111);
-var getPrototypeOf = __webpack_require__(90);
-var setPrototypeOf = __webpack_require__(9246);
-var setToStringTag = __webpack_require__(5690);
-var createNonEnumerableProperty = __webpack_require__(4648);
-var defineBuiltIn = __webpack_require__(4357);
-var wellKnownSymbol = __webpack_require__(4458);
-var Iterators = __webpack_require__(5836);
-var IteratorsCore = __webpack_require__(3026);
+var $ = __webpack_require__(9800);
+var call = __webpack_require__(4539);
+var IS_PURE = __webpack_require__(2017);
+var FunctionName = __webpack_require__(3828);
+var isCallable = __webpack_require__(1223);
+var createIteratorConstructor = __webpack_require__(6124);
+var getPrototypeOf = __webpack_require__(2481);
+var setPrototypeOf = __webpack_require__(3965);
+var setToStringTag = __webpack_require__(6393);
+var createNonEnumerableProperty = __webpack_require__(4721);
+var defineBuiltIn = __webpack_require__(4534);
+var wellKnownSymbol = __webpack_require__(5677);
+var Iterators = __webpack_require__(1739);
+var IteratorsCore = __webpack_require__(6063);
 
 var PROPER_FUNCTION_NAME = FunctionName.PROPER;
 var CONFIGURABLE_FUNCTION_NAME = FunctionName.CONFIGURABLE;
@@ -18439,19 +18446,19 @@ module.exports = function (Iterable, NAME, IteratorConstructor, next, DEFAULT, I
 
 /***/ },
 
-/***/ 3026
+/***/ 6063
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var fails = __webpack_require__(4562);
-var isCallable = __webpack_require__(5340);
-var isObject = __webpack_require__(1839);
-var create = __webpack_require__(4473);
-var getPrototypeOf = __webpack_require__(90);
-var defineBuiltIn = __webpack_require__(4357);
-var wellKnownSymbol = __webpack_require__(4458);
-var IS_PURE = __webpack_require__(5494);
+var fails = __webpack_require__(5645);
+var isCallable = __webpack_require__(1223);
+var isObject = __webpack_require__(604);
+var create = __webpack_require__(8566);
+var getPrototypeOf = __webpack_require__(2481);
+var defineBuiltIn = __webpack_require__(4534);
+var wellKnownSymbol = __webpack_require__(5677);
+var IS_PURE = __webpack_require__(2017);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var BUGGY_SAFARI_ITERATORS = false;
@@ -18496,7 +18503,7 @@ module.exports = {
 
 /***/ },
 
-/***/ 5836
+/***/ 1739
 (module) {
 
 "use strict";
@@ -18506,12 +18513,12 @@ module.exports = {};
 
 /***/ },
 
-/***/ 2909
+/***/ 2524
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toLength = __webpack_require__(5851);
+var toLength = __webpack_require__(6616);
 
 // `LengthOfArrayLike` abstract operation
 // https://tc39.es/ecma262/#sec-lengthofarraylike
@@ -18522,19 +18529,19 @@ module.exports = function (obj) {
 
 /***/ },
 
-/***/ 6402
+/***/ 4093
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var fails = __webpack_require__(4562);
-var isCallable = __webpack_require__(5340);
-var hasOwn = __webpack_require__(6450);
-var DESCRIPTORS = __webpack_require__(7613);
-var CONFIGURABLE_FUNCTION_NAME = (__webpack_require__(2191).CONFIGURABLE);
-var inspectSource = __webpack_require__(3285);
-var InternalStateModule = __webpack_require__(1662);
+var uncurryThis = __webpack_require__(5534);
+var fails = __webpack_require__(5645);
+var isCallable = __webpack_require__(1223);
+var hasOwn = __webpack_require__(3063);
+var DESCRIPTORS = __webpack_require__(1394);
+var CONFIGURABLE_FUNCTION_NAME = (__webpack_require__(3828).CONFIGURABLE);
+var inspectSource = __webpack_require__(6248);
+var InternalStateModule = __webpack_require__(983);
 
 var enforceInternalState = InternalStateModule.enforce;
 var getInternalState = InternalStateModule.get;
@@ -18585,7 +18592,7 @@ Function.prototype.toString = makeBuiltIn(function toString() {
 
 /***/ },
 
-/***/ 3422
+/***/ 227
 (module) {
 
 "use strict";
@@ -18604,12 +18611,12 @@ module.exports = Math.trunc || function trunc(x) {
 
 /***/ },
 
-/***/ 6052
+/***/ 8425
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isRegExp = __webpack_require__(5321);
+var isRegExp = __webpack_require__(2230);
 
 var $TypeError = TypeError;
 
@@ -18622,19 +18629,19 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 4473
+/***/ 8566
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* global ActiveXObject -- old IE, WSH */
-var anObject = __webpack_require__(7786);
-var definePropertiesModule = __webpack_require__(6158);
-var enumBugKeys = __webpack_require__(6554);
-var hiddenKeys = __webpack_require__(180);
-var html = __webpack_require__(7122);
-var documentCreateElement = __webpack_require__(2534);
-var sharedKey = __webpack_require__(4536);
+var anObject = __webpack_require__(1713);
+var definePropertiesModule = __webpack_require__(3459);
+var enumBugKeys = __webpack_require__(561);
+var hiddenKeys = __webpack_require__(9319);
+var html = __webpack_require__(1999);
+var documentCreateElement = __webpack_require__(5461);
+var sharedKey = __webpack_require__(8026);
 
 var GT = '>';
 var LT = '<';
@@ -18715,17 +18722,17 @@ module.exports = Object.create || function create(O, Properties) {
 
 /***/ },
 
-/***/ 6158
+/***/ 3459
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(5331);
-var definePropertyModule = __webpack_require__(3202);
-var anObject = __webpack_require__(7786);
-var toIndexedObject = __webpack_require__(1724);
-var objectKeys = __webpack_require__(8689);
+var DESCRIPTORS = __webpack_require__(1394);
+var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(8460);
+var definePropertyModule = __webpack_require__(7727);
+var anObject = __webpack_require__(1713);
+var toIndexedObject = __webpack_require__(5939);
+var objectKeys = __webpack_require__(4966);
 
 // `Object.defineProperties` method
 // https://tc39.es/ecma262/#sec-object.defineproperties
@@ -18744,16 +18751,16 @@ exports.f = DESCRIPTORS && !V8_PROTOTYPE_DEFINE_BUG ? Object.defineProperties : 
 
 /***/ },
 
-/***/ 3202
+/***/ 7727
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var IE8_DOM_DEFINE = __webpack_require__(3046);
-var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(5331);
-var anObject = __webpack_require__(7786);
-var toPropertyKey = __webpack_require__(1768);
+var DESCRIPTORS = __webpack_require__(1394);
+var IE8_DOM_DEFINE = __webpack_require__(8763);
+var V8_PROTOTYPE_DEFINE_BUG = __webpack_require__(8460);
+var anObject = __webpack_require__(1713);
+var toPropertyKey = __webpack_require__(6091);
 
 var $TypeError = TypeError;
 // eslint-disable-next-line es/no-object-defineproperty -- safe
@@ -18796,19 +18803,19 @@ exports.f = DESCRIPTORS ? V8_PROTOTYPE_DEFINE_BUG ? function defineProperty(O, P
 
 /***/ },
 
-/***/ 3944
+/***/ 7997
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var call = __webpack_require__(920);
-var propertyIsEnumerableModule = __webpack_require__(2592);
-var createPropertyDescriptor = __webpack_require__(8339);
-var toIndexedObject = __webpack_require__(1724);
-var toPropertyKey = __webpack_require__(1768);
-var hasOwn = __webpack_require__(6450);
-var IE8_DOM_DEFINE = __webpack_require__(3046);
+var DESCRIPTORS = __webpack_require__(1394);
+var call = __webpack_require__(4539);
+var propertyIsEnumerableModule = __webpack_require__(1903);
+var createPropertyDescriptor = __webpack_require__(22);
+var toIndexedObject = __webpack_require__(5939);
+var toPropertyKey = __webpack_require__(6091);
+var hasOwn = __webpack_require__(3063);
+var IE8_DOM_DEFINE = __webpack_require__(8763);
 
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
 var $getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
@@ -18827,13 +18834,13 @@ exports.f = DESCRIPTORS ? $getOwnPropertyDescriptor : function getOwnPropertyDes
 
 /***/ },
 
-/***/ 9149
+/***/ 2690
 (__unused_webpack_module, exports, __webpack_require__) {
 
 "use strict";
 
-var internalObjectKeys = __webpack_require__(5699);
-var enumBugKeys = __webpack_require__(6554);
+var internalObjectKeys = __webpack_require__(3146);
+var enumBugKeys = __webpack_require__(561);
 
 var hiddenKeys = enumBugKeys.concat('length', 'prototype');
 
@@ -18847,7 +18854,7 @@ exports.f = Object.getOwnPropertyNames || function getOwnPropertyNames(O) {
 
 /***/ },
 
-/***/ 4380
+/***/ 7831
 (__unused_webpack_module, exports) {
 
 "use strict";
@@ -18858,16 +18865,16 @@ exports.f = Object.getOwnPropertySymbols;
 
 /***/ },
 
-/***/ 90
+/***/ 2481
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var hasOwn = __webpack_require__(6450);
-var isCallable = __webpack_require__(5340);
-var toObject = __webpack_require__(1260);
-var sharedKey = __webpack_require__(4536);
-var CORRECT_PROTOTYPE_GETTER = __webpack_require__(1864);
+var hasOwn = __webpack_require__(3063);
+var isCallable = __webpack_require__(1223);
+var toObject = __webpack_require__(2655);
+var sharedKey = __webpack_require__(8026);
+var CORRECT_PROTOTYPE_GETTER = __webpack_require__(8229);
 
 var IE_PROTO = sharedKey('IE_PROTO');
 var $Object = Object;
@@ -18888,28 +18895,28 @@ module.exports = CORRECT_PROTOTYPE_GETTER ? $Object.getPrototypeOf : function (O
 
 /***/ },
 
-/***/ 2594
+/***/ 2608
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
+var uncurryThis = __webpack_require__(5534);
 
 module.exports = uncurryThis({}.isPrototypeOf);
 
 
 /***/ },
 
-/***/ 5699
+/***/ 3146
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var hasOwn = __webpack_require__(6450);
-var toIndexedObject = __webpack_require__(1724);
-var indexOf = (__webpack_require__(7938).indexOf);
-var hiddenKeys = __webpack_require__(180);
+var uncurryThis = __webpack_require__(5534);
+var hasOwn = __webpack_require__(3063);
+var toIndexedObject = __webpack_require__(5939);
+var indexOf = (__webpack_require__(6535).indexOf);
+var hiddenKeys = __webpack_require__(9319);
 
 var push = uncurryThis([].push);
 
@@ -18929,13 +18936,13 @@ module.exports = function (object, names) {
 
 /***/ },
 
-/***/ 8689
+/***/ 4966
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var internalObjectKeys = __webpack_require__(5699);
-var enumBugKeys = __webpack_require__(6554);
+var internalObjectKeys = __webpack_require__(3146);
+var enumBugKeys = __webpack_require__(561);
 
 // `Object.keys` method
 // https://tc39.es/ecma262/#sec-object.keys
@@ -18947,7 +18954,7 @@ module.exports = Object.keys || function keys(O) {
 
 /***/ },
 
-/***/ 2592
+/***/ 1903
 (__unused_webpack_module, exports) {
 
 "use strict";
@@ -18969,16 +18976,16 @@ exports.f = NASHORN_BUG ? function propertyIsEnumerable(V) {
 
 /***/ },
 
-/***/ 9246
+/***/ 3965
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable no-proto -- safe */
-var uncurryThisAccessor = __webpack_require__(8369);
-var isObject = __webpack_require__(1839);
-var requireObjectCoercible = __webpack_require__(6677);
-var aPossiblePrototype = __webpack_require__(5993);
+var uncurryThisAccessor = __webpack_require__(2028);
+var isObject = __webpack_require__(604);
+var requireObjectCoercible = __webpack_require__(2860);
+var aPossiblePrototype = __webpack_require__(7480);
 
 // `Object.setPrototypeOf` method
 // https://tc39.es/ecma262/#sec-object.setprototypeof
@@ -19006,18 +19013,18 @@ module.exports = Object.setPrototypeOf || ('__proto__' in {} ? function () {
 
 /***/ },
 
-/***/ 8396
+/***/ 5703
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var fails = __webpack_require__(4562);
-var uncurryThis = __webpack_require__(9585);
-var objectGetPrototypeOf = __webpack_require__(90);
-var objectKeys = __webpack_require__(8689);
-var toIndexedObject = __webpack_require__(1724);
-var $propertyIsEnumerable = (__webpack_require__(2592).f);
+var DESCRIPTORS = __webpack_require__(1394);
+var fails = __webpack_require__(5645);
+var uncurryThis = __webpack_require__(5534);
+var objectGetPrototypeOf = __webpack_require__(2481);
+var objectKeys = __webpack_require__(4966);
+var toIndexedObject = __webpack_require__(5939);
+var $propertyIsEnumerable = (__webpack_require__(1903).f);
 
 var propertyIsEnumerable = uncurryThis($propertyIsEnumerable);
 var push = uncurryThis([].push);
@@ -19063,14 +19070,14 @@ module.exports = {
 
 /***/ },
 
-/***/ 9215
+/***/ 6280
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(920);
-var isCallable = __webpack_require__(5340);
-var isObject = __webpack_require__(1839);
+var call = __webpack_require__(4539);
+var isCallable = __webpack_require__(1223);
+var isObject = __webpack_require__(604);
 
 var $TypeError = TypeError;
 
@@ -19087,16 +19094,16 @@ module.exports = function (input, pref) {
 
 /***/ },
 
-/***/ 3792
+/***/ 9053
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var getBuiltIn = __webpack_require__(3988);
-var uncurryThis = __webpack_require__(9585);
-var getOwnPropertyNamesModule = __webpack_require__(9149);
-var getOwnPropertySymbolsModule = __webpack_require__(4380);
-var anObject = __webpack_require__(7786);
+var getBuiltIn = __webpack_require__(8805);
+var uncurryThis = __webpack_require__(5534);
+var getOwnPropertyNamesModule = __webpack_require__(2690);
+var getOwnPropertySymbolsModule = __webpack_require__(7831);
+var anObject = __webpack_require__(1713);
 
 var concat = uncurryThis([].concat);
 
@@ -19110,24 +19117,24 @@ module.exports = getBuiltIn('Reflect', 'ownKeys') || function ownKeys(it) {
 
 /***/ },
 
-/***/ 2816
+/***/ 8209
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
+var globalThis = __webpack_require__(654);
 
 module.exports = globalThis;
 
 
 /***/ },
 
-/***/ 6677
+/***/ 2860
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var isNullOrUndefined = __webpack_require__(4158);
+var isNullOrUndefined = __webpack_require__(4859);
 
 var $TypeError = TypeError;
 
@@ -19141,14 +19148,14 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 5690
+/***/ 6393
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var defineProperty = (__webpack_require__(3202).f);
-var hasOwn = __webpack_require__(6450);
-var wellKnownSymbol = __webpack_require__(4458);
+var defineProperty = (__webpack_require__(7727).f);
+var hasOwn = __webpack_require__(3063);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 
@@ -19162,13 +19169,13 @@ module.exports = function (target, TAG, STATIC) {
 
 /***/ },
 
-/***/ 4536
+/***/ 8026
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var shared = __webpack_require__(5434);
-var uid = __webpack_require__(2017);
+var shared = __webpack_require__(67);
+var uid = __webpack_require__(5774);
 
 var keys = shared('keys');
 
@@ -19179,14 +19186,14 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 5350
+/***/ 387
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var IS_PURE = __webpack_require__(5494);
-var globalThis = __webpack_require__(5341);
-var defineGlobalProperty = __webpack_require__(1854);
+var IS_PURE = __webpack_require__(2017);
+var globalThis = __webpack_require__(654);
+var defineGlobalProperty = __webpack_require__(1451);
 
 var SHARED = '__core-js_shared__';
 var store = module.exports = globalThis[SHARED] || defineGlobalProperty(SHARED, {});
@@ -19202,12 +19209,12 @@ var store = module.exports = globalThis[SHARED] || defineGlobalProperty(SHARED, 
 
 /***/ },
 
-/***/ 5434
+/***/ 67
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var store = __webpack_require__(5350);
+var store = __webpack_require__(387);
 
 module.exports = function (key, value) {
   return store[key] || (store[key] = value || {});
@@ -19216,15 +19223,15 @@ module.exports = function (key, value) {
 
 /***/ },
 
-/***/ 2788
+/***/ 6253
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
-var toIntegerOrInfinity = __webpack_require__(1464);
-var toString = __webpack_require__(7162);
-var requireObjectCoercible = __webpack_require__(6677);
+var uncurryThis = __webpack_require__(5534);
+var toIntegerOrInfinity = __webpack_require__(9729);
+var toString = __webpack_require__(9753);
+var requireObjectCoercible = __webpack_require__(2860);
 
 var charAt = uncurryThis(''.charAt);
 var charCodeAt = uncurryThis(''.charCodeAt);
@@ -19261,15 +19268,15 @@ module.exports = {
 
 /***/ },
 
-/***/ 8320
+/***/ 3481
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable es/no-symbol -- required for testing */
-var V8_VERSION = __webpack_require__(5568);
-var fails = __webpack_require__(4562);
-var globalThis = __webpack_require__(5341);
+var V8_VERSION = __webpack_require__(137);
+var fails = __webpack_require__(5645);
+var globalThis = __webpack_require__(654);
 
 var $String = globalThis.String;
 
@@ -19288,12 +19295,12 @@ module.exports = !!Object.getOwnPropertySymbols && !fails(function () {
 
 /***/ },
 
-/***/ 4947
+/***/ 3044
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIntegerOrInfinity = __webpack_require__(1464);
+var toIntegerOrInfinity = __webpack_require__(9729);
 
 var max = Math.max;
 var min = Math.min;
@@ -19309,14 +19316,14 @@ module.exports = function (index, length) {
 
 /***/ },
 
-/***/ 1724
+/***/ 5939
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 // toObject with fallback for non-array-like ES3 strings
-var IndexedObject = __webpack_require__(3776);
-var requireObjectCoercible = __webpack_require__(6677);
+var IndexedObject = __webpack_require__(8701);
+var requireObjectCoercible = __webpack_require__(2860);
 
 module.exports = function (it) {
   return IndexedObject(requireObjectCoercible(it));
@@ -19325,12 +19332,12 @@ module.exports = function (it) {
 
 /***/ },
 
-/***/ 1464
+/***/ 9729
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var trunc = __webpack_require__(3422);
+var trunc = __webpack_require__(227);
 
 // `ToIntegerOrInfinity` abstract operation
 // https://tc39.es/ecma262/#sec-tointegerorinfinity
@@ -19343,12 +19350,12 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 5851
+/***/ 6616
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toIntegerOrInfinity = __webpack_require__(1464);
+var toIntegerOrInfinity = __webpack_require__(9729);
 
 var min = Math.min;
 
@@ -19362,12 +19369,12 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 1260
+/***/ 2655
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var requireObjectCoercible = __webpack_require__(6677);
+var requireObjectCoercible = __webpack_require__(2860);
 
 var $Object = Object;
 
@@ -19380,17 +19387,17 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 1042
+/***/ 2711
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var call = __webpack_require__(920);
-var isObject = __webpack_require__(1839);
-var isSymbol = __webpack_require__(9888);
-var getMethod = __webpack_require__(2561);
-var ordinaryToPrimitive = __webpack_require__(9215);
-var wellKnownSymbol = __webpack_require__(4458);
+var call = __webpack_require__(4539);
+var isObject = __webpack_require__(604);
+var isSymbol = __webpack_require__(211);
+var getMethod = __webpack_require__(8664);
+var ordinaryToPrimitive = __webpack_require__(6280);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var $TypeError = TypeError;
 var TO_PRIMITIVE = wellKnownSymbol('toPrimitive');
@@ -19414,13 +19421,13 @@ module.exports = function (input, pref) {
 
 /***/ },
 
-/***/ 1768
+/***/ 6091
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var toPrimitive = __webpack_require__(1042);
-var isSymbol = __webpack_require__(9888);
+var toPrimitive = __webpack_require__(2711);
+var isSymbol = __webpack_require__(211);
 
 // `ToPropertyKey` abstract operation
 // https://tc39.es/ecma262/#sec-topropertykey
@@ -19432,12 +19439,12 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 4625
+/***/ 2510
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var wellKnownSymbol = __webpack_require__(4458);
+var wellKnownSymbol = __webpack_require__(5677);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
 var test = {};
@@ -19449,12 +19456,12 @@ module.exports = String(test) === '[object z]';
 
 /***/ },
 
-/***/ 7162
+/***/ 9753
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var classof = __webpack_require__(1598);
+var classof = __webpack_require__(4845);
 
 var $String = String;
 
@@ -19466,7 +19473,7 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 4262
+/***/ 541
 (module) {
 
 "use strict";
@@ -19484,12 +19491,12 @@ module.exports = function (argument) {
 
 /***/ },
 
-/***/ 2017
+/***/ 5774
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var uncurryThis = __webpack_require__(9585);
+var uncurryThis = __webpack_require__(5534);
 
 var id = 0;
 var postfix = Math.random();
@@ -19502,13 +19509,13 @@ module.exports = function (key) {
 
 /***/ },
 
-/***/ 7777
+/***/ 3234
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
 /* eslint-disable es/no-symbol -- required for testing */
-var NATIVE_SYMBOL = __webpack_require__(8320);
+var NATIVE_SYMBOL = __webpack_require__(3481);
 
 module.exports = NATIVE_SYMBOL &&
   !Symbol.sham &&
@@ -19517,13 +19524,13 @@ module.exports = NATIVE_SYMBOL &&
 
 /***/ },
 
-/***/ 5331
+/***/ 8460
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var DESCRIPTORS = __webpack_require__(7613);
-var fails = __webpack_require__(4562);
+var DESCRIPTORS = __webpack_require__(1394);
+var fails = __webpack_require__(5645);
 
 // V8 ~ Chrome 36-
 // https://bugs.chromium.org/p/v8/issues/detail?id=3334
@@ -19538,13 +19545,13 @@ module.exports = DESCRIPTORS && fails(function () {
 
 /***/ },
 
-/***/ 3769
+/***/ 840
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var isCallable = __webpack_require__(5340);
+var globalThis = __webpack_require__(654);
+var isCallable = __webpack_require__(1223);
 
 var WeakMap = globalThis.WeakMap;
 
@@ -19553,17 +19560,17 @@ module.exports = isCallable(WeakMap) && /native code/.test(String(WeakMap));
 
 /***/ },
 
-/***/ 4458
+/***/ 5677
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var globalThis = __webpack_require__(5341);
-var shared = __webpack_require__(5434);
-var hasOwn = __webpack_require__(6450);
-var uid = __webpack_require__(2017);
-var NATIVE_SYMBOL = __webpack_require__(8320);
-var USE_SYMBOL_AS_UID = __webpack_require__(7777);
+var globalThis = __webpack_require__(654);
+var shared = __webpack_require__(67);
+var hasOwn = __webpack_require__(3063);
+var uid = __webpack_require__(5774);
+var NATIVE_SYMBOL = __webpack_require__(3481);
+var USE_SYMBOL_AS_UID = __webpack_require__(3234);
 
 var Symbol = globalThis.Symbol;
 var WellKnownSymbolsStore = shared('wks');
@@ -19580,14 +19587,14 @@ module.exports = function (name) {
 
 /***/ },
 
-/***/ 5566
+/***/ 5833
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(2477);
-var fill = __webpack_require__(5110);
-var addToUnscopables = __webpack_require__(2642);
+var $ = __webpack_require__(9800);
+var fill = __webpack_require__(8907);
+var addToUnscopables = __webpack_require__(4155);
 
 // `Array.prototype.fill` method
 // https://tc39.es/ecma262/#sec-array.prototype.fill
@@ -19601,14 +19608,14 @@ addToUnscopables('fill');
 
 /***/ },
 
-/***/ 4899
+/***/ 9616
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(2477);
-var from = __webpack_require__(971);
-var checkCorrectnessOfIteration = __webpack_require__(195);
+var $ = __webpack_require__(9800);
+var from = __webpack_require__(506);
+var checkCorrectnessOfIteration = __webpack_require__(3550);
 
 var INCORRECT_ITERATION = !checkCorrectnessOfIteration(function (iterable) {
   // eslint-disable-next-line es/no-array-from -- required for testing
@@ -19624,13 +19631,13 @@ $({ target: 'Array', stat: true, forced: INCORRECT_ITERATION }, {
 
 /***/ },
 
-/***/ 673
+/***/ 2200
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(2477);
-var $values = (__webpack_require__(8396).values);
+var $ = __webpack_require__(9800);
+var $values = (__webpack_require__(5703).values);
 
 // `Object.values` method
 // https://tc39.es/ecma262/#sec-object.values
@@ -19643,20 +19650,20 @@ $({ target: 'Object', stat: true }, {
 
 /***/ },
 
-/***/ 7460
+/***/ 3191
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var $ = __webpack_require__(2477);
-var uncurryThis = __webpack_require__(7755);
-var getOwnPropertyDescriptor = (__webpack_require__(3944).f);
-var toLength = __webpack_require__(5851);
-var toString = __webpack_require__(7162);
-var notARegExp = __webpack_require__(6052);
-var requireObjectCoercible = __webpack_require__(6677);
-var correctIsRegExpLogic = __webpack_require__(1593);
-var IS_PURE = __webpack_require__(5494);
+var $ = __webpack_require__(9800);
+var uncurryThis = __webpack_require__(118);
+var getOwnPropertyDescriptor = (__webpack_require__(7997).f);
+var toLength = __webpack_require__(6616);
+var toString = __webpack_require__(9753);
+var notARegExp = __webpack_require__(8425);
+var requireObjectCoercible = __webpack_require__(2860);
+var correctIsRegExpLogic = __webpack_require__(9022);
+var IS_PURE = __webpack_require__(2017);
 
 var slice = uncurryThis(''.slice);
 var min = Math.min;
@@ -19685,16 +19692,16 @@ $({ target: 'String', proto: true, forced: !MDN_POLYFILL_BUG && !CORRECT_IS_REGE
 
 /***/ },
 
-/***/ 2851
+/***/ 7182
 (__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var charAt = (__webpack_require__(2788).charAt);
-var toString = __webpack_require__(7162);
-var InternalStateModule = __webpack_require__(1662);
-var defineIterator = __webpack_require__(8065);
-var createIterResultObject = __webpack_require__(9088);
+var charAt = (__webpack_require__(6253).charAt);
+var toString = __webpack_require__(9753);
+var InternalStateModule = __webpack_require__(983);
+var defineIterator = __webpack_require__(1618);
+var createIterResultObject = __webpack_require__(2091);
 
 var STRING_ITERATOR = 'String Iterator';
 var setInternalState = InternalStateModule.set;
@@ -19724,48 +19731,48 @@ defineIterator(String, 'String', function (iterated) {
 
 /***/ },
 
-/***/ 3721
+/***/ 4246
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(6516);
+var parent = __webpack_require__(7687);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 6256
+/***/ 107
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(8665);
+var parent = __webpack_require__(7158);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 1906
+/***/ 5399
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(9133);
+var parent = __webpack_require__(3864);
 
 module.exports = parent;
 
 
 /***/ },
 
-/***/ 6981
+/***/ 142
 (module, __unused_webpack_exports, __webpack_require__) {
 
 "use strict";
 
-var parent = __webpack_require__(2316);
+var parent = __webpack_require__(7987);
 
 module.exports = parent;
 
@@ -19875,13 +19882,13 @@ __webpack_require__.d(__webpack_exports__, {
 });
 
 // EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/array/from.js
-var from = __webpack_require__(1832);
+var from = __webpack_require__(7691);
 // EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/array/fill.js
-var fill = __webpack_require__(4721);
+var fill = __webpack_require__(3094);
 // EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/object/values.js
-var values = __webpack_require__(2026);
+var values = __webpack_require__(3607);
 // EXTERNAL MODULE: ./node_modules/.pnpm/core-js@3.49.0/node_modules/core-js/features/string/ends-with.js
-var ends_with = __webpack_require__(5757);
+var ends_with = __webpack_require__(5230);
 ;// ./polyfills.js
 // IE11 support
 
@@ -19890,13 +19897,13 @@ var ends_with = __webpack_require__(5757);
 
 
 // EXTERNAL MODULE: ./core.js
-var core = __webpack_require__(7627);
+var core = __webpack_require__(6614);
 // EXTERNAL MODULE: ./formats/align.js
-var align = __webpack_require__(8232);
+var align = __webpack_require__(2503);
 // EXTERNAL MODULE: ./formats/direction.js
-var direction = __webpack_require__(5012);
+var direction = __webpack_require__(3667);
 // EXTERNAL MODULE: ./node_modules/.pnpm/parchment@2.0.1/node_modules/parchment/src/parchment.ts + 17 modules
-var parchment = __webpack_require__(7516);
+var parchment = __webpack_require__(857);
 ;// ./formats/indent.js
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -19952,7 +19959,7 @@ var IndentClass = new IndentAttributor('indent', 'ql-indent', {
 });
 /* harmony default export */ const indent = (IndentClass);
 // EXTERNAL MODULE: ./blots/block.js + 1 modules
-var block = __webpack_require__(9733);
+var block = __webpack_require__(7259);
 ;// ./formats/blockquote.js
 function blockquote_typeof(o) { "@babel/helpers - typeof"; return blockquote_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, blockquote_typeof(o); }
 function blockquote_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, blockquote_toPropertyKey(o.key), o); } }
@@ -20011,9 +20018,9 @@ Header.blotName = 'header';
 Header.tagName = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6'];
 /* harmony default export */ const header = (Header);
 // EXTERNAL MODULE: ./blots/container.js
-var container = __webpack_require__(5304);
+var container = __webpack_require__(1835);
 // EXTERNAL MODULE: ./core/quill.js
-var core_quill = __webpack_require__(37);
+var core_quill = __webpack_require__(3576);
 ;// ./formats/list.js
 function list_typeof(o) { "@babel/helpers - typeof"; return list_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, list_typeof(o); }
 function list_superPropGet(t, o, e, r) { var p = list_get(list_getPrototypeOf(1 & r ? t.prototype : t), o, e); return 2 & r && "function" == typeof p ? function (t) { return p.apply(e, t); } : p; }
@@ -20103,15 +20110,15 @@ ListItem.requiredContainer = ListContainer;
 // eslint-disable-next-line no-restricted-exports
 
 // EXTERNAL MODULE: ./formats/background.js
-var background = __webpack_require__(4253);
+var background = __webpack_require__(2692);
 // EXTERNAL MODULE: ./formats/color.js
-var color = __webpack_require__(2262);
+var color = __webpack_require__(7925);
 // EXTERNAL MODULE: ./formats/font.js
-var font = __webpack_require__(728);
+var font = __webpack_require__(2861);
 // EXTERNAL MODULE: ./formats/size.js
-var size = __webpack_require__(8568);
+var size = __webpack_require__(1997);
 // EXTERNAL MODULE: ./formats/bold.js
-var bold = __webpack_require__(1214);
+var bold = __webpack_require__(8803);
 ;// ./formats/italic.js
 function italic_typeof(o) { "@babel/helpers - typeof"; return italic_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, italic_typeof(o); }
 function italic_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, italic_toPropertyKey(o.key), o); } }
@@ -20139,9 +20146,9 @@ Italic.blotName = 'italic';
 Italic.tagName = ['EM', 'I'];
 /* harmony default export */ const italic = (Italic);
 // EXTERNAL MODULE: ./formats/link.js
-var formats_link = __webpack_require__(7805);
+var formats_link = __webpack_require__(1460);
 // EXTERNAL MODULE: ./blots/inline.js
-var inline = __webpack_require__(18);
+var inline = __webpack_require__(879);
 ;// ./formats/script.js
 function script_typeof(o) { "@babel/helpers - typeof"; return script_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, script_typeof(o); }
 function script_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -20242,9 +20249,9 @@ Underline.blotName = 'underline';
 Underline.tagName = 'U';
 /* harmony default export */ const underline = (Underline);
 // EXTERNAL MODULE: ./blots/embed.js
-var blots_embed = __webpack_require__(7170);
+var blots_embed = __webpack_require__(6701);
 // EXTERNAL MODULE: ./utils/has_window.js
-var has_window = __webpack_require__(8583);
+var has_window = __webpack_require__(254);
 ;// ./formats/formula.js
 function formula_typeof(o) { "@babel/helpers - typeof"; return formula_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, formula_typeof(o); }
 function formula_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
@@ -20479,13 +20486,13 @@ Video.className = 'ql-video';
 Video.tagName = 'IFRAME';
 /* harmony default export */ const video = (Video);
 // EXTERNAL MODULE: ./formats/code.js
-var code = __webpack_require__(8100);
+var code = __webpack_require__(341);
 // EXTERNAL MODULE: ./modules/syntax.js + 1 modules
-var syntax = __webpack_require__(654);
+var syntax = __webpack_require__(4745);
 // EXTERNAL MODULE: ./modules/table/index.js
-var table = __webpack_require__(1483);
+var table = __webpack_require__(2708);
 // EXTERNAL MODULE: ./node_modules/.pnpm/quill-delta@5.1.0/node_modules/quill-delta/dist/Delta.js
-var Delta = __webpack_require__(9732);
+var Delta = __webpack_require__(3703);
 var Delta_default = /*#__PURE__*/__webpack_require__.n(Delta);
 ;// ./blots/multiline_break.js
 function multiline_break_typeof(o) { "@babel/helpers - typeof"; return multiline_break_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, multiline_break_typeof(o); }
@@ -20536,7 +20543,7 @@ MultilineBreak.blotName = 'multilineBreak';
 MultilineBreak.tagName = 'BR';
 /* harmony default export */ const multiline_break = (MultilineBreak);
 // EXTERNAL MODULE: ./core/module.js
-var core_module = __webpack_require__(6274);
+var core_module = __webpack_require__(3533);
 ;// ./modules/multiline.js
 function multiline_typeof(o) { "@babel/helpers - typeof"; return multiline_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, multiline_typeof(o); }
 function _defineProperty(e, r, t) { return (r = multiline_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -20595,11 +20602,11 @@ var Multiline = /*#__PURE__*/function (_Module) {
 }(core_module/* default */.A);
 /* harmony default export */ const multiline = (Multiline);
 // EXTERNAL MODULE: ./modules/table/lite.js + 3 modules
-var lite = __webpack_require__(7400);
+var lite = __webpack_require__(1037);
 // EXTERNAL MODULE: ./formats/table/attributors/cell.js
-var cell = __webpack_require__(4454);
+var cell = __webpack_require__(3175);
 // EXTERNAL MODULE: ./formats/table/attributors/table.js
-var attributors_table = __webpack_require__(1028);
+var attributors_table = __webpack_require__(7823);
 ;// ./quill.js
 function quill_typeof(o) { "@babel/helpers - typeof"; return quill_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, quill_typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }

@@ -2,9 +2,9 @@
 using System;
 using System.Collections.Generic;
 using System.Threading;
+using DevExpress.Data.Utils;
 using DevExtreme.NETCore.Demos.Hubs;
 using Microsoft.AspNetCore.SignalR;
-using DevExpress.Data.Utils;
 
 namespace DevExtreme.NETCore.Demos.Models.SignalR {
     public class StockTicker {

@@ -1,13 +1,14 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System.Text.Json;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using DevExtreme.NETCore.Demos.ViewModels;
 using Microsoft.AspNetCore.Mvc;
-using System.Text.Json;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class ToolbarController : Controller {
         #region Overview
+        [HttpGet]
         public ActionResult Overview() {
             return View();
         }
@@ -19,6 +20,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region Adaptability
+        [HttpGet]
         public ActionResult Adaptability() {
             return View(new ToolbarViewModel() {
                 FontFamilies = ToolbarData.FontFamilies,

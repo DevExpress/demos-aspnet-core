@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 public static class DateTimeExtensions {
@@ -37,9 +37,9 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
 
         public static IEnumerable<AppointmentWithResources> GetAppointmentsDuringTheMonth() {
             DateTime Now = DateTime.UtcNow.TrimMinutes();
-            DateTime StartOfTheWeek = Now.AddDays(- (int)Now.DayOfWeek);
+            DateTime StartOfTheWeek = Now.AddDays(-(int)Now.DayOfWeek);
             DateTime CurrentDate = Get30DaysInFutureDate();
-            DateTime CurrentStartOfTheWeek = CurrentDate.AddDays(- (int)CurrentDate.DayOfWeek);
+            DateTime CurrentStartOfTheWeek = CurrentDate.AddDays(-(int)CurrentDate.DayOfWeek);
 
             return new[] {
                 new AppointmentWithResources {

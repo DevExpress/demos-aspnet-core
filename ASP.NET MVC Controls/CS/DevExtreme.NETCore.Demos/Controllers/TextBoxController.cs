@@ -2,6 +2,7 @@
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class TextBoxController : Controller {
+        [HttpGet]
         public ActionResult Overview() {
             return View();
         }

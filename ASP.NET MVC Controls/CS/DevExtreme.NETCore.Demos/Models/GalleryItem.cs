@@ -1,7 +1,7 @@
-﻿using DevExtreme.NETCore.Demos.Models.DataGrid;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using DevExtreme.NETCore.Demos.Models.DataGrid;
 
 namespace DevExtreme.NETCore.Demos.Models {
     public class GalleryItem {

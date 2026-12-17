@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fi.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -249,7 +249,7 @@
             "dxTreeList-ariaToolbar": "Puulistan työkalurivi",
             "dxTreeList-editingAddRowToNode": "Lisää",
             "dxPager-infoText": "Sivu {0}/{1} ({2} kohdetta)",
-            "dxPager-pagesCountText": " / ",
+            "dxPager-pagesCountText": "/",
             "dxPager-pageSize": "Kohteet sivulla: {0}",
             "dxPager-pageSizesAllText": "Kaikki",
             "dxPager-page": "Sivu {0}",
@@ -259,7 +259,7 @@
             "dxPager-ariaPageSize": "Sivun koko",
             "dxPager-ariaPageNumber": "Sivunumero",
             "dxPagination-infoText": "Sivu {0}/{1} ({2} kohdetta)",
-            "dxPagination-pagesCountText": " / ",
+            "dxPagination-pagesCountText": "/",
             "dxPagination-pageSize": "Kohteet sivulla: {0}",
             "dxPagination-pageSizesAllText": "Kaikki",
             "dxPagination-page": "Sivu {0}",
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Pudota tietokentät tähän",
             "dxPivotGrid-rowFieldArea": "Pudota rivikentät tähän",
             "dxPivotGrid-filterFieldArea": "Pudota suodatinkentät tähän",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "{0}–{1}",
             "dxScheduler-ariaLabel": "Kalenteri. {0} näkymä: {1}, {2} tapaamista",
             "dxScheduler-ariaLabel-currentIndicator-present": "Nykyinen aikaindikaattori näkyy näkymässä",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Tiedostoluettelo",
             "dxChat-downloadButtonLabel": "Lataa tiedosto {0}",
             "dxChat-fileLimitReachedWarning": "Valitsit liian monta tiedostoa. Valitse enintään {0} tiedostoa ja yritä uudelleen.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Punainen",
             "dxColorView-ariaGreen": "Vihreä",
             "dxColorView-ariaBlue": "Sininen",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Kohteen kenttä",
             "dxFilterBuilder-filterAriaItemOperation": "Kohteen toiminto",
             "dxFilterBuilder-filterAriaItemValue": "Kohteen arvo",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Muuta fontin väriä",
             "dxHtmlEditor-dialogBackgroundCaption": "Muuta taustaväriä",
             "dxHtmlEditor-dialogLinkCaption": "Lisää linkki",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Näytä riippuvuudet",
             "dxGantt-dialogStartDateValidation": "Aloituspäivän on oltava {0} jälkeen",
             "dxGantt-dialogEndDateValidation": "Lopetuspäivän on oltava {0} jälkeen",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galleriakohde",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Siirry näkymien välillä nuolinäppäimillä tai pyyhkäisemällä",

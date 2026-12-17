@@ -1,4 +1,6 @@
-﻿<div id="data-grid-demo">
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Xsrf
+
+<div id="data-grid-demo">
     <p>Click this text and press <b>Tab</b></p>
     @(Html.DevExtreme().DataGrid<DevExtreme.NETCore.Demos.Models.DataGrid.EmployeeByState>()
         .ID("gridContainer")
@@ -40,6 +42,15 @@
             .UpdateAction("Put")
             .DeleteAction("Delete")
             .Key("ID")
+            .OnBeforeSend("onDataSourceBeforeSend")
         )
     )
 </div>
+
+<script>
+    function onDataSourceBeforeSend(operation, ajaxSettings) {
+        ajaxSettings.headers = {
+            RequestVerificationToken: '@Xsrf.GetAndStoreTokens(ViewContext.HttpContext).RequestToken'
+        };
+    }
+</script>

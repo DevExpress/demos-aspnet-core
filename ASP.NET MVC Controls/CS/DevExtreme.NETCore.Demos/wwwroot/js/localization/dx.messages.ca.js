@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ca.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Deixeu aquí els camps de dades",
             "dxPivotGrid-rowFieldArea": "Deixeu aquí els camps de fila",
             "dxPivotGrid-filterFieldArea": "Deixeu aquí els camps de filtre",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "de {0} a {1}",
             "dxScheduler-ariaLabel": "Planificador. Vista {0}: {1} amb {2} cites",
             "dxScheduler-ariaLabel-currentIndicator-present": "L'indicador de l'hora actual és visible a la vista",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Llista de fitxers",
             "dxChat-downloadButtonLabel": "Descarrega el fitxer {0}",
             "dxChat-fileLimitReachedWarning": "Heu seleccionat massa fitxers. Seleccioneu-ne com a màxim {0} i torneu-ho a provar.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Vermell",
             "dxColorView-ariaGreen": "Verd",
             "dxColorView-ariaBlue": "Blau",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Camp de l'element",
             "dxFilterBuilder-filterAriaItemOperation": "Operació de l'element",
             "dxFilterBuilder-filterAriaItemValue": "Valor de l'element",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Canvia el color de la lletra",
             "dxHtmlEditor-dialogBackgroundCaption": "Canvieu el color de fons",
             "dxHtmlEditor-dialogLinkCaption": "L’enllaç afegit",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Mostra les dependències",
             "dxGantt-dialogStartDateValidation": "La data d'inici ha de ser després de {0}",
             "dxGantt-dialogEndDateValidation": "La data de finalització ha de ser després de {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Element de galeria",
             "dxMultiView-elementAriaRoleDescription": "Multivista",
             "dxMultiView-elementAriaLabel": "Utilitzeu les tecles de fletxa o llisqueu per navegar entre vistes",

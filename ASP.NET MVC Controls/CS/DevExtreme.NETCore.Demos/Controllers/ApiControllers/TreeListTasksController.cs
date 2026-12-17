@@ -1,12 +1,13 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
-using DevExpress.Utils.Serializing.Helpers;
-using System;
-using Microsoft.AspNetCore.Mvc;
+﻿using System;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
-using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Caching.Memory;
+using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.TreeList;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
@@ -79,6 +80,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult UpdateTask(int key, string values) {
             var item = db.Tasks.First(e => e.Task_ID == key);
 
@@ -93,6 +95,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public void DeleteTask(int key) {
             var item = db.Tasks.First(e => e.Task_ID == key);
             db.Tasks.Remove(item);

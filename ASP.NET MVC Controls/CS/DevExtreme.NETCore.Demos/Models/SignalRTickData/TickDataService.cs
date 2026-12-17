@@ -1,9 +1,9 @@
-﻿using DevExtreme.NETCore.Demos.Hubs;
-using Microsoft.AspNetCore.SignalR;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Threading;
 using DevExpress.Data.Utils;
+using DevExtreme.NETCore.Demos.Hubs;
+using Microsoft.AspNetCore.SignalR;
 
 namespace DevExtreme.NETCore.Demos.Models.SignalRTickData {
     public class TickDataService {

@@ -1,6 +1,6 @@
-﻿using DevExtreme.NETCore.Demos.Models.SampleData;
 ﻿using System.Text.Json.Serialization;
 using DevExtreme.AspNet.Mvc;
+using DevExtreme.NETCore.Demos.Models.SampleData;
 
 namespace DevExtreme.NETCore.Demos.Models {
     public class ContextMenuItem : RecurringAppointmentsResource {

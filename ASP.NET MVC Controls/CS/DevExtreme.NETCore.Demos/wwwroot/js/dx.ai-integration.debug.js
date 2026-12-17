@@ -1,7 +1,7 @@
 /*!
  * DevExtreme (dx.ai-integration.debug.js)
- * Version: 26.1.7
- * Build date: Mon Nov 30 2026
+ * Version: 26.2.3
+ * Build date: Mon Dec 14 2026
  *
  * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
  * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -1151,6 +1151,7 @@
                 E0121: "The 'customItem' parameter of the 'onCustomItemCreating' function is empty or contains invalid data. Assign a custom object or a Promise that is resolved after the item is created.",
                 E0122: "AIIntegration: The sendRequest method is missing.",
                 E0123: "Disallowed property name in expression: '{0}'",
+                E0124: "Your 30-day trial has expired (v{0}). Use and Redistribution prohibited. Please register a valid license (https://devexpress.com/DX1004) or purchase a new license (https://devexpress.com/BUY) to continue use of the following DevExpress product libraries: {1} - Included in Subscriptions: {2}.{3}",
                 W0000: "'{0}' is deprecated in {1}. {2}",
                 W0001: "{0} - '{1}' option is deprecated in {2}. {3}",
                 W0002: "{0} - '{1}' method is deprecated in {2}. {3}",
@@ -1173,7 +1174,9 @@
                 W0019: "DevExtreme: Unable to Locate a Valid License Key.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nIf you are using a 30-day trial version of DevExtreme, you must uninstall all copies of DevExtreme once your 30-day trial period expires. For terms and conditions that govern use of DevExtreme UI components/libraries, please refer to the DevExtreme End User License Agreement: https://js.devexpress.com/EULAs/DevExtremeComplete.\n\nTo use DevExtreme in a commercial project, you must purchase a license. For pricing/licensing options, please visit: https://js.devexpress.com/Buy.\n\nIf you have licensing-related questions or need help with a purchase, please email clientservices@devexpress.com.\n\n",
                 W0020: "DevExtreme: License Key Has Expired.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nA mismatch exists between the license key used and the DevExtreme version referenced in this project.\n\nTo proceed, you can:\n\u2022 use a version of DevExtreme linked to your license key: https://www.devexpress.com/ClientCenter/DownloadManager\n\u2022 renew your DevExpress Subscription: https://www.devexpress.com/buy/renew (once you renew your subscription, you will be entitled to product updates and support service as defined in the DevExtreme End User License Agreement)\n\nIf you have licensing-related questions or need help with a renewal, please email clientservices@devexpress.com.\n\n",
                 W0021: "DevExtreme: License Key Verification Has Failed.\n\nDetailed license/registration related information and instructions: https://js.devexpress.com/Documentation/Licensing/.\n\nTo verify your DevExtreme license, make certain to specify a correct key in the GlobalConfig. If you continue to encounter this error, please visit https://www.devexpress.com/ClientCenter/DownloadManager to obtain a valid license key.\n\nIf you have a valid license and this problem persists, please submit a support ticket via the DevExpress Support Center. We will be happy to follow-up: https://supportcenter.devexpress.com/ticket/create.\n\n",
-                W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n"
+                W0023: "DevExtreme: the following 'devextreme' package version does not match versions of other DevExpress products used in this application:\n\n{0}\n\nInteroperability between different versions of the products listed herein cannot be guaranteed.\n\n",
+                W0024: "Invalid accent color: '{0}'. The previous accent color remains in effect.",
+                W0025: "The '{0}' theme does not support custom accent colors. Apply a Fluent Next theme to use the 'customAccentColor' method."
             })
         },
         28197(__unused_webpack_module, exports) {
@@ -2706,7 +2709,7 @@
                 });
                 return result
             };
-            exports.quadToObject = exports.isEmpty = void 0;
+            exports.stringifyValue = exports.quadToObject = exports.isEmpty = void 0;
             var _type = __webpack_require__( /*! ../../../core/utils/type */ 11528);
             exports.encodeHtml = function() {
                 const encodeRegExp = [new RegExp("&", "g"), new RegExp('"', "g"), new RegExp("'", "g"), new RegExp("<", "g"), new RegExp(">", "g")];
@@ -2714,6 +2717,16 @@
                     return String(str).replace(encodeRegExp[0], "&amp;").replace(encodeRegExp[1], "&quot;").replace(encodeRegExp[2], "&#39;").replace(encodeRegExp[3], "&lt;").replace(encodeRegExp[4], "&gt;")
                 }
             }();
+            exports.stringifyValue = value => {
+                if ("string" === typeof value) {
+                    return value
+                }
+                try {
+                    return JSON.stringify(value, null, 2) ?? String(value)
+                } catch {
+                    return String(value)
+                }
+            };
             exports.quadToObject = function(raw) {
                 const quad = function(raw) {
                     switch (typeof raw) {
@@ -2923,6 +2936,7 @@
                 E1066: "All AI columns must have names.",
                 E1067: "'aiIntegration' is not configured in the {0} column.",
                 E1068: "'aiIntegration' is not configured for the AI Assistant.",
+                E1069: "Could not find a compatible version of OpenLayers. Load a supported version before Map initialization.",
                 W1001: 'The "key" option cannot be modified after initialization',
                 W1002: "An item with the key '{0}' does not exist",
                 W1003: "A group with the key '{0}' in which you are trying to select items does not exist",
@@ -2949,7 +2963,11 @@
                 W1026: "The 'ai' toolbar item is defined, but aiIntegration is missing.",
                 W1027: "A prompt should be specified for a custom command.",
                 W1028: "Nested/banded columns do not support the following properties: {0}.",
-                W1029: "'hiddenWeekDays' must leave at least one weekday visible."
+                W1029: "'hiddenWeekDays' must leave at least one weekday visible.",
+                W1030: "'tileServer' is not configured for the OSM map provider.",
+                W1031: "'calculateLocation' is not configured for the OSM map provider.",
+                W1032: "'attribution' is not configured for the OSM tile server.",
+                W1033: "'calculateRoute' is not configured for the OSM map provider."
             })
         },
         98034(__unused_webpack_module, exports) {
@@ -2957,6 +2975,9 @@
                 value: true
             });
             exports.convertTo01Bounds = convertTo01Bounds;
+            exports.getRelativeLuminance = function(r, g, b) {
+                return .2126 * toLinearChannel(r) + .7152 * toLinearChannel(g) + .0722 * toLinearChannel(b)
+            };
             exports.hslToRgb = hslToRgb;
             exports.hsvToRgb = hsvToRgb;
             exports.hueToRgb = hueToRgb;
@@ -3211,7 +3232,12 @@
                     const rgb = hslToRgb(h, s, l);
                     return [rgb[0], rgb[1], rgb[2], 1, null, [h, s, l]]
                 }
-            }]
+            }];
+
+            function toLinearChannel(value) {
+                const channel = value / 255;
+                return channel <= .03928 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4
+            }
         },
         24491(__unused_webpack_module, exports) {
             Object.defineProperty(exports, "__esModule", {
@@ -3631,8 +3657,8 @@
         },
         1956(__unused_webpack_module, exports) {
             exports.version = exports.fullVersion = void 0;
-            exports.version = "26.1.7";
-            exports.fullVersion = "26.1.7"
+            exports.version = "26.2.3";
+            exports.fullVersion = "26.2.3"
         },
         35185(module, exports, __webpack_require__) {
             exports.default = void 0;

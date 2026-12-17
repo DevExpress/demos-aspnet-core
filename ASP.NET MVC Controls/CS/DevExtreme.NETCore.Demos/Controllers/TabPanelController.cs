@@ -1,12 +1,13 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System.Text.Json;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using Microsoft.AspNetCore.Mvc;
-using System.Text.Json;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class TabPanelController : Controller {
         #region Overview
+        [HttpGet]
         public ActionResult Overview() {
             return View();
         }
@@ -18,6 +19,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region Templates
+        [HttpGet]
         public ActionResult Templates() {
             return View();
         }
@@ -28,6 +30,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         }
         #endregion
 
+        [HttpGet]
         public ActionResult DragAndDrop() {
             return View(SampleData.DataGridEmployees);
         }

@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.fr.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -103,8 +103,8 @@
             "dxFileUploader-fileListLabel": "Liste de fichiers",
             "dxFileUploader-removeFileButtonLabel": "Retirer le fichier {0}",
             "dxFileUploader-uploadFileButtonLabel": "Téléverser le fichier {0}",
-            "dxRangeSlider-ariaFrom": "De {0}",
-            "dxRangeSlider-ariaTill": "à {0}",
+            "dxRangeSlider-ariaFrom": "Valeur minimale",
+            "dxRangeSlider-ariaTill": "Valeur maximale",
             "dxSwitch-switchedOnText": "ON",
             "dxSwitch-switchedOffText": "OFF",
             "dxForm-optionalMark": "optionnel",
@@ -230,7 +230,7 @@
             "dxDataGrid-ariaExpand": "Étendre",
             "dxDataGrid-ariaCollapsedRow": "Ligne réduite",
             "dxDataGrid-ariaExpandedRow": "Ligne développée",
-            "dxDataGrid-ariaDataGrid": "Grille",
+            "dxDataGrid-ariaDataGrid": "Grille de données avec {0} lignes et {1} colonnes",
             "dxDataGrid-ariaSearchInGrid": "Rechercher dans la grille",
             "dxDataGrid-ariaSelectAll": "Sélectionner tout",
             "dxDataGrid-ariaSelectRow": "Sélectionner ligne",
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Déposer les champs de données ici",
             "dxPivotGrid-rowFieldArea": "Déposer les champs de ligne ici",
             "dxPivotGrid-filterFieldArea": "Déposer les champs de filtre ici",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "de {0} à {1}",
             "dxScheduler-ariaLabel": "Agenda. {0} vue : {1} avec {2} rendez-vous",
             "dxScheduler-ariaLabel-currentIndicator-present": "L'indicateur de temps actuel est visible dans la vue",
@@ -296,7 +301,7 @@
             "dxScheduler-appointmentAriaLabel-recurring": "Rendez-vous récurrent",
             "dxScheduler-hotkeysAriaDescription-delete": "Appuyez sur Suppr pour supprimer ce rendez-vous",
             "dxScheduler-hotkeysAriaDescription-homeEnd": "Appuyez sur Début ou Fin pour naviguer rapidement vers le premier ou le dernier rendez-vous",
-            "dxScheduler-appointmentListAriaLabel": "Liste des rendez-vous ",
+            "dxScheduler-appointmentListAriaLabel": "Liste des rendez-vous",
             "dxScheduler-newPopupTitle": "Nouveau rendez-vous",
             "dxScheduler-editPopupTitle": "Modifier le rendez-vous",
             "dxScheduler-editPopupSaveButtonText": "Enregistrer",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Liste des fichiers",
             "dxChat-downloadButtonLabel": "Télécharger le fichier {0}",
             "dxChat-fileLimitReachedWarning": "Vous avez sélectionné trop de fichiers. Sélectionnez au maximum {0} fichiers et réessayez.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Rouge",
             "dxColorView-ariaGreen": "Vert",
             "dxColorView-ariaBlue": "Bleu",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Champ",
             "dxFilterBuilder-filterAriaItemOperation": "Opération",
             "dxFilterBuilder-filterAriaItemValue": "Valeur",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Changer la couleur du texte",
             "dxHtmlEditor-dialogBackgroundCaption": "Changer la couleur d'arrière-plan",
             "dxHtmlEditor-dialogLinkCaption": "Ajouter un hyperlien",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Afficher les dépendances",
             "dxGantt-dialogStartDateValidation": "La date de début doit être postérieure au {0}",
             "dxGantt-dialogEndDateValidation": "La date de fin doit être postérieure au {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Élément de la galerie",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Utilisez les touches fléchées ou faites glisser pour naviguer entre les vues",

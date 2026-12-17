@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.PopupEditing
-{
-    public class Employee
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.PopupEditing {
+    public class Employee {
         public int ID { get; set; }
         public string FirstName { get; set; }
         public string LastName { get; set; }

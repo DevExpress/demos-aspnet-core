@@ -1,12 +1,12 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.DataProviders;
 using DevExtreme.NETCore.Demos.Models.DataGrid;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using Microsoft.AspNetCore.Mvc;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
@@ -20,7 +20,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
         [HttpGet]
         public async Task<object> Get(string searchValue, float similarityFactor, DataSourceLoadOptions loadOptions) {
-            if (string.IsNullOrEmpty(searchValue)) {
+            if(string.IsNullOrEmpty(searchValue)) {
                 return DataSourceLoader.Load(SampleData.DictionaryItems, loadOptions);
             }
 

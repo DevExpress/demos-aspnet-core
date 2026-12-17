@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.lt.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Vilkite duomenų laukus čia",
             "dxPivotGrid-rowFieldArea": "Vilkite eilučių laukus čia",
             "dxPivotGrid-filterFieldArea": "Vilkite filtrų laukus čia",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "nuo {0} iki {1}",
             "dxScheduler-ariaLabel": "Planuotuvas. {0} vaizdas: {1} su {2} įvykių",
             "dxScheduler-ariaLabel-currentIndicator-present": "Dabartinio laiko indikatorius matomas rodinyje",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Failų sąrašas",
             "dxChat-downloadButtonLabel": "Atsisiųsti failą {0}",
             "dxChat-fileLimitReachedWarning": "Pasirinkote per daug failų. Pasirinkite ne daugiau kaip {0} failų ir bandykite dar kartą.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Raudona",
             "dxColorView-ariaGreen": "Žalia",
             "dxColorView-ariaBlue": "Mėlyna",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Elemento laukas",
             "dxFilterBuilder-filterAriaItemOperation": "Elemento operacija",
             "dxFilterBuilder-filterAriaItemValue": "Elemento reikšmė",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Pakeisti šrifto spalvą",
             "dxHtmlEditor-dialogBackgroundCaption": "Pakeisti fono spalvą",
             "dxHtmlEditor-dialogLinkCaption": "Pridėti nuorodą",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Rodyti priklausomybes",
             "dxGantt-dialogStartDateValidation": "Pradžios data turi būti po {0}",
             "dxGantt-dialogEndDateValidation": "Pabaigos data turi būti po {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galerijos elementas",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Naudokite rodyklių klavišus arba slinkite, kad naršytumėte tarp rodinių",

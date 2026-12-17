@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.tr.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Veri Alanlarını Buraya Bırak",
             "dxPivotGrid-rowFieldArea": "Satır Alanlarını Buraya Bırak",
             "dxPivotGrid-filterFieldArea": "Filtre Alanlarını Buraya Bırak",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "{0} - {1}",
             "dxScheduler-ariaLabel": "Zamanlayıcı. {0} görünümü: {1}, {2} randevu",
             "dxScheduler-ariaLabel-currentIndicator-present": "Geçerli zaman göstergesi görünümde görünür",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Dosya listesi",
             "dxChat-downloadButtonLabel": "{0} dosyasını indir",
             "dxChat-fileLimitReachedWarning": "Çok fazla dosya seçtiniz. En fazla {0} dosya seçip tekrar deneyin.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Kırmızı",
             "dxColorView-ariaGreen": "Yeşil",
             "dxColorView-ariaBlue": "Mavi",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Öğe alanı",
             "dxFilterBuilder-filterAriaItemOperation": "Öğe işlemi",
             "dxFilterBuilder-filterAriaItemValue": "Öğe değeri",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Yazı Tipi Rengini Değiştir",
             "dxHtmlEditor-dialogBackgroundCaption": "Arka Plan Rengini Değiştir",
             "dxHtmlEditor-dialogLinkCaption": "Link Ekle",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Bağımlılıkları Göster",
             "dxGantt-dialogStartDateValidation": "Başlangıç tarihi {0} tarihinden sonra olmalıdır",
             "dxGantt-dialogEndDateValidation": "Bitiş tarihi {0} tarihinden sonra olmalıdır",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Galeri öğesi",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Görünümler arasında gezinmek için ok tuşlarını veya kaydırmayı kullanın",

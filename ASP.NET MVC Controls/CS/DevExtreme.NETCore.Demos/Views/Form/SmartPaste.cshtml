@@ -1,4 +1,4 @@
-@section ExternalDependencies {
+﻿@section ExternalDependencies {
     <script type="module">
         import { AzureOpenAI } from "https://esm.sh/openai@4.73.1";
 
@@ -182,7 +182,7 @@ async function getAIResponse(messages, signal) {
         messages,
         model: deployment,
         max_completion_tokens: 1000,
-        temperature: 0.7,
+        reasoning_effort: "none",
     };
     return aiService.chat.completions.create(params, { signal });
 }

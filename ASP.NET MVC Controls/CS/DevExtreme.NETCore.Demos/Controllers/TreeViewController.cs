@@ -1,12 +1,13 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System.Text.Json;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using Microsoft.AspNetCore.Mvc;
-using System.Text.Json;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class TreeViewController : Controller {
         #region HierarchicalDataStructure
+        [HttpGet]
         public ActionResult HierarchicalDataStructure() {
             return View();
         }
@@ -18,6 +19,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region FlatDataStructure
+        [HttpGet]
         public ActionResult FlatDataStructure() {
             return View();
         }
@@ -29,6 +31,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region ItemSelectionAndCustomization
+        [HttpGet]
         public ActionResult ItemSelectionAndCustomization() {
             return View();
         }
@@ -41,15 +44,18 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
         #endregion
 
+        [HttpGet]
         public ActionResult VirtualMode() {
             return View();
         }
 
+        [HttpGet]
         public ActionResult LoadDataOnDemand() {
             return View();
         }
 
         #region TreeViewWithSearchBar
+        [HttpGet]
         public ActionResult TreeViewWithSearchBar() {
             return View();
         }
@@ -61,6 +67,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         #endregion
 
         #region ContextMenuIntegration
+        [HttpGet]
         public ActionResult ContextMenuIntegration() {
             return View();
         }
@@ -73,20 +80,24 @@ namespace DevExtreme.NETCore.Demos.Controllers {
 
 
         #region DragAndDropPlainDataStructure
+        [HttpGet]
         public ActionResult DragAndDropPlainDataStructure() {
             return View();
         }
 
+        [HttpGet]
         public object GetPlainDataForDragAndDrop(DataSourceLoadOptions loadOptions) {
             return Content(JsonSerializer.Serialize(DataSourceLoader.Load(TreeViewPlainDataForDragAndDrop.FileSystemItems, loadOptions)), "application/json");
         }
         #endregion
 
         #region DragAndDropHierarchicalDataStructure
+        [HttpGet]
         public ActionResult DragAndDropHierarchicalDataStructure() {
             return View();
         }
 
+        [HttpGet]
         public object GetHierarchicalDataForDragAndDrop(DataSourceLoadOptions loadOptions) {
             return Content(JsonSerializer.Serialize(DataSourceLoader.Load(TreeViewHierarchicalDataForDragAndDrop.FileSystemItems, loadOptions)), "application/json");
         }

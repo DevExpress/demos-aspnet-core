@@ -1,4 +1,4 @@
-using System.Text.Json.Serialization;
+﻿using System.Text.Json.Serialization;
 
 namespace DevExtreme.NETCore.Demos.Models {
     public class TileViewItem {

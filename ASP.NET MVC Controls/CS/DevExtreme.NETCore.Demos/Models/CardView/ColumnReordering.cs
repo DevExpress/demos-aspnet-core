@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.ColumnReordering
-{
-    public class Order
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.ColumnReordering {
+    public class Order {
         public int ID { get; set; }
         public int OrderNumber { get; set; }
         public string OrderDate { get; set; }

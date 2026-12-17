@@ -62,7 +62,7 @@
             var editRowKey = e.component.option("editing.editRowKey"),
                 changes = e.component.option("editing.changes");
 
-            $("#editRowKey").text(editRowKey === null ? "null" : editRowKey);
+            $("#editRowKey").text(editRowKey == null ? "null" : editRowKey);
 
             changes = changes.map((change) => {
                 return {

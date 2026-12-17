@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 namespace DevExtreme.NETCore.Demos.Models.DataGrid {

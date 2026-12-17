@@ -1,7 +1,6 @@
-using System.Text.Json.Serialization;
+﻿using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.Chat
-{
+namespace DevExtreme.NETCore.Demos.Models.Chat {
     public class MessageAttachment {
         [JsonPropertyName("name")]
         public string Name { get; set; }

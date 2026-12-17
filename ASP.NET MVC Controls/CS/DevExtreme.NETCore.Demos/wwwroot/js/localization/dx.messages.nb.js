@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.nb.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Slipp datafelter her",
             "dxPivotGrid-rowFieldArea": "Slipp radfelter her",
             "dxPivotGrid-filterFieldArea": "Slipp filterfelter her",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "fra {0} til {1}",
             "dxScheduler-ariaLabel": "Planlegger. {0}-visning: {1} med {2} avtaler",
             "dxScheduler-ariaLabel-currentIndicator-present": "Den aktuelle tidsindikatoren er synlig i visningen",
@@ -348,7 +353,7 @@
             "dxScheduler-confirmRecurrenceEditTitle": "Rediger gjentakende avtale",
             "dxScheduler-confirmRecurrenceDeleteTitle": "Slett gjentakende avtale",
             "dxScheduler-confirmRecurrenceEditMessage": "Vil du kun endre denne avtalen eller hele serien?",
-            "dxScheduler-confirmRecurrenceDeleteMessage": "Vil du kun slette denne avtalen eller hele serien? ",
+            "dxScheduler-confirmRecurrenceDeleteMessage": "Vil du kun slette denne avtalen eller hele serien?",
             "dxScheduler-confirmRecurrenceEditSeries": "Endre serie",
             "dxScheduler-confirmRecurrenceDeleteSeries": "Slette serie",
             "dxScheduler-confirmRecurrenceEditOccurrence": "Endre avtale",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Filliste",
             "dxChat-downloadButtonLabel": "Last ned fil {0}",
             "dxChat-fileLimitReachedWarning": "Du valgte for mange filer. Velg ikke mer enn {0} filer og prøv igjen.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Rød",
             "dxColorView-ariaGreen": "Grønn",
             "dxColorView-ariaBlue": "Blå",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Elementfelt",
             "dxFilterBuilder-filterAriaItemOperation": "Elementoperasjon",
             "dxFilterBuilder-filterAriaItemValue": "Elementverdi",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Skift fontfarge",
             "dxHtmlEditor-dialogBackgroundCaption": "Skift bakgrunnsfarge",
             "dxHtmlEditor-dialogLinkCaption": "Legg til link",
@@ -612,11 +623,11 @@
             "dxFileManager-errorNoAccess": "Ingen tilgang. Operasjonen kunne ikke fullføres.",
             "dxFileManager-errorDirectoryExistsFormat": "Katalog '{0}' eksisterer allerede.",
             "dxFileManager-errorFileExistsFormat": "Fil '{0}' eksisterer allerede.",
-            "dxFileManager-errorFileNotFoundFormat": "Fil '{0}' ble ikke funnet. ",
+            "dxFileManager-errorFileNotFoundFormat": "Fil '{0}' ble ikke funnet.",
             "dxFileManager-errorDirectoryNotFoundFormat": "Katalogen '{0}' ble ikke funnet.",
             "dxFileManager-errorWrongFileExtension": "Filtypen er ikke tillatt.",
             "dxFileManager-errorMaxFileSizeExceeded": "Filstørrelsen overgår maksimal tillatt størrelse.",
-            "dxFileManager-errorInvalidSymbols": "Dette navnet inneholder ugyldige tegn. ",
+            "dxFileManager-errorInvalidSymbols": "Dette navnet inneholder ugyldige tegn.",
             "dxFileManager-errorDefault": "Uspesifisert feil.",
             "dxFileManager-errorDirectoryOpenFailed": "Katalogen kan ikke åpnes",
             "dxFileManager-commandCreate": "Ny katalog",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Vis avhengigheter",
             "dxGantt-dialogStartDateValidation": "Startdato må være etter {0}",
             "dxGantt-dialogEndDateValidation": "Sluttdato må være etter {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Gallerielement",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Bruk piltastene eller sveip for å navigere mellom visninger",

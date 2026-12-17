@@ -1,4 +1,6 @@
-﻿<div id="tree-list-demo">
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Xsrf
+
+<div id="tree-list-demo">
     <p>Click this text and press <b>Tab</b></p>
     @(Html.DevExtreme().TreeList<DevExtreme.NETCore.Demos.Models.TreeList.Employee>()
         .ID("treeListContainer")
@@ -8,6 +10,7 @@
             .UpdateAction("Put")
             .DeleteAction("Delete")
             .Key("ID")
+            .OnBeforeSend("dataSource_beforeSend")
         )
         .KeyExpr("ID")
         .ParentIdExpr("HeadID")
@@ -42,3 +45,11 @@
         })
     )
 </div>
+
+<script>
+    function dataSource_beforeSend(operation, ajaxSettings) {
+        ajaxSettings.headers = {
+            RequestVerificationToken: '@Xsrf.GetAndStoreTokens(ViewContext.HttpContext).RequestToken'
+        };
+    }
+</script>

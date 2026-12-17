@@ -53,11 +53,11 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 399,
                 Images = new[] {
                     new HotelImage { FileName = "Hamburg-5.jpg" },
-                    new HotelImage { FileName = "Lobby-14.jpg" },
+                    new HotelImage { FileName = "Lobby-16.jpg" },
                     new HotelImage { FileName = "Bathroom-3.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-2-0.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-4.jpg" },
-                    new HotelImage { FileName = "Restaurant-15.jpg" }
+                    new HotelImage { FileName = "Restaurant-12.jpg" }
                 }
             },
             new Hotel {
@@ -72,7 +72,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Images = new[] {
                     new HotelImage { FileName = "Hamburg-7.jpg" },
                     new HotelImage { FileName = "Lobby-9.jpg" },
-                    new HotelImage { FileName = "Bathroom-4.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Bathroom-3.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-2-1.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-0.jpg" },
                     new HotelImage { FileName = "Restaurant-13.jpg" }
@@ -88,9 +88,9 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 City = "Honolulu",
                 Price = 111,
                 Images = new[] {
-                    new HotelImage { FileName = "Honolulu-0.jpg" },
+                    new HotelImage { FileName = "Honolulu-6.jpg" },
                     new HotelImage { FileName = "Lobby-11.jpg" },
-                    new HotelImage { FileName = "Bedroom-4-0.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Bedroom-2-1.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-2.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Pool-14.jpg" },
                     new HotelImage { FileName = "Restaurant-6.jpg" }
@@ -110,7 +110,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-13.jpg" },
                     new HotelImage { FileName = "Bathroom-3.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-4-10.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Pool-3.jpg" },
+                    new HotelImage { FileName = "Pool-6.jpg" },
                     new HotelImage { FileName = "Restaurant-13.jpg" }
                 }
             },
@@ -125,11 +125,11 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 399,
                 Images = new[] {
                     new HotelImage { FileName = "Honolulu-10.jpg" },
-                    new HotelImage { FileName = "Lobby-2.jpg" },
-                    new HotelImage { FileName = "Bedroom-4-11.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Lobby-4.jpg" },
+                    new HotelImage { FileName = "Bedroom-1-2.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-7.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Pool-4.jpg" },
-                    new HotelImage { FileName = "Restaurant-14.jpg" }
+                    new HotelImage { FileName = "Restaurant-7.jpg" }
                 }
             },
             new Hotel {
@@ -146,7 +146,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-32.jpg" },
                     new HotelImage { FileName = "Bathroom-6.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-4-5.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Pool-3.jpg" },
+                    new HotelImage { FileName = "Pool-6.jpg" },
                     new HotelImage { FileName = "Restaurant-7.jpg" }
                 }
             },
@@ -164,8 +164,8 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-21.jpg" },
                     new HotelImage { FileName = "Bathroom-0.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-4-8.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Pool-8.jpg" },
-                    new HotelImage { FileName = "Restaurant-8.jpg" }
+                    new HotelImage { FileName = "Pool-11.jpg" },
+                    new HotelImage { FileName = "Restaurant-3.jpg" }
                 }
             },
             new Hotel {
@@ -197,10 +197,10 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 105,
                 Images = new[] {
                     new HotelImage { FileName = "LV-1.jpg" },
-                    new HotelImage { FileName = "Lobby-1.jpg" },
+                    new HotelImage { FileName = "Lobby-11.jpg" },
                     new HotelImage { FileName = "Bedroom-1-2.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-2.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Restaurant-1.jpg" },
+                    new HotelImage { FileName = "Restaurant-9.jpg" },
                     new HotelImage { FileName = "Pool-1.jpg" }
                 }
             },
@@ -250,10 +250,10 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 City = "Las Vegas",
                 Price = 149,
                 Images = new[] {
-                    new HotelImage { FileName = "LV-6.jpg" },
-                    new HotelImage { FileName = "Pool-3.jpg" },
-                    new HotelImage { FileName = "Restaurant-16.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Lobby-14.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "LV-2.jpg" },
+                    new HotelImage { FileName = "Pool-6.jpg" },
+                    new HotelImage { FileName = "Restaurant-19.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Lobby-16.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-1-8.jpg" },
                     new HotelImage { FileName = "Bathroom-7.jpg" }
                 }
@@ -287,7 +287,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 449,
                 Images = new[] {
                     new HotelImage { FileName = "London-10.jpg" },
-                    new HotelImage { FileName = "Lobby-5.jpg" },
+                    new HotelImage { FileName = "Lobby-9.jpg" },
                     new HotelImage { FileName = "Bedroom-5-14.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-3.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-5.jpg" },
@@ -344,7 +344,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-20.jpg" },
                     new HotelImage { FileName = "Bedroom-3-0.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-0.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Pool-8.jpg" },
+                    new HotelImage { FileName = "Pool-11.jpg" },
                     new HotelImage { FileName = "Restaurant-21.jpg" }
                 }
             },
@@ -361,8 +361,8 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Nassau-11.jpg" },
                     new HotelImage { FileName = "Lobby-18.jpg" },
                     new HotelImage { FileName = "Pool-5.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Restaurant-15.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Bedroom-3-1.jpg" }
+                    new HotelImage { FileName = "Restaurant-12.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Bedroom-2-2.jpg" }
                 }
             },
             new Hotel {
@@ -377,10 +377,10 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Images = new[] {
                     new HotelImage { FileName = "Nassau-12.jpg" },
                     new HotelImage { FileName = "Lobby-17.jpg" },
-                    new HotelImage { FileName = "Bedroom-3-2.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Bedroom-1-9.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-2.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Pool-3.jpg" },
-                    new HotelImage { FileName = "Restaurant-14.jpg" }
+                    new HotelImage { FileName = "Pool-6.jpg" },
+                    new HotelImage { FileName = "Restaurant-7.jpg" }
                 }
             },
             new Hotel {
@@ -412,7 +412,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 299,
                 Images = new[] {
                     new HotelImage { FileName = "NYC-0.jpg" },
-                    new HotelImage { FileName = "Lobby-1.jpg" },
+                    new HotelImage { FileName = "Lobby-11.jpg" },
                     new HotelImage { FileName = "Bathroom-7.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-1.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-0.jpg" },
@@ -434,7 +434,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "MeetingRoom-1.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-10.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-6.jpg" },
-                    new HotelImage { FileName = "Restaurant-8.jpg" }
+                    new HotelImage { FileName = "Restaurant-3.jpg" }
                 }
             },
             new Hotel {
@@ -452,7 +452,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Restaurant-7.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-2.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-11.jpg" },
-                    new HotelImage { FileName = "Bathroom-4.jpg" }
+                    new HotelImage { FileName = "Bathroom-3.jpg" }
                 }
             },
             new Hotel {
@@ -469,7 +469,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-6.jpg" },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-14.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Bathroom-4.jpg" },
+                    new HotelImage { FileName = "Bathroom-3.jpg" },
                     new HotelImage { FileName = "Restaurant-6.jpg" }
                 }
             },
@@ -483,8 +483,8 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 City = "New York",
                 Price = 219,
                 Images = new[] {
-                    new HotelImage { FileName = "NYC-3.jpg" },
-                    new HotelImage { FileName = "Lobby-5.jpg" },
+                    new HotelImage { FileName = "NYC-1.jpg" },
+                    new HotelImage { FileName = "Lobby-9.jpg" },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-6.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-2.jpg" },
@@ -502,7 +502,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 249,
                 Images = new[] {
                     new HotelImage { FileName = "NYC-4.jpg" },
-                    new HotelImage { FileName = "Lobby-31.jpg" },
+                    new HotelImage { FileName = "Lobby-27.jpg" },
                     new HotelImage { FileName = "MeetingRoom-5.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-5-5.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-0.jpg" },
@@ -541,7 +541,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Lobby-28.jpg" },
                     new HotelImage { FileName = "MeetingRoom-5.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-3.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Bedroom-5-9.jpg" },
+                    new HotelImage { FileName = "Bedroom-2-3.jpg" },
                     new HotelImage { FileName = "Bathroom-6.jpg" }
                 }
             },
@@ -592,7 +592,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 299,
                 Images = new[] {
                     new HotelImage { FileName = "Paris-3.jpg" },
-                    new HotelImage { FileName = "Lobby-14.jpg" },
+                    new HotelImage { FileName = "Lobby-16.jpg" },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-10.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-1-3.jpg" },
@@ -632,7 +632,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Bedroom-5-1.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bathroom-7.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-12.jpg" },
-                    new HotelImage { FileName = "Pool-3.jpg" }
+                    new HotelImage { FileName = "Pool-6.jpg" }
                 }
             },
             new Hotel {
@@ -666,7 +666,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                     new HotelImage { FileName = "Rome-7.jpg" },
                     new HotelImage { FileName = "Lobby-18.jpg" },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
-                    new HotelImage { FileName = "Restaurant-16.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Restaurant-19.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-2-5.jpg" },
                     new HotelImage { FileName = "Bathroom-3.jpg" }
                 }
@@ -683,10 +683,10 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Images = new[] {
                     new HotelImage { FileName = "SF-0.jpg" },
                     new HotelImage { FileName = "Bedroom-5-10.jpg" },
-                    new HotelImage { FileName = "Lobby-2.jpg", widthRatio = 2, heightRatio = 2 },
+                    new HotelImage { FileName = "Lobby-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-20.jpg" },
-                    new HotelImage { FileName = "Pool-8.jpg" }
+                    new HotelImage { FileName = "Pool-11.jpg" }
                 }
             },
             new Hotel {
@@ -700,11 +700,11 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 Price = 599,
                 Images = new[] {
                     new HotelImage { FileName = "SF-2.jpg" },
-                    new HotelImage { FileName = "Lobby-22.jpg" },
+                    new HotelImage { FileName = "Lobby-27.jpg" },
                     new HotelImage { FileName = "MeetingRoom-0.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-2-10.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Restaurant-21.jpg" },
-                    new HotelImage { FileName = "Pool-8.jpg" }
+                    new HotelImage { FileName = "Pool-11.jpg" }
                 }
             },
             new Hotel {
@@ -717,7 +717,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 City = "San Francisco",
                 Price = 599,
                 Images = new[] {
-                    new HotelImage { FileName = "Pool-8.jpg" },
+                    new HotelImage { FileName = "Pool-11.jpg" },
                     new HotelImage { FileName = "Bedroom-2-2.jpg" },
                     new HotelImage { FileName = "MeetingRoom-4.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-2-2.jpg", widthRatio = 2, heightRatio = 2 },
@@ -807,7 +807,7 @@ namespace DevExtreme.NETCore.Demos.Models.SampleData {
                 City = "San Francisco",
                 Price = 199,
                 Images = new[] {
-                    new HotelImage { FileName = "SF-9.jpg" },
+                    new HotelImage { FileName = "SF-5.jpg" },
                     new HotelImage { FileName = "Lobby-18.jpg" },
                     new HotelImage { FileName = "Bathroom-3.jpg", widthRatio = 2, heightRatio = 2 },
                     new HotelImage { FileName = "Bedroom-3-0.jpg", widthRatio = 2, heightRatio = 2 },

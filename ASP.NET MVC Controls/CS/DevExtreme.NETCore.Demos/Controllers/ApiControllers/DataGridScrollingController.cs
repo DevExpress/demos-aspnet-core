@@ -1,9 +1,9 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System;
+using System.Collections.Generic;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models;
 using Microsoft.AspNetCore.Mvc;
-using System;
-using System.Collections.Generic;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 

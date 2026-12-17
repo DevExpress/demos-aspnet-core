@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ro.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -204,7 +204,7 @@
             "dxDataGrid-columnFixingRightPosition": "Dreapta",
             "dxDataGrid-columnFixingStickyPosition": "Lipit",
             "dxDataGrid-exportTo": "Export",
-            "dxDataGrid-exportToExcel": "Exportare fișier Excel ",
+            "dxDataGrid-exportToExcel": "Exportare fișier Excel",
             "dxDataGrid-exporting": "Exportare...",
             "dxDataGrid-excelFormat": "Fișier Excel",
             "dxDataGrid-selectedRows": "Rânduri selectate",
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Plasați câmpurile de date aici",
             "dxPivotGrid-rowFieldArea": "Plasați câmpurile rândului aici",
             "dxPivotGrid-filterFieldArea": "Plasați câmpurile de filtrare aici",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "de la {0} până la {1}",
             "dxScheduler-ariaLabel": "Planificator. Vedere {0}: {1} cu {2} programări",
             "dxScheduler-ariaLabel-currentIndicator-present": "Indicatorul orei curente este vizibil în vedere",
@@ -339,7 +344,7 @@
             "dxScheduler-switcherAgenda": "Agendă",
             "dxScheduler-switcherTimelineDay": "Orar zilnic",
             "dxScheduler-switcherTimelineWeek": "Orar săptămânal",
-            "dxScheduler-switcherTimelineWorkWeek": "Orar de lucru săptămânal ",
+            "dxScheduler-switcherTimelineWorkWeek": "Orar de lucru săptămânal",
             "dxScheduler-switcherTimelineMonth": "Orar lunar",
             "dxScheduler-recurrenceRepeatOnDate": "pe data",
             "dxScheduler-recurrenceRepeatCount": "apariție(s)",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Listă fișiere",
             "dxChat-downloadButtonLabel": "Descărcați fișierul {0}",
             "dxChat-fileLimitReachedWarning": "Ați selectat prea multe fișiere. Selectați cel mult {0} fișiere și încercați din nou.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Roșu",
             "dxColorView-ariaGreen": "Verde",
             "dxColorView-ariaBlue": "Albastru",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Câmpul elementului",
             "dxFilterBuilder-filterAriaItemOperation": "Operația elementului",
             "dxFilterBuilder-filterAriaItemValue": "Valoarea elementului",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Schimbă culoarea fontului",
             "dxHtmlEditor-dialogBackgroundCaption": "Schimbă culoarea de fundal",
             "dxHtmlEditor-dialogLinkCaption": "Adaugă Link",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Afișare dependențe",
             "dxGantt-dialogStartDateValidation": "Data de început trebuie să fie după {0}",
             "dxGantt-dialogEndDateValidation": "Data de sfârșit trebuie să fie după {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Element galerie",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Folosiți tastele săgeată sau glisați pentru a naviga între vizualizări",

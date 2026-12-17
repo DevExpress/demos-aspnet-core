@@ -24,7 +24,7 @@ The DevExpress ASP.NET Core Spreadsheet allows you to incorporate spreadsheet fu
 
 ## Prerequisites
 
-Refer to the following DevExpress ASP.NET Core help topic for information on system requirements (v26.1): [Prerequisites](https://docs.devexpress.com/AspNetCore/401025/prerequisites-and-installation).
+Refer to the following DevExpress ASP.NET Core help topic for information on system requirements (v26.2): [Prerequisites](https://docs.devexpress.com/AspNetCore/401025/prerequisites-and-installation).
 
 > Note: AI services used for this demo have been rate limited. As such, you may experience performance-related delays when exploring the capabilities of DevExpress AI-powered Extensions.
 > When connected to your own AI model/service without rate limits, DevExpress AI-powered Extensions will perform seamlessly, without artificial delays.

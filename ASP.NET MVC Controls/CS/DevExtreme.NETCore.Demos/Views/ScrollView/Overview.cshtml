@@ -40,6 +40,13 @@
         </div>
         <div class="option">
             @(Html.DevExtreme().CheckBox()
+                .ID("use-native")
+                .Text("Use browser scrolling logic")
+                .OnValueChanged("useNative_checkBox_valueChanged")
+            )
+        </div>
+        <div class="option">
+            @(Html.DevExtreme().CheckBox()
                 .Value(true)
                 .Text("Update content on the ReachBottom event")
                 .OnValueChanged("reachBottom_checkBox_valueChanged")
@@ -54,6 +61,7 @@
         </div>
         <div class="option">
             @(Html.DevExtreme().CheckBox()
+                .ID("scroll-by-content")
                 .Value(true)
                 .Text("Scroll by content")
                 .OnValueChanged("scrollByContent_checkBox_valueChanged")
@@ -61,6 +69,7 @@
         </div>
         <div class="option">
             @(Html.DevExtreme().CheckBox()
+                .ID("scroll-by-thumb")
                 .Value(true)
                 .Text("Scroll by thumb")
                 .OnValueChanged("scrollByThumb_checkBox_valueChanged")
@@ -72,8 +81,26 @@
 <script>
     var updateContentTimer;
 
+    $(function() {
+        var useNative = getScrollViewInstance().option("useNative");
+        $("#use-native").dxCheckBox("instance").option("value", useNative);
+        getSelectBoxInstance().option("disabled", useNative);
+    });
+
     function getScrollViewInstance() {
         return $("#scrollview").dxScrollView("instance");
+    }
+
+    function getSelectBoxInstance() {
+        return $("#show-scrollbar-mode").dxSelectBox("instance");
+    }
+
+    function getScrollByContentCheckBox() {
+        return $("#scroll-by-content").dxCheckBox("instance");
+    }
+
+    function getScrollByThumbCheckBox() {
+        return $("#scroll-by-thumb").dxCheckBox("instance");
     }
 
     function updateScrollViewContent(eventName, insertBefore) {
@@ -94,6 +121,16 @@
 
     function selectBox_valueChanged(data) {
         getScrollViewInstance().option("showScrollbar", data.value);
+    }
+
+    function useNative_checkBox_valueChanged(data) {
+        getScrollViewInstance().option('useNative', data.value);
+        getSelectBoxInstance().option('disabled', data.value);
+        getScrollByContentCheckBox().option('disabled', data.value);
+        getScrollByThumbCheckBox().option('disabled', data.value);
+        if (data.value && getSelectBoxInstance().option('value') === 'never') {
+            getSelectBoxInstance().option('value', 'onScroll');
+        }
     }
 
     function reachBottom_checkBox_valueChanged(data) {

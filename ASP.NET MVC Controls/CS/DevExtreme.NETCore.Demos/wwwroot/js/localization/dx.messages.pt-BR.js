@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.pt-BR.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -103,8 +103,8 @@
             "dxFileUploader-fileListLabel": "Lista de arquivos",
             "dxFileUploader-removeFileButtonLabel": "Remover arquivo {0}",
             "dxFileUploader-uploadFileButtonLabel": "Carregar arquivo {0}",
-            "dxRangeSlider-ariaFrom": "De {0}",
-            "dxRangeSlider-ariaTill": "Até {0}",
+            "dxRangeSlider-ariaFrom": "De",
+            "dxRangeSlider-ariaTill": "Até",
             "dxSwitch-switchedOnText": "LIGADO",
             "dxSwitch-switchedOffText": "DESLIGADO",
             "dxForm-optionalMark": "opcional",
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Arraste os campos de dados até aqui",
             "dxPivotGrid-rowFieldArea": "Arraste os campos de linha até aqui",
             "dxPivotGrid-filterFieldArea": "Arraste os campos de filtro até aqui",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "de {0} a {1}",
             "dxScheduler-ariaLabel": "Agendador. Visualização {0}: {1} com {2} compromissos",
             "dxScheduler-ariaLabel-currentIndicator-present": "O indicador de tempo atual está visível na visualização",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Lista de arquivos",
             "dxChat-downloadButtonLabel": "Baixar arquivo {0}",
             "dxChat-fileLimitReachedWarning": "Você selecionou arquivos demais. Selecione no máximo {0} arquivos e tente novamente.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Vermelho",
             "dxColorView-ariaGreen": "Verde",
             "dxColorView-ariaBlue": "Azul",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Campo do item",
             "dxFilterBuilder-filterAriaItemOperation": "Operação do item",
             "dxFilterBuilder-filterAriaItemValue": "Valor do item",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Alterar cor da fonte",
             "dxHtmlEditor-dialogBackgroundCaption": "Alterar cor de plano de fundo",
             "dxHtmlEditor-dialogLinkCaption": "Adicionar link",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Mostrar dependências",
             "dxGantt-dialogStartDateValidation": "A data de início deve ser após {0}",
             "dxGantt-dialogEndDateValidation": "A data de término deve ser posterior a {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Item da galeria",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Use as teclas de seta ou deslize para navegar entre as visualizações",

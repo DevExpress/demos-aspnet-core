@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.zh-tw.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "將資料拖動到此處",
             "dxPivotGrid-rowFieldArea": "將列欄位拖曳至此",
             "dxPivotGrid-filterFieldArea": "拖動篩選欄位到此處",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "從 {0} 到 {1}",
             "dxScheduler-ariaLabel": "日程表。{0} 視圖：{1}，共 {2} 個日程",
             "dxScheduler-ariaLabel-currentIndicator-present": "當前時間指示器在視圖中可見",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "檔案清單",
             "dxChat-downloadButtonLabel": "下載檔案 {0}",
             "dxChat-fileLimitReachedWarning": "您選擇的檔案過多。請選擇不超過 {0} 個檔案後重試。",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "紅色",
             "dxColorView-ariaGreen": "綠色",
             "dxColorView-ariaBlue": "藍色",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "項目字段",
             "dxFilterBuilder-filterAriaItemOperation": "項目操作",
             "dxFilterBuilder-filterAriaItemValue": "項目值",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "更改字體顏色",
             "dxHtmlEditor-dialogBackgroundCaption": "更改背景顏色",
             "dxHtmlEditor-dialogLinkCaption": "新增連結",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "顯示依賴項",
             "dxGantt-dialogStartDateValidation": "開始日期必須晚於 {0}",
             "dxGantt-dialogEndDateValidation": "結束日期必須晚於 {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "圖庫項目",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "使用箭頭鍵或滑動在視圖之間導航",

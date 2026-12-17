@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 
 namespace DevExtreme.NETCore.Demos.Models.CardView.SimpleArray {
     public class Customer {

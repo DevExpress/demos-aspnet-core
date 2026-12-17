@@ -1,4 +1,5 @@
-﻿using DevExtreme.AspNet.Mvc.FileManagement;
+﻿using System.Diagnostics.CodeAnalysis;
+using DevExtreme.AspNet.Mvc.FileManagement;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
 
@@ -10,7 +11,9 @@ namespace DevExtreme.NETCore.Demos.Controllers {
             _webHostEnvironment = webHostEnvironment;
         }
 
+        [HttpGet, HttpPost]
         [Route("api/file-manager-file-system", Name = "FileManagementFileSystemApi")]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public object FileSystem(FileSystemCommand command, string arguments) {
             var config = new FileSystemConfiguration {
                 Request = Request,

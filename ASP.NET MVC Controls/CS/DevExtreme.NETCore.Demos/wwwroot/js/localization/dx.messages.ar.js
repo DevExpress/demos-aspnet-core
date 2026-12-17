@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.ar.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "إفلات حقول البيانات هنا",
             "dxPivotGrid-rowFieldArea": "إفلات حقول الصف هنا",
             "dxPivotGrid-filterFieldArea": "إفلات حقول التصفية هنا",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "من {0} إلى {1}",
             "dxScheduler-ariaLabel": "المجدول. عرض {0}: {1} مع {2} مواعيد",
             "dxScheduler-ariaLabel-currentIndicator-present": "مؤشر الوقت الحالي مرئي في العرض",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "قائمة الملفات",
             "dxChat-downloadButtonLabel": "تنزيل الملف {0}",
             "dxChat-fileLimitReachedWarning": "لقد حددت عددًا كبيرًا جدًا من الملفات. حدد {0} ملفات كحد أقصى وأعد المحاولة.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "أحمر",
             "dxColorView-ariaGreen": "أخضر",
             "dxColorView-ariaBlue": "أزرق",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "حقل العنصر",
             "dxFilterBuilder-filterAriaItemOperation": "عملية العنصر",
             "dxFilterBuilder-filterAriaItemValue": "قيمة العنصر",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "تغيير لون الخط",
             "dxHtmlEditor-dialogBackgroundCaption": "تغيير لون الخلفية",
             "dxHtmlEditor-dialogLinkCaption": "إضافة ارتباط",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "إظهار التبعيات",
             "dxGantt-dialogStartDateValidation": "يجب أن يكون تاريخ البداية بعد {0}",
             "dxGantt-dialogEndDateValidation": "يجب أن يكون تاريخ الانتهاء بعد {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "عنصر المعرض",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "استخدم مفاتيح الأسهم أو اسحب للتنقل بين العروض",

@@ -1,4 +1,6 @@
-﻿<div class="list-api-demo">
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Xsrf
+
+<div class="list-api-demo">
     <div class="widget-container">
         @(Html.DevExtreme().List()
             .ID("simpleList")
@@ -8,6 +10,7 @@
                 .LoadAction("Get")
                 .DeleteAction("Delete")
                 .Key("ID")
+                .OnBeforeSend("onDataSourceBeforeSend")
             )
             .AllowItemDeleting(false)
             .ItemDeleteMode(ListItemDeleteMode.Toggle)
@@ -38,6 +41,12 @@
 </div>
 
 <script>
+    function onDataSourceBeforeSend(operation, ajaxSettings) {
+        ajaxSettings.headers = {
+            RequestVerificationToken: '@Xsrf.GetAndStoreTokens(ViewContext.HttpContext).RequestToken'
+        };
+    }
+
     var checkBox_valueChanged = function(e) {
         $("#simpleList").dxList("option", "allowItemDeleting", e.value);
         $("#itemDeleteMode").dxSelectBox("option", "disabled", !e.value);

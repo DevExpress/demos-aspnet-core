@@ -1,6 +1,6 @@
-﻿using DevExtreme.NETCore.Demos.Models.Gantt;
-using System;
+﻿using System;
 using System.Collections.Generic;
+using DevExtreme.NETCore.Demos.Models.Gantt;
 
 namespace DevExtreme.NETCore.Demos.Models.SampleData {
     public partial class SampleData {

@@ -1,6 +1,6 @@
 /**
 * DevExpress WebRichEdit (dx.richedit.d.ts)
-* Version: 26.1.7
+* Version: 26.2.3
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * License: https://www.devexpress.com/Support/EULAs",
 */
@@ -2049,6 +2049,11 @@ declare module DevExpress.RichEdit {
 	}
 	export class HorizontalRulerVisibleChangedEvent extends RichEditEvent<HorizontalRulerVisibleChangedEventArgs> {
 	}
+	export class ViewTypeChangedEventArgs extends EventArgs {
+		viewType: ViewType;
+	}
+	export class ViewTypeChangedEvent extends RichEditEvent<ViewTypeChangedEventArgs> {
+	}
 	export class Events {
 		readonly selectionChanged: SelectionChangedEvent;
 		readonly beforeSend: BeforeSendEvent;
@@ -2661,9 +2666,4 @@ declare module DevExpress.RichEdit {
 	}
 	export function createOptions(): Options;
 	export function create(htmlElement: HTMLElement, options: Options): RichEdit;
-	export class ViewTypeChangedEventArgs extends EventArgs {
-		viewType: ViewType;
-	}
-	export class ViewTypeChangedEvent extends RichEditEvent<ViewTypeChangedEventArgs> {
-	}
 }

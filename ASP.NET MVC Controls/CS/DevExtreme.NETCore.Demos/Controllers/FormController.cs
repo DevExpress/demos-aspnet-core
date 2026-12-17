@@ -1,15 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Microsoft.AspNetCore.Mvc;
 using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.SampleData;
 using DevExtreme.NETCore.Demos.ViewModels;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers {
     public class FormController : Controller {
         #region Overview
+        [HttpGet]
         public ActionResult Overview() {
             return View(SampleData.ActiveCompanies.First());
         }
@@ -39,6 +40,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
         }
         #endregion
 
+        [HttpGet]
         public ActionResult ItemCustomization() {
             return View(new FormViewModel {
                 ID = 1,
@@ -53,6 +55,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
                 Email = "jheart@dx-email.com"
             });
         }
+        [HttpGet]
         public ActionResult Grouping() {
             return View(new FormViewModel {
                 ID = 1,
@@ -71,6 +74,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
                 Skype = "jheart_DX_skype"
             });
         }
+        [HttpGet]
         public ActionResult Adaptability() {
             return View(new FormViewModel {
                 ID = 1,
@@ -90,6 +94,7 @@ namespace DevExtreme.NETCore.Demos.Controllers {
                 Skype = "jheart_DX_skype"
             });
         }
+        [HttpGet]
         public ActionResult UpdateItemsDynamically() {
             return View(new DynamicFormViewModel {
                 FirstName = "John",
@@ -99,8 +104,9 @@ namespace DevExtreme.NETCore.Demos.Controllers {
                 Phones = new List<string> { "8005552797", "8005953232" }
             });
         }
+        [HttpGet]
         public ActionResult SmartPaste() {
-            return View(new SmartPasteFormViewModel {});
+            return View(new SmartPasteFormViewModel { });
         }
     }
 }

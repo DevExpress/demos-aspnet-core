@@ -1,4 +1,6 @@
-﻿<div id="data-grid-demo">
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Xsrf
+
+<div id="data-grid-demo">
     @(Html.DevExtreme().DataGrid<DevExtreme.NETCore.Demos.Models.DataGrid.Employee>()
         .ID("gridContainer")
         .Paging(paging => {
@@ -43,6 +45,7 @@
             .LoadAction("Get")
             .UpdateAction("Put")
             .Key("ID")
+            .OnBeforeSend("onDataSourceBeforeSend")
         )
         .OnFocusedCellChanging(@<text>
             function(e) {
@@ -109,3 +112,11 @@
         </div>
     </div>
 </div>
+
+<script>
+    function onDataSourceBeforeSend(operation, ajaxSettings) {
+        ajaxSettings.headers = {
+            RequestVerificationToken: '@Xsrf.GetAndStoreTokens(ViewContext.HttpContext).RequestToken'
+        };
+    }
+</script>

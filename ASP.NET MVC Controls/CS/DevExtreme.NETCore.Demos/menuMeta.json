@@ -40,6 +40,22 @@
             ]
           },
           {
+            "Name": "AI-powered Detail View",
+            "Equivalents": "",
+            "Demos": [
+              {
+                "Title": "AI-powered Detail View",
+                "Name": "AIPoweredDetailView",
+                "Widget": "DataGrid",
+                "DemoType": "Web",
+                "Badge": "AI",
+                "TopLevel": true,
+                "Equivalents": "AI Row Insights, Contextual AI Rows, Master-Detail Copilot, Smart Row Summary, AI-Powered Detail View, AI Master-Detail Analysis",
+                "Modules": "openai"
+              }
+            ]
+          },
+          {
             "Name": "Semantic Search",
             "Equivalents": "",
             "Demos": [
@@ -138,6 +154,41 @@
                 "Badge": "AI",
                 "TopLevel": true,
                 "Modules": "html-react-parser,openai,unified",
+                "DemoType": "Web"
+              }
+            ]
+          },
+          {
+            "Name": "Page-Level AI Assistant",
+            "Equivalents": "AI-Powered Assistant, Page-Level Copilot, Smart Chat Orchestrator, UI Automation Chat, Contextual AI Assistant, Page-level AI Assistant",
+            "Demos": [
+              {
+                "Title": "Page-Level AI Assistant",
+                "Name": "PageLevelAIAssistant",
+                "Widget": "Chat",
+                "Badge": "AI",
+                "TopLevel": true,
+                "Modules": "openai",
+                "DemoType": "Web",
+                "MvcAdditionalFiles": [
+                  "/Views/Chat/PageLevelAIAssistantForm.cshtml",
+                  "/Views/Chat/PageLevelAIAssistantGrid.cshtml",
+                  "/Views/Chat/PageLevelAIAssistantChat.cshtml"
+                ]
+              }
+            ]
+          },
+          {
+            "Name": "Tool Call Visualization",
+            "Equivalents": "Tool Calls, Function Calling, Tool Call Visualization, AI Tools, MCP Tools, Function Call Display, Agent Actions",
+            "Demos": [
+              {
+                "Title": "Tool Call Visualization",
+                "Name": "ToolCallVisualization",
+                "Widget": "Chat",
+                "Badge": "AI",
+                "TopLevel": true,
+                "Modules": "openai",
                 "DemoType": "Web"
               }
             ]
@@ -868,8 +919,9 @@
                 "Name": "AIPoweredDetailView",
                 "Widget": "DataGrid",
                 "DemoType": "Web",
-                "Badge": "Roadmap",
-                "RoadmapSurveyUrl": "https://www.devexpress.com/support/surveys/devextreme-wg-roadmap-ai-powered-detail-view.xml"
+                "Badge": "AI",
+                "Equivalents": "AI Row Insights, Contextual AI Rows, Master-Detail Copilot, Smart Row Summary, AI-Powered Detail View, AI Master-Detail Analysis",
+                "Modules": "openai"
               },
               {
                 "Title": "Advanced Master-Detail View",
@@ -2742,10 +2794,10 @@
                 "Name": "Stock",
                 "Widget": "Charts",
                 "MvcAdditionalFiles": [
-                  "/Models/SampleData/FinancialData.cs"
+                  "/Models/SampleData/StockChartData.cs"
                 ],
                 "DemoType": "Viz",
-                "Equivalents": "workdaysOnly, tickInterval, stock price, reduction"
+                "Equivalents": "zoomAndPan, scrollBar, visualRange, tickInterval, stock price, reduction"
               },
               {
                 "Title": "Candlestick",
@@ -3820,7 +3872,6 @@
                 "Title": "Timeline",
                 "Name": "Timelines",
                 "Widget": "Scheduler",
-                "Badge": "Updated",
                 "MvcAdditionalFiles": [
                   "/Models/EmployeeTask.cs",
                   "/Models/SampleData/TimelineTasks.cs"
@@ -3877,7 +3928,6 @@
                 "Title": "Resolve Time Conflicts",
                 "Name": "ResolveTimeConflicts",
                 "Widget": "Scheduler",
-                "Badge": "New",
                 "MvcAdditionalFiles": [
                   "/Models/Scheduler/ResolveTimeConflicts.cs"
                 ],
@@ -3887,7 +3937,6 @@
                 "Title": "Create from Selection",
                 "Name": "CreateFromSelection",
                 "Widget": "Scheduler",
-                "Badge": "New",
                 "DemoType": "Web"
               }
             ]
@@ -3949,7 +3998,6 @@
                 "Title": "Hidden Week Days",
                 "Name": "HiddenDays",
                 "Widget": "Scheduler",
-                "Badge": "New",
                 "Equivalents": "",
                 "DemoType": "Web"
               }
@@ -3974,7 +4022,6 @@
           {
             "Name": "Grouping",
             "Equivalents": "",
-            "Badge": "Updated",
             "Demos": [
               {
                 "Title": "Grouping by Resources",
@@ -3987,14 +4034,6 @@
                 "DemoType": "Web"
               },
               {
-                "Title": "Hierarchical Grouping",
-                "Name": "MultilevelGrouping",
-                "Widget": "Scheduler",
-                "Badge": "Roadmap",
-                "DemoType": "Web",
-                "RoadmapSurveyUrl": "https://www.devexpress.com/support/surveys/devextreme-wg-roadmap-hierarchical-grouping.xml"
-              },
-              {
                 "Title": "Grouping by Date",
                 "Name": "GroupByDate",
                 "Widget": "Scheduler",
@@ -4002,6 +4041,12 @@
                   "/Models/EmployeeTask.cs",
                   "/Models/SampleData/GroupByDateTasks.cs"
                 ],
+                "DemoType": "Web"
+              },
+              {
+                "Title": "Multilevel Grouping",
+                "Name": "MultilevelGrouping",
+                "Widget": "Scheduler",
                 "DemoType": "Web"
               }
             ]
@@ -4372,6 +4417,7 @@
         "Name": "Chat",
         "Breadcrumb": true,
         "Equivalents": "dxChat, dx-chat, chat",
+        "Badge": "Updated",
         "Groups": [
           {
             "Name": "Overview",
@@ -4382,7 +4428,6 @@
                 "Name": "Overview",
                 "DocUrl": "Guide/UI_Components/Chat/Overview/",
                 "Widget": "Chat",
-                "Badge": "Updated",
                 "DemoType": "Web",
                 "MvcAdditionalFiles": [
                   "/Models/SampleData/ChatData.cs",
@@ -4456,6 +4501,25 @@
             ]
           },
           {
+            "Name": "Page-Level AI Assistant",
+            "Equivalents": "AI-Powered Assistant, Page-Level Copilot, Smart Chat Orchestrator, UI Automation Chat, Contextual AI Assistant, Page-level AI Assistant",
+            "Demos": [
+              {
+                "Title": "Page-Level AI Assistant",
+                "Name": "PageLevelAIAssistant",
+                "Widget": "Chat",
+                "Badge": "AI",
+                "Modules": "openai",
+                "DemoType": "Web",
+                "MvcAdditionalFiles": [
+                  "/Views/Chat/PageLevelAIAssistantForm.cshtml",
+                  "/Views/Chat/PageLevelAIAssistantGrid.cshtml",
+                  "/Views/Chat/PageLevelAIAssistantChat.cshtml"
+                ]
+              }
+            ]
+          },
+          {
             "Name": "AI and Chatbot Integration",
             "Equivalents": "AI, Chatbot, Assistant",
             "Demos": [
@@ -4499,15 +4563,15 @@
           },
           {
             "Name": "Tool Call Visualization",
-            "Equivalents": "",
+            "Equivalents": "Tool Calls, Function Calling, Tool Call Visualization, AI Tools, MCP Tools, Function Call Display, Agent Actions",
             "Demos": [
               {
                 "Title": "Tool Call Visualization",
                 "Name": "ToolCallVisualization",
                 "Widget": "Chat",
-                "Badge": "Roadmap",
-                "DemoType": "Web",
-                "RoadmapSurveyUrl": "https://www.devexpress.com/support/surveys/devextreme-wg-roadmap-tool-call-visualization.xml"
+                "Badge": "AI",
+                "Modules": "openai",
+                "DemoType": "Web"
               }
             ]
           }
@@ -6150,7 +6214,6 @@
                 "Name": "ItemSelectionAndCustomization",
                 "DocUrl": "Guide/UI_Components/TreeView/Select_Nodes/",
                 "Widget": "TreeView",
-                "Badge": "Updated",
                 "MvcAdditionalFiles": [
                   "/Models/TreeView/Employee.cs",
                   "/Models/SampleData/TreeViewHierarchicalDataForSelection.cs"
@@ -6521,8 +6584,7 @@
             "Name": "OpenStreetMapProvider",
             "Widget": "Map",
             "DemoType": "Web",
-            "Badge": "Roadmap",
-            "RoadmapSurveyUrl": "https://www.devexpress.com/support/surveys/devextreme-wg-roadmap-openstreetmap-provider.xml"
+            "Badge": "New"
           },
           {
             "Title": "Markers",

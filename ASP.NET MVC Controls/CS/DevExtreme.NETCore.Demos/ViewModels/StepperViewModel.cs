@@ -1,5 +1,5 @@
+﻿using System;
 using DevExtreme.NETCore.Demos.Models;
-using System;
 
 namespace DevExtreme.NETCore.Demos.ViewModels {
     public class StepViewModel {

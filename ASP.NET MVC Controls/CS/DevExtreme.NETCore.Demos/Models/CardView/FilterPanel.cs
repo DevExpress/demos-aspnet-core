@@ -1,11 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DevExtreme.NETCore.Demos.Models.CardView.FilterPanel
-{
-    public class Order
-    {
+namespace DevExtreme.NETCore.Demos.Models.CardView.FilterPanel {
+    public class Order {
         public int ID { get; set; }
         public int OrderNumber { get; set; }
         public int SaleAmount { get; set; }

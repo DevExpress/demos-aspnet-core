@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.el.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Τοποθετήστε τα πεδία δεδομένων εδώ",
             "dxPivotGrid-rowFieldArea": "Τοποθετήστε τα πεδία γραμμών εδώ",
             "dxPivotGrid-filterFieldArea": "Τοποθετήστε τα πεδία φίλτρων εδώ",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "από {0} έως {1}",
             "dxScheduler-ariaLabel": "Χρονοδιάγραμμα. Προβολή {0}: {1} με {2} ραντεβού",
             "dxScheduler-ariaLabel-currentIndicator-present": "Η ένδειξη τρέχουσας ώρας είναι ορατή στην προβολή",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Λίστα αρχείων",
             "dxChat-downloadButtonLabel": "Λήψη αρχείου {0}",
             "dxChat-fileLimitReachedWarning": "Επιλέξατε πολλά αρχεία. Επιλέξτε έως {0} αρχεία και δοκιμάστε ξανά.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Κόκκινο",
             "dxColorView-ariaGreen": "Πράσινο",
             "dxColorView-ariaBlue": "Μπλε",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Πεδίο στοιχείου",
             "dxFilterBuilder-filterAriaItemOperation": "Τελεστής στοιχείου",
             "dxFilterBuilder-filterAriaItemValue": "Τιμή στοιχείου",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Αλλαγή χρώματος γραμματοσειράς",
             "dxHtmlEditor-dialogBackgroundCaption": "Αλλαγή χρώματος φόντου",
             "dxHtmlEditor-dialogLinkCaption": "Προσθήκη συνδέσμου",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Εμφάνιση εξαρτήσεων",
             "dxGantt-dialogStartDateValidation": "Η ημερομηνία έναρξης πρέπει να είναι μετά την {0}",
             "dxGantt-dialogEndDateValidation": "Η ημερομηνία λήξης πρέπει να είναι μετά την {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Στοιχείο γκαλερί",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Χρησιμοποιήστε τα πλήκτρα βέλους ή σύρετε για πλοήγηση μεταξύ των προβολών",

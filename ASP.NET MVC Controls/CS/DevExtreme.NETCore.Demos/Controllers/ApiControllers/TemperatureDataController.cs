@@ -1,10 +1,10 @@
-﻿using DevExtreme.NETCore.Demos.Models;
-using DevExtreme.NETCore.Demos.Models.SampleData;
-using Microsoft.AspNetCore.Mvc;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using DevExtreme.NETCore.Demos.Models;
+using DevExtreme.NETCore.Demos.Models.SampleData;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
     [Route("api/[controller]")]

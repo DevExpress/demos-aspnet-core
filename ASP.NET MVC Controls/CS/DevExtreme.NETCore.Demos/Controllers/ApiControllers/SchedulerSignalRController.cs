@@ -1,15 +1,16 @@
 ﻿using System;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using DevExpress.Data.Utils;
+using DevExpress.Utils.Serializing.Helpers;
 using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
-using DevExpress.Utils.Serializing.Helpers;
 using DevExtreme.NETCore.Demos.Hubs;
 using DevExtreme.NETCore.Demos.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Caching.Memory;
-using DevExpress.Data.Utils;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
@@ -50,6 +51,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult Put(int key, string values) {
             var appointment = _data.Appointments.First(a => a.AppointmentId == key);
             JsonPopulateObjectExtensions.PopulateObject(values, appointment);
@@ -68,6 +70,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public void Delete(int key) {
             var appointment = _data.Appointments.First(a => a.AppointmentId == key);
             _data.Appointments.Remove(appointment);

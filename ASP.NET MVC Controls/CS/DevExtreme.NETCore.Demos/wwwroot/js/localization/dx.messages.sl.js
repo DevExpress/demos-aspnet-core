@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.sl.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Povleci podatke tukaj",
             "dxPivotGrid-rowFieldArea": "Povleci vrstice tukaj",
             "dxPivotGrid-filterFieldArea": "Povleci filtre tukaj",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "od {0} do {1}",
             "dxScheduler-ariaLabel": "Načrtovalnik. Pogled {0}: {1} z {2} dogodki",
             "dxScheduler-ariaLabel-currentIndicator-present": "Kazalnik trenutnega časa je viden v pogledu",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Seznam datotek",
             "dxChat-downloadButtonLabel": "Prenesi datoteko {0}",
             "dxChat-fileLimitReachedWarning": "Izbrali ste preveč datotek. Izberite največ {0} datotek in poskusite znova.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Rdeča",
             "dxColorView-ariaGreen": "Zelena",
             "dxColorView-ariaBlue": "Modra",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Polje elementa",
             "dxFilterBuilder-filterAriaItemOperation": "Operacija elementa",
             "dxFilterBuilder-filterAriaItemValue": "Vrednost elementa",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Zamenjaj barvo pisave",
             "dxHtmlEditor-dialogBackgroundCaption": "Zamenjaj barvo ozadja",
             "dxHtmlEditor-dialogLinkCaption": "Dodaj povezavo",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Prikaži odvisnosti",
             "dxGantt-dialogStartDateValidation": "Datum začetka mora biti po {0}",
             "dxGantt-dialogEndDateValidation": "Datum konca mora biti po {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Element galerije",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Uporabite puščice tipke ali povlecite za navigacijo med pogledi",

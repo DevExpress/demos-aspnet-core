@@ -1,11 +1,11 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
-using DevExpress.Utils.Serializing.Helpers;
-using DevExtreme.NETCore.Demos.Models.TreeList;
-using System;
-using Microsoft.AspNetCore.Mvc;
+﻿using System;
 using System.Linq;
+using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
+using DevExtreme.NETCore.Demos.Models.TreeList;
 using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
@@ -39,6 +39,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [ValidateAntiForgeryToken]
         public IActionResult Put(int key, string values) {
             var employee = db.Employees.First(e => e.ID == key);
 
@@ -53,6 +54,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [ValidateAntiForgeryToken]
         public void Delete(int key) {
             var employee = db.Employees.First(e => e.ID == key);
             db.Employees.Remove(employee);

@@ -1,12 +1,12 @@
-﻿using DevExtreme.AspNet.Data;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using DevExtreme.AspNet.Data;
 using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using System;
-using System.Collections.Generic;
-using System.Linq;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
     [Route("api/[controller]")]
@@ -24,6 +24,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [ValidateAntiForgeryToken]
         public void Delete(int key) {
             var listItem = _data.ListItems.First(a => a.ID == key);
             _data.ListItems.Remove(listItem);

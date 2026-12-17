@@ -120,7 +120,7 @@ namespace AspNetCoreDemos.DemoShell {
 
                 var active = Equals(d.Controller, currentController) && Equals(d.Action, currentAction);
 
-                url = DemoUtils.KeepQueryString(url, req, null, "theme");
+                url = DemoUtils.KeepQueryString(url, req, null, "theme", "accentColor");
 
                 nodeStack.Peek().Items.Add(new DemoTreeNode {
                     Text = d.Title,
@@ -157,7 +157,8 @@ namespace AspNetCoreDemos.DemoShell {
                     foreach(var g in childGroups)
                         WalkGroup(g);
 
-                } else if(demos != null) {
+                }
+                else if(demos != null) {
                     foreach(var d in demos) {
                         if(!d.Hidden)
                             onDemo?.Invoke(d);

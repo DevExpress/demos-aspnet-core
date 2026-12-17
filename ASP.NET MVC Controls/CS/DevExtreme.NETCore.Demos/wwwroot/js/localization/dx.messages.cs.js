@@ -1,7 +1,7 @@
 /*!
 * DevExtreme (dx.messages.cs.js)
-* Version: 26.1.7
-* Build date: Mon Nov 30 2026
+* Version: 26.2.3
+* Build date: Mon Dec 14 2026
 *
 * Copyright (c) 2012 - 2026 Developer Express Inc. ALL RIGHTS RESERVED
 * Read about DevExtreme licensing here: https://js.devexpress.com/Licensing/
@@ -288,6 +288,11 @@
             "dxPivotGrid-dataFieldArea": "Zde vložte pole dat",
             "dxPivotGrid-rowFieldArea": "Zde vložte pole řádků",
             "dxPivotGrid-filterFieldArea": "Zde vložte filtr pole",
+            "dxPivotGrid-ariaFieldLabel": "Field: {0}",
+            "dxPivotGrid-ariaFieldHeaderFilterLabel": "Header filter applied",
+            "dxPivotGrid-ariaFieldSortAscLabel": "Sort order: ascending",
+            "dxPivotGrid-ariaFieldSortDescLabel": "Sort order: descending",
+            "dxPivotGrid-ariaDescription": "Press Alt + Down arrow to open a header filter",
             "dxScheduler-dateRange": "od {0} do {1}",
             "dxScheduler-ariaLabel": "Plánovač. Zobrazení {0}: {1} s {2} schůzkami",
             "dxScheduler-ariaLabel-currentIndicator-present": "Ukazatel aktuálního času je viditelný v zobrazení",
@@ -422,6 +427,10 @@
             "dxChat-fileViewLabel": "Seznam souborů",
             "dxChat-downloadButtonLabel": "Stáhnout soubor {0}",
             "dxChat-fileLimitReachedWarning": "Vybrali jste příliš mnoho souborů. Vyberte nejvýše {0} souborů a opakujte akci.",
+            "dxChat-toolCallArgumentsLabel": "Arguments",
+            "dxChat-toolCallResultLabel": "Result",
+            "dxChat-toolCallsTitle": "{0} tools",
+            "dxChat-toolCallError": "Error",
             "dxColorView-ariaRed": "Červená",
             "dxColorView-ariaGreen": "Zelená",
             "dxColorView-ariaBlue": "Modrá",
@@ -466,6 +475,8 @@
             "dxFilterBuilder-filterAriaItemField": "Pole položky",
             "dxFilterBuilder-filterAriaItemOperation": "Operace položky",
             "dxFilterBuilder-filterAriaItemValue": "Hodnota položky",
+            "dxHtmlEditor-editorAriaLabel": "Editor content",
+            "dxHtmlEditor-ariaEscapeInstruction": "Press Ctrl + Shift + Up arrow or Ctrl + Shift + Down arrow to move focus out of the editing area",
             "dxHtmlEditor-dialogColorCaption": "Změna barvy písma",
             "dxHtmlEditor-dialogBackgroundCaption": "Změna barvy pozadí",
             "dxHtmlEditor-dialogLinkCaption": "Vložit odkaz",
@@ -867,6 +878,7 @@
             "dxGantt-showDependencies": "Zobrazit závislosti",
             "dxGantt-dialogStartDateValidation": "Datum zahájení musí být po {0}",
             "dxGantt-dialogEndDateValidation": "Datum ukončení musí být po {0}",
+            "dxMap-markerAriaLabel": "Map marker",
             "dxGallery-itemName": "Položka galerie",
             "dxMultiView-elementAriaRoleDescription": "MultiView",
             "dxMultiView-elementAriaLabel": "Pomocí kláves se šipkami nebo gesty můžete přecházet mezi zobrazeními",

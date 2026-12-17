@@ -29,7 +29,7 @@
             <svg>
                 <circle cx="100" cy="100" r="<%- getInnerRadius() - 6 %>" fill="#eee"></circle>
                 <image href="<%- getImagePath('@(country)') %>" x="70" y="58" width="60px" height="40px"/>
-                <text text-anchor="middle" style="font-size: 18px" x="100" y="120" fill="#494949">
+                <text text-anchor="middle" style="font-size: 18px" x="100" y="120" fill="var(--dxds-color-content-subtle, #494949)">
                     <tspan x="100">@(country)</tspan><tspan x="100" dy="20px" style="font-weight: 600"><%- formatNumber(calculateTotal(getAllSeries())) %></tspan>
                 </text>
             </svg>

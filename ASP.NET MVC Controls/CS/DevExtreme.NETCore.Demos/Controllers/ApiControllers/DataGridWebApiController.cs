@@ -1,11 +1,12 @@
-﻿using DevExtreme.AspNet.Data;
-using DevExtreme.AspNet.Mvc;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Linq;
 using DevExpress.Utils.Serializing.Helpers;
+using DevExtreme.AspNet.Data;
+using DevExtreme.AspNet.Mvc;
 using DevExtreme.NETCore.Demos.Models.Northwind;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using System.Linq;
 
 namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
@@ -38,6 +39,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpPut]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public IActionResult UpdateOrder(int key, string values) {
             var order = _nwind.Orders.First(o => o.OrderID == key);
             JsonPopulateObjectExtensions.PopulateObject(values, order);
@@ -51,6 +53,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
         }
 
         [HttpDelete]
+        [SuppressMessage("Security", "CA5391:Use antiforgery tokens in ASP.NET Core MVC controllers", Justification = "Requested from another site (DevExtreme JS demos)")]
         public void DeleteOrder(int key) {
             var order = _nwind.Orders.First(o => o.OrderID == key);
             _nwind.Orders.Remove(order);
@@ -98,7 +101,7 @@ namespace DevExtreme.NETCore.Demos.Controllers.ApiControllers {
 
             return DataSourceLoader.Load(lookup, loadOptions);
         }
-        
+
     }
 
 }
